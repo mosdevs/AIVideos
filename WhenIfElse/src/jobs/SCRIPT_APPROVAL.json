@@ -1,0 +1,148 @@
+{
+  "status": "approved",
+  "scope": "All 20 delivered scripts, including their selected narration and companion writing notes.",
+  "user_message": "ship it",
+  "date": "2026-12-07",
+  "scripts": [
+    {
+      "number": 1,
+      "title": "She Paid Rent With Her Happiest Memory",
+      "path": "Happiest Memory Rent/script.txt",
+      "sha256": "89dc49534f9597616806d8db6ead808839f63a6035cd64f68e5443101131883b",
+      "normalized_text_sha256": "d520392668036eba0e4dbd01f20c3c2037789221086f24f0f023b9cc6e57cb21"
+    },
+    {
+      "number": 2,
+      "title": "He Sent His Clone to Work. It Quit.",
+      "path": "Clone at Work/script.txt",
+      "sha256": "8a77ce29e40297ba4ccc3b1d3a1a54f58f27b9aff0b711c420a3c6a950ab3a7d",
+      "normalized_text_sha256": "85ccec3f40b7b27e0ea2b415449cbbac9eae846123a7a504e5209c2346bac078"
+    },
+    {
+      "number": 3,
+      "title": "Nobody Needed Sleep. The Hotel Was Fully Booked.",
+      "path": "Sleepless Hotel/script.txt",
+      "sha256": "443dcff4d281c966695cd71a2c5dbdd05ff1e4d4fe73e336da7976c1f2514657",
+      "normalized_text_sha256": "89f8727232ac401eb81061559a3be803e142482ba351aea22c3b598f4265c6a9"
+    },
+    {
+      "number": 4,
+      "title": "He Couldn't Lie. His Alibi Still Fooled Everyone.",
+      "path": "Truthful Alibi/script.txt",
+      "sha256": "05748e06ba5c81d834c39b44e8bfebecb259913b3aad890de214b8ae94a4c205",
+      "normalized_text_sha256": "e3ed1366c81b003224016abdfe49661d0e7d86ba89b4f84780cd656b22df6565"
+    },
+    {
+      "number": 5,
+      "title": "The First Job Interview After Thoughts Became Public",
+      "path": "Public Thoughts/script.txt",
+      "sha256": "dfdf3a8767400c3b0ab9670d7ab533139edc7a96ec857c38d3d2aebbc4beaa7f",
+      "normalized_text_sha256": "175d288e589b590b7b9f36cae642ad47776f6d0b5a49910631c98fccb24bad29"
+    },
+    {
+      "number": 6,
+      "title": "Their Wedding Vows Were Impossible to Break",
+      "path": "Unbreakable Wedding Vows/script.txt",
+      "sha256": "492793ea3f624aacfd217328ec49904b084fdd4124ac424f42f04bf42820ae08",
+      "normalized_text_sha256": "0745943aef68f90f81a63a79e329987b3db727a08166d7c68869b45c848f5387"
+    },
+    {
+      "number": 7,
+      "title": "She Sold Her Fear. Then Wanted It Back.",
+      "path": "Selling Fear/script.txt",
+      "sha256": "01abb63202c611bd52f79b2588d5de8283ed370908f21283f08fc2c1895090e4",
+      "normalized_text_sha256": "7c7a8cfc42c2813938e1db345a2ddf2727353d4e312eb71b6e5f4c9eb2b8d680"
+    },
+    {
+      "number": 8,
+      "title": "He Bought 30 Years of Experience. He Failed the Interview.",
+      "path": "Bought Experience/script.txt",
+      "sha256": "f951855f6e010f0b0d8ae28ff059452926b4917dc225cdee2cb0ef49efe772c3",
+      "normalized_text_sha256": "5e12df2d405f87a34eedf73a46ae219944fa63963cb2e9857d908b31d0a0f404"
+    },
+    {
+      "number": 9,
+      "title": "You Get 100 Words a Day. Choose Your Last Three.",
+      "path": "100 Words a Day/script.txt",
+      "sha256": "97a21de8723c952dd48a250dd9489fab0d39975194e50d66d36c1665bd8500a7",
+      "normalized_text_sha256": "e56bbdb2e4cb58363f859bcb8f59acf945be559e51be1997bd427cf01b76c6e8"
+    },
+    {
+      "number": 10,
+      "title": "The School Where Nobody Ever Forgets a Mistake",
+      "path": "Perfect Memory School/script.txt",
+      "sha256": "c17ee16a2a9d537f6ad415252baed9c93d58c6fc4bf0a6502f8c3d897d547821",
+      "normalized_text_sha256": "bf5e21ac279aa3be61f3d713384312a1f31d79e6556f48319f1000dcdd4c1936"
+    },
+    {
+      "number": 11,
+      "title": "Someone Bought His Childhood. Now They Want a Refund.",
+      "path": "Childhood Memory Refund/script.txt",
+      "sha256": "3e33b8ad994fc628c1ed9b3b028b70d82f405aa422300e5bee975ea9b4b9334f",
+      "normalized_text_sha256": "ea24f2bf4afda544bb889e57f48675eff9d86ad5d542180d0e3c07d1f2b2e70b"
+    },
+    {
+      "number": 12,
+      "title": "The Apartment Came With Every Conversation Ever Spoken Inside",
+      "path": "Apartment Conversations/script.txt",
+      "sha256": "ef6a5c5cb3994fc62f07fac5391a0ce5eef59ff14fa9467273f7115f0011a7d2",
+      "normalized_text_sha256": "6e601660ac59df91488e3bde5a2fb70f465dafdb0e1a31ca1ac8b4e1b5c41bac"
+    },
+    {
+      "number": 13,
+      "title": "The Birthday Card From a 300-Year-Old Daughter",
+      "path": "300-Year-Old Daughter/script.txt",
+      "sha256": "fc6aff7b3a6029f52920a46a456a2190182e03f702d618abe43fd08594d79971",
+      "normalized_text_sha256": "10e3278856361ba287d82761caf84515301c332cfc5bc5d44a5f103ab8e271f4"
+    },
+    {
+      "number": 14,
+      "title": "Your First Shift at the Memory Pawnshop",
+      "path": "Memory Pawnshop/script.txt",
+      "sha256": "6bda79d5844a57702475dcf44f46f29d56bad97fe06e6fab9fb557c83abdbd27",
+      "normalized_text_sha256": "d41c494d6b01026d0231aeec5fe14488d38d010d8f2c42b28470b1a1b5d17930"
+    },
+    {
+      "number": 15,
+      "title": "The Restaurant That Charged for Free Meals",
+      "path": "Free Meals Restaurant/script.txt",
+      "sha256": "a86d57b57cf99fca41ec473a286df91f7781afb65d01f75cfea5337f396d833f",
+      "normalized_text_sha256": "0b1d780db03f69f767c27f115c67ea21106cd27c4d33c2311ecc534c256bd3e6"
+    },
+    {
+      "number": 16,
+      "title": "The Dream Recording That Ended a Marriage",
+      "path": "Dream Recording/script.txt",
+      "sha256": "3c2828641cdd8e9495363c481335dde7b8a199cde8c1effdd2387f8ccbae83fa",
+      "normalized_text_sha256": "ecb22809b010663237a8670c86dfbeea8c9884f15f661761cf7864e3444d9480"
+    },
+    {
+      "number": 17,
+      "title": "Everyone Could See Her Mood. Nobody Knew Why.",
+      "path": "Visible Mood/script.txt",
+      "sha256": "a8e6a4e359d5c606ed66e5fdf0acc54193f3cea29eed93ba394c8638b1e7deea",
+      "normalized_text_sha256": "bbfcaacfe2942022154a37330146643e8eedc1800338c554d1df6140027cb705"
+    },
+    {
+      "number": 18,
+      "title": "His Clone Wanted Half the Inheritance",
+      "path": "Clone Inheritance/script.txt",
+      "sha256": "45c1fd5015b7d693bb90eb54702334f6075d6b4b055273024f2ac1fffe36ba1b",
+      "normalized_text_sha256": "a77ecfb2d93d483d5ac6fbeefecf4ee38398b30c5f55af2eb02e3edf6e9d3f3f"
+    },
+    {
+      "number": 19,
+      "title": "The Passport Office Where Everyone Changes Faces",
+      "path": "Changing Faces Passport/script.txt",
+      "sha256": "020d96a3726050f8d19585240f168454942c74adeb5b0204d92c7d297b8ce9aa",
+      "normalized_text_sha256": "4d5bb677900cb68d17a26775a9beaf6afa856e2a429526bbe952faa9084287b3"
+    },
+    {
+      "number": 20,
+      "title": "The Library That Loaned Wedding Rings",
+      "path": "Wedding Ring Library/script.txt",
+      "sha256": "2df6257c961d4db4d6148d82f51a1abedd58fc592bf4e9d8fdf844613cb4d34e",
+      "normalized_text_sha256": "965c37bdc2bbd02ed758cf120e5573b1667eb346d437dcd9f80160de2e725a48"
+    }
+  ]
+}

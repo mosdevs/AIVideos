@@ -1,0 +1,372 @@
+{
+  "scene": "S06",
+  "source_start_seconds": 85.99479166666667,
+  "source_end_seconds": 103.76575,
+  "speech_start_seconds": 86.14479166666668,
+  "speech_end_seconds": 103.73479166666668,
+  "confidence": 0.9887033,
+  "text": "She took the tram to collect a key. A route sign had been moved during repairs. She could have checked the map on her phone, but a conductor was already beside her. Does this tram stop near the river market? Eight words. Twenty used altogether.",
+  "matches_script": true,
+  "words": [
+    {
+      "text": "She",
+      "start_seconds": 86.14479166666668,
+      "end_seconds": 86.40479166666668,
+      "local_start_seconds": 0.15,
+      "duration_seconds": 0.26,
+      "confidence": 0.9893661
+    },
+    {
+      "text": "took",
+      "start_seconds": 86.40479166666668,
+      "end_seconds": 86.64479166666668,
+      "local_start_seconds": 0.41000000000000003,
+      "duration_seconds": 0.24,
+      "confidence": 0.9804594
+    },
+    {
+      "text": "the",
+      "start_seconds": 86.64479166666668,
+      "end_seconds": 86.76479166666668,
+      "local_start_seconds": 0.65,
+      "duration_seconds": 0.12,
+      "confidence": 0.98862386
+    },
+    {
+      "text": "tram",
+      "start_seconds": 86.76479166666668,
+      "end_seconds": 87.20479166666668,
+      "local_start_seconds": 0.77,
+      "duration_seconds": 0.44,
+      "confidence": 0.99113053
+    },
+    {
+      "text": "to",
+      "start_seconds": 87.20479166666668,
+      "end_seconds": 87.37479166666668,
+      "local_start_seconds": 1.21,
+      "duration_seconds": 0.17,
+      "confidence": 0.9903245
+    },
+    {
+      "text": "collect",
+      "start_seconds": 87.37479166666668,
+      "end_seconds": 87.76479166666668,
+      "local_start_seconds": 1.38,
+      "duration_seconds": 0.39,
+      "confidence": 0.99087995
+    },
+    {
+      "text": "a",
+      "start_seconds": 87.76479166666668,
+      "end_seconds": 87.81479166666668,
+      "local_start_seconds": 1.77,
+      "duration_seconds": 0.05,
+      "confidence": 0.99032813
+    },
+    {
+      "text": "key.",
+      "start_seconds": 87.81479166666668,
+      "end_seconds": 88.21479166666668,
+      "local_start_seconds": 1.8199999999999998,
+      "duration_seconds": 0.4,
+      "confidence": 0.98960555
+    },
+    {
+      "text": "A",
+      "start_seconds": 88.72479166666668,
+      "end_seconds": 88.90479166666668,
+      "local_start_seconds": 2.73,
+      "duration_seconds": 0.18,
+      "confidence": 0.988127
+    },
+    {
+      "text": "route",
+      "start_seconds": 88.90479166666668,
+      "end_seconds": 89.19479166666669,
+      "local_start_seconds": 2.9099999999999997,
+      "duration_seconds": 0.29,
+      "confidence": 0.99265414
+    },
+    {
+      "text": "sign",
+      "start_seconds": 89.19479166666667,
+      "end_seconds": 89.56479166666668,
+      "local_start_seconds": 3.1999999999999997,
+      "duration_seconds": 0.37,
+      "confidence": 0.9911207
+    },
+    {
+      "text": "had",
+      "start_seconds": 89.56479166666668,
+      "end_seconds": 89.73479166666668,
+      "local_start_seconds": 3.57,
+      "duration_seconds": 0.17,
+      "confidence": 0.9903588
+    },
+    {
+      "text": "been",
+      "start_seconds": 89.73479166666668,
+      "end_seconds": 89.90479166666668,
+      "local_start_seconds": 3.7399999999999998,
+      "duration_seconds": 0.17,
+      "confidence": 0.9905669
+    },
+    {
+      "text": "moved",
+      "start_seconds": 89.90479166666668,
+      "end_seconds": 90.43479166666668,
+      "local_start_seconds": 3.9099999999999997,
+      "duration_seconds": 0.53,
+      "confidence": 0.99144626
+    },
+    {
+      "text": "during",
+      "start_seconds": 90.43479166666668,
+      "end_seconds": 90.72479166666669,
+      "local_start_seconds": 4.44,
+      "duration_seconds": 0.29,
+      "confidence": 0.99168485
+    },
+    {
+      "text": "repairs.",
+      "start_seconds": 90.72479166666668,
+      "end_seconds": 91.32479166666667,
+      "local_start_seconds": 4.73,
+      "duration_seconds": 0.6,
+      "confidence": 0.9904133
+    },
+    {
+      "text": "She",
+      "start_seconds": 91.77479166666667,
+      "end_seconds": 92.00479166666668,
+      "local_start_seconds": 5.78,
+      "duration_seconds": 0.23,
+      "confidence": 0.99015933
+    },
+    {
+      "text": "could",
+      "start_seconds": 92.00479166666668,
+      "end_seconds": 92.22479166666668,
+      "local_start_seconds": 6.010000000000001,
+      "duration_seconds": 0.22,
+      "confidence": 0.988792
+    },
+    {
+      "text": "have",
+      "start_seconds": 92.22479166666668,
+      "end_seconds": 92.38479166666667,
+      "local_start_seconds": 6.23,
+      "duration_seconds": 0.16,
+      "confidence": 0.9892885
+    },
+    {
+      "text": "checked",
+      "start_seconds": 92.38479166666667,
+      "end_seconds": 92.64479166666668,
+      "local_start_seconds": 6.390000000000001,
+      "duration_seconds": 0.26,
+      "confidence": 0.9904937
+    },
+    {
+      "text": "the",
+      "start_seconds": 92.64479166666668,
+      "end_seconds": 92.73479166666668,
+      "local_start_seconds": 6.65,
+      "duration_seconds": 0.09,
+      "confidence": 0.99080354
+    },
+    {
+      "text": "map",
+      "start_seconds": 92.73479166666668,
+      "end_seconds": 93.05479166666667,
+      "local_start_seconds": 6.74,
+      "duration_seconds": 0.32,
+      "confidence": 0.991098
+    },
+    {
+      "text": "on",
+      "start_seconds": 93.05479166666667,
+      "end_seconds": 93.19479166666667,
+      "local_start_seconds": 7.0600000000000005,
+      "duration_seconds": 0.14,
+      "confidence": 0.9103476
+    },
+    {
+      "text": "her",
+      "start_seconds": 93.19479166666667,
+      "end_seconds": 93.31479166666668,
+      "local_start_seconds": 7.2,
+      "duration_seconds": 0.12,
+      "confidence": 0.98892057
+    },
+    {
+      "text": "phone,",
+      "start_seconds": 93.31479166666668,
+      "end_seconds": 93.75479166666668,
+      "local_start_seconds": 7.32,
+      "duration_seconds": 0.44,
+      "confidence": 0.99006987
+    },
+    {
+      "text": "but",
+      "start_seconds": 94.17479166666668,
+      "end_seconds": 94.40479166666668,
+      "local_start_seconds": 8.18,
+      "duration_seconds": 0.23,
+      "confidence": 0.99130714
+    },
+    {
+      "text": "a",
+      "start_seconds": 94.40479166666668,
+      "end_seconds": 94.45479166666668,
+      "local_start_seconds": 8.41,
+      "duration_seconds": 0.05,
+      "confidence": 0.982201
+    },
+    {
+      "text": "conductor",
+      "start_seconds": 94.45479166666668,
+      "end_seconds": 95.00479166666668,
+      "local_start_seconds": 8.46,
+      "duration_seconds": 0.55,
+      "confidence": 0.9911419
+    },
+    {
+      "text": "was",
+      "start_seconds": 95.00479166666668,
+      "end_seconds": 95.19479166666667,
+      "local_start_seconds": 9.01,
+      "duration_seconds": 0.19,
+      "confidence": 0.999
+    },
+    {
+      "text": "already",
+      "start_seconds": 95.19479166666667,
+      "end_seconds": 95.61479166666668,
+      "local_start_seconds": 9.200000000000001,
+      "duration_seconds": 0.42,
+      "confidence": 0.9929692
+    },
+    {
+      "text": "beside",
+      "start_seconds": 95.61479166666668,
+      "end_seconds": 95.98479166666668,
+      "local_start_seconds": 9.620000000000001,
+      "duration_seconds": 0.37,
+      "confidence": 0.9898603
+    },
+    {
+      "text": "her.",
+      "start_seconds": 95.98479166666668,
+      "end_seconds": 96.25479166666668,
+      "local_start_seconds": 9.99,
+      "duration_seconds": 0.27,
+      "confidence": 0.98700374
+    },
+    {
+      "text": "Does",
+      "start_seconds": 97.13479166666667,
+      "end_seconds": 97.46479166666667,
+      "local_start_seconds": 11.14,
+      "duration_seconds": 0.33,
+      "confidence": 0.9908411
+    },
+    {
+      "text": "this",
+      "start_seconds": 97.46479166666668,
+      "end_seconds": 97.68479166666668,
+      "local_start_seconds": 11.47,
+      "duration_seconds": 0.22,
+      "confidence": 0.9922184
+    },
+    {
+      "text": "tram",
+      "start_seconds": 97.68479166666668,
+      "end_seconds": 98.09479166666668,
+      "local_start_seconds": 11.69,
+      "duration_seconds": 0.41,
+      "confidence": 0.9921196
+    },
+    {
+      "text": "stop",
+      "start_seconds": 98.09479166666668,
+      "end_seconds": 98.45479166666668,
+      "local_start_seconds": 12.1,
+      "duration_seconds": 0.36,
+      "confidence": 0.99124044
+    },
+    {
+      "text": "near",
+      "start_seconds": 98.45479166666668,
+      "end_seconds": 98.67479166666668,
+      "local_start_seconds": 12.46,
+      "duration_seconds": 0.22,
+      "confidence": 0.9925164
+    },
+    {
+      "text": "the",
+      "start_seconds": 98.67479166666668,
+      "end_seconds": 98.77479166666667,
+      "local_start_seconds": 12.68,
+      "duration_seconds": 0.1,
+      "confidence": 0.9910013
+    },
+    {
+      "text": "river",
+      "start_seconds": 98.77479166666667,
+      "end_seconds": 99.02479166666667,
+      "local_start_seconds": 12.780000000000001,
+      "duration_seconds": 0.25,
+      "confidence": 0.9926744
+    },
+    {
+      "text": "market?",
+      "start_seconds": 99.02479166666667,
+      "end_seconds": 100.69479166666667,
+      "local_start_seconds": 13.030000000000001,
+      "duration_seconds": 1.67,
+      "confidence": 0.9821928
+    },
+    {
+      "text": "Eight",
+      "start_seconds": 100.77479166666667,
+      "end_seconds": 101.00479166666668,
+      "local_start_seconds": 14.780000000000001,
+      "duration_seconds": 0.23,
+      "confidence": 0.98546964
+    },
+    {
+      "text": "words.",
+      "start_seconds": 101.00479166666668,
+      "end_seconds": 101.53479166666668,
+      "local_start_seconds": 15.01,
+      "duration_seconds": 0.53,
+      "confidence": 0.99067605
+    },
+    {
+      "text": "Twenty",
+      "start_seconds": 102.07479166666667,
+      "end_seconds": 102.61479166666668,
+      "local_start_seconds": 16.08,
+      "duration_seconds": 0.54,
+      "confidence": 0.9896533
+    },
+    {
+      "text": "used",
+      "start_seconds": 102.63479166666667,
+      "end_seconds": 103.05479166666667,
+      "local_start_seconds": 16.639999999999997,
+      "duration_seconds": 0.42,
+      "confidence": 0.98860246
+    },
+    {
+      "text": "altogether.",
+      "start_seconds": 103.05479166666667,
+      "end_seconds": 103.67479166666668,
+      "local_start_seconds": 17.06,
+      "duration_seconds": 0.62,
+      "confidence": 0.98981315
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "number": 6,
+  "title": "Their Wedding Vows Were Impossible to Break",
+  "keyword": "Unbreakable Wedding Vows",
+  "world": "PROMISE",
+  "premise": "Mara and Eli edit a wedding contract whose promises cannot be deliberately violated. An empty expiry field protects their ability to keep choosing.",
+  "audience_promise": "Explain why an unbreakable marriage promise deliberately expires.",
+  "world_card": {
+    "baseline": "Accidents, illness, emotions and ordinary physics remain.",
+    "altered_rule": "A person cannot deliberately act in violation of an explicit promise they intentionally make.",
+    "scope": "All people; wishes, predictions and quotations are not promises.",
+    "timing": "Always true; careful vow drafting is established.",
+    "mechanics": "Scope is the explicit meaning mutually understood at acceptance. No unilateral reinterpretation. The rule blocks deliberate violation, cannot compel impossible actions or feelings, and does not punish accidents. Expiry and conditions must be originally agreed.",
+    "alternatives": "Do not promise; make limited promises; state preferences; separate legal registration from supernatural vows.",
+    "adaptations": "This invented registry requires plain-language readback and allows marriage without a personal vow.",
+    "tradeoff": "Narrow certainty protects trust; a permanent stay requirement can remove future choice.",
+    "status": "Proposed fiction; not actual marriage law."
+  },
+  "packaging": [
+    {
+      "title": "Their Wedding Vows Were Impossible to Break",
+      "thumbnail": "Rings on a contract; EXPIRY is circled."
+    },
+    {
+      "title": "Why Their Marriage Promise Expired Every Morning",
+      "thumbnail": "A grocery list renewal beside UNTIL NOON."
+    }
+  ],
+  "hooks": [
+    {
+      "text": "Their wedding vows could never be broken. Why did the contract leave room for an ending?",
+      "formula": "The Question",
+      "reason": "Connects the title to the expiry puzzle."
+    },
+    {
+      "text": "Here is the wedding contract they could never break. The blank beside expiry mattered more than either signature.",
+      "formula": "The Reveal",
+      "reason": "Promises the clause the story investigates."
+    },
+    {
+      "text": "You could promise to stay forever in this world. This couple chose something harder to write.",
+      "formula": "The Impossible Claim",
+      "reason": "Makes the tradeoff personal."
+    },
+    {
+      "text": "This was a promise to stay forever. This is what they signed after reading it aloud.",
+      "formula": "Before and After",
+      "reason": "The edited document earns the comparison."
+    },
+    {
+      "text": "The registrar could guarantee that neither spouse would leave. Neither spouse wanted that guarantee in its first form.",
+      "formula": "Contrarian Flip",
+      "reason": "Questions an apparent benefit."
+    }
+  ],
+  "causal_outline": [
+    "Blank expiry -> permanent promise must be defined.",
+    "Work offer exposes cost of cohabitation -> sample clauses distinguish action and emotion.",
+    "Couple names the feared harm -> limited answer obligation preserves choice.",
+    "A later renewal changes the meaning of the expiry field."
+  ],
+  "beats": [
+    {
+      "name": "The blank",
+      "function": "hook",
+      "narration": "[HOOK] In this world, an explicit promise can stop your body from deliberately breaking it. Feelings remain free. The paper cannot make you love anyone.",
+      "on_screen": "Immediate contract close-up; A fictional case from The Else Archive. Highlight blank EXPIRY and unsigned lines.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Mara olive jacket; Eli cream knit; unsigned contract.",
+      "production": "Typeset fictional contract with restrained red annotations.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The first draft",
+      "function": "turn",
+      "narration": "Follow the sentence they crossed out, and the empty field begins to make sense. Mara and Eli had booked the small registry room for Friday. They had invited people, ordered lunch, and discovered that choosing lunch was considerably easier than choosing a sentence they could never deliberately disobey. Their first draft was familiar: they would remain together for the rest of their lives. The registrar, Ada, placed a pencil beneath together. She asked them to explain what that required on an ordinary Tuesday. Neither answer was quite the same.",
+      "on_screen": "Pencil beneath TOGETHER; two interpretations appear.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Ada charcoal waistcoat; first draft still intact.",
+      "production": "Desk set; narrator carries all reported speech.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "A promise has edges",
+      "function": "body",
+      "narration": "Mara meant sharing a home. Eli meant remaining a couple even if work took them apart. They could not bind each other to an agreement they had never actually shared. Here, a promise needed intention and a meaning understood by the person receiving it. A wish did not count. Reading a fictional line did not count. But once both people understood an accepted promise, private reinterpretation could not open a convenient door. Ada asked them to write the requirement plainly before trying to make it permanent.",
+      "on_screen": "Two interpretations resolve into a home requirement.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Mutual understanding, no loophole exemption.",
+      "production": "Clause diagram, no mystical chains.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The ordinary Tuesday",
+      "function": "body",
+      "narration": "The home requirement looked sensible until Eli put his application beside it. A workshop on another coast had offered him a training place. Mara wanted to finish the work she had begun here. Neither wanted the other to give that up. They could delay the wedding. They could choose a different home. They could decline the offer. Those were real options, each carrying a cost. What they could not do was sign one choice now and assume their future selves would discover an escape the wording did not contain.",
+      "on_screen": "Training letter beside contract; two invented city nodes.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Mara has her own work; offer is no ultimatum.",
+      "production": "Invented letter and diagram, no third set.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The example page",
+      "function": "body",
+      "narration": "Ada opened the registry sample book. One example promised to bring another person dinner every evening, without any condition. The note below explained the limit. If the road flooded, the promise would not create a bridge. If the promisor was unconscious, it would not wake them. Inability was still inability. But when dinner was possible, deliberately choosing a different plan would be blocked. Such a promise could be kind, and still be much larger than the person making it had noticed. Mara moved her pencil away from the word always.",
+      "on_screen": "Sample dinner clause; illustrative blocked road.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "No punishment or impossible compulsion.",
+      "production": "Book insert and abstract diagram.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "What certainty buys",
+      "function": "body",
+      "narration": "There were good uses for this certainty. Eli had promised to return a borrowed instrument by an agreed date if he remained able. The owner could make plans around that. Mara had promised to keep a friend's address private, with a stated exception for an immediate rescue. Neither regretted those commitments. The problem was not that promises were traps. The problem was that a careful promise protected something named, while an enormous one could silently decide thousands of things nobody had discussed. They needed to name what they wanted to protect.",
+      "on_screen": "Instrument receipt and privacy note; return to draft.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Conditions part of original promises.",
+      "production": "Two isolated props, no added cast.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The tempting sentence",
+      "function": "decision",
+      "narration": "They tried never to hurt each other. Ada asked whether that included every disappointing answer. They tried always to be honest. That could require sharing another person's confidence unless they defined what honesty required. They tried never to stop loving each other. This time the registrar did not correct the wording. The rule constrained deliberate actions. It could not manufacture a feeling or preserve one. That promise would offer the appearance of certainty while guaranteeing nothing about the thing they most wanted. Mara crossed it out herself. Eli left the pencil where she could reach it.",
+      "on_screen": "Draft annotations: SCOPE, CONFLICT, FEELING.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Hands and posture only; no mouth acting.",
+      "production": "Legible separate clause cards.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "A smaller commitment",
+      "function": "decision",
+      "narration": "What they feared most was discovering too late that the other had been staying only because leaving had become impossible. So they wrote a smaller promise. Until noon tomorrow, if able to communicate, each would give the other a private, deliberate answer about whether they wanted to choose another day of marriage. The answer could be yes or no. The promise required an answer, never a particular answer. It would expire at noon. Any renewal would be another voluntary promise with the same short boundary. Silence caused by inability would create no invented consent.",
+      "on_screen": "Final clause in full; emphasize ANSWER, YES OR NO, UNTIL NOON.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Original expiry, no retroactive release.",
+      "production": "Typeset full scope and simple clock.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "What the registry did",
+      "function": "body",
+      "narration": "In this town, registering a marriage did not itself impose a supernatural vow. The couple could register without making one, and could later use the town's ordinary separation procedure. Those were local arrangements people had built around the rule, not gifts supplied by it. Mara and Eli kept separate access to money, exchanged practical plans for illness, and agreed how to divide their belongings if they separated. The promise did not replace that work. Their guests would hear a short sentence because most of the difficult care had been written on the unromantic pages behind it.",
+      "on_screen": "Registration and practical planning pages; no real seals.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Fictional local procedures, separate from vow rule.",
+      "production": "Same desk coverage.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "Friday",
+      "function": "payoff",
+      "narration": "On Friday, they read the limited promise with the same meaning, and signed. This is why the contract had an expiry field. They had not found a clever way to break an unbreakable vow. They had chosen a vow small enough to keep without giving away every later choice. Some guests would have preferred a lifelong guarantee. Mara understood the attraction. Eli understood it too. They were not offering a model for every marriage. They were declining one guarantee for their own. The registrar entered noon on Saturday, and the ceremony continued.",
+      "on_screen": "Original blank now SATURDAY, NOON; signatures.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "No universal judgment of other couples.",
+      "production": "Return to opening camera; modest tableau.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The renewal",
+      "function": "return",
+      "narration": "Months later, the folder contained a disagreement about the training place, a changed travel plan, and a renewal written on the back of a grocery list. They had spent some weeks apart. On one morning Mara had asked for time before answering; the current promise allowed her until noon, and she used it. The next answer was still yes. None of that proved the next year would be easy. It showed something the first draft could not: a person who remained able to leave had chosen, again, to stay.",
+      "on_screen": "Grocery-list renewal, travel calendar and clock before noon.",
+      "sound": "Narration only; allow 2 seconds of quiet after this beat.",
+      "continuity": "Travel violates no final requirement.",
+      "production": "Kitchen props; no historical montage.",
+      "pause_seconds": 2
+    },
+    {
+      "name": "The small field",
+      "function": "close",
+      "narration": "The contract survives in this fictional file with its repeated expiry dates. From a distance, they look like limits on the marriage. Read closely, they mark the places where another choice was made. If you were drafting these vows, what single action would you be willing to promise?",
+      "on_screen": "Macro slide along dates to crossed-out ALWAYS.",
+      "sound": "Narration only; allow 2 seconds of quiet after this beat.",
+      "continuity": "One viewer ask; artifact closes story.",
+      "production": "Hold readable paper.",
+      "pause_seconds": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "United Nations — Universal Declaration of Human Rights",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "supports": "Background only: Article 16 states free and full consent to marriage. Not a source for fictional vows or registry law. Direct HTTP read on 7 December 2026."
+    }
+  ],
+  "fact_fiction_note": "All characters, dates, procedures and promises invented. No actual marriage-law claim. Web search returned HTTP 400; primary source was read directly by HTTP.",
+  "canon_update": [
+    "PROMISE requires intentional explicit mutually understood commitment.",
+    "Inability does not become possible; feelings are not compelled.",
+    "Mara and Eli choose an answer obligation expiring at noon, not permanent cohabitation."
+  ],
+  "production_requirements": [
+    "Registry desk and kitchen; three adult faceless mannequins.",
+    "Editable exact-scope documents.",
+    "Narrator carries all material; no separate voices."
+  ],
+  "ending_audit": "Blank expiry planted immediately; ordinary tradeoffs lead to bounded commitment; later renewal demonstrates voluntary choice.",
+  "continuity_review": "No retrospective cancellation, forced feeling or supernatural cure. Travel stays possible. Local separation is explicitly invented."
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "hook": "If your clone remembered your entire childhood, would you owe him half your inheritance? Eli found his name alone in the will.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 100,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 43,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "Eli inherited the workshop without his clone. Then Ren returned with the same childhood and a different account of what was fair.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 37,
+    "band": "WEAK",
+    "formula": "The Impossible Claim"
+  },
+  {
+    "hook": "Ren remembered growing up in his father's workshop. The will named his identical brother. He asked for half anyway.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 35,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "This is the will that named one son. Two men could remember the childhood in the photograph attached to it.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 34,
+    "band": "WEAK",
+    "formula": "The Receipt"
+  },
+  {
+    "hook": "Here is the identity number that settled the inheritance. It could not settle the argument between the two sons.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 34,
+    "band": "WEAK",
+    "formula": "The Reveal"
+  }
+]

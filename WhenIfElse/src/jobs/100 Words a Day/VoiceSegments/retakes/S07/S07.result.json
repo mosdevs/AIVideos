@@ -1,0 +1,33 @@
+{
+  "status": "SUCCESS",
+  "input_file": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\retakes\\S07\\S07.tts",
+  "output_directory": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\retakes\\S07\\output",
+  "total_partitions": 1,
+  "elapsed_seconds": 10.8,
+  "log_file": null,
+  "progress_file": null,
+  "partition_files": [
+    {
+      "part_num": 1,
+      "filename": "S07_part01.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\retakes\\S07\\output\\S07_part01.wav",
+      "bytes": 1935404,
+      "char_count": 259,
+      "resumed": false
+    }
+  ],
+  "complete_file": {
+    "filename": "S07_complete.wav",
+    "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\retakes\\S07\\output\\S07_complete.wav",
+    "bytes": 1935404
+  },
+  "cleaned_up": true,
+  "cleanup_details": {
+    "cleaned_up": true,
+    "cleaned_items": [
+      "generation.log",
+      "progress.json",
+      "S07_part01.wav"
+    ]
+  }
+}

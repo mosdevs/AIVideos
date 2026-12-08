@@ -1,0 +1,7 @@
+{
+  "method": "Constrained local acoustic alignment with installed Microsoft Speech Recognizer 8.0 en-US via System.Speech. Recognition uses full scene script grammar; this verifies acoustic timing, not an independent transcript. Analysis-only 16 kHz WAV derivatives avoid the engine 48 kHz word-offset scaling defect. Word offsets read from existing private RecognizedWordUnit fields in the recorded System.Speech version.",
+  "assembly": "System.Speech, Version=11.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35",
+  "voice_sha256": "3d54be71bd9b633063d6cc9f1d6d66d7a8bc4c8248da39411474f70ddd2e107c",
+  "analysis_sample_rate": 16000,
+  "scenes": []
+}

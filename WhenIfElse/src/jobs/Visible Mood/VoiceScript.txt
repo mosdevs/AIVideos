@@ -1,0 +1,64 @@
+[FORMAT: Gemini TTS handoff. STYLE lines are non-spoken delivery metadata for the passage that follows; map them to speech_metadata.style. Send only narration and inline pause tags as text. Select the channel's warm Archivist voice in the voice settings. Do not submit this whole file as a verbatim transcript.]
+
+[STYLE: Composed, curious and faintly uneasy; emphasize the gap between seeing and knowing.]
+You could see her mood in this office. You could not see why, but someone wrote an explanation anyway. <short pause> Here, colored outlines reveal emotions. Crimson means anger. 
+
+[STYLE: Plain, deliberate emphasis on no cause and no target; keep the distinction clear.]
+The color gives no cause, no target, and no account of what a person intends to do.
+
+[STYLE: Observant documentary delivery; build quiet concern as the report becomes more certain.]
+Compare the report with what happened at the table, and its certainty begins to fall apart. Mina was due to lead a small office's move to a new scheduling system. Rowan had proposed a change to her plan. When she entered the meeting, a narrow crimson outline was already visible around her shoulders. Rowan noticed it. He also noticed that she put her folder down without speaking. By the time the meeting ended, he had decided the anger was directed at him. 
+
+[STYLE: A little more pressure and gravity; let the allegation land without endorsing it.]
+The report called it a threatening response to his proposal.
+
+[STYLE: Clear, steady explanation; distinguish the colors precisely without a dramatic list-reading tone.]
+The office's guide was simple enough to fit on a card. Crimson for anger, blue for sadness, amber for apprehension, gold for joy, gray for a neutral state. Mixed feelings appeared as separate bands. Their width suggested intensity. None of those marks supplied a sentence explaining the reason. They could not identify a liar, predict violence, or tell a colleague whether a difficult feeling had anything to do with work. 
+
+[STYLE: Grounded and firm; articulate words, context and evidence as the essential sequence.]
+People still needed words, context and evidence. A visible signal was easy to notice, and that made it particularly easy to overinterpret.
+
+[STYLE: Concerned and restrained; let the practical cost to Mina register in the missing assignment.]
+The manager paused Mina's assignment while checking the report. That was the first moment a colleague's guess began to change her working day. She had prepared the handover, arranged support and agreed to train the team. Now her name was missing from the draft rota. <short pause> Jae asked whether she was willing to explain what had happened. Mina asked which part. Her visible feeling was real. The proposed explanation and the claim of a threat were not things she recognized. The form had joined them together before anyone asked her a question.
+
+[STYLE: Firm but compassionate; respect the privacy she chooses to retain.]
+She could have described the morning before she arrived. That might have made the room comfortable quickly. She did not want the details in a workplace file, or passed from desk to desk as the explanation that made her acceptable again. 
+
+[STYLE: Softer, respectful certainty; do not imply a hidden reveal is coming.]
+The cause belongs to her in this story, and the file never records it. What mattered for the assignment was whether she had threatened Rowan, refused the task, or behaved in a way that prevented the team from working. Those questions could be investigated without turning her private morning into a credential.
+
+[STYLE: Patient investigative clarity; examine actions and evidence without accusation.]
+Jae asked Rowan to identify the threatening words. He had none to quote. <short pause> Mina had listened to the proposal, asked for its written version, and agreed to test it against the current schedule. The meeting notes recorded those actions. Her folder had landed flat on the desk; nobody reported that she threw it or struck anything. Rowan had interpreted the color and the silence together. 
+
+[STYLE: Fair and exact; acknowledge sincerity, then gently stress missing observation.]
+His concern had been sincere, but sincerity did not supply a missing observation. The same guide he used to identify anger said nothing about its intended recipient.
+
+[STYLE: Practical and reassuring; slightly lift the energy as cooperation becomes possible.]
+The useful question was narrower than why she was angry. Jae asked whether Mina could carry out the planned test with Rowan and what support they needed. Mina said yes, and requested that changes be written down before the next meeting. Rowan wanted the same thing. 
+
+[STYLE: Quiet relief; gently emphasize required, keeping the pace conversational.]
+Neither answer required her outline to turn gray first. Anger could coexist with deliberate, cooperative action. If conduct became threatening, the office could record and address that conduct. It did not need to promote a color into a threat in advance. Jae put Mina back on the draft rota while the correction was prepared.
+
+[STYLE: Quietly firm; give the request for a correction the weight of a deliberate choice.]
+Rowan offered to withdraw the form. Mina asked for a correction attached to it instead. 
+
+[STYLE: Thoughtful and deliberate; clarify why preserving the correction matters.]
+A vanished form might leave the remembered allegation intact while removing the record of what was wrong with it. The corrected version would distinguish what he observed from what he inferred. Rowan hesitated. Writing that distinction meant acknowledging an error more precisely than a general apology did. He could still say he had felt concerned. He could not leave the claim of a threatening response looking like something the review had established. <short pause> He agreed to write the correction himself.
+
+[STYLE: Precise and even, as if reading a carefully checked record; leave room between findings.]
+Here is the corrected entry. Mina's anger was visible. Rowan inferred that it concerned his proposal and signaled a threat. The review found no threatening words or actions in the meeting evidence. Mina agreed to the work. The cause of her anger was not established and was not required for this review. <short pause> 
+
+[STYLE: Settle the finding with restrained confidence and a slightly slower cadence.]
+That answered the question the opening report had wrongly closed. Everyone had seen her mood. Nobody had acquired the right explanation merely by looking. The form now recorded the boundary between those two things instead of hiding it.
+
+[STYLE: Warm and cautious; make the apology sincere and the next exchange tentative.]
+When Rowan spoke to Mina again, he said he had treated her feeling as though it were a statement about him. He did not ask for the private explanation as a reward for apologizing. Mina accepted the correction and suggested beginning with the test cases. She did not promise immediate friendship. During the work, a thin amber band appeared beside Rowan's neutral outline. Mina noticed it and asked whether he wanted more time to check a result. He did. She did not write that he feared her, or that his hesitation proved anything about her own earlier anger.
+
+[STYLE: Reflective, lightly hopeful; give the ordinary procedural change human significance.]
+The office revised its form so that an observation could no longer silently become a reason. Staff could also request a color-neutral video meeting when they preferred it. That option did not repair the incident by itself. Mina had come to the room in person, and was entitled to be there. The more important change was in the next report: someone saw a visible mood and left the cause field unknown. 
+
+[STYLE: Simple, softly emphatic; let the short sentence stand on its own.]
+A blank field could be accurate. <short pause> In this office, learning to keep it blank sometimes took more care than filling it.
+
+[STYLE: Quiet warmth; slow slightly for the closing question and leave it open.]
+The first report used a public feeling to invent a private explanation. The correction kept the feeling visible and returned the explanation to its owner. If someone could see your mood, what would you still want them to ask before deciding what it meant?

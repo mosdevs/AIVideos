@@ -1,0 +1,356 @@
+{
+  "scene": "S11",
+  "source_start_seconds": 174.898625,
+  "source_end_seconds": 190.62958333333333,
+  "speech_start_seconds": 174.97862500000002,
+  "speech_end_seconds": 190.59862500000003,
+  "confidence": 0.9900028,
+  "text": "Seventy-seven used. He wrote that he understood, and then that the chair was comfortable where it was. Both statements could be true. Nina did not spend more words trying to make them mean he had agreed to visit. She left the invitation open.",
+  "matches_script": true,
+  "words": [
+    {
+      "text": "Seventy-seven",
+      "start_seconds": 174.97862500000002,
+      "end_seconds": 175.96862500000003,
+      "local_start_seconds": 0.08,
+      "duration_seconds": 0.99,
+      "confidence": 0.99061465
+    },
+    {
+      "text": "used.",
+      "start_seconds": 175.96862500000003,
+      "end_seconds": 176.54862500000004,
+      "local_start_seconds": 1.07,
+      "duration_seconds": 0.58,
+      "confidence": 0.9902244
+    },
+    {
+      "text": "He",
+      "start_seconds": 176.97862500000002,
+      "end_seconds": 177.13862500000002,
+      "local_start_seconds": 2.08,
+      "duration_seconds": 0.16,
+      "confidence": 0.9892116
+    },
+    {
+      "text": "wrote",
+      "start_seconds": 177.13862500000002,
+      "end_seconds": 177.44862500000002,
+      "local_start_seconds": 2.24,
+      "duration_seconds": 0.31,
+      "confidence": 0.9890655
+    },
+    {
+      "text": "that",
+      "start_seconds": 177.44862500000002,
+      "end_seconds": 177.588625,
+      "local_start_seconds": 2.5500000000000003,
+      "duration_seconds": 0.14,
+      "confidence": 0.98925346
+    },
+    {
+      "text": "he",
+      "start_seconds": 177.58862500000004,
+      "end_seconds": 177.75862500000002,
+      "local_start_seconds": 2.69,
+      "duration_seconds": 0.17,
+      "confidence": 0.9908042
+    },
+    {
+      "text": "understood,",
+      "start_seconds": 177.75862500000002,
+      "end_seconds": 178.50862500000002,
+      "local_start_seconds": 2.86,
+      "duration_seconds": 0.75,
+      "confidence": 0.9902917
+    },
+    {
+      "text": "and",
+      "start_seconds": 178.79862500000002,
+      "end_seconds": 179.04862500000002,
+      "local_start_seconds": 3.9,
+      "duration_seconds": 0.25,
+      "confidence": 0.98919594
+    },
+    {
+      "text": "then",
+      "start_seconds": 179.04862500000002,
+      "end_seconds": 179.338625,
+      "local_start_seconds": 4.15,
+      "duration_seconds": 0.29,
+      "confidence": 0.9914965
+    },
+    {
+      "text": "that",
+      "start_seconds": 179.33862500000004,
+      "end_seconds": 179.50862500000002,
+      "local_start_seconds": 4.44,
+      "duration_seconds": 0.17,
+      "confidence": 0.9900641
+    },
+    {
+      "text": "the",
+      "start_seconds": 179.50862500000002,
+      "end_seconds": 179.61862500000004,
+      "local_start_seconds": 4.61,
+      "duration_seconds": 0.11,
+      "confidence": 0.99108386
+    },
+    {
+      "text": "chair",
+      "start_seconds": 179.618625,
+      "end_seconds": 179.968625,
+      "local_start_seconds": 4.72,
+      "duration_seconds": 0.35,
+      "confidence": 0.9921346
+    },
+    {
+      "text": "was",
+      "start_seconds": 179.96862500000003,
+      "end_seconds": 180.13862500000002,
+      "local_start_seconds": 5.07,
+      "duration_seconds": 0.17,
+      "confidence": 0.9930029
+    },
+    {
+      "text": "comfortable",
+      "start_seconds": 180.13862500000002,
+      "end_seconds": 180.65862500000003,
+      "local_start_seconds": 5.24,
+      "duration_seconds": 0.52,
+      "confidence": 0.9911699
+    },
+    {
+      "text": "where",
+      "start_seconds": 180.65862500000003,
+      "end_seconds": 180.86862500000004,
+      "local_start_seconds": 5.76,
+      "duration_seconds": 0.21,
+      "confidence": 0.999
+    },
+    {
+      "text": "it",
+      "start_seconds": 180.868625,
+      "end_seconds": 180.958625,
+      "local_start_seconds": 5.97,
+      "duration_seconds": 0.09,
+      "confidence": 0.9892839
+    },
+    {
+      "text": "was.",
+      "start_seconds": 180.958625,
+      "end_seconds": 181.408625,
+      "local_start_seconds": 6.0600000000000005,
+      "duration_seconds": 0.45,
+      "confidence": 0.9752373
+    },
+    {
+      "text": "Both",
+      "start_seconds": 182.00862500000002,
+      "end_seconds": 182.29862500000002,
+      "local_start_seconds": 7.11,
+      "duration_seconds": 0.29,
+      "confidence": 0.9893236
+    },
+    {
+      "text": "statements",
+      "start_seconds": 182.29862500000002,
+      "end_seconds": 182.87862500000003,
+      "local_start_seconds": 7.4,
+      "duration_seconds": 0.58,
+      "confidence": 0.99062973
+    },
+    {
+      "text": "could",
+      "start_seconds": 182.87862500000003,
+      "end_seconds": 183.03862500000002,
+      "local_start_seconds": 7.98,
+      "duration_seconds": 0.16,
+      "confidence": 0.9914155
+    },
+    {
+      "text": "be",
+      "start_seconds": 183.03862500000002,
+      "end_seconds": 183.16862500000002,
+      "local_start_seconds": 8.14,
+      "duration_seconds": 0.13,
+      "confidence": 0.99072045
+    },
+    {
+      "text": "true.",
+      "start_seconds": 183.16862500000002,
+      "end_seconds": 183.56862500000003,
+      "local_start_seconds": 8.27,
+      "duration_seconds": 0.4,
+      "confidence": 0.9900659
+    },
+    {
+      "text": "Nina",
+      "start_seconds": 184.178625,
+      "end_seconds": 184.598625,
+      "local_start_seconds": 9.28,
+      "duration_seconds": 0.42,
+      "confidence": 0.9908967
+    },
+    {
+      "text": "did",
+      "start_seconds": 184.59862500000003,
+      "end_seconds": 184.75862500000002,
+      "local_start_seconds": 9.7,
+      "duration_seconds": 0.16,
+      "confidence": 0.99104875
+    },
+    {
+      "text": "not",
+      "start_seconds": 184.75862500000002,
+      "end_seconds": 184.96862500000003,
+      "local_start_seconds": 9.86,
+      "duration_seconds": 0.21,
+      "confidence": 0.9902359
+    },
+    {
+      "text": "spend",
+      "start_seconds": 184.96862500000003,
+      "end_seconds": 185.32862500000005,
+      "local_start_seconds": 10.07,
+      "duration_seconds": 0.36,
+      "confidence": 0.9867117
+    },
+    {
+      "text": "more",
+      "start_seconds": 185.32862500000002,
+      "end_seconds": 185.62862500000003,
+      "local_start_seconds": 10.43,
+      "duration_seconds": 0.3,
+      "confidence": 0.9898689
+    },
+    {
+      "text": "words",
+      "start_seconds": 185.62862500000003,
+      "end_seconds": 186.01862500000001,
+      "local_start_seconds": 10.73,
+      "duration_seconds": 0.39,
+      "confidence": 0.99199075
+    },
+    {
+      "text": "trying",
+      "start_seconds": 186.01862500000001,
+      "end_seconds": 186.37862500000003,
+      "local_start_seconds": 11.12,
+      "duration_seconds": 0.36,
+      "confidence": 0.99130243
+    },
+    {
+      "text": "to",
+      "start_seconds": 186.37862500000003,
+      "end_seconds": 186.50862500000002,
+      "local_start_seconds": 11.48,
+      "duration_seconds": 0.13,
+      "confidence": 0.99210817
+    },
+    {
+      "text": "make",
+      "start_seconds": 186.50862500000002,
+      "end_seconds": 186.76862500000001,
+      "local_start_seconds": 11.61,
+      "duration_seconds": 0.26,
+      "confidence": 0.9912087
+    },
+    {
+      "text": "them",
+      "start_seconds": 186.76862500000001,
+      "end_seconds": 186.938625,
+      "local_start_seconds": 11.87,
+      "duration_seconds": 0.17,
+      "confidence": 0.99102396
+    },
+    {
+      "text": "mean",
+      "start_seconds": 186.93862500000003,
+      "end_seconds": 187.16862500000002,
+      "local_start_seconds": 12.040000000000001,
+      "duration_seconds": 0.23,
+      "confidence": 0.999
+    },
+    {
+      "text": "he",
+      "start_seconds": 187.16862500000002,
+      "end_seconds": 187.32862500000002,
+      "local_start_seconds": 12.27,
+      "duration_seconds": 0.16,
+      "confidence": 0.99004304
+    },
+    {
+      "text": "had",
+      "start_seconds": 187.32862500000002,
+      "end_seconds": 187.51862500000001,
+      "local_start_seconds": 12.43,
+      "duration_seconds": 0.19,
+      "confidence": 0.9896901
+    },
+    {
+      "text": "agreed",
+      "start_seconds": 187.51862500000001,
+      "end_seconds": 187.87862500000003,
+      "local_start_seconds": 12.62,
+      "duration_seconds": 0.36,
+      "confidence": 0.9919984
+    },
+    {
+      "text": "to",
+      "start_seconds": 187.87862500000003,
+      "end_seconds": 187.96862500000003,
+      "local_start_seconds": 12.98,
+      "duration_seconds": 0.09,
+      "confidence": 0.9899356
+    },
+    {
+      "text": "visit.",
+      "start_seconds": 187.96862500000003,
+      "end_seconds": 188.38862500000002,
+      "local_start_seconds": 13.07,
+      "duration_seconds": 0.42,
+      "confidence": 0.98881054
+    },
+    {
+      "text": "She",
+      "start_seconds": 188.928625,
+      "end_seconds": 189.13862500000002,
+      "local_start_seconds": 14.03,
+      "duration_seconds": 0.21,
+      "confidence": 0.9899526
+    },
+    {
+      "text": "left",
+      "start_seconds": 189.13862500000002,
+      "end_seconds": 189.46862500000003,
+      "local_start_seconds": 14.24,
+      "duration_seconds": 0.33,
+      "confidence": 0.9913859
+    },
+    {
+      "text": "the",
+      "start_seconds": 189.46862500000003,
+      "end_seconds": 189.59862500000003,
+      "local_start_seconds": 14.57,
+      "duration_seconds": 0.13,
+      "confidence": 0.992146
+    },
+    {
+      "text": "invitation",
+      "start_seconds": 189.59862500000003,
+      "end_seconds": 190.20862500000004,
+      "local_start_seconds": 14.7,
+      "duration_seconds": 0.61,
+      "confidence": 0.9907293
+    },
+    {
+      "text": "open.",
+      "start_seconds": 190.208625,
+      "end_seconds": 190.57862500000002,
+      "local_start_seconds": 15.31,
+      "duration_seconds": 0.37,
+      "confidence": 0.9812289
+    }
+  ]
+}

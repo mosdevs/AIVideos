@@ -1,0 +1,78 @@
+[FORMAT: Gemini TTS handoff. STYLE lines are non-spoken delivery metadata for the passage that follows; map them to speech_metadata.style. Send only narration and inline pause tags as text. Select the channel's warm Archivist voice in the voice settings. Do not submit this whole file as a verbatim transcript.]
+
+[STYLE: Warm, direct, and alert; create immediate concern through precise stakes, without a frightening or saleslike tone.]
+Your first customer wants to pawn her first love. Before you sign, one empty box tells you what she could lose. Under item, she has written First Love. <short pause>
+
+[STYLE: Slower and attentive; let nothing carry the importance of the empty field.]
+Under exact scope, nothing.
+
+[STYLE: Composed and exact; explain the transfer and loss of access plainly, then return to the waiting customer.]
+This world lets people move a lived memory into somebody else's custody. They lose access to the experience until it returns. Your customer is waiting with a pen. Her name is Mara. She has already read the terms.
+
+[STYLE: Steady and professional, with warmth; make the employee's responsibility and thirty-day custody terms easy to follow.]
+Your job is to decide whether this is an offer you can responsibly accept, then record exactly what the customer chooses. A pawn is a loan secured by an item. At Vale Exchange, the item stays in locked custody for thirty days. Repay by the expiry and the memory can move back.
+
+[STYLE: Sober precision; stress no copy remains, then clearly name what Mara keeps and the date-and-time requirement.]
+Miss it, and the shop may transfer it to a buyer. No copy remains for Mara. Facts and photographs remain hers. So do her other memories. Your supervisor, Iona, points to the expiry field. Write the date and the time, she says.
+
+[STYLE: Empathetic and practical; keep the business problem and available alternatives clear, without pity.]
+Mara runs a bakery. Its oven needs a replacement part before she can fill next week's orders. A catering invoice will probably cover the repair, but the customer paying it has not confirmed the date. She could wait and cancel the orders. She could ask a friend for a loan; she has asked, and the friend offered part. She could spend the money saved for a new sign. That would still leave a gap. The first-love memory would secure a larger advance.
+
+[STYLE: Quiet concern; separate her expectation from what the ticket can promise, ending the distinction firmly.]
+She expects to redeem it. The ticket cannot promise that she will.
+
+[STYLE: Respectful and measured; give her accurate understanding room to be heard.]
+You ask Mara to explain what she thinks will happen. She describes it accurately. She will still know whom she loved. She will still care about the people in her life. She will lose the ability to relive the pledged experience. If the loan expires and a buyer takes it, getting it back will require that buyer's agreement.
+
+[STYLE: Gentle conviction; clearly stress unable to choose and informed agreement without lecturing.]
+Being worried about an oven has not made her unable to choose. Your manual says informed agreement is required. It does not say that someone must feel cheerful before a signature counts. You are almost ready to proceed.
+
+[STYLE: Curious and attentive; ease the pace as the ordinary label opens into several specific experiences.]
+Then you ask her what First Love means on this ticket. Mara describes the first afternoon she spent with Ana. A walk beside the river. An argument about the quickest route. A kiss on a bench. Later, missing the bus and laughing under a shop awning. The shorthand fits in the item box. The afternoon contains several experiences. You ask which of them she intends to pledge. Mara puts down the pen. <short pause>
+
+[STYLE: Restrained realization; carefully distinguish the kiss from the whole agreed afternoon, with a little pressure on that mismatch.]
+She thought the label meant the kiss. The draft valuation assumed the whole agreed afternoon. Both of you were using ordinary words.
+
+[STYLE: Clear and impartial; explain the smaller pledge and smaller advance with neither option favored.]
+Iona checks the proposed boundary. A bounded memory of the kiss can be pledged on its own. This is no new power; the shop already transfers agreed events rather than words printed in a catalog. But a shorter experience attracts a smaller advance here. Mara would keep the walk, the argument, and the rain under the awning. She would need to find more money for the repair. You lay both offers side by side, including their repayment amounts.
+
+[STYLE: Quiet gravity; let the practical cost land, emphasizing clearer and not painless.]
+A smaller box on the ticket has produced a smaller number. Precision has made the decision clearer, not painless.
+
+[STYLE: Thoughtful, slightly tense; weigh the two impulses evenly and soften on giving Mara room to choose.]
+You could recommend the larger loan because it solves the repair. You could refuse both because you cannot make Mara experience the future cost in advance. Neither response belongs on the ticket as her decision. You explain what each offer changes, then let her look at the papers without talking over her. <short pause>
+
+[STYLE: Calm resolve with modest relief; respect her choice without sounding congratulatory or certain it is best.]
+She chooses the smaller memory. She will use the sign savings and her friend's offer for the rest. The bakery will keep its faded lettering a little longer. She would rather postpone the sign than pledge the whole afternoon. You record that plan without calling it the correct answer.
+
+[STYLE: Meticulous and unhurried; make the boundary, deadline, and payment options especially clear.]
+The final description begins at the bench, just before the kiss, and ends when they stand to leave it. Mara reads it back. You confirm the thirty-day date, the time, and the ordinary payment methods. She can pay remotely before expiry and arrange the return appointment afterward; a closed shop door will not secretly shorten her deadline. Iona signs off the revised offer. Mara signs the consent. <short pause>
+
+[STYLE: Quietly serious; stress One experience and Nobody, then soften on the loss behind the factual ticket.]
+One experience enters locked custody. Nobody behind the counter gets to try it. You give her a factual copy of the description and a ticket for something she can no longer relive.
+
+[STYLE: Concerned but steady; let the working oven and the missing experience coexist without suggesting a reversal of consent.]
+A week later, Mara stops by with a revised payment estimate. The oven works. The catering money is still pending. She has visited the river bench and found that knowing its importance feels different without the event behind it. The place does not play her memory back. She can remember the walk and the missed bus because she did not pledge those experiences. She can also remember this new visit.
+
+[STYLE: Tender and respectful; slow slightly to acknowledge the cost while preserving Mara's understanding and agency.]
+She says the missing part is harder to describe than the form suggested. She does not ask you to pretend that means she never understood the form.
+
+ <short pause>
+
+[STYLE: Measured relief; give day twenty-eight clear weight, then read the return procedure without a victorious swell.]
+On day twenty-eight, Mara repays. The catering payment has arrived in time. You check the ticket against the custody record and arrange the return with her consent. The single experience moves back. The loan closes.
+
+[STYLE: Reflective and bittersweet; gently emphasize part of her life now, too and the choice she actually made.]
+Nothing erases the weeks when she knew the bench mattered but could not remember why it had felt that way. Those weeks are part of her life now, too. She still has the old sign. She asks you to keep the precise description on the closed ticket. It records the choice she actually made, instead of the larger one you almost assumed.
+
+[STYLE: Warm, exact reflection; return to the opening field and let agreement depend on a precise description.]
+That empty box was the most important part of your first ticket. The signature could establish agreement only after there was something precise to agree about. You did not need to discover a hidden incapacity or rescue Mara from her own judgment.
+
+[STYLE: Clear, humane conviction; stress different things, then allow a little warmth on the afternoon left outside the loan.]
+You needed to notice that First Love meant different things on two sides of the counter. The form now records a bench, a boundary, a deadline, and a return. It leaves a whole afternoon outside the loan. Your first customer understood the terms. Your first useful act was helping make those terms describe her choice.
+
+[STYLE: Open and attentive; return to the ordinary work with a calmer, more patient rhythm.]
+The next customer sits down. You turn the form so both of you can read it. Before the signature, there is room for a question. <short pause>
+
+[STYLE: Inviting and thoughtful; give the listener time to consider the boundary before the question settles.]
+What would you need the ticket to say before you handed over a memory?

@@ -1,0 +1,238 @@
+Their Wedding Vows Were Impossible to Break
+EDIT SCRIPT / IMAGE SCENE PLAN
+Episode 06 | World: PROMISE | Source: script.txt | Prepared: December 7, 2026
+
+SCOPE AND TIMING
+22 visual scenes. The complete 1000-word source narration is retained in its original order.
+This is a text-anchored visual edit plan. No voiceover, footage, SRT, VTT or aligned transcript was supplied in these folders. Scene numbers and paragraph references are editorial anchors, not audio timecodes. Align each exact narration passage to the final voiceover before cutting or exporting.
+yt-edit: timed DEAD / FILLER / REPEAT detection was not run because these are untimed authored scripts. No dead-air duration, speech-cut percentage, retake finding or measured final runtime is claimed. Retain natural breaths and deliberate reveal pauses when aligning real audio; do not cut a visual hold merely because no words are spoken.
+
+STORY
+Mara and Eli edit a wedding contract whose promises cannot be deliberately violated. An empty expiry field protects their ability to keep choosing.
+
+SCENES TO PRIORITIZE FOR CURIOSITY AND SHARING
+These selections are editorial hypotheses, not measured retention results or guaranteed viral scenes.
+Hook reading: The Question / The Impossible Claim: unbreakable vows with a chosen ending. A creative title reading, not measured retention evidence.
+- S01 — Opening hook: An unbreakable vow beside an expiry box creates the central contradiction.
+- S13 — Shareable reveal: A promise cannot manufacture love; crossing out the sentence makes the limit tangible.
+- S15 — Resolution mechanism: The required action is answering, not answering yes. Show both options equally.
+- S22 — Emotional payoff: Repeated limits become records of repeated choices rather than proof of failure.
+Contiguous highlight candidate: S12 through S15. A contiguous sequence rejects unlimited and feeling-based promises, then defines the smaller promise and its real yes/no choice. Keep the ability condition and expiry in the excerpt.
+Excerpt length must be measured after audio alignment. Keep necessary rule, agency and outcome context; a highlighted passage is not automatically a finished standalone Short.
+
+EDITORIAL DECISIONS
+- Open with the expiry field and show the crossed-out sentence early. Suspense comes from why a limit helps, rather than from pretending an escape loophole exists.
+- Alternate document details with training letter and ordinary household stakes; avoid a long sequence of visually identical contract pages.
+- Preserve the distinction between an action and a feeling. Let the renewal on a grocery list answer the first draft without claiming this marriage model is universally superior.
+
+IMAGE STYLE AND CONTINUITY
+Use this shared style block plus the relevant character/prop locks below and the individual scene IMAGE brief. The IMAGE field describes a still; EDIT describes later editorial work. OVERLAY text is added separately after generation.
+Create one finished 16:9 cinematic 3D documentary reconstruction still. People are pale off-white glossy faceless mannequins with natural proportions, elongated oval heads, subtle molded contours, no visible eyes, mouth or hair, plausible hands and no exposed toy joints. Use textured matte fabric, grounded real-scale sets and props, contact shadows, controlled plastic reflections, motivated window or practical light, deep readable shadows and intentional photographic depth. Use age-appropriate proportions when the scene explicitly includes a child. For object inserts and diagrams omit irrelevant people. Render one fixed visible moment, not a collage or a camera move. Keep the scene's specific outfit, object and geography. Leave document faces and screen areas clean for exact editable type in post; do not bake captions, logos, watermarks or guessed small print into the image.
+Visual references: ../../reference-assets/ImageGenerationStyle.md and ../../reference-assets/MANNEQUIN.md. These documents and their reference stills define the look; attach selected actual references when generating. No reference image inspection or generated-image approval is implied by this text plan.
+- Mara: glossy faceless adult mannequin in olive jacket. Eli: cream textured knit. Registrar Ada: charcoal waistcoat. Registry desk and domestic kitchen are the recurring sets.
+- Deliberate breach of an explicit, intentionally accepted and mutually understood promise is blocked. No punishment, bodily restraint beam, compelled feeling, compulsory speech outside the promise, or impossible physical action.
+- Final promise requires an answer, yes OR no, if able to communicate, until noon tomorrow. Each renewal is voluntary; silence from inability never equals consent.
+- Friday wedding; original expiry Saturday noon. Travel and separate homes do not breach the final limited vow. Registration is separate from making a vow.
+- Keep lifelong draft and crossed-out wording distinct from final signed clause. Use fictional registry papers without real seals. Typeset the final clause from the actual narration, not generated small print.
+- Keep framing consistent with the 16:9 delivery default. Use character/outfit references for related scenes; repeat the named character lock when sending each separate image request.
+- For any depicted past event, identify an illustrative reconstruction clearly. Do not turn a factual note, room audio trace, personal memory or dream into authenticated real-world footage.
+- One primary image per scene is listed below. Where EDIT calls for an internal close view, derive a clean crop from adequate source resolution or generate a matching insert from the same IMAGE brief and continuity locks.
+- Change crop or editable emphasis at the narrated discovery so a long passage need not remain visually static. Do not invent a camera orbit or a new viewpoint from a single flat image.
+- Keep the opening label A fictional case from The Else Archive readable. This plan adds no new spoken dialogue, music, sound effects or narration.
+
+BEGIN COPY-READY SCENE HANDOFF
+
+S01 — The blank / part 1
+SOURCE: script.txt paragraph 1 | Story function: hook
+PURPOSE: Set up the unbreakable limit.
+NARRATION: Their wedding vows could never be broken. Why did the contract leave room for an ending? In this world, an explicit promise can stop your body from deliberately breaking it. Feelings remain free. The paper cannot make you love anyone.
+IMAGE: Macro unsigned registry contract under a desk lamp, blank expiry field beside two empty signature lines. Mara's olive cuff and Eli's cream cuff are at opposite edges; focus on the blank field.
+EDIT: Start with the contract, then crop to expiry on 'room for an ending'. Keep the fictional framing visible without a separate intro.
+OVERLAY (editable, not generated into image): EXPIRY: [blank]. Opening label: A fictional case from The Else Archive.
+
+S02 — The first draft / part 1
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Put the sentence in ordinary life.
+NARRATION: Follow the sentence they crossed out, and the empty field begins to make sense. Mara and Eli had booked the small registry room for Friday. They had invited people, ordered lunch, and discovered that choosing lunch was considerably easier than choosing a sentence they could never deliberately disobey.
+IMAGE: Medium-wide registry desk view: Mara in olive and Eli in cream sit opposite Ada in charcoal waistcoat, a crossed-out draft and small Friday booking card between them. Cool institutional daylight.
+EDIT: Cut on 'sentence they crossed out'; establish the three positions once. Let the lunch-order card support the dry observation without a comic effect.
+OVERLAY (editable, not generated into image): CEREMONY: FRIDAY.
+
+S03 — The first draft / part 2
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Expose the ambiguous word.
+NARRATION: Their first draft was familiar: they would remain together for the rest of their lives. The registrar, Ada, placed a pencil beneath together. She asked them to explain what that required on an ordinary Tuesday. Neither answer was quite the same.
+IMAGE: Close overhead draft with a pencil directly beneath together; Ada's charcoal sleeve holds the page while Mara's olive and Eli's cream cuffs remain separate. Soft desk-lamp light reveals paper and graphite.
+EDIT: Crop to 'together' at Ada's question; leave two distinct annotation spaces rather than resolving the meaning early.
+OVERLAY (editable, not generated into image): REMAIN TOGETHER FOR THE REST OF OUR LIVES; TOGETHER?
+
+S04 — A promise has edges / part 1
+SOURCE: script.txt paragraph 3 | Story function: body
+PURPOSE: Show two honest meanings.
+NARRATION: Mara meant sharing a home. Eli meant remaining a couple even if work took them apart. They could not bind each other to an agreement they had never actually shared. Here, a promise needed intention and a meaning understood by the person receiving it.
+IMAGE: Fixed overhead registry tabletop with the draft centered and two small interpretation cards on opposite sides. Mara's olive sleeve aligns with a home sketch; Eli's cream sleeve with a separated-travel sketch.
+EDIT: Reveal each interpretation with its narration, preserving equal visual weight. Do not mark either person wrong.
+OVERLAY (editable, not generated into image): MARA: SHARE A HOME; ELI: REMAIN A COUPLE WHILE APART.
+
+S05 — A promise has edges / part 2
+SOURCE: script.txt paragraph 3 | Story function: body
+PURPOSE: Establish the promise boundary.
+NARRATION: A wish did not count. Reading a fictional line did not count. But once both people understood an accepted promise, private reinterpretation could not open a convenient door. Ada asked them to write the requirement plainly before trying to make it permanent.
+IMAGE: Close registrar sample page with distinct sections for intention, mutual meaning and explicit scope; Ada's charcoal cuff rests beside it. Plain stationery under cool window light, no glowing legal seal.
+EDIT: Cut from the two interpretations to the scope page at 'once both'; underline the originally accepted meaning, not a later rewrite.
+OVERLAY (editable, not generated into image): INTENTIONAL; MUTUALLY UNDERSTOOD; NO PRIVATE REINTERPRETATION.
+
+S06 — The ordinary Tuesday / part 1
+SOURCE: script.txt paragraph 4 | Story function: body
+PURPOSE: Make permanence cost something.
+NARRATION: The home requirement looked sensible until Eli put his application beside it. A workshop on another coast had offered him a training place. Mara wanted to finish the work she had begun here. Neither wanted the other to give that up. They could delay the wedding.
+IMAGE: Top-down training offer beside the draft home requirement; Eli's cream cuff touches the offer while Mara's olive cuff rests beside her local work folder. Warm desk light; both commitments remain visible.
+EDIT: Cut on 'application'; keep offer and local work side by side through the alternatives. Avoid framing the offer as an ultimatum.
+OVERLAY (editable, not generated into image): TRAINING PLACE — OTHER COAST; LOCAL WORK; OPTION: DELAY WEDDING.
+
+S07 — The ordinary Tuesday / part 2
+SOURCE: script.txt paragraph 4 | Story function: body
+PURPOSE: Keep the real alternatives on screen.
+NARRATION: They could choose a different home. They could decline the offer. Those were real options, each carrying a cost. What they could not do was sign one choice now and assume their future selves would discover an escape the wording did not contain.
+IMAGE: Medium two-shot at registry table, Mara in olive and Eli in cream studying three option slips below the first draft. Ada sits back rather than taking the pen; neutral daylight.
+EDIT: Hold options together as they are named; stop on the existing draft at 'wording did not contain'.
+OVERLAY (editable, not generated into image): DIFFERENT HOME; DECLINE OFFER; DELAY.
+
+S08 — The example page / part 1
+SOURCE: script.txt paragraph 5 | Story function: body
+PURPOSE: Demonstrate the limit of certainty.
+NARRATION: Ada opened the registry sample book. One example promised to bring another person dinner every evening, without any condition. The note below explained the limit. If the road flooded, the promise would not create a bridge. If the promisor was unconscious, it would not wake them.
+IMAGE: Overhead sample-book insert showing a dinner promise and a separate small illustrative card of a flooded road. Ada's charcoal cuff frames the page; lamp light keeps it clearly an example, not their future.
+EDIT: Cut on 'sample book'; present the flood illustration only with the impossibility explanation. Label it as hypothetical.
+OVERLAY (editable, not generated into image): SAMPLE ONLY: DINNER EVERY EVENING; IMPOSSIBLE ACTIONS NOT COMPELLED.
+
+S09 — The example page / part 2
+SOURCE: script.txt paragraph 5 | Story function: body
+PURPOSE: Distinguish inability from deliberate refusal.
+NARRATION: Inability was still inability. But when dinner was possible, deliberately choosing a different plan would be blocked. Such a promise could be kind, and still be much larger than the person making it had noticed. Mara moved her pencil away from the word always.
+IMAGE: Close view of the sample dinner clause beside the couple's draft, Mara's olive cuff moving a pencil away from always. A simple passable-road illustration is separate from the earlier flood example.
+EDIT: On 'when dinner was possible', shift from the flood card to the deliberate-choice condition. Finish on the pencil and always.
+OVERLAY (editable, not generated into image): INABILITY REMAINS INABILITY; ALWAYS [draft word].
+
+S10 — What certainty buys / part 1
+SOURCE: script.txt paragraph 6 | Story function: body
+PURPOSE: Allow good uses of the rule.
+NARRATION: There were good uses for this certainty. Eli had promised to return a borrowed instrument by an agreed date if he remained able. The owner could make plans around that. Mara had promised to keep a friend's address private, with a stated exception for an immediate rescue.
+IMAGE: Overhead domestic-document pair: borrowed-instrument receipt with agreed return condition and a sealed private-address note with its rescue exception. Cream and olive cuffs frame the documents under warm kitchen light.
+EDIT: Reveal the instrument condition first, then the privacy exception. Keep the address itself covered and unreadable.
+OVERLAY (editable, not generated into image): RETURN BY AGREED DATE IF ABLE; PRIVATE ADDRESS — IMMEDIATE RESCUE EXCEPTION.
+
+S11 — What certainty buys / part 2
+SOURCE: script.txt paragraph 6 | Story function: body
+PURPOSE: Name what deserves protection.
+NARRATION: Neither regretted those commitments. The problem was not that promises were traps. The problem was that a careful promise protected something named, while an enormous one could silently decide thousands of things nobody had discussed. They needed to name what they wanted to protect.
+IMAGE: Medium kitchen-table two-shot of Mara in olive and Eli in cream looking at the limited commitments beside a much larger draft. Warm window light; both sit with open hands and the pen between them.
+EDIT: Cut on 'Neither regretted'; widen from the smaller commitments to the large draft at 'thousands of things'.
+OVERLAY (editable, not generated into image): WHAT ACTION ARE WE PROTECTING?
+
+S12 — The tempting sentence / part 1
+SOURCE: script.txt paragraph 7 | Story function: decision
+PURPOSE: Reject vague guarantees.
+NARRATION: They tried never to hurt each other. Ada asked whether that included every disappointing answer. They tried always to be honest. That could require sharing another person's confidence unless they defined what honesty required. They tried never to stop loving each other. This time the registrar did not correct the wording.
+IMAGE: Close registry draft with three attempted vow lines in separate rows; Mara's olive cuff holds the page and Ada's charcoal sleeve indicates annotation space. Neutral desk light; no signed final clause yet.
+EDIT: Reveal attempts in narrated order. Attach SCOPE to hurt, CONFLICT to honesty and FEELING to love, without adding a new spoken line.
+OVERLAY (editable, not generated into image): NEVER HURT: SCOPE; ALWAYS HONEST: CONFLICT; NEVER STOP LOVING: FEELING.
+
+S13 — The tempting sentence / part 2
+SOURCE: script.txt paragraph 7 | Story function: decision
+PURPOSE: Deliver the feeling limit.
+NARRATION: The rule constrained deliberate actions. It could not manufacture a feeling or preserve one. That promise would offer the appearance of certainty while guaranteeing nothing about the thing they most wanted. Mara crossed it out herself. Eli left the pencil where she could reach it.
+IMAGE: Macro of Mara's glossy hand crossing out the loving-forever draft, olive cuff visible; Eli's cream sleeve leaves the pencil within reach. Desk lamp focuses on graphite and the visible original wording.
+EDIT: Hold the unchanged sentence while the rule is explained; reveal the crossing-out at Mara's action. Avoid any visual heart-lock or compulsion metaphor.
+OVERLAY (editable, not generated into image): ACTIONS CAN BE CONSTRAINED; FEELINGS CANNOT BE MANUFACTURED.
+
+S14 — A smaller commitment / part 1
+SOURCE: script.txt paragraph 8 | Story function: decision
+PURPOSE: Draft a smaller action.
+NARRATION: What they feared most was discovering too late that the other had been staying only because leaving had become impossible. So they wrote a smaller promise. Until noon tomorrow, if able to communicate, each would give the other a private, deliberate answer about whether they wanted to choose another day of marriage.
+IMAGE: Overhead registry paper with the new limited-answer clause, two unfilled signature lines, and the abandoned draft pushed aside. Olive and cream sleeves flank the clean page; readable lamp light.
+EDIT: Cut on 'smaller promise'; reveal the clause in semantic sections, ending on 'whether' and both alternatives.
+OVERLAY (editable, not generated into image): UNTIL NOON TOMORROW, IF ABLE TO COMMUNICATE, GIVE A PRIVATE, DELIBERATE ANSWER ABOUT CHOOSING ANOTHER DAY OF MARRIAGE.
+
+S15 — A smaller commitment / part 2
+SOURCE: script.txt paragraph 8 | Story function: decision
+PURPOSE: Make no a real option.
+NARRATION: The answer could be yes or no. The promise required an answer, never a particular answer. It would expire at noon. Any renewal would be another voluntary promise with the same short boundary. Silence caused by inability would create no invented consent.
+IMAGE: Fixed close document view of equally sized YES and NO response boxes below the limited action, original expiry field beside them. No selection has been made; calm neutral light and clear whitespace.
+EDIT: On 'yes or no', highlight both together. Then emphasize expiry and the ability condition; never animate NO into YES.
+OVERLAY (editable, not generated into image): ANSWER REQUIRED — YES OR NO; EXPIRES AT NOON; INABILITY IS NOT CONSENT.
+
+S16 — What the registry did / part 1
+SOURCE: script.txt paragraph 9 | Story function: body
+PURPOSE: Separate registration from the vow.
+NARRATION: In this town, registering a marriage did not itself impose a supernatural vow. The couple could register without making one, and could later use the town's ordinary separation procedure. Those were local arrangements people had built around the rule, not gifts supplied by it.
+IMAGE: Overhead registry desk with registration paper, optional personal-vow sheet and separate separation-procedure information card. Ada's charcoal cuff points between the documents under cool institutional daylight.
+EDIT: Cut on 'registering'; keep the three processes on separate pages. Omit real government seals or claims about current marriage law.
+OVERLAY (editable, not generated into image): FICTIONAL LOCAL REGISTRY; PERSONAL VOW OPTIONAL.
+
+S17 — What the registry did / part 2
+SOURCE: script.txt paragraph 9 | Story function: body
+PURPOSE: Show care beyond wording.
+NARRATION: Mara and Eli kept separate access to money, exchanged practical plans for illness, and agreed how to divide their belongings if they separated. The promise did not replace that work. Their guests would hear a short sentence because most of the difficult care had been written on the unromantic pages behind it.
+IMAGE: Warm kitchen-table view with separate budget-access folders, illness plan and belongings agreement behind the short vow page. Mara in olive and Eli in cream sit side by side; document headings remain distinct.
+EDIT: Match the optional vow page into the kitchen; reveal the practical pages behind it on 'did not replace that work'.
+OVERLAY (editable, not generated into image): SEPARATE MONEY ACCESS; ILLNESS PLAN; SEPARATION ARRANGEMENTS.
+
+S18 — Friday / part 1
+SOURCE: script.txt paragraph 10 | Story function: payoff
+PURPOSE: Complete the promised field.
+NARRATION: On Friday, they read the limited promise with the same meaning, and signed. This is why the contract had an expiry field. They had not found a clever way to break an unbreakable vow. They had chosen a vow small enough to keep without giving away every later choice.
+IMAGE: Close registry contract after both sign, with Friday ceremony card and Saturday-noon expiry visible together. Olive and cream cuffs rest beyond the signature lines; Ada's charcoal sleeve is background.
+EDIT: Match S01's blank-field angle. Reveal the signed clause at 'same meaning', then the filled expiry as its purpose is explained.
+OVERLAY (editable, not generated into image): EXPIRY: SATURDAY, NOON; LIMITED ANSWER PROMISE.
+
+S19 — Friday / part 2
+SOURCE: script.txt paragraph 10 | Story function: payoff
+PURPOSE: Leave room for other choices.
+NARRATION: Some guests would have preferred a lifelong guarantee. Mara understood the attraction. Eli understood it too. They were not offering a model for every marriage. They were declining one guarantee for their own. The registrar entered noon on Saturday, and the ceremony continued.
+IMAGE: Medium-wide small registry ceremony, Mara in olive and Eli in cream nearest desk, a few faceless guests in muted fabrics behind. Ada in charcoal enters the expiry; daylight keeps the room gentle rather than ominous.
+EDIT: Widen on 'Some guests'; maintain the couple as the focus. Return briefly to Ada's noon entry when narrated.
+OVERLAY (editable, not generated into image): FRIDAY CEREMONY; SATURDAY NOON EXPIRY.
+
+S20 — The renewal / part 1
+SOURCE: script.txt paragraph 11 | Story function: return
+PURPOSE: Show renewal in ordinary clutter.
+NARRATION: Months later, the folder contained a disagreement about the training place, a changed travel plan, and a renewal written on the back of a grocery list. They had spent some weeks apart. On one morning Mara had asked for time before answering; the current promise allowed her until noon, and she used it.
+IMAGE: Overhead kitchen table months later with a grocery-list renewal, altered travel calendar and training letter in a worn folder. A clock is visibly before noon without prescribing an exact minute; warm daylight.
+EDIT: Cut on 'Months later'; move from travel papers to the grocery-list renewal. Keep the promised deadline available while Mara takes time.
+OVERLAY (editable, not generated into image): RENEWAL; ANSWER DUE BY NOON; TRAVEL PLAN REVISED.
+
+S21 — The renewal / part 2
+SOURCE: script.txt paragraph 11 | Story function: return
+PURPOSE: Make the next yes meaningful.
+NARRATION: The next answer was still yes. None of that proved the next year would be easy. It showed something the first draft could not: a person who remained able to leave had chosen, again, to stay.
+IMAGE: Medium domestic view of Mara in olive and Eli in cream with the renewal page between them; travel bag rests near the doorway, neither person blocks it. Warm window light and relaxed hands.
+EDIT: Cut at 'next answer'; show YES only when it is narrated. Keep the open route to the door in frame to support the continuing choice.
+OVERLAY (editable, not generated into image): NEXT ANSWER: YES.
+
+S22 — The small field / part 1
+SOURCE: script.txt paragraph 12 | Story function: close
+PURPOSE: Reinterpret the expiry dates.
+NARRATION: The contract survives in this fictional file with its repeated expiry dates. From a distance, they look like limits on the marriage. Read closely, they mark the places where another choice was made. If you were drafting these vows, what single action would you be willing to promise?
+IMAGE: Return to macro contract angle with successive expiry entries and the first crossed-out always visible beneath the later papers. Same desk-lamp direction as S01; focus on the line of renewed dates.
+EDIT: Match the opening composition, then widen from one expiry to the repeated entries. Hold through the final question; do not imply the story guarantees the next year.
+OVERLAY (editable, not generated into image): ANOTHER CHOICE; WHAT SINGLE ACTION WOULD YOU PROMISE?
+
+END COPY-READY SCENE HANDOFF
+
+YT-VIRAL RESEARCH BASIS
+Public listing snapshot: December 7, 2026. Sample: 30 latest listed DUST videos and 30 latest listed What If videos. Approximate sampled medians: DUST 154,000 views; What If 380,000 views. Each multiple below is displayed views divided by that same channel's sample median; rounded public counts and unequal upload ages limit comparisons. These are adjacent formats, not tested matches for this channel.
+1. If All Humans Vanished, How Long Until Earth Erased Every Trace Of Us? — What If — about 7.11x; title formula: The Question. https://www.youtube.com/watch?v=Y7uddd-OtwU
+2. Planet | Sci-Fi Short Film | DUST — DUST — about 6.12x; title formula: Unclassified. https://www.youtube.com/watch?v=5ex-TziGcfA
+3. 096 | Sci-Fi Short Film | DUST — DUST — about 4.51x; title formula: Unclassified. https://www.youtube.com/watch?v=iQ5gf8iVsJ4
+4. Why it’s impossible to go above and below the Solar System — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=lEXocAzb4Ck
+5. What If Earth Became a Type III Civilization? — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=VGLSPU8lprc
+Ranks 4 and 5 tie at the precision of the displayed counts. Formula labels are title-pattern judgments, not explanations of why the videos performed. Unclassified means the tool found no matching formula; it does not mean the title lacks a creative structure.
+One shared observable structure: a single speculative subject or curiosity thread in the packaging. Listings do not establish common scene structure, editing rhythm, CTR or viewer retention. The feasible adaptation here is one ordinary artifact, one impossible rule and one human cost, followed to the existing character choice. Use the scene priorities above as tests of that creative approach.
+Full method, linked sample, saved-evidence paths and limitations: ../EDIT_RESEARCH.md.
+
+COPY-READY IMAGE REQUEST TEMPLATE
+```text
+Create one image for [SCENE ID]. Apply the IMAGE STYLE block, the named character/outfit/prop locks, and this scene's IMAGE brief. Produce one fixed 16:9 still. Leave exact document/screen text for editable overlays in post. Use the NARRATION for context only; do not put narration or EDIT camera instructions into the picture.
+```
+ship it, or change it?

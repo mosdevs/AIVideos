@@ -1,0 +1,132 @@
+{
+  "status": "all_clips_validated",
+  "totalFrames": 12371,
+  "clipCount": 14,
+  "settings": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "quality": "delivery"
+  },
+  "expectedClips": [
+    {
+      "number": 1,
+      "startFrame": 0,
+      "endFrame": 900,
+      "status": "validated",
+      "output": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\assets\\vids\\1.mp4",
+      "validation": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\validation\\clip-01-50bf3a067ff0414eaf4e2f9cb54bee2a-20261208T015836-b4da820b\\validation.json"
+    },
+    {
+      "number": 2,
+      "startFrame": 900,
+      "endFrame": 1800,
+      "status": "validated",
+      "output": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\assets\\vids\\2.mp4",
+      "validation": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\validation\\clip-02-1fe7f3d19a6a471887526c1da46e1b18-20261208T020256-9b866bea\\validation.json"
+    },
+    {
+      "number": 3,
+      "startFrame": 1800,
+      "endFrame": 2700,
+      "status": "validated",
+      "output": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\assets\\vids\\3.mp4",
+      "validation": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\validation\\clip-03-1114afb776e84cd5a6506de78e54f74a-20261208T020718-43a072c9\\validation.json"
+    },
+    {
+      "number": 4,
+      "startFrame": 2700,
+      "endFrame": 3600,
+      "status": "validated",
+      "output": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\assets\\vids\\4.mp4",
+      "validation": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\validation\\clip-04-14446645735a4823bf717bc6c81d0c8c-20261208T021156-bccb04d9\\validation.json"
+    },
+    {
+      "number": 5,
+      "startFrame": 3600,
+      "endFrame": 4500,
+      "status": "validated",
+      "output": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\assets\\vids\\5.mp4",
+      "validation": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\validation\\clip-05-1ceb59855b5a4d9fa7ee6743304c678b-20261208T021636-8e88c9ac\\validation.json"
+    },
+    {
+      "number": 6,
+      "startFrame": 4500,
+      "endFrame": 5400,
+      "status": "validated",
+      "output": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\assets\\vids\\6.mp4",
+      "validation": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\validation\\clip-06-015463400ff6485cba73b8f9fe93cb01-20261208T022115-96917c11\\validation.json"
+    },
+    {
+      "number": 7,
+      "startFrame": 5400,
+      "endFrame": 6300,
+      "status": "validated",
+      "output": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\assets\\vids\\7.mp4",
+      "validation": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\validation\\clip-07-5dd9f7b26ccb4954a882e19fe9e9fc2b-20261208T022535-7a513850\\validation.json"
+    },
+    {
+      "number": 8,
+      "startFrame": 6300,
+      "endFrame": 7200,
+      "status": "validated",
+      "output": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\assets\\vids\\8.mp4",
+      "validation": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\validation\\clip-08-baf282ada645498d8e08c63c51e9e3fa-20261208T022931-4d9d1c1c\\validation.json"
+    },
+    {
+      "number": 9,
+      "startFrame": 7200,
+      "endFrame": 8100,
+      "status": "validated",
+      "output": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\assets\\vids\\9.mp4",
+      "validation": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\validation\\clip-09-f0be6f017f9546768741433a5ca110a8-20261208T023329-0bb12255\\validation.json"
+    },
+    {
+      "number": 10,
+      "startFrame": 8100,
+      "endFrame": 9000,
+      "status": "validated",
+      "output": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\assets\\vids\\10.mp4",
+      "validation": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\validation\\clip-10-1b06613dfa1b4a99b652897518bd6df2-20261208T023608-51422cb4\\validation.json"
+    },
+    {
+      "number": 11,
+      "startFrame": 9000,
+      "endFrame": 9900,
+      "status": "validated",
+      "output": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\assets\\vids\\11.mp4",
+      "validation": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\validation\\clip-11-d35d014e3933424d8dcdd8367bb285fc-20261208T024023-9f6ae29d\\validation.json"
+    },
+    {
+      "number": 12,
+      "startFrame": 9900,
+      "endFrame": 10800,
+      "status": "validated",
+      "output": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\assets\\vids\\12.mp4",
+      "validation": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\validation\\clip-12-64f8e92b146145c4972d1caeb6e7e6f2-20261208T024405-a535a464\\validation.json"
+    },
+    {
+      "number": 13,
+      "startFrame": 10800,
+      "endFrame": 11700,
+      "status": "validated",
+      "output": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\assets\\vids\\13.mp4",
+      "validation": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\validation\\clip-13-4838d429db1545a5b34783d3060d9efd-20261208T024751-61d5c899\\validation.json"
+    },
+    {
+      "number": 14,
+      "startFrame": 11700,
+      "endFrame": 12371,
+      "status": "validated",
+      "output": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\assets\\vids\\14.mp4",
+      "validation": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\validation\\clip-14-cce9a325b5354996b6c1f2cffe941176-20261208T025102-9bba9165\\validation.json"
+    }
+  ],
+  "started_utc": "2026-12-08T01:53:57.673218+00:00",
+  "export_source_sha256": "cf23b8bb557eb5c6ac795bf4013c53083d8aae73b576c83a059e3699c9418187",
+  "active_clip": 14,
+  "active_render_log": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\render-attempts\\clip-14-cce9a325b5354996b6c1f2cffe941176.render.log",
+  "active_attempt": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\render-attempts\\clip-14-cce9a325b5354996b6c1f2cffe941176.mp4",
+  "render_pid": 7568,
+  "completed_utc": "2026-12-08T02:51:09.250201+00:00"
+}

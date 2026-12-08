@@ -1,0 +1,302 @@
+{
+  "folder": "Dream Recording",
+  "title": "The Dream Recording That Ended a Marriage",
+  "number": 16,
+  "world": "DREAM",
+  "source_sha256": "3c2828641cdd8e9495363c481335dde7b8a199cde8c1effdd2387f8ccbae83fa",
+  "source_words": 965,
+  "premise": "Milo secretly replays his wife Etta's dream and mistakes a departure scene for an admission. Their signed sharing agreement reveals a clearer event than the dream: a boundary was crossed, and the demand for permanent access prevents their attempted repair.",
+  "continuity": [
+    "Etta wears a teal knitted cardigan; Milo wears a brown textured overshirt. Reuse one domestic table and charging area with the same recorder, player and two rings.",
+    "The train platform, childhood kitchen and water doorway belong to a plainly stylized dream file. They are not waking events, a confession, prophecy or evidence of an affair.",
+    "The original signed agreement predates this incident: own files private, ask for each playback, no forwarding without permission. A separate always-allow proposal remains unsigned.",
+    "Technical household-account access is not permission. Deletion requests do not guarantee every copy is gone; later separation and divorce follow waking choices."
+  ],
+  "editorial_notes": [
+    "Lead with the paused dream and consent page together; the suspense concerns a boundary, not whether a dream proves infidelity.",
+    "Show the complete dream sequence before isolating the platform selection, so viewers can see what Milo removed without treating the restored sequence as a diagnosis.",
+    "Resolve the marriage through the signed original agreement and unsigned replacement. Keep the same camera angle for their final return."
+  ],
+  "priorities": [
+    {
+      "scene": "S01",
+      "role": "Opening hook",
+      "reason": "A dream image beside an agreement raises the gap between seeing and permission."
+    },
+    {
+      "scene": "S07",
+      "role": "Shareable reveal",
+      "reason": "Selection brackets make the misleading edit visible without pretending the full dream proves intention."
+    },
+    {
+      "scene": "S14",
+      "role": "Central dilemma",
+      "reason": "Unlimited access is offered as repair; the unsigned line makes refusal concrete."
+    },
+    {
+      "scene": "S17",
+      "role": "Emotional payoff",
+      "reason": "The paper boundary, rather than the train image, explains the ending."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "paragraph": 1,
+      "part": 1,
+      "beat": "A departure that did not happen",
+      "function": "hook",
+      "narration": "Before the replay, their dream recordings were private. Afterward, Milo wanted every file, and Etta had to decide what marriage required. In this world, a device can record the sights and sounds of a dream. It cannot tell you what the dreamer intends. The file on this table came with no such explanation.",
+      "purpose": "The image cannot explain intention.",
+      "image": "Close three-quarter view of a domestic table: a player paused on a stylized train platform sits beside two wedding rings and a signed sharing agreement. Teal-cardigan Etta and brown-overshirt Milo are softly visible beyond it. A warm table lamp focuses attention on the paper boundary.",
+      "edit": "Cut on \"Before the replay, their dream recordings were...\"; Begin composed on the player and paper together; finish the crop on the agreement.",
+      "overlay": "A fictional case from The Else Archive. DREAM FILE — NOT A RECORD OF INTENT."
+    },
+    {
+      "id": "S02",
+      "paragraph": 2,
+      "part": 1,
+      "beat": "The clearer document",
+      "function": "turn",
+      "narration": "Read the page beside the player, and we can follow something more definite than a dream. Etta and Milo wrote their agreement after a recording embarrassed them both. Each could keep private files. Either could offer one to share. Permission had to be asked for each time.",
+      "purpose": "They had already agreed to private files.",
+      "image": "Overhead close-up of their signed agreement on textured wood beside the recorder. Teal and brown sleeves occupy opposite edges. A shaded lamp illuminates three blank editorial text bands while personal file thumbnails remain closed on a dim background screen.",
+      "edit": "Cut on \"Read the page beside the player, and...\"; Hold each agreement line as its matching narration arrives.",
+      "overlay": "OWN FILES PRIVATE; ASK FOR EACH PLAYBACK; NO FORWARDING WITHOUT PERMISSION."
+    },
+    {
+      "id": "S03",
+      "paragraph": 2,
+      "part": 2,
+      "beat": "The clearer document",
+      "function": "turn",
+      "narration": "They signed because sharing had been enjoyable when it was chosen: a childhood house rebuilt incorrectly, a holiday with an impossible staircase, Milo trying to catch a train in slippers. They wanted to keep the pleasure without making a nightly inspection part of marriage.",
+      "purpose": "Chosen sharing had been enjoyable.",
+      "image": "Fixed view of a recorder screen containing three small, clearly stylized dream thumbnails: an oddly rebuilt house, impossible stair and train-slipper scene. The signed agreement lies beside it. Warm domestic light keeps the device ordinary and the dream imagery visibly artificial.",
+      "edit": "Cut on \"They signed because sharing had been enjoyable...\"; Reframe across the three thumbnails, then end on the ask-each-time line.",
+      "overlay": "SHARED BY CHOICE."
+    },
+    {
+      "id": "S04",
+      "paragraph": 3,
+      "part": 1,
+      "beat": "The file he was not invited to open",
+      "function": "discovery",
+      "narration": "The shared household account could reach the backups. They used it for storage and device updates. It did not change their agreement about looking. One evening, Etta left her recorder charging while she went out. Milo saw a new file appear.",
+      "purpose": "Technical access exists in the backup.",
+      "image": "Over-shoulder close view of Milo in a brown overshirt seated at the charging table, one new unopened file on the household-account screen. Etta recorder is connected beside the printed permission page. Screen glow and the table lamp reveal the unselected play control.",
+      "edit": "Cut on \"The shared household account could reach the...\"; Keep the file unopened in this shot; cut before playback begins.",
+      "overlay": "HOUSEHOLD BACKUP; NEW FILE."
+    },
+    {
+      "id": "S05",
+      "paragraph": 3,
+      "part": 2,
+      "beat": "The file he was not invited to open",
+      "function": "discovery",
+      "narration": "They had argued that morning about whether to move for her work. He wanted to know if the argument was still following her. Instead of waiting to ask, he opened the file. The player did not require him to explain why. He took its cooperation for something like permission.",
+      "purpose": "He chooses access without asking.",
+      "image": "Hand-level still of Milo brown sleeve beside the player play control, with the printed ask-each-time agreement in the same sharp plane. The recorder charges at frame edge. Cool screen light and warm lamp light make technical access and permission visibly separate objects.",
+      "edit": "Cut on \"They had argued that morning about whether...\"; Crop from the reachable play control toward the ignored agreement; stop at the permission sentence.",
+      "overlay": "ASK FOR EACH PLAYBACK."
+    },
+    {
+      "id": "S06",
+      "paragraph": 4,
+      "part": 1,
+      "beat": "What the recording contains",
+      "function": "explanation",
+      "narration": "In the dream, Etta stood beside a train with a suitcase. Milo was on the platform. She told him not to wait. Then the station changed into the kitchen where she had grown up. A door opened onto water. The recording preserved the changes because that was how she had experienced them while asleep.",
+      "purpose": "The complete dream is discontinuous.",
+      "image": "Single player-screen insert paused on a plainly stylized dream doorway from a childhood kitchen opening onto flat water. A small platform-and-suitcase thumbnail remains in the player timeline. Surrounding dark device casing and lamp reflection identify this as recorded dream imagery.",
+      "edit": "Cut on \"In the dream, Etta stood beside a...\"; Show the platform thumbnail before reframing onto the kitchen-water continuation; keep the DREAM label stable.",
+      "overlay": "DREAM RECORDING."
+    },
+    {
+      "id": "S07",
+      "paragraph": 4,
+      "part": 2,
+      "beat": "What the recording contains",
+      "function": "explanation",
+      "narration": "It did not label which image mattered, whether any image mattered, or why. Milo replayed the train scene and stopped before the water. The shorter clip looked much easier to understand. Even a complete playback would still be a complete dream. Restoring the water and the kitchen would correct his edit, but it would not turn the sequence into a decision Etta had made while awake.",
+      "purpose": "The shorter selection seems easier to read.",
+      "image": "Close overhead still of the player editing interface: selection brackets enclose the train segment while kitchen and water thumbnails remain outside. A brown cuff rests beside the screen. Screen light keeps the selection and omitted images equally visible on ordinary glass.",
+      "edit": "Cut on \"It did not label which image mattered,...\"; Crop to selection brackets, then widen to show excluded frames; do not imply restored context establishes intention.",
+      "overlay": "SELECTED CLIP / OMITTED CONTINUATION. DREAM ≠ WAKING DECISION."
+    },
+    {
+      "id": "S08",
+      "paragraph": 5,
+      "part": 1,
+      "beat": "A frame leaves the room",
+      "function": "consequence",
+      "narration": "When Etta returned, he asked whether she was planning to leave him. She asked what had prompted the question. He showed her the clip. Then he admitted he had sent a still to his sister to ask what she thought. Etta could discuss their move.",
+      "purpose": "A private frame is forwarded.",
+      "image": "Overhead domestic table still: an invented messaging screen displays the stylized platform still with a sent indicator, while Etta teal sleeve rests near her face-down recorder. The agreement remains visible beside it. Warm task light sharply isolates the forwarding evidence.",
+      "edit": "Cut on \"When Etta returned, he asked whether she...\"; Cut from the replay to the sent indicator at the admission; keep Etta response in narration.",
+      "overlay": "SENT TO SISTER."
+    },
+    {
+      "id": "S09",
+      "paragraph": 5,
+      "part": 2,
+      "beat": "A frame leaves the room",
+      "function": "consequence",
+      "narration": "She could answer for choices she had made awake. She could not explain the train to a standard that would make the recording stop being suspicious to him. Now somebody outside the marriage had been invited to judge a private experience she had never chosen to share.",
+      "purpose": "An outsider now judges an unshared experience.",
+      "image": "Medium two-shot across the domestic table, Etta in teal with hands withdrawn from the player, Milo in brown facing her. The forwarded-frame phone lies between them, agreement nearer Etta. Muted lamp light and ordinary furniture hold the scene without an imagined affair insert.",
+      "edit": "Cut on \"She could answer for choices she had...\"; Hold the physical distance between hands and device; no accusatory dream montage.",
+      "overlay": "None."
+    },
+    {
+      "id": "S10",
+      "paragraph": 6,
+      "part": 1,
+      "beat": "The argument they can actually examine",
+      "function": "reveal",
+      "narration": "Milo thought the first question was whether she meant the words in the dream. Etta put the agreement between them and asked why he had watched. That question had an answer. He had been afraid, had wanted reassurance, and had chosen a shortcut that could not reliably provide it.",
+      "purpose": "The answerable question concerns his choice.",
+      "image": "Close table-level still of Etta teal cuff placing the original signed agreement centrally between herself and Milo brown cuff. The player screen is dark behind the page. Lamp light gives sharp focus to the prior consent terms, leaving both figures softly outlined.",
+      "edit": "Cut on \"Milo thought the first question was whether...\"; Cut to the paper when Etta redirects the question; settle on the asked-per-playback line.",
+      "overlay": "ASK FOR EACH PLAYBACK."
+    },
+    {
+      "id": "S11",
+      "paragraph": 6,
+      "part": 2,
+      "beat": "The argument they can actually examine",
+      "function": "reveal",
+      "narration": "He said he was sorry. He asked his sister to delete the image. She agreed, though no request could guarantee the image had never been copied. The argument began to concern what each person would do next, which was at least something they could choose.",
+      "purpose": "An apology cannot erase all possible copies.",
+      "image": "Close view of an invented message requesting deletion of the forwarded dream still, with a received agreement response. The original paper boundary remains beside the phone. Brown and teal cuffs are separated by the device; restrained screen light preserves uncertainty rather than a deletion celebration.",
+      "edit": "Cut on \"He said he was sorry. He asked...\"; Hold the request and reply; end without an all-copies-deleted animation.",
+      "overlay": "DELETION REQUESTED. FURTHER COPIES UNKNOWN."
+    },
+    {
+      "id": "S12",
+      "paragraph": 7,
+      "part": 1,
+      "beat": "An attempt at repair",
+      "function": "choice_setup",
+      "narration": "They stopped using the shared backup for personal files. Etta moved hers to a private account. Milo agreed not to ask for them as proof that she wanted to stay. They also talked about the real move, the one with a job offer and rent figures attached.",
+      "purpose": "Repair begins with separate storage and a real move.",
+      "image": "Overhead still of two separately labeled storage-account cards beside a fictional job offer and rent notes, with the dream player set aside. Teal and brown sleeves face the documents. Warm daylight replaces screen glow, focusing attention on ordinary practical decisions.",
+      "edit": "Cut on \"They stopped using the shared backup for...\"; Move the crop from separate accounts to job and rent papers; keep exact amounts absent.",
+      "overlay": "SEPARATE PERSONAL ACCOUNTS; REAL MOVE."
+    },
+    {
+      "id": "S13",
+      "paragraph": 7,
+      "part": 2,
+      "beat": "An attempt at repair",
+      "function": "choice_setup",
+      "narration": "Etta proposed visiting the other city before deciding. Milo agreed. Nothing in the dream could settle that decision for them. For a short time, the conversations became more useful because they concerned a future neither person had already watched.",
+      "purpose": "They can discuss a future they have not watched.",
+      "image": "Medium-wide table still of Etta teal sleeve indicating a visit-date note while Milo brown sleeve rests beside an ordinary city itinerary. The recorder remains unplayed at the far edge. Window daylight gives the papers and seated figures calm equal emphasis.",
+      "edit": "Cut on \"Etta proposed visiting the other city before...\"; Hold the proposed visit as an unresolved joint decision, then cut to the later proposal.",
+      "overlay": "PROPOSED VISIT — NOT YET A DECISION TO MOVE."
+    },
+    {
+      "id": "S14",
+      "paragraph": 8,
+      "part": 1,
+      "beat": "The proposed new condition",
+      "function": "decision",
+      "narration": "Then Milo asked for a different agreement. If they were serious about rebuilding trust, he said, perhaps they should make every recording available to each other. It would remove the temptation to look secretly. Etta asked whether she could ever refuse without the refusal becoming evidence against her.",
+      "purpose": "Unlimited access becomes a proposed condition.",
+      "image": "Overhead close-up of an unsigned always-allow draft beside the original signed ask-each-time agreement. Etta teal hands stay clear of the new signature line; Milo brown sleeve rests beyond it. A table lamp keeps the two conflicting access terms in sharp focus.",
+      "edit": "Cut on \"Then Milo asked for a different agreement....\"; Crop from new access condition to untouched signature line; hold through Etta question.",
+      "overlay": "PROPOSED: ALWAYS ALLOW. UNSIGNED."
+    },
+    {
+      "id": "S15",
+      "paragraph": 8,
+      "part": 2,
+      "beat": "The proposed new condition",
+      "function": "decision",
+      "narration": "He could not tell her that it would. His fear was real. So was the price he was asking her to pay for it. An open folder would make his access permanent. It would not make his interpretation certain.",
+      "purpose": "Permanent access still cannot guarantee certainty.",
+      "image": "Low table-level still of the same unsigned proposal, an open-file icon on the dark recorder screen and Etta teal cuff beyond the blank signature field. Milo brown torso is softly visible opposite. Lamp reflections shape the device while the signature remains the focal point.",
+      "edit": "Cut on \"He could not tell her that it...\"; Remain static on the unfilled field; avoid interpreting the dream for either person.",
+      "overlay": "ACCESS ≠ CERTAINTY."
+    },
+    {
+      "id": "S16",
+      "paragraph": 9,
+      "part": 1,
+      "beat": "The marriage ends awake",
+      "function": "payoff",
+      "narration": "Etta declined. They separated, tried further conversations, and eventually agreed to divorce. The visit to the other city happened separately. No one produced a decisive interpretation of the train, and the story does not need one.",
+      "purpose": "The ending follows later waking decisions.",
+      "image": "Fixed overhead domestic table view: two wedding rings lie separated beside the unchanged agreement and unsigned replacement. A plain fictional case-note card provides space for a later outcome label. Neutral window light, ordinary paper and familiar recorder keep the ending restrained.",
+      "edit": "Cut on \"Etta declined. They separated, tried further conversations,...\"; Cut to separated rings only once later separation is narrated; add the outcome after divorce is stated.",
+      "overlay": "LATER: DIVORCE AGREED."
+    },
+    {
+      "id": "S17",
+      "paragraph": 9,
+      "part": 2,
+      "beat": "The marriage ends awake",
+      "function": "payoff",
+      "narration": "The marriage ended through waking decisions: a private file opened, an image forwarded, an apology followed by a request to make the boundary disappear. Here is the document that explains the ending. It is the agreement they both understood before anyone pressed play. The proposed replacement remains unsigned.",
+      "purpose": "The original agreement explains the ending.",
+      "image": "Matched close view of the original agreement and unsigned replacement on the same wood table, with the dark player behind them and rings apart at the edges. Warm lamp light focuses on signatures present on one page and absent from the other.",
+      "edit": "Cut on \"The marriage ended through waking decisions: a...\"; Match the opening angle; shift the crop from player to the two different signature states.",
+      "overlay": "ORIGINAL AGREEMENT SIGNED / REPLACEMENT UNSIGNED."
+    },
+    {
+      "id": "S18",
+      "paragraph": 10,
+      "part": 1,
+      "beat": "No answer hidden in the train",
+      "function": "return",
+      "narration": "Etta kept some recordings and deleted others from her own storage. Milo put his recorder away for a while. Neither choice proves which person dreams more honestly. The train scene is still an image of someone leaving. At the beginning, it looked like the answer to why the marriage failed.",
+      "purpose": "Keeping or deleting dreams proves no honesty ranking.",
+      "image": "Fixed view of the familiar recorder paused on the stylized train image, now beside a small personal-storage folder and a closed second recorder. Teal cardigan edge appears at one side. Soft window light keeps the dream image readable without making it the dominant evidence.",
+      "edit": "Cut on \"Etta kept some recordings and deleted others...\"; Hold the unchanging train still while the narration removes its supposed verdict.",
+      "overlay": "DREAM FILE — MEANING UNSETTLED."
+    },
+    {
+      "id": "S19",
+      "paragraph": 10,
+      "part": 2,
+      "beat": "No answer hidden in the train",
+      "function": "return",
+      "narration": "Now it points toward the question Milo tried to avoid asking directly, and toward the permission Etta had already answered. A recording can preserve an experience while leaving its meaning unsettled. More viewing does not automatically close that gap.",
+      "purpose": "More replay cannot close the interpretive gap.",
+      "image": "Close three-quarter still of the original consent page sharply focused in front of a softly blurred train image on the player. Two rings remain separated on the table. Lamp light illuminates the permission line rather than any dream character.",
+      "edit": "Cut on \"Now it points toward the question Milo...\"; End the crop on permission; leave the train visibly subordinate in depth.",
+      "overlay": "ASK EACH TIME."
+    },
+    {
+      "id": "S20",
+      "paragraph": 11,
+      "part": 1,
+      "beat": "The boundary after the file",
+      "function": "close",
+      "narration": "The most revealing act in this file happened while both people were awake. Etta was asked to make being watched a condition of being believed. She chose to leave instead. That ending does not tell every couple what to share.",
+      "purpose": "Being watched became a condition of belief.",
+      "image": "Medium table view of Etta teal sleeve beside the unsigned proposal, her chair set a little back, while Milo brown sleeve remains opposite. The recorder is dark and both figures hold still. A side window lights the empty signature space between their hands.",
+      "edit": "Cut on \"The most revealing act in this file...\"; Hold the blank line as the refusal is stated; no triumphant or diagnostic treatment.",
+      "overlay": "PROPOSED ACCESS CONDITION — DECLINED."
+    },
+    {
+      "id": "S21",
+      "paragraph": 11,
+      "part": 2,
+      "beat": "The boundary after the file",
+      "function": "close",
+      "narration": "It tells us what this couple had agreed, what was done, and which proposed repair one person could not accept. If you were writing their agreement, what would permission need to mean after the first time someone said no?",
+      "purpose": "Permission must allow a meaningful refusal.",
+      "image": "Overhead final still of the signed original and blank replacement signature line, the recorder and separated rings at the outer edges. The same table-lamp reflection connects back to the opening. Leave clear lower-frame space for the final question, added in editing.",
+      "edit": "Cut on \"It tells us what this couple had...\"; Finish on the unfilled line; keep the original agreement visible beneath the closing question.",
+      "overlay": "What would permission need to mean after the first no?"
+    }
+  ],
+  "best_excerpt": {
+    "start": "S14",
+    "end": "S17",
+    "reason": "This contiguous passage gives the proposed condition, Etta refusal and the actual waking outcome; include a brief visual fiction/dream label throughout."
+  },
+  "hook_formula": "Before and After: private recordings become an access dispute; editorial classification, not a measured retention claim."
+}

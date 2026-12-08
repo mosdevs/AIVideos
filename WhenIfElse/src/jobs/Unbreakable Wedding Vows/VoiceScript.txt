@@ -1,0 +1,67 @@
+[FORMAT: Gemini TTS handoff. STYLE lines are non-spoken delivery metadata for the passage that follows; map them to speech_metadata.style. Send only narration and inline pause tags as text. Select the channel's warm Archivist voice in the voice settings. Do not submit this whole file as a verbatim transcript.]
+
+[STYLE: warm, quietly curious, measured; give 'could never be broken' gentle weight; let the question about an ending rise naturally]
+Their wedding vows could never be broken. Why did the contract leave room for an ending? In this world, an explicit promise can stop your body from deliberately breaking it. <short pause> 
+
+[STYLE: calm, exact and reassuring; distinguish bodily restraint from feeling; lightly emphasize 'free' and 'cannot']
+Feelings remain free. The paper cannot make you love anyone.
+
+[STYLE: warm and observant; slightly brisker through the practical wedding preparations; a trace of dry amusement around choosing lunch]
+Follow the sentence they crossed out, and the empty field begins to make sense. Mara and Eli had booked the small registry room for Friday. They had invited people, ordered lunch, and discovered that choosing lunch was considerably easier than choosing a sentence they could never deliberately disobey. 
+
+[STYLE: more deliberate, with a hint of concern; give the familiar lifelong wording room before the registrar questions it]
+Their first draft was familiar: they would remain together for the rest of their lives. The registrar, Ada, placed a pencil beneath together. She asked them to explain what that required on an ordinary Tuesday. Neither answer was quite the same.
+
+[STYLE: patient and precise; separate the two meanings of sharing a life without judging either person]
+Mara meant sharing a home. Eli meant remaining a couple even if work took them apart. They could not bind each other to an agreement they had never actually shared. Here, a promise needed intention and a meaning understood by the person receiving it. A wish did not count. Reading a fictional line did not count. 
+
+[STYLE: quietly firm, slightly slower; stress 'private reinterpretation' and the need for a plain requirement]
+But once both people understood an accepted promise, private reinterpretation could not open a convenient door. Ada asked them to write the requirement plainly before trying to make it permanent.
+
+[STYLE: thoughtful, empathetic; restrained pressure as the training place makes the abstract promise practical]
+The home requirement looked sensible until Eli put his application beside it. A workshop on another coast had offered him a training place. Mara wanted to finish the work she had begun here. Neither wanted the other to give that up. They could delay the wedding. They could choose a different home. They could decline the offer. Those were real options, each carrying a cost. <short pause> 
+
+[STYLE: quiet tension, controlled volume; slow slightly and stress 'one choice now' and 'future selves']
+What they could not do was sign one choice now and assume their future selves would discover an escape the wording did not contain.
+
+[STYLE: clear, explanatory and unhurried; make the dinner example sound ordinary and concrete]
+Ada opened the registry sample book. One example promised to bring another person dinner every evening, without any condition. The note below explained the limit. If the road flooded, the promise would not create a bridge. If the promisor was unconscious, it would not wake them. Inability was still inability. 
+
+[STYLE: more deliberate; emphasize the limit on deliberate choice, then soften as Mara moves away from 'always']
+But when dinner was possible, deliberately choosing a different plan would be blocked. Such a promise could be kind, and still be much larger than the person making it had noticed. Mara moved her pencil away from the word always.
+
+[STYLE: warm, balanced and matter-of-fact; acknowledge the value of commitments with real approval]
+There were good uses for this certainty. Eli had promised to return a borrowed instrument by an agreed date if he remained able. The owner could make plans around that. Mara had promised to keep a friend's address private, with a stated exception for an immediate rescue. Neither regretted those commitments. 
+
+[STYLE: reflective and precise; gently emphasize 'something named' and 'thousands of things'; land softly on what they want to protect]
+The problem was not that promises were traps. The problem was that a careful promise protected something named, while an enormous one could silently decide thousands of things nobody had discussed. They needed to name what they wanted to protect.
+
+[STYLE: measured, with gathering concern; let each proposed absolute become a question rather than an accusation]
+They tried never to hurt each other. Ada asked whether that included every disappointing answer. They tried always to be honest. That could require sharing another person's confidence unless they defined what honesty required. They tried never to stop loving each other. This time the registrar did not correct the wording. <short pause> 
+
+[STYLE: quietly firm and slower; distinguish actions from feelings; leave space for Mara's own decision to cross it out]
+The rule constrained deliberate actions. It could not manufacture a feeling or preserve one. That promise would offer the appearance of certainty while guaranteeing nothing about the thing they most wanted. Mara crossed it out herself. Eli left the pencil where she could reach it.
+
+[STYLE: intimate, empathetic and slightly slower; let the fear of being unable to leave feel personal without sounding ominous]
+What they feared most was discovering too late that the other had been staying only because leaving had become impossible. So they wrote a smaller promise. Until noon tomorrow, if able to communicate, each would give the other a private, deliberate answer about whether they wanted to choose another day of marriage. <short pause> 
+
+[STYLE: clear, gently reassuring; give 'yes or no' equal weight; stress 'an answer' and 'never a particular answer']
+The answer could be yes or no. The promise required an answer, never a particular answer. It would expire at noon. Any renewal would be another voluntary promise with the same short boundary. Silence caused by inability would create no invented consent.
+
+[STYLE: calm and practical; conversational pace through the town's arrangements and the couple's separate plans]
+In this town, registering a marriage did not itself impose a supernatural vow. The couple could register without making one, and could later use the town's ordinary separation procedure. Those were local arrangements people had built around the rule, not gifts supplied by it. Mara and Eli kept separate access to money, exchanged practical plans for illness, and agreed how to divide their belongings if they separated. The promise did not replace that work. Their guests would hear a short sentence because most of the difficult care had been written on the unromantic pages behind it.
+
+[STYLE: warm, quietly resolved; let the signing feel deliberate rather than triumphant]
+On Friday, they read the limited promise with the same meaning, and signed. This is why the contract had an expiry field. They had not found a clever way to break an unbreakable vow. <short pause> 
+
+[STYLE: soft relief, measured; emphasize 'every later choice'; keep respect for guests who would choose differently]
+They had chosen a vow small enough to keep without giving away every later choice. Some guests would have preferred a lifelong guarantee. Mara understood the attraction. Eli understood it too. They were not offering a model for every marriage. They were declining one guarantee for their own. The registrar entered noon on Saturday, and the ceremony continued.
+
+[STYLE: gentle, observant and lived-in; easy conversational rhythm through disagreement, travel and the grocery list]
+Months later, the folder contained a disagreement about the training place, a changed travel plan, and a renewal written on the back of a grocery list. They had spent some weeks apart. On one morning Mara had asked for time before answering; the current promise allowed her until noon, and she used it. <short pause> 
+
+[STYLE: quiet warmth, a little slower; allow the voluntary yes to land; finish with understated emotional weight]
+The next answer was still yes. None of that proved the next year would be easy. It showed something the first draft could not: a person who remained able to leave had chosen, again, to stay.
+
+[STYLE: reflective, warm and unhurried; lightly stress 'another choice'; ask the final question as an invitation and leave it open]
+The contract survives in this fictional file with its repeated expiry dates. From a distance, they look like limits on the marriage. Read closely, they mark the places where another choice was made. If you were drafting these vows, what single action would you be willing to promise?

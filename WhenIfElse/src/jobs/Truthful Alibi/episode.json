@@ -1,0 +1,195 @@
+{
+  "number": 4,
+  "title": "He Couldn't Lie. His Alibi Still Fooled Everyone.",
+  "keyword": "Truthful Alibi",
+  "world": "TRUTH",
+  "premise": "An investigator's truthful interview transcript appears to clear a treasurer until its questions are placed beside a meeting-room door log.",
+  "audience_promise": "Solve the fair timeline puzzle: how truthful answers concealed the removal of a community repair fund.",
+  "world_card": {
+    "baseline": "Fallible memory, incomplete evidence, ordinary theft and human motives remain.",
+    "altered_rule": "People cannot knowingly make false statements.",
+    "scope": "All people and deliberate assertions in speech or writing; fiction and clearly marked hypothetical statements are not assertions of fact.",
+    "timing": "This has always been true in this world; the local institution has grown overconfident about truthful interviews.",
+    "mechanics": "No supernatural truth signal or access to facts. Silence, sincere error, vague answers and selected truths remain. A speaker cannot intentionally assert an untruth as fact.",
+    "alternatives": "Ask precise interval questions, record uncertainty, cross-check physical evidence, distinguish discovery time from event time; a witness may decline to answer.",
+    "adaptations": "This community's interview form records answers but poorly records the question's temporal scope. That is a correctable institutional choice.",
+    "tradeoff": "Reliably sincere assertions are useful, but certainty about words can hide gaps in what was asked.",
+    "status": "Proposed fiction; the inability to knowingly lie is an impossible assumption, not a claim about any real society."
+  },
+  "packaging": [
+    {
+      "title": "He Couldn't Lie. His Alibi Still Fooled Everyone.",
+      "thumbnail": "Interview transcript stamped TRUE, a red bracket around seven missing minutes."
+    },
+    {
+      "title": "Every Answer Was True. The Money Was Still Missing.",
+      "thumbnail": "Repair-fund tin and meeting-room log; text: WRONG QUESTION."
+    }
+  ],
+  "hooks": [
+    {
+      "text": "Owen could not lie. His alibi still hid the missing money. The mistake sits in the question, before his answer.",
+      "formula": "The Reveal",
+      "reason": "Promises a solvable question-level gap, visible from the opening."
+    },
+    {
+      "text": "This is the alibi that cleared Owen without a single lie. Read the question above the answer everyone trusted.",
+      "formula": "The Receipt",
+      "reason": "A labeled fictional transcript lets viewers inspect the puzzle immediately."
+    },
+    {
+      "text": "If you knew a witness couldn't lie, which question would you stop asking? That gap let Owen leave the interview unchallenged.",
+      "formula": "The Direct Address",
+      "reason": "Invites viewers to notice overconfidence while keeping the procedural stakes specific."
+    },
+    {
+      "text": "Here is the true statement that put Owen in the meeting. It never said he stayed there.",
+      "formula": "The Reveal",
+      "reason": "Gives one useful answer immediately while reserving the full timeline and fund location."
+    },
+    {
+      "text": "Everyone thought a truthful alibi meant an innocent treasurer. The meeting-room door log showed what they had skipped.",
+      "formula": "Contrarian Flip",
+      "reason": "The planted log gives immediate evidence against the case's assumption."
+    }
+  ],
+  "causal_outline": [
+    "An alibi answers where Owen was at the alarm, but not during the earlier removal.",
+    "The form confuses discovery time with the unknown theft time.",
+    "A planted door log gives Owen an unexplained interval inside the hall.",
+    "A truthful building-exit answer does not exclude hiding the fund elsewhere inside.",
+    "Physical search recovers the tin; a corrected transcript preserves the investigator's responsibility for the question."
+  ],
+  "beats": [
+    {
+      "name": "The truthful answer",
+      "function": "hook",
+      "narration": "[HOOK] Nobody here can knowingly lie. Silence, sincere errors and selective answers remain possible. This transcript shows how one true moment came to stand for an entire evening.",
+      "on_screen": "Immediate transcript: WERE YOU IN THE MEETING WHEN THE BELL RANG? YES. Opening label: A fictional case from The Else Archive. A small door log is already visible beside it.",
+      "sound": "Narration only.",
+      "continuity": "Question and YES answer must be identical in every insert.",
+      "production": "Typeset invented transcript, no real police logo or claim of actual access.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The missing tin",
+      "function": "turn",
+      "narration": "The case begins at a neighborhood hall. Volunteers have collected a cash repair fund in a blue tin. During the evening meeting, a faulty kitchen sensor rings the evacuation bell. Once everyone returns, the hall's caretaker checks the office and finds the tin gone. The meeting minutes record the bell at eight fifteen. On the interview form, someone copies that time into a box headed time of theft. Lea does not cross it out. That is the first error, before Owen says anything.",
+      "on_screen": "Blue repair-fund tin, office plan, bell entry 20:15. The same number appears in TIME OF THEFT without supporting evidence.",
+      "sound": "Narration only; no evacuation effects required.",
+      "continuity": "Bell is an unrelated faulty sensor, not a theft alarm. Discovery follows it; theft time is unknown.",
+      "production": "Hall and adjoining office can share one cutaway set.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "What the room remembers",
+      "function": "evidence",
+      "narration": "Owen is the volunteer treasurer. He has office access, and he attended the meeting. The room's door reader records people entering and leaving because the hall charges groups by use. It is an ordinary imperfect record of badge movements, not a machine that knows anyone's intentions. Owen's lines are simple: entered at eight, left at eight oh five, returned at eight twelve. The bell rang three minutes later. Keep that small list beside the transcript. Lea had both in front of her. The log is useful within its limits. Someone might hold a door for another person. A badge could be carried through by somebody else. Here, witnesses confirm Owen used his own badge on returning. Lea marks that distinction instead of treating a device as a second kind of person who cannot lie.",
+      "on_screen": "Door log: 20:00 IN; 20:05 OUT; 20:12 IN. Separate row BELL 20:15. Hold long enough to read.",
+      "sound": "Narration only; one-second evidence pause.",
+      "continuity": "Reader monitors meeting-room doorway, not building exit or office access.",
+      "production": "Clearly labeled spatial diagram and fixed timestamp typography.",
+      "pause_seconds": 1
+    },
+    {
+      "name": "The interview",
+      "function": "discovery",
+      "narration": "She asks whether Owen was in the meeting when the bell rang. Yes. Did anyone see him there? The chair and the person beside him. Did he take any of the repair money out of the building that evening? No. Every answer is true. The chair confirms the first one, and Lea draws a line through Owen's name on her working list. She knows his badge recorded an absence, but treats the witnesses as an answer to it. They have only confirmed his return.",
+      "on_screen": "Three exact question/answer pairs; witness confirmation connects only to 20:15, not the 20:05–20:12 bracket.",
+      "sound": "Single narrator recounts all speakers.",
+      "continuity": "Owen never denies moving the tin or asserts continuous presence.",
+      "production": "Animate the mistaken line across the suspect list while log stays visible.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The wrong kind of confidence",
+      "function": "consequence",
+      "narration": "Truthfulness is genuinely useful here. Lea does not need to wonder whether Owen invented seeing the chair. But that answer cannot tell her where he stood earlier. The original form makes all the answers look equally complete: one question, one line, one space for yes or no. There is nowhere to mark which minutes each answer covers. The certainty comes from the arrangement of the page as much as from the people reading it. An empty interval has acquired the appearance of an explanation.",
+      "on_screen": "Transcript boxes align neatly; a translucent timeline shows only the few seconds each answer covers.",
+      "sound": "Narration only.",
+      "continuity": "There is no magical TRUE stamp produced by a device; any TRUE annotation is Lea's assessment.",
+      "production": "Timeline precision is explanatory, not simulated analysis or genuine forensic software.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "An awkward correction",
+      "function": "turning_point",
+      "narration": "The hall's caretaker asks for the tin's description to post on a noticeboard. Lea gives her the form. The caretaker points at time of theft. She says she does not know when it disappeared. She only knows when she looked. Lea checks her notes. The caretaker has said exactly that from the beginning. Nothing new has been discovered about the world. A familiar sentence has finally been allowed its full meaning. Lea puts a question mark beside eight fifteen and reopens the door log.",
+      "on_screen": "Caretaker's first statement: DISCOVERED MISSING AFTER BELL. Lea changes TIME OF THEFT: 20:15 to UNKNOWN; DISCOVERY: AFTER 20:15.",
+      "sound": "Narration only.",
+      "continuity": "Original caretaker statement was accurate and available, not newly invented evidence.",
+      "production": "Same paper form, visible correction rather than a replacement that conceals the error.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The seven minutes",
+      "function": "reconstruction",
+      "narration": "Between eight oh five and eight twelve, Owen was outside the meeting room. That does not prove he took anything. It gives Lea a question she has not asked. The office lies along the same corridor. So does a service cupboard. The front door is farther away. Owen could have moved the tin between those rooms without leaving the building, then returned before the bell. The explanation fits his answers and the badge log. It remains a possibility until something besides the shape of a sentence supports it.",
+      "on_screen": "Top-down route: meeting room to office to service cupboard to meeting room. Building perimeter remains unbroken.",
+      "sound": "Narration only; pause before possibility qualification.",
+      "continuity": "Seven-minute interval allows ordinary walking; no secret tunnel or extra power.",
+      "production": "Reuse hall cutaway; route remains explicitly HYPOTHESIS until recovery.",
+      "pause_seconds": 1
+    },
+    {
+      "name": "What the cupboard adds",
+      "function": "evidence",
+      "narration": "With the caretaker, Lea checks the hall's shared storage spaces under its ordinary access arrangements. Behind folded tablecloths in the service cupboard is the blue tin. The repair money is inside. The discovery answers where it went. It does not, by itself, identify who put it there. Lea brings Owen back and asks him to account for the seven minutes. She explains that he may decline. The inability to lie has never given her the ability to make another person speak.",
+      "on_screen": "Cupboard opens onto blue tin behind cloths. Evidence label identifies recovery location; second interview form retains the unanswered interval.",
+      "sound": "Narration only.",
+      "continuity": "No currency amount needed; money is intact. Local voluntary interview practice is fictional.",
+      "production": "No legal procedure borrowed from a real jurisdiction; simple prop recovery.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "An answer to the actual question",
+      "function": "decision",
+      "narration": "Owen chooses to answer. He moved the tin. The committee had delayed reimbursing volunteers, and he wanted the missing fund to force a reckoning. He had planned to return it after someone noticed. His motive explains his choice without authorizing it. Other volunteers spent the evening searching and suspecting one another. Owen had relied on their knowing he could not lie. Lea had relied on it too. When he said he took no money out of the building, both knew a listener might hear a broader denial. Asked why he did not simply challenge the delayed payments in the meeting, Owen says he expected another postponement. The caretaker produces a reimbursement request that was already awaiting approval. His act interrupted a process that had problems; it did not establish that concealing the fund was the only way to change it.",
+      "on_screen": "Transcript now records I MOVED THE TIN TO THE SERVICE CUPBOARD. Volunteer reimbursement ledger supplies motive, not exoneration.",
+      "sound": "Narration only; no triumphant arrest sting.",
+      "continuity": "Admission follows freely chosen answer and physical corroboration; no compulsory truth power.",
+      "production": "Seated mannequin posture and document insert; no theatrical villain lighting.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The corrected exhibit",
+      "function": "payoff",
+      "narration": "Here is the complete alibi. At eight fifteen, Owen was in the meeting. Earlier, he had hidden the fund inside the same building. Nobody had asked a question covering that earlier action. No lie was necessary. The hall recovered its money and dealt separately with Owen's conduct and the unpaid claims. Lea attached the original questions to her final account, including the incorrect time she had accepted. Rewriting only the answers would have made the record neater and the lesson impossible to see.",
+      "on_screen": "Four-part timeline: 20:05 leave; MOVE TIN within interval; 20:12 return; 20:15 bell. Original transcript remains attached with corrections.",
+      "sound": "Narration only; allow timeline reading pause.",
+      "continuity": "Do not invent exact movement minute; it is known only to fall inside the interval.",
+      "production": "Final graphic explicitly differentiates logged times and admitted action interval.",
+      "pause_seconds": 2
+    },
+    {
+      "name": "The margin",
+      "function": "close",
+      "narration": "The Archive keeps the transcript with its untidy margin. The true word yes has not changed. The question above it has become much smaller. Lea's revised form includes a place for what remains unknown, and a line asking which part of the timeline each answer actually supports. It is less reassuring to look at. It is a better account of what she knows. Which question would you have asked Owen before crossing out his name?",
+      "on_screen": "Return to opening YES; widen to corrected question and margin marked UNKNOWN. Final viewer question beside blank interval.",
+      "sound": "Narration only; hold artifact.",
+      "continuity": "One final audience ask, main puzzle fully resolved beforehand.",
+      "production": "No real evidence claim; retain discreet fiction identity on final archive treatment.",
+      "pause_seconds": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "National Institute of Justice — Eyewitness Evidence: A Guide for Law Enforcement",
+      "url": "https://nij.ojp.gov/library/publications/eyewitness-evidence-guide-law-enforcement",
+      "supports": "Background only: official catalog describes collecting and preserving accounts, recording recollections and assessing accuracy. Read via ordinary HTTP on 7 December 2026 after web tool rejected requests. The fictional case is not presented as a reconstruction of this guide or actual police procedure."
+    }
+  ],
+  "fact_fiction_note": "All names, hall procedures, money, transcripts and events are invented. No real legal standard, lie detector or claim that truthful accounts establish guilt is asserted. Exact badge times are fictional evidence planted for a fair puzzle.",
+  "canon_update": [
+    "TRUTH: knowing false assertions cannot be made, but silence and sincere mistakes remain; no universal truth-reading device.",
+    "Owen hides repair money within the hall during a logged seven-minute absence, then gives technically complete answers to narrowly scoped questions.",
+    "Lea recovers the fund and retains her mistaken question in the corrected record."
+  ],
+  "production_requirements": [
+    "Lea in navy jacket; Owen in brown overshirt; caretaker represented by sleeves and notebook if minimizing cast.",
+    "Hall cutaway with meeting room, office, cupboard and exterior boundary; interview desk can reuse office.",
+    "Exact transcript, three badge events, discovery note, blue tin and corrected timeline."
+  ],
+  "ending_audit": "All decisive time and scope information is visible early. The solution needs neither a false statement nor a new exception. Recovery and voluntary admission resolve the case; the preserved question changes the transcript's meaning from reliable reassurance to an honest record of uncertainty.",
+  "continuity_review": "20:15 is bell/discovery reference, never established theft time. Meeting badge OUT is not building exit. No exact hidden-tin minute invented. Truth is not omniscience or forced speech; silent alternatives remain."
+}

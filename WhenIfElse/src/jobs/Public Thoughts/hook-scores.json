@@ -1,0 +1,67 @@
+[
+  {
+    "hook": "The interview transcript recorded Laila's thoughts before her answers. One line almost cost her the job she had come to discuss.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 26,
+      "STAKES": 74,
+      "CURIOSITY": 58,
+      "BREVITY": 100
+    },
+    "verdict": 47,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "If your thoughts became public during a job interview, which sentence should count as your answer? Laila's transcript kept both.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 96,
+      "STAKES": 22,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 45,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "Here is the line the interviewer wanted to score. It was audible, but Laila had never offered it as an answer.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 26,
+      "STAKES": 48,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 42,
+    "band": "WEAK",
+    "formula": "The Reveal"
+  },
+  {
+    "hook": "This is the first interview transcript with two answers to one question. Laila had only chosen to say one.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 34,
+    "band": "WEAK",
+    "formula": "The Receipt"
+  },
+  {
+    "hook": "Laila entered an interview without meaning to discuss her interviewer's salary. Then his own thoughts brought it up.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 34,
+    "band": "WEAK",
+    "formula": "The Impossible Claim"
+  }
+]

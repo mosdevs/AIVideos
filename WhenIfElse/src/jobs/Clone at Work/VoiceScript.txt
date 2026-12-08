@@ -1,0 +1,67 @@
+[FORMAT: Gemini TTS handoff. STYLE lines are non-spoken delivery metadata for the passage that follows; map them to speech_metadata.style. Send only narration and inline pause tags as text. Select the channel's warm Archivist voice in the voice settings. Do not submit this whole file as a verbatim transcript.]
+
+[STYLE: curious with restrained dry humor; make the opening question inviting, then settle into clear documentary narration]
+If you copied yourself to escape work, why would your copy want the job? Dev's resignation letter answers that. Adults here can make one independent physical copy, with matching memories. Their lives separate immediately. <short pause> This letter records the first decision that belonged to only one of them.
+
+[STYLE: lightly wry and conversational; let the familiar office inconveniences build a modest comic rhythm]
+Dev works in a delivery office, correcting addresses that customers have entered incorrectly and managers have promised are correct. He knows the system, the shortcuts, and which printer needs its tray held shut. He also wants to spend a Monday at home. Copying costs him most of his savings. 
+
+[STYLE: dryly amused; lightly stress freedom, then give Instructions for Me the confidence of a plan not yet tested]
+He calls it an investment in freedom. On the kitchen table, beside the paperwork, he leaves one mug, one badge, and a list titled Instructions for Me.
+
+[STYLE: observant and gently ironic; give He remembers writing them a small knowing emphasis]
+The new person reads the instructions. He remembers writing them. He remembers the small pleasure of imagining somebody else dealing with the printer. That pleasure has survived the procedure on both sides of the table. The registration clerk has already explained the inconvenient part: the new adult is a person, with a separate identity. 
+
+[STYLE: plain and firm; slow enough to establish the new person's independence without moralizing]
+Dev has created neither an employee nor a spare body. The apartment, bank balance, and employment contract have not multiplied with him. <short pause>
+
+[STYLE: clear and practical; read the employment procedure at a steady pace, making consent easy to follow]
+The delivery office offers a paid trial shift. Its substitution form needs a signature from the person actually doing the work. This is the city's chosen employment rule, not a consequence of identical faces. Dev's copy signs. He wants money of his own, and one day seems a reasonable place to begin. The form says permanent acceptance comes later. 
+
+[STYLE: gently contrast the two points of attention; stress separate agreement with calm precision]
+Dev notices the hourly rate. The copy notices the line beneath it: continuing employment requires a separate agreement. The office also issues a temporary badge tied to his own number. Dev's badge stays at home. They look alike, but the payroll clerk needs to know whose hours she is paying. Ari later keeps that first payslip beside the letter. It is the first money earned after their lives separated.
+
+[STYLE: slightly weary and compressed; let the repeated office problems convey frustration without raising the volume]
+By eleven, he has corrected an address that Dev corrected last week. By noon, the printer has opened its tray. His manager thanks him for being so familiar with the job. Familiar is exactly the problem. 
+
+[STYLE: contained frustration; lower the pace, putting mild pressure on beginning and the old one]
+Nothing about this first day feels like a beginning. He remembers years of wanting a different life, and now he is being congratulated for returning to the old one. He finishes the parcels already assigned to him, then asks for paper that the printer cannot eat.
+
+[STYLE: quietly decisive; give Ari a clear, settled stress as a chosen name, then keep the resignation matter-of-fact]
+The letter begins with Dev's name, crossed out. Beneath it, he has written Ari. <short pause> He tells the manager he will not take the permanent role. He resigns from the cover arrangement at the end of the hours already agreed. 
+
+[STYLE: understated comic timing; read the pronoun confusion with a light, dry inflection, without performing separate characters]
+The manager calls Dev to say his replacement has quit. Dev points out that he cannot have quit, because he is at home. The manager, who has already filed two identical photographs, asks which he means by he.
+
+[STYLE: firm with restrained tension; leave equal space around the invoice and trial payment, without blaming either person]
+At dinner, Dev puts the copying invoice on the table. Ari puts down the trial-shift payment. Neither amount settles the argument. <short pause> Dev paid to create a second person. 
+
+[STYLE: sober and empathetic; let the sentence carry controlled pressure, emphasizing never agreed and working life]
+Ari never agreed that being created made him responsible for repaying that decision with his working life. There is still one apartment, and now there are two people needing food and space. Dev could order him out. Ari could refuse to contribute. Both remember having nowhere cheap to go.
+
+[STYLE: curious and warmer; let the workshop feel like a new possibility rather than an instant solution]
+While Dev was arguing with the delivery office, Ari visited a furniture workshop advertising for an inventory clerk. He liked the smell of wood and the fact that a mislabeled chair stayed a chair. Dev says that sounds tedious. Ari agrees it might be. He would like to discover that for himself. 
+
+[STYLE: thoughtful and quietly surprised; separate pasts match from afternoons already do not]
+This is the first thing in the conversation Dev cannot remember experiencing. Their pasts match. Their afternoons already do not. <short pause> Ari brings home an application instead of another instruction sheet. Dev asks whether Ari chose the workshop because Dev would dislike it. Ari cannot promise that rivalry played no part. 
+
+[STYLE: open and personal; soften into the question of when to start, giving the blank space a sense of choice]
+He says the application also asks a question the delivery office never asked him: when would you like to start? He leaves that space blank until he has discussed the rent.
+
+[STYLE: practical and collaborative; read the budget choices carefully with room for the two short wage comparisons]
+They make a budget together. Two full wages would be comfortable. One would be tight. Dev's employer has an unfilled three-day position, with lower pay and no supervisory duties. He had dismissed it before, because living alone on that income would be difficult. Sharing costs changes that calculation. Ari applies for part-time inventory work. 
+
+[STYLE: realistic and measured; keep the limits of the new plan clear without deflating its possibility]
+Neither job is a gift from the copying machine. Neither application is guaranteed. Until Ari is hired, Dev keeps his existing hours and both postpone buying a second desk.
+
+[STYLE: relieved and grounded; allow a small lift as both arrangements become workable]
+The workshop eventually offers Ari the shifts. Dev accepts the shorter week. Their written household arrangement covers rent, groceries, and when either can leave. It does not divide every unpleasant task equally. Ari likes cooking. Dev prefers fixing things. They learn this through trying, then changing their minds. 
+
+[STYLE: reflective with a gentle increase in emphasis; let the recognition lead naturally to two signatures]
+The resignation did not make the work disappear. It forced the person who wanted freedom to recognize that the person he created wanted some too. That is why the first plan failed, and why the second has two signatures. <short pause>
+
+[STYLE: warm and observant; linger naturally on the two desks, two departures and two mugs]
+Ari keeps a copy of his resignation above the new desk. Dev has the original. The first name remains visible beneath the crossing-out; neither wants to erase it. On Tuesday, Dev leaves for the delivery office. Ari leaves for the workshop. There are two mugs by the sink now. The letter began as evidence that copying himself had not worked. It became the first record of somebody else deciding what his own life would contain. 
+
+[STYLE: warm, lightly challenging; ask the listener directly, ending with curiosity rather than a joke]
+Which part of your life would your copy refuse to inherit?

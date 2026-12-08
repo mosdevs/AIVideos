@@ -1,0 +1,362 @@
+[
+  {
+    "text": "Should wait until midnight on the city's common clock when everyone's allowance would reset that was hours away and nothing disastrous would happen if you wait",
+    "position": 0.21,
+    "duration": 10.62,
+    "confidence": 0.41801465,
+    "words": [
+      {
+        "text": "should",
+        "position": 0.01,
+        "duration": 0.31,
+        "confidence": 0.13594134
+      },
+      {
+        "text": "wait",
+        "position": 0.44,
+        "duration": 0.27,
+        "confidence": 0.001
+      },
+      {
+        "text": "until",
+        "position": 0.71,
+        "duration": 0.29,
+        "confidence": 0.059546083
+      },
+      {
+        "text": "midnight",
+        "position": 1.0,
+        "duration": 0.71,
+        "confidence": 0.017000496
+      },
+      {
+        "text": "on",
+        "position": 1.74,
+        "duration": 0.17,
+        "confidence": 0.29803967
+      },
+      {
+        "text": "the",
+        "position": 1.91,
+        "duration": 0.09,
+        "confidence": 0.999
+      },
+      {
+        "text": "city's",
+        "position": 2.0,
+        "duration": 0.39,
+        "confidence": 0.8975052
+      },
+      {
+        "text": "common",
+        "position": 2.39,
+        "duration": 0.41,
+        "confidence": 0.6069008
+      },
+      {
+        "text": "clock",
+        "position": 2.8,
+        "duration": 0.5,
+        "confidence": 0.86307
+      },
+      {
+        "text": "when",
+        "position": 3.59,
+        "duration": 0.23,
+        "confidence": 0.44616103
+      },
+      {
+        "text": "everyone's",
+        "position": 3.9,
+        "duration": 0.61,
+        "confidence": 0.5128937
+      },
+      {
+        "text": "allowance",
+        "position": 4.51,
+        "duration": 0.55,
+        "confidence": 0.34332722
+      },
+      {
+        "text": "would",
+        "position": 5.06,
+        "duration": 0.15,
+        "confidence": 0.63428116
+      },
+      {
+        "text": "reset",
+        "position": 5.21,
+        "duration": 0.6,
+        "confidence": 0.81021667
+      },
+      {
+        "text": "that",
+        "position": 6.38,
+        "duration": 0.34,
+        "confidence": 0.095902614
+      },
+      {
+        "text": "was",
+        "position": 6.72,
+        "duration": 0.23,
+        "confidence": 0.730941
+      },
+      {
+        "text": "hours",
+        "position": 6.95,
+        "duration": 0.42,
+        "confidence": 0.52560914
+      },
+      {
+        "text": "away",
+        "position": 7.37,
+        "duration": 0.28,
+        "confidence": 0.4890381
+      },
+      {
+        "text": "and",
+        "position": 8.11,
+        "duration": 0.28,
+        "confidence": 0.84416676
+      },
+      {
+        "text": "nothing",
+        "position": 8.39,
+        "duration": 0.37,
+        "confidence": 0.48426485
+      },
+      {
+        "text": "disastrous",
+        "position": 8.76,
+        "duration": 0.68,
+        "confidence": 0.059764974
+      },
+      {
+        "text": "would",
+        "position": 9.44,
+        "duration": 0.14,
+        "confidence": 0.03079709
+      },
+      {
+        "text": "happen",
+        "position": 9.58,
+        "duration": 0.35,
+        "confidence": 0.8803662
+      },
+      {
+        "text": "if",
+        "position": 9.93,
+        "duration": 0.15,
+        "confidence": 0.002000005
+      },
+      {
+        "text": "you",
+        "position": 10.08,
+        "duration": 0.09,
+        "confidence": 0.0020000334
+      },
+      {
+        "text": "wait",
+        "position": 10.17,
+        "duration": 0.42,
+        "confidence": 0.044893757
+      }
+    ]
+  },
+  {
+    "text": "this was not our rescue with artificial shortage of ways to ask for help",
+    "position": 0.0,
+    "duration": 4.27,
+    "confidence": 0.5262478,
+    "words": [
+      {
+        "text": "this",
+        "position": 0.0,
+        "duration": 0.2,
+        "confidence": 0.030311525
+      },
+      {
+        "text": "was",
+        "position": 0.2,
+        "duration": 0.15,
+        "confidence": 0.8543994
+      },
+      {
+        "text": "not",
+        "position": 0.35,
+        "duration": 0.17,
+        "confidence": 0.5281809
+      },
+      {
+        "text": "our",
+        "position": 0.52,
+        "duration": 0.15,
+        "confidence": 0.06792917
+      },
+      {
+        "text": "rescue",
+        "position": 0.67,
+        "duration": 0.54,
+        "confidence": 0.35688353
+      },
+      {
+        "text": "with",
+        "position": 1.26,
+        "duration": 0.22,
+        "confidence": 0.88338256
+      },
+      {
+        "text": "artificial",
+        "position": 1.58,
+        "duration": 0.6,
+        "confidence": 0.40905997
+      },
+      {
+        "text": "shortage",
+        "position": 2.18,
+        "duration": 0.5,
+        "confidence": 0.61989856
+      },
+      {
+        "text": "of",
+        "position": 2.68,
+        "duration": 0.13,
+        "confidence": 0.0022025544
+      },
+      {
+        "text": "ways",
+        "position": 2.81,
+        "duration": 0.32,
+        "confidence": 0.8558629
+      },
+      {
+        "text": "to",
+        "position": 3.13,
+        "duration": 0.12,
+        "confidence": 0.02319903
+      },
+      {
+        "text": "ask",
+        "position": 3.25,
+        "duration": 0.29,
+        "confidence": 0.9385914
+      },
+      {
+        "text": "for",
+        "position": 3.54,
+        "duration": 0.13,
+        "confidence": 0.0020139895
+      },
+      {
+        "text": "help",
+        "position": 3.67,
+        "duration": 0.41,
+        "confidence": 0.8344034
+      }
+    ]
+  },
+  {
+    "text": "it was a quiet evening should want to share with someone who was told the site",
+    "position": 0.0,
+    "duration": 4.58,
+    "confidence": 0.2342746,
+    "words": [
+      {
+        "text": "it",
+        "position": 0.0,
+        "duration": 0.11,
+        "confidence": 0.005769674
+      },
+      {
+        "text": "was",
+        "position": 0.11,
+        "duration": 0.16,
+        "confidence": 0.8522483
+      },
+      {
+        "text": "a",
+        "position": 0.27,
+        "duration": 0.05,
+        "confidence": 0.0020023265
+      },
+      {
+        "text": "quiet",
+        "position": 0.32,
+        "duration": 0.67,
+        "confidence": 0.0074777557
+      },
+      {
+        "text": "evening",
+        "position": 1.06,
+        "duration": 0.46,
+        "confidence": 0.30954865
+      },
+      {
+        "text": "should",
+        "position": 1.58,
+        "duration": 0.22,
+        "confidence": 0.002284618
+      },
+      {
+        "text": "want",
+        "position": 1.8,
+        "duration": 0.25,
+        "confidence": 0.066337526
+      },
+      {
+        "text": "to",
+        "position": 2.05,
+        "duration": 0.08,
+        "confidence": 0.081986934
+      },
+      {
+        "text": "share",
+        "position": 2.13,
+        "duration": 0.36,
+        "confidence": 0.122502066
+      },
+      {
+        "text": "with",
+        "position": 2.49,
+        "duration": 0.12,
+        "confidence": 0.0020000353
+      },
+      {
+        "text": "someone",
+        "position": 2.61,
+        "duration": 0.54,
+        "confidence": 0.9129279
+      },
+      {
+        "text": "who",
+        "position": 3.2,
+        "duration": 0.15,
+        "confidence": 0.012597084
+      },
+      {
+        "text": "was",
+        "position": 3.35,
+        "duration": 0.32,
+        "confidence": 0.2996506
+      },
+      {
+        "text": "told",
+        "position": 3.67,
+        "duration": 0.25,
+        "confidence": 0.29851422
+      },
+      {
+        "text": "the",
+        "position": 3.92,
+        "duration": 0.08,
+        "confidence": 0.002010391
+      },
+      {
+        "text": "site",
+        "position": 4.0,
+        "duration": 0.53,
+        "confidence": 0.0020048695
+      }
+    ]
+  }
+]

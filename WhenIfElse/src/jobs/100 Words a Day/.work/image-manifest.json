@@ -1,0 +1,326 @@
+{
+  "project": "100 Words a Day",
+  "flow_project_url": "https://flow.google.com/project/f9ca6bcf-111c-4235-95c5-469088b473a6",
+  "validated_at_utc": "2026-12-07T19:23:26.5974252Z",
+  "requested_download_quality": "upscaled",
+  "checks": {
+    "jpeg_signature": "passed",
+    "jpeg_decode": "passed",
+    "minimum_width": 2000,
+    "minimum_height": 1100,
+    "allowed_aspect_ratio": [
+      1.7,
+      1.86
+    ],
+    "source_hashes_unchanged": true,
+    "image_count": 20
+  },
+  "contact_sheets": [
+    ".work/contact-sheet-1-10.jpg",
+    ".work/contact-sheet-11-20.jpg"
+  ],
+  "images": [
+    {
+      "filename": "1.jpg",
+      "relative_path": "assets/pics/1.jpg",
+      "scenes": [
+        "S01"
+      ],
+      "scene_label": "Three remaining",
+      "format": "JPEG",
+      "width": 2752,
+      "height": 1536,
+      "aspect_ratio": 1.791667,
+      "size_bytes": 2818469,
+      "sha256": "6b256ac4b4455bac0c4d1e5e6c4767674aea4fedbdb2532aed155682287bbbbc",
+      "validation": "passed"
+    },
+    {
+      "filename": "2.jpg",
+      "relative_path": "assets/pics/2.jpg",
+      "scenes": [
+        "S02"
+      ],
+      "scene_label": "One moving day - house",
+      "format": "JPEG",
+      "width": 2752,
+      "height": 1536,
+      "aspect_ratio": 1.791667,
+      "size_bytes": 2210174,
+      "sha256": "6c4d4fe9cca6b1dab43dde5d21f9ca9da5f2951cc1bec3f0e27735dce9cd02e1",
+      "validation": "passed"
+    },
+    {
+      "filename": "3.jpg",
+      "relative_path": "assets/pics/3.jpg",
+      "scenes": [
+        "S03"
+      ],
+      "scene_label": "One moving day - written exchange",
+      "format": "JPEG",
+      "width": 2752,
+      "height": 1536,
+      "aspect_ratio": 1.791667,
+      "size_bytes": 2161810,
+      "sha256": "0298180112594d7db1587892accea9c51e8dedc3db8697124309340c6b837de6",
+      "validation": "passed"
+    },
+    {
+      "filename": "4.jpg",
+      "relative_path": "assets/pics/4.jpg",
+      "scenes": [
+        "S04"
+      ],
+      "scene_label": "Twelve at breakfast - box and cup",
+      "format": "JPEG",
+      "width": 2752,
+      "height": 1536,
+      "aspect_ratio": 1.791667,
+      "size_bytes": 2334515,
+      "sha256": "da1d71c3c6166f99dd4beebe8916381cd633ac7712c052373625cd5b85f53eeb",
+      "validation": "passed"
+    },
+    {
+      "filename": "5.jpg",
+      "relative_path": "assets/pics/5.jpg",
+      "scenes": [
+        "S05"
+      ],
+      "scene_label": "Twelve at breakfast - ledger",
+      "format": "JPEG",
+      "width": 2752,
+      "height": 1536,
+      "aspect_ratio": 1.791667,
+      "size_bytes": 2880800,
+      "sha256": "f483653ea01ebb2806c237c14e181547d79a56e59143e81eb003bc0b690af54f",
+      "validation": "passed"
+    },
+    {
+      "filename": "6.jpg",
+      "relative_path": "assets/pics/6.jpg",
+      "scenes": [
+        "S06"
+      ],
+      "scene_label": "Eight on the tram - route question",
+      "format": "JPEG",
+      "width": 2752,
+      "height": 1536,
+      "aspect_ratio": 1.791667,
+      "size_bytes": 2455889,
+      "sha256": "639c6ca27eb4395d26951dfab23dcff337c7b040028b8930aa5f88f468af332f",
+      "validation": "passed"
+    },
+    {
+      "filename": "7.jpg",
+      "relative_path": "assets/pics/7.jpg",
+      "scenes": [
+        "S07"
+      ],
+      "scene_label": "Eight on the tram - key photograph",
+      "format": "JPEG",
+      "width": 2752,
+      "height": 1536,
+      "aspect_ratio": 1.791667,
+      "size_bytes": 2467457,
+      "sha256": "e453cd4d1d86502be26f20dac5da0b182c51686b0ff21d836617b632eab24f83",
+      "validation": "passed"
+    },
+    {
+      "filename": "8.jpg",
+      "relative_path": "assets/pics/8.jpg",
+      "scenes": [
+        "S08"
+      ],
+      "scene_label": "Thirty-one at the workshop - farewell",
+      "format": "JPEG",
+      "width": 2752,
+      "height": 1536,
+      "aspect_ratio": 1.791667,
+      "size_bytes": 2478328,
+      "sha256": "8588e9dd922de65b031adfc9a0b963c8506a3486ad2b9f6f30148e207a78c74d",
+      "validation": "passed"
+    },
+    {
+      "filename": "9.jpg",
+      "relative_path": "assets/pics/9.jpg",
+      "scenes": [
+        "S09"
+      ],
+      "scene_label": "Thirty-one at the workshop - storage plan",
+      "format": "JPEG",
+      "width": 2752,
+      "height": 1536,
+      "aspect_ratio": 1.791667,
+      "size_bytes": 3201026,
+      "sha256": "cc9f02ea23df0c3c774ef6d2774b2d2f90424af148897bc1ac6c7e2307cc750d",
+      "validation": "passed"
+    },
+    {
+      "filename": "10.jpg",
+      "relative_path": "assets/pics/10.jpg",
+      "scenes": [
+        "S10"
+      ],
+      "scene_label": "Twenty-six at the house - chair and plan",
+      "format": "JPEG",
+      "width": 2752,
+      "height": 1536,
+      "aspect_ratio": 1.791667,
+      "size_bytes": 2301332,
+      "sha256": "5b8baceac1f1ad7e99081445f018d7c57ab3223c45ac1e4cd392c59c7105a378",
+      "validation": "passed"
+    },
+    {
+      "filename": "11.jpg",
+      "relative_path": "assets/pics/11.jpg",
+      "scenes": [
+        "S11"
+      ],
+      "scene_label": "Twenty-six at the house - written reply",
+      "format": "JPEG",
+      "width": 2752,
+      "height": 1536,
+      "aspect_ratio": 1.791667,
+      "size_bytes": 2538319,
+      "sha256": "a8426c4be3206f29d8f9c6f765e3fba52e77ce29a753a751f5db3ecebddc2890",
+      "validation": "passed"
+    },
+    {
+      "filename": "12.jpg",
+      "relative_path": "assets/pics/12.jpg",
+      "scenes": [
+        "S12"
+      ],
+      "scene_label": "Twenty for the movers - table at doorway",
+      "format": "JPEG",
+      "width": 2752,
+      "height": 1536,
+      "aspect_ratio": 1.791667,
+      "size_bytes": 2372974,
+      "sha256": "05f7e572c996a622599826a7583f9304afab8bc485161297e8371cb9eb27d8ea",
+      "validation": "passed"
+    },
+    {
+      "filename": "13.jpg",
+      "relative_path": "assets/pics/13.jpg",
+      "scenes": [
+        "S13"
+      ],
+      "scene_label": "Twenty for the movers - chair stays",
+      "format": "JPEG",
+      "width": 2752,
+      "height": 1536,
+      "aspect_ratio": 1.791667,
+      "size_bytes": 2304009,
+      "sha256": "640e3b58772c4f3d3bdb8f27ee02cee69de23bd973efafa1fa4aba0d289ae6c9",
+      "validation": "passed"
+    },
+    {
+      "filename": "14.jpg",
+      "relative_path": "assets/pics/14.jpg",
+      "scenes": [
+        "S14",
+        "S16"
+      ],
+      "scene_label": "Written invitation / spare-key reply",
+      "format": "JPEG",
+      "width": 2752,
+      "height": 1536,
+      "aspect_ratio": 1.791667,
+      "size_bytes": 2815788,
+      "sha256": "eedadee8676310681871582cb53543f35a8a9b7e4500d8415285b63ca6e3a4bf",
+      "validation": "passed"
+    },
+    {
+      "filename": "15.jpg",
+      "relative_path": "assets/pics/15.jpg",
+      "scenes": [
+        "S15"
+      ],
+      "scene_label": "What could wait - calm flat and clock",
+      "format": "JPEG",
+      "width": 2752,
+      "height": 1536,
+      "aspect_ratio": 1.791667,
+      "size_bytes": 2305677,
+      "sha256": "e67cbf345dcb3ed4a4f05f4a0f3b4100816f99f6fabf7058ab1aacb478224fba",
+      "validation": "passed"
+    },
+    {
+      "filename": "16.jpg",
+      "relative_path": "assets/pics/16.jpg",
+      "scenes": [
+        "S17",
+        "S18"
+      ],
+      "scene_label": "Waiting recorder / last three words",
+      "format": "JPEG",
+      "width": 2752,
+      "height": 1536,
+      "aspect_ratio": 1.791667,
+      "size_bytes": 2189557,
+      "sha256": "bcb950c87cedbad8725279b1a989c75045a7399dd9b2abaed859b7dada6623f9",
+      "validation": "passed"
+    },
+    {
+      "filename": "17.jpg",
+      "relative_path": "assets/pics/17.jpg",
+      "scenes": [
+        "S19"
+      ],
+      "scene_label": "The last three - unpacking cups",
+      "format": "JPEG",
+      "width": 2752,
+      "height": 1536,
+      "aspect_ratio": 1.791667,
+      "size_bytes": 2210039,
+      "sha256": "03da8dec4a41e3a812f29aebe6866272af37f8e708d9844884f813af2d03e9b2",
+      "validation": "passed"
+    },
+    {
+      "filename": "18.jpg",
+      "relative_path": "assets/pics/18.jpg",
+      "scenes": [
+        "S20"
+      ],
+      "scene_label": "The answer at the door - cushion",
+      "format": "JPEG",
+      "width": 2752,
+      "height": 1536,
+      "aspect_ratio": 1.791667,
+      "size_bytes": 2278512,
+      "sha256": "6b06dcb753a4cc0a592b2885e777fa840edb22f03b4f437f2403e9e872680378",
+      "validation": "passed"
+    },
+    {
+      "filename": "19.jpg",
+      "relative_path": "assets/pics/19.jpg",
+      "scenes": [
+        "S21"
+      ],
+      "scene_label": "The answer at the door - tea together",
+      "format": "JPEG",
+      "width": 2752,
+      "height": 1536,
+      "aspect_ratio": 1.791667,
+      "size_bytes": 2363773,
+      "sha256": "8dc96db6a75410f6cd7477225a4003e9bad9c934e18b2938c7f6bc8f18d597a9",
+      "validation": "passed"
+    },
+    {
+      "filename": "20.jpg",
+      "relative_path": "assets/pics/20.jpg",
+      "scenes": [
+        "S22"
+      ],
+      "scene_label": "The record of choices - closing ledger",
+      "format": "JPEG",
+      "width": 2752,
+      "height": 1536,
+      "aspect_ratio": 1.791667,
+      "size_bytes": 2903497,
+      "sha256": "69fb4ff2cdcb47b0aec1bd130a545df8d2a58d44698af6e65f6f9aeb867a75ed",
+      "validation": "passed"
+    }
+  ]
+}

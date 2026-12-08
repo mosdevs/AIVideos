@@ -1,0 +1,205 @@
+{
+  "number": 7,
+  "title": "She Sold Her Fear. Then Wanted It Back.",
+  "keyword": "Selling Fear",
+  "world": "EMOTION",
+  "premise": "A stage technician sells her capacity for fear and enjoys genuine freedom. Her return request meets a buyer who has a reason to keep it, forcing a negotiated restoration rather than a magical refund.",
+  "audience_promise": "Show why she wants fear back without pretending fearlessness erases knowledge or judgment.",
+  "world_card": {
+    "baseline": "Ordinary learning, danger, other emotions and agency remain.",
+    "altered_rule": "A person can consensually transfer their capacity to feel one named emotion, losing that capacity while the recipient gains it.",
+    "scope": "One whole capacity at a time; fictional transfer clinics serve consenting adults.",
+    "timing": "Established service in this world.",
+    "mechanics": "No copies or portions. Recipient must lack that capacity. Knowledge, memories, judgment and other emotions remain. Return requires current recipient consent and another transfer. No automatic return or remote reversal.",
+    "alternatives": "Training, checklists, different work, living without the emotion, buying another voluntarily offered capacity.",
+    "adaptations": "This fictional broker documents knowledge retention, recipient availability and negotiated return terms.",
+    "tradeoff": "Relief and confidence are valuable; losing an emotional response can require constant deliberate substitutes. Restoration costs someone else the capacity.",
+    "status": "Proposed impossible fiction, not a model of anxiety or treatment."
+  },
+  "packaging": [
+    {
+      "title": "She Sold Her Fear. Then Wanted It Back.",
+      "thumbnail": "FEAR TRANSFERRED certificate beneath a RETURN REQUEST."
+    },
+    {
+      "title": "The Buyer Would Not Return Her Fear",
+      "thumbnail": "Two hands on one certificate; ONE RECIPIENT ONLY."
+    }
+  ],
+  "hooks": [
+    {
+      "text": "Her certificate promised she would never feel fear again. Why did she keep it beside a return request?",
+      "formula": "The Question",
+      "reason": "The two documents pose the full mystery."
+    },
+    {
+      "text": "You can sell your fear here. Sera did, but someone else now needed the thing she wanted back.",
+      "formula": "The Impossible Claim",
+      "reason": "Connects impossible benefit to a competing human claim."
+    },
+    {
+      "text": "Here is the certificate that removed Sera's fear. The return box needed a signature she could not provide.",
+      "formula": "The Reveal",
+      "reason": "Plants consent as the key artifact detail."
+    },
+    {
+      "text": "This was the document she called freedom. This is the same document after a week without fear.",
+      "formula": "Before and After",
+      "reason": "The certificate changes meaning without making the sale fraudulent."
+    },
+    {
+      "text": "She knew the ladder was unsafe. Without fear, knowing still left her with a decision she had to make.",
+      "formula": "The Impossible Claim",
+      "reason": "Shows preserved knowledge and avoids fearless-equals-foolish shorthand."
+    }
+  ],
+  "causal_outline": [
+    "Certificate removes capacity -> confidence improves life.",
+    "Safety knowledge survives -> Sera deliberately compensates, revealing a recurring cost.",
+    "Return request needs recipient consent -> Oren has equally valid reasons to keep fear.",
+    "Negotiation includes delay and repayment -> actual transfer restores fear without duplication."
+  ],
+  "beats": [
+    {
+      "name": "The return box",
+      "function": "hook",
+      "narration": "[HOOK] In this world, a person can transfer the capacity to feel one emotion. Sera sold fear. Her memories and knowledge stayed. The capacity went to another person.",
+      "on_screen": "Certificate and return request immediately; A fictional case from The Else Archive. Highlight RECIPIENT CONSENT REQUIRED.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Sera rust work shirt; certificate F-41; fear capacity indivisible.",
+      "production": "Editable fictional forms; macro desk insert.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "What the sale bought",
+      "function": "turn",
+      "narration": "The return box tells us why this was more complicated than buyer's remorse. Sera worked above a small theater stage, checking lights and replacing cables. She knew the equipment. She also dreaded the climb long before she touched a ladder. When the exchange offered payment for her capacity to feel fear, she read the terms twice. The certificate did not promise better judgment. It promised that fear would be absent. A buyer who currently lacked that capacity had already agreed to receive it. Sera signed, and the following Monday she climbed without the familiar dread.",
+      "on_screen": "Stage catwalk diagram and signed consent; calm deliberate climb.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "No treatment claims; knowledge predates sale.",
+      "production": "One theater rig, safe static posture and camera move.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "A real benefit",
+      "function": "body",
+      "narration": "She still clipped the safety line. She still inspected the ladder. Without fear, the work became easier for her, and that was a real benefit. She asked for the shift she had wanted. She introduced herself to a neighbor instead of rehearsing the conversation in the hallway. The money paid an overdue bill. No hidden clause made those gains false. A week later, when she opened the return form, she was not trying to erase a disastrous life. She was deciding which of two imperfect ways of living she preferred.",
+      "on_screen": "Safety clip, approved shift request and paid bill.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Clip always fastened on elevated set; no reckless montage.",
+      "production": "Readable props and grounded theater detail.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The loose rung",
+      "function": "body",
+      "narration": "The first complication was a loose rung on a ladder at home. Sera noticed the movement and climbed down. She had not forgotten what a fall could do. What surprised her was how ordinary continuing had felt, even while she understood the risk. That evening she wrote a rule: if the equipment moved unexpectedly, stop and inspect it. She could follow that rule. The next day she added another. Her knowledge remained useful, but she was finding places where she wanted a response she no longer had to be available alongside it.",
+      "on_screen": "Ladder foot moves slightly; Sera descends; handwritten STOP AND INSPECT.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Home ladder at floor height; knowledge and agency intact.",
+      "production": "Avoid fall or injury; insert can show loose bolt.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The certificate's honest line",
+      "function": "body",
+      "narration": "At the theater, she told her supervisor what had changed. Together they revised a check sheet and assigned a second person to a particular rigging task. That was sensible work practice in this fictional theater, not evidence that she had become incapable. She could do the job. She could also decide that managing the absence was a job she did not want forever. On the certificate, beneath the payment, a plain sentence said that knowledge of consequences would remain. Sera underlined it. She now understood how much of the arrangement that sentence left for her to choose.",
+      "on_screen": "Check sheet beside underlined KNOWLEDGE REMAINS.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Second-person support does not remove Sera's authority.",
+      "production": "Supervisor may be represented by hands and notation.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "Who had it",
+      "function": "body",
+      "narration": "The broker could forward a request. It could not simply take back what another person now held. Oren, the recipient, agreed to meet. Years earlier he had sold his own fear during a difficult period. He had adapted, and had recently chosen to buy the capacity again. He was preparing to share care of his young nephew. He wanted the feeling available, even though he already understood his responsibilities. Buying Sera's fear had given him that option. Returning it would remove it from him. There was one capacity on this certificate, not an extra for every reasonable person at the table.",
+      "on_screen": "Broker desk; one marker moves SERA to OREN, never duplicates.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Oren navy cardigan; distinct shop from MEMORY world.",
+      "production": "Two adult mannequins, diagram; no child scene needed.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "A refund was not a reversal",
+      "function": "decision",
+      "narration": "Sera offered to repay the original price. Oren said that money was not his only concern. The broker explained the difference between a refund and a reverse transfer. A refund was an agreement about money. Restoring her fear required an available capacity and the current holder's consent. No checkbox could supply that consent for him. Sera could remain without fear. She could ask the broker to find another willing seller. She could wait. None of those alternatives was secretly forbidden. They were simply slower or less certain than the repair she had first imagined.",
+      "on_screen": "Separate columns MONEY and CAPACITY; return signature remains blank.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "No remote taking or automatic refund.",
+      "production": "Legible arrows, no medical imagery.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "What each could give",
+      "function": "decision",
+      "narration": "They left the form unsigned at the first meeting. Oren did not owe a stranger the exact resolution of her regret. Sera did not owe him a performance proving that she had suffered enough. At the second meeting, Oren brought a practical proposal. His sister could postpone their new care arrangement for a week. If Sera could cover the broker's transfer fee and repay the sale price in installments, he would agree to return the capacity then. He would go back to the deliberate routines he had used before, while deciding whether to seek another offer.",
+      "on_screen": "Calendar shows seven-day delay; proposal beside unfilled consent.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Sister and nephew remain off-screen; Oren chooses cost knowingly.",
+      "production": "Calendar and installment schedule, no extra set.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The waiting week",
+      "function": "body",
+      "narration": "Sera accepted. She arranged ground-level work for that week because it suited her, and kept the safety checks she had helped improve. She did not spend the interval pretending to be afraid. She knew the appointment mattered without feeling afraid that it might fail. That distinction was strange enough on its own. Oren spent the week writing down which decisions he wanted to discuss with his sister before the transfer. Neither person treated a feeling as a substitute for a plan. The broker recorded the agreement, but the consent signatures would still be taken at the appointment.",
+      "on_screen": "Work rota and Oren's list; calendar advances to agreed day.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Consent remains live; no binding supernatural promise.",
+      "production": "Existing theater and broker desk only.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The transfer back",
+      "function": "payoff",
+      "narration": "At the appointment, both read the terms again and chose to proceed. The capacity moved from Oren to Sera. He no longer had it. She did. Here is the answer on the return form: she wanted back a response she valued, even after discovering that she could live without it. The signature that made that possible belonged to someone who had also valued it. As Sera approached the theater ladder later, the familiar hesitation returned. She paused, checked the line, and climbed. The fear had come back. It had not become a command she had to obey.",
+      "on_screen": "Both signatures; single marker OREN to SERA; later safety clip.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "No dual capacity or retroactive erasure.",
+      "production": "Abstract transfer graphic; no procedure simulation.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "What stayed",
+      "function": "return",
+      "narration": "Her confident conversation with the neighbor remained a memory. The overdue bill stayed paid. The improved check sheet stayed on the theater wall. Returning the capacity had not rewound the week or canceled what she had learned. Oren kept his copy of the agreement and his deliberate routines. The file records no replacement purchase for him, and we do not need to invent one to make the choice comfortable. For a little while, they had wanted the same thing. They had resolved that conflict by naming what each could give and what neither could demand.",
+      "on_screen": "Paid bill, retained checklist, two separate document copies.",
+      "sound": "Narration only; allow 2 seconds of quiet after this beat.",
+      "continuity": "Paper copies allowed; emotional capacity not copied.",
+      "production": "No miraculous replacement endpoint.",
+      "pause_seconds": 2
+    },
+    {
+      "name": "The second signature",
+      "function": "close",
+      "narration": "The certificate now carries a second completed transfer. Its first signature records relief. Its second records a different preference, reached with more knowledge. Which would matter more to you in this exchange: the freedom from fear, or the freedom to feel it again?",
+      "on_screen": "Return to opening documents; second signature in focus.",
+      "sound": "Narration only; allow 2 seconds of quiet after this beat.",
+      "continuity": "One viewer question only.",
+      "production": "Macro hold; no threatening sting.",
+      "pause_seconds": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIMH — Anxiety Disorders",
+      "url": "https://www.nimh.nih.gov/health/topics/anxiety-disorders",
+      "supports": "Background only: distinguishes normal anxiety from anxiety disorders. Used to avoid presenting fictional emotion removal as actual treatment. Direct HTTP read 7 December 2026; no clinical advice or prevalence figures in narration."
+    }
+  ],
+  "fact_fiction_note": "Emotion transfer, clinic, certificate, people and outcomes are invented. Fear removal is not a clinical claim. Web search returned HTTP 400; the primary background page was read directly by HTTP.",
+  "canon_update": [
+    "EMOTION capacity is indivisible; recipient must lack it; return requires another voluntary transfer.",
+    "Knowledge, other feelings, memories and choices remain.",
+    "Sera receives her fear back; Oren loses it and has no guaranteed replacement."
+  ],
+  "production_requirements": [
+    "Home ladder detail, theater rig and exchange desk.",
+    "Three adult mannequin designs; supervisor can remain an off-screen reported role.",
+    "Exact certificate F-41 and installment calendar.",
+    "No extra voices, hazardous stunt or procedural medical depiction."
+  ],
+  "ending_audit": "The missing recipient signature is planted first and earns the resolution. Relief remains valid; restoration costs another consenting person. Artifact changes from proof of escape to evidence of informed preference.",
+  "continuity_review": "No impulsive stupidity, hidden knowledge loss, partial fear, cloning or forced return. Capacity state is Sera -> Oren -> Sera only; paper copies are not emotion copies."
+}

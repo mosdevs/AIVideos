@@ -1,0 +1,67 @@
+[
+  {
+    "hook": "If you copied yourself to escape work, why would your copy want the job? Dev's resignation letter answers that.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 100,
+      "STAKES": 22,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 45,
+    "band": "WEAK",
+    "formula": "The Direct Address"
+  },
+  {
+    "hook": "This is the resignation letter Dev never wrote. His clone delivered it before the end of its first shift.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 26,
+      "STAKES": 74,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 45,
+    "band": "WEAK",
+    "formula": "The Receipt"
+  },
+  {
+    "hook": "Dev sent his clone to work on Monday. By lunch, the clone had quit. The resignation named someone else.",
+    "properties": {
+      "SPECIFICITY": 52,
+      "ADDRESS": 26,
+      "STAKES": 48,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 40,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "Dev used to hate his job alone. After making a clone, he had someone to argue with about quitting.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 34,
+    "band": "WEAK",
+    "formula": "Before and After"
+  },
+  {
+    "hook": "Dev made someone who could do his job without training. He forgot that person would remember wanting to leave.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 34,
+    "band": "WEAK",
+    "formula": "The Impossible Claim"
+  }
+]

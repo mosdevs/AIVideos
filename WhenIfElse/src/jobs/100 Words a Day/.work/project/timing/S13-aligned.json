@@ -1,0 +1,388 @@
+{
+  "scene": "S13",
+  "source_start_seconds": 209.88054166666666,
+  "source_end_seconds": 232.76054166666665,
+  "speech_start_seconds": 210.05054166666665,
+  "speech_end_seconds": 232.54054166666666,
+  "confidence": 0.96716624,
+  "text": "The narrow table left. The chair stayed. Nothing about the limit trapped her father in that room. He had keys, transport, a working phone and an invitation. A chair could remain downstairs because the person who used it had not yet chosen to go upstairs somewhere else.",
+  "matches_script": true,
+  "words": [
+    {
+      "text": "The",
+      "start_seconds": 210.05054166666665,
+      "end_seconds": 210.29054166666666,
+      "local_start_seconds": 0.17,
+      "duration_seconds": 0.24,
+      "confidence": 0.9895711
+    },
+    {
+      "text": "narrow",
+      "start_seconds": 210.29054166666666,
+      "end_seconds": 210.77054166666665,
+      "local_start_seconds": 0.41000000000000003,
+      "duration_seconds": 0.48,
+      "confidence": 0.9904617
+    },
+    {
+      "text": "table",
+      "start_seconds": 210.77054166666665,
+      "end_seconds": 211.20054166666665,
+      "local_start_seconds": 0.89,
+      "duration_seconds": 0.43,
+      "confidence": 0.98937726
+    },
+    {
+      "text": "left.",
+      "start_seconds": 211.20054166666665,
+      "end_seconds": 211.85054166666666,
+      "local_start_seconds": 1.3199999999999998,
+      "duration_seconds": 0.65,
+      "confidence": 0.9882767
+    },
+    {
+      "text": "The",
+      "start_seconds": 212.27054166666665,
+      "end_seconds": 212.41054166666663,
+      "local_start_seconds": 2.39,
+      "duration_seconds": 0.14,
+      "confidence": 0.98852587
+    },
+    {
+      "text": "chair",
+      "start_seconds": 212.41054166666666,
+      "end_seconds": 212.83054166666665,
+      "local_start_seconds": 2.53,
+      "duration_seconds": 0.42,
+      "confidence": 0.91444063
+    },
+    {
+      "text": "stayed.",
+      "start_seconds": 212.83054166666665,
+      "end_seconds": 213.37054166666664,
+      "local_start_seconds": 2.9499999999999997,
+      "duration_seconds": 0.54,
+      "confidence": 0.9472769
+    },
+    {
+      "text": "Nothing",
+      "start_seconds": 214.17054166666665,
+      "end_seconds": 214.57054166666666,
+      "local_start_seconds": 4.29,
+      "duration_seconds": 0.4,
+      "confidence": 0.9711214
+    },
+    {
+      "text": "about",
+      "start_seconds": 214.57054166666666,
+      "end_seconds": 214.84054166666667,
+      "local_start_seconds": 4.6899999999999995,
+      "duration_seconds": 0.27,
+      "confidence": 0.98372793
+    },
+    {
+      "text": "the",
+      "start_seconds": 214.84054166666664,
+      "end_seconds": 214.96054166666664,
+      "local_start_seconds": 4.96,
+      "duration_seconds": 0.12,
+      "confidence": 0.94979244
+    },
+    {
+      "text": "limit",
+      "start_seconds": 214.96054166666664,
+      "end_seconds": 215.69054166666663,
+      "local_start_seconds": 5.08,
+      "duration_seconds": 0.73,
+      "confidence": 0.9873548
+    },
+    {
+      "text": "trapped",
+      "start_seconds": 215.83054166666665,
+      "end_seconds": 216.27054166666665,
+      "local_start_seconds": 5.95,
+      "duration_seconds": 0.44,
+      "confidence": 0.9475982
+    },
+    {
+      "text": "her",
+      "start_seconds": 216.27054166666665,
+      "end_seconds": 216.42054166666665,
+      "local_start_seconds": 6.39,
+      "duration_seconds": 0.15,
+      "confidence": 0.9752405
+    },
+    {
+      "text": "father",
+      "start_seconds": 216.42054166666665,
+      "end_seconds": 216.84054166666664,
+      "local_start_seconds": 6.54,
+      "duration_seconds": 0.42,
+      "confidence": 0.9907001
+    },
+    {
+      "text": "in",
+      "start_seconds": 216.84054166666664,
+      "end_seconds": 216.94054166666663,
+      "local_start_seconds": 6.96,
+      "duration_seconds": 0.1,
+      "confidence": 0.9651417
+    },
+    {
+      "text": "that",
+      "start_seconds": 216.94054166666663,
+      "end_seconds": 217.11054166666662,
+      "local_start_seconds": 7.06,
+      "duration_seconds": 0.17,
+      "confidence": 0.98902637
+    },
+    {
+      "text": "room.",
+      "start_seconds": 217.15054166666664,
+      "end_seconds": 217.59054166666664,
+      "local_start_seconds": 7.27,
+      "duration_seconds": 0.44,
+      "confidence": 0.91756606
+    },
+    {
+      "text": "He",
+      "start_seconds": 218.18054166666664,
+      "end_seconds": 218.38054166666663,
+      "local_start_seconds": 8.3,
+      "duration_seconds": 0.2,
+      "confidence": 0.9906197
+    },
+    {
+      "text": "had",
+      "start_seconds": 218.38054166666666,
+      "end_seconds": 218.66054166666666,
+      "local_start_seconds": 8.5,
+      "duration_seconds": 0.28,
+      "confidence": 0.9883179
+    },
+    {
+      "text": "keys,",
+      "start_seconds": 218.66054166666663,
+      "end_seconds": 219.39054166666662,
+      "local_start_seconds": 8.78,
+      "duration_seconds": 0.73,
+      "confidence": 0.98999906
+    },
+    {
+      "text": "transport,",
+      "start_seconds": 219.49054166666664,
+      "end_seconds": 220.27054166666665,
+      "local_start_seconds": 9.61,
+      "duration_seconds": 0.78,
+      "confidence": 0.99138445
+    },
+    {
+      "text": "a",
+      "start_seconds": 220.66054166666663,
+      "end_seconds": 220.76054166666663,
+      "local_start_seconds": 10.78,
+      "duration_seconds": 0.1,
+      "confidence": 0.9423849
+    },
+    {
+      "text": "working",
+      "start_seconds": 220.76054166666665,
+      "end_seconds": 221.20054166666665,
+      "local_start_seconds": 10.88,
+      "duration_seconds": 0.44,
+      "confidence": 0.98987454
+    },
+    {
+      "text": "phone",
+      "start_seconds": 221.20054166666665,
+      "end_seconds": 221.73054166666665,
+      "local_start_seconds": 11.32,
+      "duration_seconds": 0.53,
+      "confidence": 0.99096674
+    },
+    {
+      "text": "and",
+      "start_seconds": 222.12054166666664,
+      "end_seconds": 222.59054166666664,
+      "local_start_seconds": 12.24,
+      "duration_seconds": 0.47,
+      "confidence": 0.9908628
+    },
+    {
+      "text": "an",
+      "start_seconds": 222.61054166666665,
+      "end_seconds": 222.75054166666663,
+      "local_start_seconds": 12.73,
+      "duration_seconds": 0.14,
+      "confidence": 0.98742986
+    },
+    {
+      "text": "invitation.",
+      "start_seconds": 222.79054166666666,
+      "end_seconds": 223.61054166666665,
+      "local_start_seconds": 12.91,
+      "duration_seconds": 0.82,
+      "confidence": 0.9586767
+    },
+    {
+      "text": "A",
+      "start_seconds": 224.85054166666666,
+      "end_seconds": 224.97054166666666,
+      "local_start_seconds": 14.97,
+      "duration_seconds": 0.12,
+      "confidence": 0.9900454
+    },
+    {
+      "text": "chair",
+      "start_seconds": 224.97054166666663,
+      "end_seconds": 225.54054166666663,
+      "local_start_seconds": 15.09,
+      "duration_seconds": 0.57,
+      "confidence": 0.9737794
+    },
+    {
+      "text": "could",
+      "start_seconds": 225.56054166666664,
+      "end_seconds": 225.74054166666664,
+      "local_start_seconds": 15.68,
+      "duration_seconds": 0.18,
+      "confidence": 0.9707971
+    },
+    {
+      "text": "remain",
+      "start_seconds": 225.74054166666664,
+      "end_seconds": 226.18054166666664,
+      "local_start_seconds": 15.86,
+      "duration_seconds": 0.44,
+      "confidence": 0.99118316
+    },
+    {
+      "text": "downstairs",
+      "start_seconds": 226.18054166666664,
+      "end_seconds": 227.20054166666665,
+      "local_start_seconds": 16.3,
+      "duration_seconds": 1.02,
+      "confidence": 0.9875779
+    },
+    {
+      "text": "because",
+      "start_seconds": 227.60054166666666,
+      "end_seconds": 227.88054166666666,
+      "local_start_seconds": 17.720000000000002,
+      "duration_seconds": 0.28,
+      "confidence": 0.9888665
+    },
+    {
+      "text": "the",
+      "start_seconds": 227.88054166666666,
+      "end_seconds": 227.98054166666665,
+      "local_start_seconds": 18.0,
+      "duration_seconds": 0.1,
+      "confidence": 0.99080753
+    },
+    {
+      "text": "person",
+      "start_seconds": 227.98054166666665,
+      "end_seconds": 228.35054166666666,
+      "local_start_seconds": 18.1,
+      "duration_seconds": 0.37,
+      "confidence": 0.7758452
+    },
+    {
+      "text": "who",
+      "start_seconds": 228.35054166666666,
+      "end_seconds": 228.54054166666666,
+      "local_start_seconds": 18.470000000000002,
+      "duration_seconds": 0.19,
+      "confidence": 0.967556
+    },
+    {
+      "text": "used",
+      "start_seconds": 228.54054166666666,
+      "end_seconds": 228.93054166666664,
+      "local_start_seconds": 18.66,
+      "duration_seconds": 0.39,
+      "confidence": 0.77658266
+    },
+    {
+      "text": "it",
+      "start_seconds": 228.95054166666665,
+      "end_seconds": 229.18054166666664,
+      "local_start_seconds": 19.07,
+      "duration_seconds": 0.23,
+      "confidence": 0.97659296
+    },
+    {
+      "text": "had",
+      "start_seconds": 229.32054166666666,
+      "end_seconds": 229.55054166666665,
+      "local_start_seconds": 19.44,
+      "duration_seconds": 0.23,
+      "confidence": 0.990233
+    },
+    {
+      "text": "not",
+      "start_seconds": 229.55054166666665,
+      "end_seconds": 229.79054166666666,
+      "local_start_seconds": 19.67,
+      "duration_seconds": 0.24,
+      "confidence": 0.9894845
+    },
+    {
+      "text": "yet",
+      "start_seconds": 229.79054166666666,
+      "end_seconds": 230.03054166666666,
+      "local_start_seconds": 19.91,
+      "duration_seconds": 0.24,
+      "confidence": 0.9871311
+    },
+    {
+      "text": "chosen",
+      "start_seconds": 230.03054166666664,
+      "end_seconds": 230.49054166666664,
+      "local_start_seconds": 20.150000000000002,
+      "duration_seconds": 0.46,
+      "confidence": 0.98936003
+    },
+    {
+      "text": "to",
+      "start_seconds": 230.49054166666664,
+      "end_seconds": 230.63054166666663,
+      "local_start_seconds": 20.610000000000003,
+      "duration_seconds": 0.14,
+      "confidence": 0.98522687
+    },
+    {
+      "text": "go",
+      "start_seconds": 230.63054166666666,
+      "end_seconds": 230.95054166666665,
+      "local_start_seconds": 20.75,
+      "duration_seconds": 0.32,
+      "confidence": 0.81273997
+    },
+    {
+      "text": "upstairs",
+      "start_seconds": 230.97054166666663,
+      "end_seconds": 231.62054166666664,
+      "local_start_seconds": 21.090000000000003,
+      "duration_seconds": 0.65,
+      "confidence": 0.98758364
+    },
+    {
+      "text": "somewhere",
+      "start_seconds": 231.62054166666664,
+      "end_seconds": 232.04054166666663,
+      "local_start_seconds": 21.740000000000002,
+      "duration_seconds": 0.42,
+      "confidence": 0.989996
+    },
+    {
+      "text": "else.",
+      "start_seconds": 232.04054166666666,
+      "end_seconds": 232.44054166666666,
+      "local_start_seconds": 22.16,
+      "duration_seconds": 0.4,
+      "confidence": 0.9874455
+    }
+  ]
+}

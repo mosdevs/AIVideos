@@ -1,0 +1,67 @@
+[
+  {
+    "hook": "Before the replay, their dream recordings were private. Afterward, Milo wanted every file, and Etta had to decide what marriage required.",
+    "properties": {
+      "SPECIFICITY": 52,
+      "ADDRESS": 26,
+      "STAKES": 48,
+      "CURIOSITY": 58,
+      "BREVITY": 100
+    },
+    "verdict": 44,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "If your partner recorded a dream, would knowing the password mean you could watch it? Their marriage turned on that difference.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 96,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 43,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "Here is the sentence they agreed to before recording their dreams. Milo could read it, but he still pressed play.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 48,
+      "CURIOSITY": 58,
+      "BREVITY": 100
+    },
+    "verdict": 43,
+    "band": "WEAK",
+    "formula": "The Reveal"
+  },
+  {
+    "hook": "The recording showed his wife leaving him. It was a dream, but what he did with the file ended their marriage.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 58,
+      "BREVITY": 100
+    },
+    "verdict": 38,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "This is the dream file Milo watched without permission. The other document on the table makes its meaning much harder to avoid.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 35,
+    "band": "WEAK",
+    "formula": "The Receipt"
+  }
+]

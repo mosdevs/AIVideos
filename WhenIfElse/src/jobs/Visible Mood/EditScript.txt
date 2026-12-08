@@ -1,0 +1,238 @@
+Everyone Could See Her Mood. Nobody Knew Why.
+EDIT SCRIPT / IMAGE SCENE PLAN
+Episode 17 | World: MOOD | Source: script.txt | Prepared: December 7, 2026
+
+SCOPE AND TIMING
+22 visual scenes. The complete 1022-word source narration is retained in its original order.
+This is a text-anchored visual edit plan. No voiceover, footage, SRT, VTT or aligned transcript was supplied in these folders. Scene numbers and paragraph references are editorial anchors, not audio timecodes. Align each exact narration passage to the final voiceover before cutting or exporting.
+yt-edit: timed DEAD / FILLER / REPEAT detection was not run because these are untimed authored scripts. No dead-air duration, speech-cut percentage, retake finding or measured final runtime is claimed. Retain natural breaths and deliberate reveal pauses when aligning real audio; do not cut a visual hold merely because no words are spoken.
+
+STORY
+A workplace incident report converts Mina's visible anger into an invented explanation. She must choose between surrendering private context and asking colleagues to assess what she actually did.
+
+SCENES TO PRIORITIZE FOR CURIOSITY AND SHARING
+These selections are editorial hypotheses, not measured retention results or guaranteed viral scenes.
+Hook reading: The Direct Address + artifact reveal (creative hypothesis): visible emotion invites one precise evidentiary question; do not promise to expose why Mina is angry.
+- S01 — Opening hook: One composition makes the public emotion and missing evidence readable before the office explanation.
+- S10 — Shareable reveal: The empty quotation box versus two recorded cooperative actions reverses the allegation using a concrete artifact.
+- S13 — Emotional payoff: Mina returns to the assignment while crimson remains, demonstrating that feeling and deliberate conduct can coexist.
+- S16 — Emotional payoff: The corrected report resolves the promised error while explicitly preserving the unknown cause.
+Contiguous highlight candidate: S10 through S13. A coherent evidence-to-restoration excerpt: no quoted threat, actual cooperative actions, a work question, and crimson remaining after reinstatement.
+Excerpt length must be measured after audio alignment. Keep necessary rule, agency and outcome context; a highlighted passage is not automatically a finished standalone Short.
+
+EDITORIAL DECISIONS
+- Begin with the report and visible crimson boundary, then return to the same document angle when UNKNOWN becomes the accurate answer; the hook promises correction, never a private-cause reveal.
+- Use actual meeting notes, the flat folder, and the restored rota to investigate conduct. Quiet posture supplies atmosphere rather than independent evidence of innocence.
+- Keep the privacy choice materially simple: closed notebook, optional monochrome call, no personal-history flashback. The late amber/gray bands prompt a question rather than another confident interpretation.
+
+IMAGE STYLE AND CONTINUITY
+Use this shared style block plus the relevant character/prop locks below and the individual scene IMAGE brief. The IMAGE field describes a still; EDIT describes later editorial work. OVERLAY text is added separately after generation.
+Create one finished 16:9 cinematic 3D documentary reconstruction still. People are pale off-white glossy faceless mannequins with natural proportions, elongated oval heads, subtle molded contours, no visible eyes, mouth or hair, plausible hands and no exposed toy joints. Use textured matte fabric, grounded real-scale sets and props, contact shadows, controlled plastic reflections, motivated window or practical light, deep readable shadows and intentional photographic depth. Use age-appropriate proportions when the scene explicitly includes a child. For object inserts and diagrams omit irrelevant people. Render one fixed visible moment, not a collage or a camera move. Keep the scene's specific outfit, object and geography. Leave document faces and screen areas clean for exact editable type in post; do not bake captions, logos, watermarks or guessed small print into the image.
+Visual references: ../../reference-assets/ImageGenerationStyle.md and ../../reference-assets/MANNEQUIN.md. These documents and their reference stills define the look; attach selected actual references when generating. No reference image inspection or generated-image approval is implied by this text plan.
+- Mina wears the same slate work jacket; Rowan the same green knit; manager Jae a dark waistcoat. Glossy pale faceless mannequins, no facial emotion or human skin.
+- Mina’s narrow crimson outline is present before Rowan’s proposal and can remain during calm cooperative work; never require gray as proof of innocence.
+- Crimson anger, blue sadness, amber apprehension, gold joy, neutral gray. Mixed states are separate narrow bands; width suggests intensity. Rowan’s late amber band remains distinct beside gray.
+- Outlines reveal emotion only: never visualize thoughts, cause, target, honesty, diagnosis, or future conduct. Mina’s private morning is never pictured or explained; the personal notebook stays closed.
+- Hero artifact is the original incident report linked to an attached correction, not erased. Blank quotation field, observed/inferred/reviewed distinction, and CAUSE UNKNOWN carry the payoff.
+- Keep framing consistent with the 16:9 delivery default. Use character/outfit references for related scenes; repeat the named character lock when sending each separate image request.
+- For any depicted past event, identify an illustrative reconstruction clearly. Do not turn a factual note, room audio trace, personal memory or dream into authenticated real-world footage.
+- One primary image per scene is listed below. Where EDIT calls for an internal close view, derive a clean crop from adequate source resolution or generate a matching insert from the same IMAGE brief and continuity locks.
+- Change crop or editable emphasis at the narrated discovery so a long passage need not remain visually static. Do not invent a camera orbit or a new viewpoint from a single flat image.
+- Keep the opening label A fictional case from The Else Archive readable. This plan adds no new spoken dialogue, music, sound effects or narration.
+
+BEGIN COPY-READY SCENE HANDOFF
+
+S01 — The empty field / part 1
+SOURCE: script.txt paragraph 1 | Story function: hook
+PURPOSE: Make the impossible public signal and unsupported report visible in the same opening composition.
+NARRATION: You could see her mood in this office. You could not see why, but someone wrote an explanation anyway. Here, colored outlines reveal emotions. Crimson means anger. The color gives no cause, no target, and no account of what a person intends to do.
+IMAGE: Close oblique view of an open incident form on a pale-wood office desk, slate-jacketed Mina softly visible behind it with a narrow crimson shoulder outline. A rectangular quotation field remains empty. Cool window light reveals paper grain and polished plastic hands; focus on the form and colored boundary.
+EDIT: Open directly on the report at "You could see her mood"; reframe from the crimson shoulder to the unfilled quotation box at "no cause".
+OVERLAY (editable, not generated into image): A fictional case from The Else Archive | MOOD; OBSERVED: CRIMSON OUTLINE; SPOKEN WORDS: [leave empty].
+
+S02 — The project meeting / part 1
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Establish that the outline already existed when Mina entered the meeting.
+NARRATION: Compare the report with what happened at the table, and its certainty begins to fall apart. Mina was due to lead a small office's move to a new scheduling system. Rowan had proposed a change to her plan. When she entered the meeting, a narrow crimson outline was already visible around her shoulders.
+IMAGE: Medium-wide office meeting view from the table corner, Mina in a slate woven jacket at the doorway with a narrow crimson outline, Rowan in green knit seated beside an unopened proposal folder. Black chair legs and pale wood establish geography. Broad cool window light; focus equally on Mina and the unopened folder.
+EDIT: Cut on "Compare the report" to the meeting; keep the unopened proposal visible through "already visible".
+OVERLAY (editable, not generated into image): None.
+
+S03 — The project meeting / part 2
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Show observation becoming an allegation without staging an actual threat.
+NARRATION: Rowan noticed it. He also noticed that she put her folder down without speaking. By the time the meeting ended, he had decided the anger was directed at him. The report called it a threatening response to his proposal.
+IMAGE: Over Rowan’s green-knit shoulder, his glossy plastic hand rests beside an incident form while Mina’s closed folder lies flat across the table. Her slate sleeve and crimson outline remain in the background. Cool daylight and restrained desk-lamp fill illuminate paper texture; focus on the form, relaxed hand, and flat folder.
+EDIT: Cut at "Rowan noticed it"; change document emphasis at "he had decided", without adding a folder slam or threatening gesture.
+OVERLAY (editable, not generated into image): REPORT: THREATENING RESPONSE [identified as Rowan’s allegation].
+
+S04 — What the colors say / part 1
+SOURCE: script.txt paragraph 3 | Story function: body
+PURPOSE: Teach the limited color code while keeping mixed feelings visually separate.
+NARRATION: The office's guide was simple enough to fit on a card. Crimson for anger, blue for sadness, amber for apprehension, gold for joy, gray for a neutral state. Mixed feelings appeared as separate bands. Their width suggested intensity. None of those marks supplied a sentence explaining the reason.
+IMAGE: Overhead office-desk insert of a compact guide card with five separate color swatches and a small outline diagram, held by pale plastic fingers emerging from a green knit cuff. Crimson, blue, amber, gold, and gray remain distinct. Cool window light grazes matte card stock; focus on the guide.
+EDIT: Cut on "fit on a card"; reveal each typeset legend alongside its spoken color, then emphasize the boundary note at "None of those marks".
+OVERLAY (editable, not generated into image): CRIMSON — ANGER; BLUE — SADNESS; AMBER — APPREHENSION; GOLD — JOY; GRAY — NEUTRAL; CAUSE NOT SHOWN.
+
+S05 — What the colors say / part 2
+SOURCE: script.txt paragraph 3 | Story function: body
+PURPOSE: Prevent viewers from reading a mood color as a verdict or prediction.
+NARRATION: They could not identify a liar, predict violence, or tell a colleague whether a difficult feeling had anything to do with work. People still needed words, context and evidence. A visible signal was easy to notice, and that made it particularly easy to overinterpret.
+IMAGE: Fixed side view of the meeting table, Mina in slate wool with a thin crimson outline seated upright opposite Rowan in green knit. Both have open hands near ordinary papers, with no dramatic blocking. Window reflections curve over blank plastic heads; focus on the space between them and the unremarkable work documents.
+EDIT: Cut on "They could not identify a liar" to ordinary cooperative staging; keep captions descriptive and leave motives unillustrated.
+OVERLAY (editable, not generated into image): EMOTION ≠ CAUSE / TARGET / INTENT.
+
+S06 — The first consequence / part 1
+SOURCE: script.txt paragraph 4 | Story function: body
+PURPOSE: Make the unsupported inference cost Mina a concrete piece of work.
+NARRATION: The manager paused Mina's assignment while checking the report. That was the first moment a colleague's guess began to change her working day. She had prepared the handover, arranged support and agreed to train the team. Now her name was missing from the draft rota.
+IMAGE: High oblique desk view of a draft staff rota with one visibly unfilled assignment row, Mina’s prepared handover folder beside it and her slate-clad hands resting below. A dark-waistcoated Jae stands beyond the desk. Cool office light reveals folder wear and paper edges; focus on the empty row.
+EDIT: Cut at "paused Mina’s assignment" to the rota; hold its missing entry through "her name was missing".
+OVERLAY (editable, not generated into image): DRAFT ROTA; PROJECT LEAD: [empty pending review].
+
+S07 — The first consequence / part 2
+SOURCE: script.txt paragraph 4 | Story function: body
+PURPOSE: Separate the real feeling from the report’s invented explanation.
+NARRATION: Jae asked whether she was willing to explain what had happened. Mina asked which part. Her visible feeling was real. The proposed explanation and the claim of a threat were not things she recognized. The form had joined them together before anyone asked her a question.
+IMAGE: Medium three-quarter office view of Jae in a dark textured waistcoat seated across from Mina in her slate jacket, the report centered between their hands. Mina’s thin crimson outline remains visible. Cool window fill and a modest desk lamp shape glossy heads; focus on the shared document rather than faces.
+EDIT: Cut on "Mina asked which part" to the shared report; isolate its joined fields at "joined them together".
+OVERLAY (editable, not generated into image): FEELING OBSERVED / EXPLANATION ASSUMED.
+
+S08 — The easy defense / part 1
+SOURCE: script.txt paragraph 5 | Story function: body
+PURPOSE: Let privacy have a visible boundary without suggesting the concealed cause.
+NARRATION: She could have described the morning before she arrived. That might have made the room comfortable quickly. She did not want the details in a workplace file, or passed from desk to desk as the explanation that made her acceptable again.
+IMAGE: Close desk-height view of Mina’s slate-sleeved plastic hand resting on a closed plain personal notebook, with the workplace report open farther away. No notebook contents are visible. Soft cool window light catches the lacquered knuckles and woven cuff; focus on the closed cover and the gap between the two objects.
+EDIT: Cut at "She could have described" to the closed notebook; keep it shut through "passed from desk to desk".
+OVERLAY (editable, not generated into image): PRIVATE CONTEXT [not disclosed].
+
+S09 — The easy defense / part 2
+SOURCE: script.txt paragraph 5 | Story function: body
+PURPOSE: Redirect the investigation to job-relevant conduct while preserving the unknown cause.
+NARRATION: The cause belongs to her in this story, and the file never records it. What mattered for the assignment was whether she had threatened Rowan, refused the task, or behaved in a way that prevented the team from working. Those questions could be investigated without turning her private morning into a credential.
+IMAGE: Overhead still of an office report and meeting-notes sheet aligned on pale wood, the closed personal notebook outside their working area. Mina’s slate sleeve rests at one edge and Jae’s waistcoat at another. Cool diffuse daylight preserves paper texture; focus on three reserved question rows and the untouched notebook.
+EDIT: Cut on "The cause belongs to her"; introduce the three work questions on their spoken clauses, with no home-life cutaway.
+OVERLAY (editable, not generated into image): THREATENED ROWAN? REFUSED THE TASK? PREVENTED WORK?
+
+S10 — What was actually said / part 1
+SOURCE: script.txt paragraph 6 | Story function: body
+PURPOSE: Supply actual recorded actions in place of the missing accusation.
+NARRATION: Jae asked Rowan to identify the threatening words. He had none to quote. Mina had listened to the proposal, asked for its written version, and agreed to test it against the current schedule. The meeting notes recorded those actions.
+IMAGE: Close over-shoulder view of Jae’s dark waistcoat and pale plastic hand pointing to a meeting-notes page, with Rowan’s green-knit cuff nearby. A quotation box remains empty beside two completed action rows. Broad cool window light defines paper grain and finger contact; focus on the notes and empty box.
+EDIT: Cut at "identify the threatening words" to the empty quotation box; emphasize the two recorded actions as they are narrated.
+OVERLAY (editable, not generated into image): THREATENING WORDS: NONE IDENTIFIED; REQUESTED WRITTEN VERSION; AGREED TO TEST.
+
+S11 — What was actually said / part 2
+SOURCE: script.txt paragraph 6 | Story function: body
+PURPOSE: Confirm the folder’s ordinary placement without treating calm posture alone as proof.
+NARRATION: Her folder had landed flat on the desk; nobody reported that she threw it or struck anything. Rowan had interpreted the color and the silence together. His concern had been sincere, but sincerity did not supply a missing observation. The same guide he used to identify anger said nothing about its intended recipient.
+IMAGE: Low table-level detail of Mina’s closed folder lying flat on pale wood, its corners intact, her relaxed slate-sleeved hand beside it. Rowan’s guide card sits farther back. Cool side-window light makes contact shadows clear; focus on the stationary folder and the edge of the meeting record.
+EDIT: Cut on "landed flat" to the grounded folder; return attention to documented conduct at "missing observation", without reenacting an impact.
+OVERLAY (editable, not generated into image): OBSERVED ACTION: FOLDER PLACED FLAT.
+
+S12 — The question that helped / part 1
+SOURCE: script.txt paragraph 7 | Story function: body
+PURPOSE: Replace a demand for emotional explanation with a useful collaboration question.
+NARRATION: The useful question was narrower than why she was angry. Jae asked whether Mina could carry out the planned test with Rowan and what support they needed. Mina said yes, and requested that changes be written down before the next meeting. Rowan wanted the same thing.
+IMAGE: Medium table-corner view of Jae in a dark waistcoat presenting a written test plan to slate-jacketed Mina and green-knit Rowan, both seated with room to read. Mina’s thin crimson outline remains. Cool daylight reflects across pale plastic heads; focus on the shared page and open space for written changes.
+EDIT: Cut on "The useful question" to the common test plan; emphasize the written-change request at "written down".
+OVERLAY (editable, not generated into image): CAN YOU RUN THE TEST? WHAT SUPPORT IS NEEDED?
+
+S13 — The question that helped / part 2
+SOURCE: script.txt paragraph 7 | Story function: body
+PURPOSE: Restore Mina’s work while her emotion remains visible.
+NARRATION: Neither answer required her outline to turn gray first. Anger could coexist with deliberate, cooperative action. If conduct became threatening, the office could record and address that conduct. It did not need to promote a color into a threat in advance. Jae put Mina back on the draft rota while the correction was prepared.
+IMAGE: Medium-wide office workstation still of Mina in her slate jacket and narrow crimson outline seated beside Rowan in green knit over test paperwork. The restored draft rota lies in the foreground. Cool window light and dark chairs frame a routine working posture; focus on the paired hands and restored assignment row.
+EDIT: Cut at "Neither answer required" to Mina working with crimson intact; reframe to the restored rota at "put Mina back".
+OVERLAY (editable, not generated into image): DRAFT ROTA — PROJECT LEAD: MINA.
+
+S14 — The correction cost something / part 1
+SOURCE: script.txt paragraph 8 | Story function: decision
+PURPOSE: Show correction preserving the record rather than erasing the allegation.
+NARRATION: Rowan offered to withdraw the form. Mina asked for a correction attached to it instead. A vanished form might leave the remembered allegation intact while removing the record of what was wrong with it. The corrected version would distinguish what he observed from what he inferred.
+IMAGE: Overhead desk insert of the original incident form with a clean correction sheet clipped alongside it, Mina’s slate sleeve near the clip and Rowan’s green sleeve opposite. Neither page is torn or hidden. Cool window light renders brushed metal, paper fibers, and glossy fingers; focus on the two linked pages.
+EDIT: Cut on "a correction attached" to both pages; keep the original visible through "what was wrong with it".
+OVERLAY (editable, not generated into image): ORIGINAL REPORT + ATTACHED CORRECTION; OBSERVED / INFERRED / REVIEWED.
+
+S15 — The correction cost something / part 2
+SOURCE: script.txt paragraph 8 | Story function: decision
+PURPOSE: Give Rowan’s acknowledgment a concrete action and an identifiable cost.
+NARRATION: Rowan hesitated. Writing that distinction meant acknowledging an error more precisely than a general apology did. He could still say he had felt concerned. He could not leave the claim of a threatening response looking like something the review had established. He agreed to write the correction himself.
+IMAGE: Close three-quarter desk view of Rowan in green knit holding a pen poised over the attached correction, his other plastic hand steadying the paper. The original report remains clipped underneath. Cool window light catches the pen barrel and woven cuff; focus on the unsigned correction line and paused hand.
+EDIT: Cut on "Rowan hesitated" to the pen pause; reveal the correction’s distinctions at "more precisely", keeping the apology unperformed.
+OVERLAY (editable, not generated into image): OBSERVED / INFERRED / REVIEWED.
+
+S16 — What the form now said / part 1
+SOURCE: script.txt paragraph 9 | Story function: payoff
+PURPOSE: Deliver the promised corrected report, including the deliberately unknown cause.
+NARRATION: Here is the corrected entry. Mina's anger was visible. Rowan inferred that it concerned his proposal and signaled a threat. The review found no threatening words or actions in the meeting evidence. Mina agreed to the work. The cause of her anger was not established and was not required for this review.
+IMAGE: Straight overhead document still of the corrected incident entry clipped to its original report on a pale-wood desk. A slate cuff rests outside the page; no personal notebook is open. Cool balanced window light keeps the entire matte page evenly readable; focus on the correction’s reserved typography area.
+EDIT: Cut on "Here is the corrected entry"; typeset its five factual statements in narration order, leaving the cause explicitly unestablished.
+OVERLAY (editable, not generated into image): ANGER VISIBLE. ROWAN INFERRED CAUSE AND THREAT. NO THREATENING WORDS OR ACTIONS FOUND IN MEETING EVIDENCE. MINA AGREED TO WORK. CAUSE NOT ESTABLISHED; NOT REQUIRED FOR THIS REVIEW.
+
+S17 — What the form now said / part 2
+SOURCE: script.txt paragraph 9 | Story function: payoff
+PURPOSE: Pay off the opening discrepancy with a precise boundary between signal and explanation.
+NARRATION: That answered the question the opening report had wrongly closed. Everyone had seen her mood. Nobody had acquired the right explanation merely by looking. The form now recorded the boundary between those two things instead of hiding it.
+IMAGE: Close oblique view of the corrected form in the opening desk position, Mina’s slate jacket and crimson shoulder outline softly behind it. The cause field is deliberately unfilled except for space reserved for an unknown label. Cool window reflections and paper grain match the opening; focus on the field boundary.
+EDIT: Match the opening composition at "Everyone had seen"; finish the reframe on the cause field at "the boundary".
+OVERLAY (editable, not generated into image): MOOD OBSERVED; CAUSE UNKNOWN.
+
+S18 — A better apology / part 1
+SOURCE: script.txt paragraph 10 | Story function: return
+PURPOSE: Keep the apology specific and the renewed relationship professionally limited.
+NARRATION: When Rowan spoke to Mina again, he said he had treated her feeling as though it were a statement about him. He did not ask for the private explanation as a reward for apologizing. Mina accepted the correction and suggested beginning with the test cases. She did not promise immediate friendship.
+IMAGE: Medium office-table still of Rowan in green knit seated at a respectful distance from Mina in slate, with test-case sheets between them and the corrected report closed nearby. Their hands rest beside their own pages. Cool daylight shapes the pale glossy heads; focus on the work surface and unforced distance.
+EDIT: Cut on "treated her feeling" to the two colleagues; turn visual emphasis toward test cases at "beginning with" without a handshake or reconciliation montage.
+OVERLAY (editable, not generated into image): None.
+
+S19 — A better apology / part 2
+SOURCE: script.txt paragraph 10 | Story function: return
+PURPOSE: Show care as a question, with separate bands instead of a mind-reading answer.
+NARRATION: During the work, a thin amber band appeared beside Rowan's neutral outline. Mina noticed it and asked whether he wanted more time to check a result. He did. She did not write that he feared her, or that his hesitation proved anything about her own earlier anger.
+IMAGE: Three-quarter workstation still of green-knit Rowan beside slate-jacketed Mina, both studying a test-result sheet. A thin amber band sits separately beside Rowan’s gray outline; Mina’s hand rests near the page without pointing at him. Cool window light and restrained monitor fill; focus on the distinct bands and shared result.
+EDIT: Cut on "a thin amber band" to Rowan’s separate bands; reframe to the test sheet at "more time", without labeling what he fears.
+OVERLAY (editable, not generated into image): AMBER + GRAY [separate bands]; ASK, THEN CHECK.
+
+S20 — What stayed visible / part 1
+SOURCE: script.txt paragraph 11 | Story function: body
+PURPOSE: Show an optional privacy tool without making concealment a condition of attendance.
+NARRATION: The office revised its form so that an observation could no longer silently become a reason. Staff could also request a color-neutral video meeting when they preferred it. That option did not repair the incident by itself. Mina had come to the room in person, and was entitled to be there.
+IMAGE: Wide office-desk still with a revised report template in the foreground and a small monitor showing a simple monochrome video-call preview. Slate-jacketed Mina remains physically at the neighboring desk. Cool window light defines woven clothes and screen reflections; focus on the form while keeping both participation options spatially clear.
+EDIT: Cut at "revised its form" to the template; reveal the monochrome option at its spoken clause, then retain Mina in the room at "entitled to be there".
+OVERLAY (editable, not generated into image): OBSERVATION / INTERPRETATION / EVIDENCE; COLOR-NEUTRAL VIDEO: OPTIONAL.
+
+S21 — What stayed visible / part 2
+SOURCE: script.txt paragraph 11 | Story function: body
+PURPOSE: Make an accurately unknown field the final procedural change.
+NARRATION: The more important change was in the next report: someone saw a visible mood and left the cause field unknown. A blank field could be accurate. In this office, learning to keep it blank sometimes took more care than filling it.
+IMAGE: Close overhead office form insert with a distinct cause box left clean, a pen laid beside rather than across it, and a pale plastic hand in a neutral woven cuff resting outside the page. Cool daylight reveals paper fibers and ink-free space; focus on the empty box and grounded pen.
+EDIT: Cut on "left the cause field unknown" to the new form; hold the uncluttered field through "more care than filling it".
+OVERLAY (editable, not generated into image): CAUSE: UNKNOWN.
+
+S22 — The right blank / part 1
+SOURCE: script.txt paragraph 12 | Story function: close
+PURPOSE: Close on privacy preserved while the public signal remains visible.
+NARRATION: The first report used a public feeling to invent a private explanation. The correction kept the feeling visible and returned the explanation to its owner. If someone could see your mood, what would you still want them to ask before deciding what it meant?
+IMAGE: Medium-close return to Mina in her slate work jacket seated behind the corrected report, a narrow crimson outline still around her shoulders. The closed notebook stays off to one side. Cool window light creates broad plastic reflections; focus on the unknown cause field with Mina clearly present behind it.
+EDIT: Match the opening at "The first report"; end the bounded reframe on the corrected field during the final viewer question.
+OVERLAY (editable, not generated into image): WHAT WOULD YOU WANT THEM TO ASK?
+
+END COPY-READY SCENE HANDOFF
+
+YT-VIRAL RESEARCH BASIS
+Public listing snapshot: December 7, 2026. Sample: 30 latest listed DUST videos and 30 latest listed What If videos. Approximate sampled medians: DUST 154,000 views; What If 380,000 views. Each multiple below is displayed views divided by that same channel's sample median; rounded public counts and unequal upload ages limit comparisons. These are adjacent formats, not tested matches for this channel.
+1. If All Humans Vanished, How Long Until Earth Erased Every Trace Of Us? — What If — about 7.11x; title formula: The Question. https://www.youtube.com/watch?v=Y7uddd-OtwU
+2. Planet | Sci-Fi Short Film | DUST — DUST — about 6.12x; title formula: Unclassified. https://www.youtube.com/watch?v=5ex-TziGcfA
+3. 096 | Sci-Fi Short Film | DUST — DUST — about 4.51x; title formula: Unclassified. https://www.youtube.com/watch?v=iQ5gf8iVsJ4
+4. Why it’s impossible to go above and below the Solar System — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=lEXocAzb4Ck
+5. What If Earth Became a Type III Civilization? — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=VGLSPU8lprc
+Ranks 4 and 5 tie at the precision of the displayed counts. Formula labels are title-pattern judgments, not explanations of why the videos performed. Unclassified means the tool found no matching formula; it does not mean the title lacks a creative structure.
+One shared observable structure: a single speculative subject or curiosity thread in the packaging. Listings do not establish common scene structure, editing rhythm, CTR or viewer retention. The feasible adaptation here is one ordinary artifact, one impossible rule and one human cost, followed to the existing character choice. Use the scene priorities above as tests of that creative approach.
+Full method, linked sample, saved-evidence paths and limitations: ../EDIT_RESEARCH.md.
+
+COPY-READY IMAGE REQUEST TEMPLATE
+```text
+Create one image for [SCENE ID]. Apply the IMAGE STYLE block, the named character/outfit/prop locks, and this scene's IMAGE brief. Produce one fixed 16:9 still. Leave exact document/screen text for editable overlays in post. Use the NARRATION for context only; do not put narration or EDIT camera instructions into the picture.
+```
+ship it, or change it?

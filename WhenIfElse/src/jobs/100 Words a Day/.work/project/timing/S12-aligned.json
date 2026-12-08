@@ -1,0 +1,380 @@
+{
+  "scene": "S12",
+  "source_start_seconds": 190.92958333333334,
+  "source_end_seconds": 209.58054166666668,
+  "speech_start_seconds": 190.98958333333334,
+  "speech_end_seconds": 209.54958333333335,
+  "confidence": 0.9913883,
+  "text": "When the van arrived, Nina gave one instruction aloud. Please take the narrow table upstairs first. The chair can stay downstairs until my father decides where he wants it. Twenty words. Ninety-seven used, three remaining. She showed the movers the address and access instructions in writing.",
+  "matches_script": true,
+  "words": [
+    {
+      "text": "When",
+      "start_seconds": 190.99958333333333,
+      "end_seconds": 191.17958333333334,
+      "local_start_seconds": 0.06999999999999999,
+      "duration_seconds": 0.18,
+      "confidence": 0.99068815
+    },
+    {
+      "text": "the",
+      "start_seconds": 191.17958333333334,
+      "end_seconds": 191.25958333333335,
+      "local_start_seconds": 0.25,
+      "duration_seconds": 0.08,
+      "confidence": 0.98982257
+    },
+    {
+      "text": "van",
+      "start_seconds": 191.25958333333335,
+      "end_seconds": 191.55958333333336,
+      "local_start_seconds": 0.33,
+      "duration_seconds": 0.3,
+      "confidence": 0.9902162
+    },
+    {
+      "text": "arrived,",
+      "start_seconds": 191.55958333333334,
+      "end_seconds": 192.22958333333332,
+      "local_start_seconds": 0.6299999999999999,
+      "duration_seconds": 0.67,
+      "confidence": 0.9915427
+    },
+    {
+      "text": "Nina",
+      "start_seconds": 192.27958333333333,
+      "end_seconds": 192.68958333333333,
+      "local_start_seconds": 1.35,
+      "duration_seconds": 0.41,
+      "confidence": 0.9912171
+    },
+    {
+      "text": "gave",
+      "start_seconds": 192.68958333333333,
+      "end_seconds": 193.01958333333334,
+      "local_start_seconds": 1.76,
+      "duration_seconds": 0.33,
+      "confidence": 0.9905813
+    },
+    {
+      "text": "one",
+      "start_seconds": 193.01958333333334,
+      "end_seconds": 193.33958333333334,
+      "local_start_seconds": 2.09,
+      "duration_seconds": 0.32,
+      "confidence": 0.9924043
+    },
+    {
+      "text": "instruction",
+      "start_seconds": 193.33958333333334,
+      "end_seconds": 194.00958333333332,
+      "local_start_seconds": 2.41,
+      "duration_seconds": 0.67,
+      "confidence": 0.9914197
+    },
+    {
+      "text": "aloud.",
+      "start_seconds": 194.03958333333335,
+      "end_seconds": 194.58958333333337,
+      "local_start_seconds": 3.11,
+      "duration_seconds": 0.55,
+      "confidence": 0.99119574
+    },
+    {
+      "text": "Please",
+      "start_seconds": 195.09958333333336,
+      "end_seconds": 195.49958333333336,
+      "local_start_seconds": 4.17,
+      "duration_seconds": 0.4,
+      "confidence": 0.9907578
+    },
+    {
+      "text": "take",
+      "start_seconds": 195.49958333333333,
+      "end_seconds": 195.76958333333334,
+      "local_start_seconds": 4.569999999999999,
+      "duration_seconds": 0.27,
+      "confidence": 0.9905382
+    },
+    {
+      "text": "the",
+      "start_seconds": 195.76958333333334,
+      "end_seconds": 195.86958333333334,
+      "local_start_seconds": 4.84,
+      "duration_seconds": 0.1,
+      "confidence": 0.99185514
+    },
+    {
+      "text": "narrow",
+      "start_seconds": 195.86958333333334,
+      "end_seconds": 196.25958333333332,
+      "local_start_seconds": 4.9399999999999995,
+      "duration_seconds": 0.39,
+      "confidence": 0.9917754
+    },
+    {
+      "text": "table",
+      "start_seconds": 196.25958333333335,
+      "end_seconds": 196.67958333333334,
+      "local_start_seconds": 5.329999999999999,
+      "duration_seconds": 0.42,
+      "confidence": 0.99134916
+    },
+    {
+      "text": "upstairs",
+      "start_seconds": 196.67958333333334,
+      "end_seconds": 197.22958333333335,
+      "local_start_seconds": 5.75,
+      "duration_seconds": 0.55,
+      "confidence": 0.99273497
+    },
+    {
+      "text": "first.",
+      "start_seconds": 197.22958333333335,
+      "end_seconds": 197.73958333333334,
+      "local_start_seconds": 6.3,
+      "duration_seconds": 0.51,
+      "confidence": 0.9917241
+    },
+    {
+      "text": "The",
+      "start_seconds": 198.04958333333335,
+      "end_seconds": 198.17958333333334,
+      "local_start_seconds": 7.119999999999999,
+      "duration_seconds": 0.13,
+      "confidence": 0.99042934
+    },
+    {
+      "text": "chair",
+      "start_seconds": 198.17958333333334,
+      "end_seconds": 198.60958333333335,
+      "local_start_seconds": 7.25,
+      "duration_seconds": 0.43,
+      "confidence": 0.991971
+    },
+    {
+      "text": "can",
+      "start_seconds": 198.60958333333335,
+      "end_seconds": 198.76958333333334,
+      "local_start_seconds": 7.68,
+      "duration_seconds": 0.16,
+      "confidence": 0.99256796
+    },
+    {
+      "text": "stay",
+      "start_seconds": 198.76958333333334,
+      "end_seconds": 198.97958333333335,
+      "local_start_seconds": 7.84,
+      "duration_seconds": 0.21,
+      "confidence": 0.99144703
+    },
+    {
+      "text": "downstairs",
+      "start_seconds": 198.97958333333335,
+      "end_seconds": 199.66958333333335,
+      "local_start_seconds": 8.05,
+      "duration_seconds": 0.69,
+      "confidence": 0.99262804
+    },
+    {
+      "text": "until",
+      "start_seconds": 199.66958333333335,
+      "end_seconds": 199.92958333333334,
+      "local_start_seconds": 8.74,
+      "duration_seconds": 0.26,
+      "confidence": 0.99203616
+    },
+    {
+      "text": "my",
+      "start_seconds": 199.92958333333334,
+      "end_seconds": 200.05958333333334,
+      "local_start_seconds": 9.0,
+      "duration_seconds": 0.13,
+      "confidence": 0.99306667
+    },
+    {
+      "text": "father",
+      "start_seconds": 200.05958333333334,
+      "end_seconds": 200.46958333333333,
+      "local_start_seconds": 9.13,
+      "duration_seconds": 0.41,
+      "confidence": 0.9915392
+    },
+    {
+      "text": "decides",
+      "start_seconds": 200.46958333333333,
+      "end_seconds": 200.91958333333332,
+      "local_start_seconds": 9.540000000000001,
+      "duration_seconds": 0.45,
+      "confidence": 0.9924848
+    },
+    {
+      "text": "where",
+      "start_seconds": 200.91958333333335,
+      "end_seconds": 201.04958333333335,
+      "local_start_seconds": 9.99,
+      "duration_seconds": 0.13,
+      "confidence": 0.99339193
+    },
+    {
+      "text": "he",
+      "start_seconds": 201.04958333333335,
+      "end_seconds": 201.16958333333335,
+      "local_start_seconds": 10.120000000000001,
+      "duration_seconds": 0.12,
+      "confidence": 0.99153864
+    },
+    {
+      "text": "wants",
+      "start_seconds": 201.16958333333335,
+      "end_seconds": 201.45958333333334,
+      "local_start_seconds": 10.24,
+      "duration_seconds": 0.29,
+      "confidence": 0.9927177
+    },
+    {
+      "text": "it.",
+      "start_seconds": 201.45958333333334,
+      "end_seconds": 201.67958333333334,
+      "local_start_seconds": 10.530000000000001,
+      "duration_seconds": 0.22,
+      "confidence": 0.9894932
+    },
+    {
+      "text": "Twenty",
+      "start_seconds": 202.10958333333335,
+      "end_seconds": 202.50958333333335,
+      "local_start_seconds": 11.18,
+      "duration_seconds": 0.4,
+      "confidence": 0.9917231
+    },
+    {
+      "text": "words.",
+      "start_seconds": 202.50958333333335,
+      "end_seconds": 203.00958333333335,
+      "local_start_seconds": 11.58,
+      "duration_seconds": 0.5,
+      "confidence": 0.9921501
+    },
+    {
+      "text": "Ninety-seven",
+      "start_seconds": 203.23958333333334,
+      "end_seconds": 203.90958333333333,
+      "local_start_seconds": 12.31,
+      "duration_seconds": 0.67,
+      "confidence": 0.99171
+    },
+    {
+      "text": "used,",
+      "start_seconds": 203.90958333333333,
+      "end_seconds": 204.35958333333332,
+      "local_start_seconds": 12.98,
+      "duration_seconds": 0.45,
+      "confidence": 0.9922872
+    },
+    {
+      "text": "three",
+      "start_seconds": 204.45958333333334,
+      "end_seconds": 204.80958333333334,
+      "local_start_seconds": 13.530000000000001,
+      "duration_seconds": 0.35,
+      "confidence": 0.99264205
+    },
+    {
+      "text": "remaining.",
+      "start_seconds": 204.80958333333334,
+      "end_seconds": 205.31958333333333,
+      "local_start_seconds": 13.88,
+      "duration_seconds": 0.51,
+      "confidence": 0.9889293
+    },
+    {
+      "text": "She",
+      "start_seconds": 206.02958333333333,
+      "end_seconds": 206.22958333333332,
+      "local_start_seconds": 15.1,
+      "duration_seconds": 0.2,
+      "confidence": 0.98917115
+    },
+    {
+      "text": "showed",
+      "start_seconds": 206.22958333333335,
+      "end_seconds": 206.54958333333335,
+      "local_start_seconds": 15.3,
+      "duration_seconds": 0.32,
+      "confidence": 0.9909059
+    },
+    {
+      "text": "the",
+      "start_seconds": 206.54958333333335,
+      "end_seconds": 206.61958333333334,
+      "local_start_seconds": 15.620000000000001,
+      "duration_seconds": 0.07,
+      "confidence": 0.99355507
+    },
+    {
+      "text": "movers",
+      "start_seconds": 206.61958333333334,
+      "end_seconds": 207.01958333333334,
+      "local_start_seconds": 15.690000000000001,
+      "duration_seconds": 0.4,
+      "confidence": 0.9929455
+    },
+    {
+      "text": "the",
+      "start_seconds": 207.01958333333334,
+      "end_seconds": 207.18958333333333,
+      "local_start_seconds": 16.09,
+      "duration_seconds": 0.17,
+      "confidence": 0.9911969
+    },
+    {
+      "text": "address",
+      "start_seconds": 207.18958333333333,
+      "end_seconds": 207.69958333333332,
+      "local_start_seconds": 16.259999999999998,
+      "duration_seconds": 0.51,
+      "confidence": 0.99114674
+    },
+    {
+      "text": "and",
+      "start_seconds": 207.69958333333335,
+      "end_seconds": 207.91958333333335,
+      "local_start_seconds": 16.77,
+      "duration_seconds": 0.22,
+      "confidence": 0.98568445
+    },
+    {
+      "text": "access",
+      "start_seconds": 207.91958333333335,
+      "end_seconds": 208.33958333333334,
+      "local_start_seconds": 16.99,
+      "duration_seconds": 0.42,
+      "confidence": 0.99151415
+    },
+    {
+      "text": "instructions",
+      "start_seconds": 208.33958333333334,
+      "end_seconds": 208.93958333333333,
+      "local_start_seconds": 17.41,
+      "duration_seconds": 0.6,
+      "confidence": 0.9912515
+    },
+    {
+      "text": "in",
+      "start_seconds": 208.93958333333333,
+      "end_seconds": 209.10958333333332,
+      "local_start_seconds": 18.009999999999998,
+      "duration_seconds": 0.17,
+      "confidence": 0.9915987
+    },
+    {
+      "text": "writing.",
+      "start_seconds": 209.10958333333335,
+      "end_seconds": 209.45958333333334,
+      "local_start_seconds": 18.18,
+      "duration_seconds": 0.35,
+      "confidence": 0.9871638
+    }
+  ]
+}

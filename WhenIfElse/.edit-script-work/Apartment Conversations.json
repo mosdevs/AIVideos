@@ -1,0 +1,327 @@
+{
+  "folder": "Apartment Conversations",
+  "title": "The Apartment Came With Every Conversation Ever Spoken Inside",
+  "number": 12,
+  "world": "ROOM",
+  "source_sha256": "ef6a5c5cb3994fc62f07fac5391a0ce5eef59ff14fa9467273f7115f0011a7d2",
+  "source_words": 969,
+  "premise": "A lease gives June access to an apartment's entire spoken history. A useful repair recording leads into her new neighbor's private argument, forcing June to decide what an included feature entitles her to hear.",
+  "continuity": [
+    "June wears the source-specified olive overshirt; Ada wears rust clothing. Keep the same small kitchen, stuck cupboard beside the sink, terminal, landing and shelf pin. June has moved in alone; Ada lives upstairs and previously occupied this apartment.",
+    "Rooms preserve speech audio only, organized by room/date/time. No images, mind-reading, emotion labels, voice isolation or semantic search. The original room boundaries govern historical recordings; do not show haunting figures or a visual recording of Ada's argument.",
+    "The maintenance bookmark has an original start and a newly penciled end. Exact clock values are not supplied in narration: select and lock consistent prop timestamps during production rather than inventing audio alignment here.",
+    "General history can be switched off as an interface service, not erased from the room. Keep maintenance bookmarks available. The amended lease narrows default access; it does not physically delete forty years of speech.",
+    "Show only approved short transcribed fragments of the private sentence, typeset separately. Do not add an actual recorded Ada voice, invented full argument or historical images."
+  ],
+  "editorial_notes": [
+    "Start with the lease checkbox and a practical repair; the cupboard opening is an early payoff that makes access useful before it becomes intrusive.",
+    "Let the terminal advancing past the repair bookmark supply the tension. Cut from the paused STOP hand to the recognizable threshold and shelf pin without revealing a manufactured flashback.",
+    "Keep the rewind option available during June's choice, then move the visual center from screen to neighbors. Match the opening lease at the narrower checkbox and end with the terminal dark, not erased."
+  ],
+  "priorities": [
+    {
+      "scene": "S01",
+      "role": "Opening hook",
+      "reason": "An ordinary lease includes an impossible household history feature."
+    },
+    {
+      "scene": "S04",
+      "role": "Shareable reveal",
+      "reason": "The useful repair ends, but a private sentence continues; one extra moment changes the feature's meaning."
+    },
+    {
+      "scene": "S17",
+      "role": "Emotional payoff",
+      "reason": "June leaves Ada's silence with Ada instead of filling it through surveillance."
+    },
+    {
+      "scene": "S21",
+      "role": "Closing payoff",
+      "reason": "A revised checkbox makes the chosen boundary visible while the history still exists."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "paragraph": 1,
+      "part": 1,
+      "beat": "History included",
+      "function": "hook",
+      "narration": "If your apartment remembered every conversation, where would you stop listening? June found that point while trying to fix a cupboard. In this world, rooms keep the speech spoken inside them. The past can be replayed. It cannot be rubbed out. June's lease called this a household feature.",
+      "purpose": "Show the impossible household feature as a lease term.",
+      "image": "Macro of June's fictional lease beside a key on a textured kitchen counter. One checkbox promises included history audio; a small terminal is out of focus near the cupboard. A practical desk lamp lights the paper; leave clear margin for the fictional-case label and ROOM identifier.",
+      "edit": "At \"If your apartment remembered every conversation, where...\", cut to the full still and hold the history-audio checkbox clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "A fictional case from The Else Archive; HISTORY AUDIO: INCLUDED"
+    },
+    {
+      "id": "S02",
+      "paragraph": 2,
+      "part": 1,
+      "beat": "A useful reason to listen",
+      "function": "turn",
+      "narration": "Follow the bookmark marked kitchen cupboard, and the problem begins with something genuinely useful. June has moved in alone. The cupboard beside the sink will not open, and her pans are waiting on the floor. The landlord has left a date and time for an old repair explanation.",
+      "purpose": "Give June an ordinary reason to use the system.",
+      "image": "Kitchen medium-wide of June in an olive overshirt kneeling at the stuck cupboard beside the sink, pans on the floor. A handwritten maintenance bookmark lies near the terminal. Window daylight reveals worn timber and steel; frame the hand, cupboard and useful card in one readable composition.",
+      "edit": "At \"Follow the bookmark marked kitchen cupboard, and...\", cut to this still. Begin on the full composition, then make one restrained crop toward the cupboard latch and bookmark; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S03",
+      "paragraph": 2,
+      "part": 2,
+      "beat": "A useful reason to listen",
+      "function": "turn",
+      "narration": "This is how the previous tenant learned to lift the latch before pulling. June selects the kitchen, enters the timestamp, and hears a patient voice describe the trick. The cupboard opens. For a moment, the impossible feature has justified itself.",
+      "purpose": "Deliver an early practical benefit.",
+      "image": "Close view of June's olive-cuffed hand lifting the cupboard latch while the terminal beside it shows the kitchen maintenance bookmark. Stacked pans are visible below. Soft kitchen daylight keeps hand contact and the latch mechanism sharp, without displaying any historical video.",
+      "edit": "At \"This is how the previous tenant learned...\", cut to this still. Begin on the full composition, then make one restrained crop toward the latch lifted correctly; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "KITCHEN / MAINTENANCE BOOKMARK"
+    },
+    {
+      "id": "S04",
+      "paragraph": 3,
+      "part": 1,
+      "beat": "The next sentence",
+      "function": "discovery",
+      "narration": "She leaves the playback running while she stacks the pans. The repair voice stops. Another voice begins, thinner and closer to the wall. Someone says she cannot keep doing this. Then comes a pause, followed by a sentence about wishing a person had never moved in.",
+      "purpose": "Cross from useful instructions into private speech.",
+      "image": "Terminal close-up with playback advanced past the maintenance mark; June's glossy hand pauses above STOP. The kitchen cupboard stands open in the background. Cool screen light and warm kitchen fill separate interface and hand; use abstract audio bands rather than a visualized historical scene.",
+      "edit": "At \"She leaves the playback running while she...\", cut to the full still and hold the hand above STOP clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "Short transcript fragment only: cannot keep doing this"
+    },
+    {
+      "id": "S05",
+      "paragraph": 3,
+      "part": 2,
+      "beat": "The next sentence",
+      "function": "discovery",
+      "narration": "June reaches for the terminal. Before she touches it, she recognizes the speaker. Ada, the woman upstairs, had carried a box up these stairs that morning. She had lived in this apartment before June. She had even recommended it.",
+      "purpose": "Make recognition personal without replaying the past as video.",
+      "image": "Present-day doorway medium still of Ada in rust clothing beside a carried moving box, with June's olive sleeve at the edge. Use a small editorial label for the same-morning recollection. Soft stairwell daylight shapes both figures; keep the box and doorway sharp, no ghost effect.",
+      "edit": "At \"June reaches for the terminal. Before she...\", cut to this still. Begin on the full composition, then make one restrained crop toward the Ada's carried box; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "EARLIER THAT MORNING"
+    },
+    {
+      "id": "S06",
+      "paragraph": 4,
+      "part": 1,
+      "beat": "What the index can tell",
+      "function": "explanation",
+      "narration": "The terminal offers no explanation. It sorts by room and time, not by secret. Choose a minute, and every voice within that room plays together, including interruptions. The kitchen cannot supply a picture of who stood there. It cannot repeat a thought nobody spoke.",
+      "purpose": "Define exactly what the index can and cannot reveal.",
+      "image": "Clean dark documentary diagram: one room outline beside a dated audio timeline with overlapping white voice bands. Small images and thoughts icons are crossed out in restrained red. No mannequin is needed. Flat readable graphic lighting and generous spacing keep room, time and overlapping speech distinct.",
+      "edit": "At \"The terminal offers no explanation. It sorts...\", cut to the full still and hold the overlapping audio bands clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "ROOM + DATE + TIME / AUDIO ONLY"
+    },
+    {
+      "id": "S07",
+      "paragraph": 4,
+      "part": 2,
+      "beat": "What the index can tell",
+      "function": "explanation",
+      "narration": "It cannot tell June whether the sentence was fair. There are forty years in the index because the building is forty years old. Every conversation survives somewhere in those dates. Knowing which one to play remains the listener's work.",
+      "purpose": "Make forty years searchable only by date, not certainty.",
+      "image": "Close oblique view of the terminal's forty-year date index beside the building's original room-boundary plan. June's olive cuff rests below the controls. Monitor light keeps dates and the current room selection readable; no secret-search box, guilt meter or single-speaker filter.",
+      "edit": "At \"It cannot tell June whether the sentence...\", cut to this still. Begin on the full composition, then make one restrained crop toward the forty-year date index; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "THE INDEX CANNOT TELL WHETHER A SENTENCE WAS FAIR"
+    },
+    {
+      "id": "S08",
+      "paragraph": 5,
+      "part": 1,
+      "beat": "The paper that helped her find it",
+      "function": "discovery",
+      "narration": "The bookmark itself is a handwritten card, copied by the landlord from an earlier tenant's repair notes. It identifies the start of the explanation and says nothing about when to stop. June adds that missing end time in pencil.",
+      "purpose": "Fix the small omission that enabled accidental listening.",
+      "image": "Overhead macro of June's olive-cuffed hand penciling an instruction end mark onto the existing maintenance bookmark. The shelf cupboard and terminal remain softly beyond. Warm counter light reveals paper wear; keep the original start and new end beside one another as editable, consistent prop fields.",
+      "edit": "At \"The bookmark itself is a handwritten card...\", cut to this still. Begin on the full composition, then make one restrained crop toward the new end mark; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "END OF INSTRUCTIONS"
+    },
+    {
+      "id": "S09",
+      "paragraph": 5,
+      "part": 2,
+      "beat": "The paper that helped her find it",
+      "function": "discovery",
+      "narration": "Someone using the cupboard after her could now hear only what they came for. It is a modest repair to the instructions, not a solution to the whole room. She can preserve a useful piece of knowledge without packaging the voice after it as another household amenity.",
+      "purpose": "Preserve practical knowledge without selling the private continuation.",
+      "image": "Close still of the revised maintenance card tucked beside the cupboard's working latch. The terminal's general date index is closed. Window light gives warm wood and matte paper clear texture; focus on the small penciled boundary rather than implying the room itself has been repaired.",
+      "edit": "At \"Someone using the cupboard after her could...\", cut to the full still and hold the bounded repair bookmark clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "None."
+    },
+    {
+      "id": "S10",
+      "paragraph": 6,
+      "part": 1,
+      "beat": "A new distance",
+      "function": "consequence",
+      "narration": "That evening, Ada knocks with a missing shelf pin. June thanks her without asking her in. Ada notices the terminal glowing behind her. She leaves the pin on the threshold. Neither woman has accused the other of anything, but an awkward space has appeared between them.",
+      "purpose": "Show a new distance at the threshold.",
+      "image": "Eye-level doorway two-shot: Ada in rust places a small metal shelf pin on the threshold while June in olive holds the door partly open. The glowing terminal is visible behind June. A practical landing light leaves the gap between them clear; keep the pin sharp.",
+      "edit": "At \"That evening, Ada knocks with a missing...\", cut to the full still and hold the shelf pin on the threshold clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "None."
+    },
+    {
+      "id": "S11",
+      "paragraph": 6,
+      "part": 2,
+      "beat": "A new distance",
+      "function": "consequence",
+      "narration": "June now knows a private sentence and does not know its subject. Ada knows only that the new tenant has inherited the room. The lease has transferred access cleanly. The people are having more difficulty.",
+      "purpose": "Separate knowing a sentence from knowing its context.",
+      "image": "Medium view from the landing toward June's partly open kitchen door after Ada has stepped away. June in olive stands beside the shelf pin and lease, with the terminal in depth. Subdued hall light emphasizes the threshold gap; no image reveals the private sentence's subject.",
+      "edit": "At \"June now knows a private sentence and...\", cut to this still. Begin on the full composition, then make one restrained crop toward the gap in the doorway; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S12",
+      "paragraph": 7,
+      "part": 1,
+      "beat": "The easy investigation",
+      "function": "choice_setup",
+      "narration": "June can settle the mystery by going backward. The terminal is already at the right date. A few earlier minutes might identify the person Ada meant. A few later minutes might explain everything. There is no lock on this part of the history.",
+      "purpose": "Keep the easy investigation available as a real choice.",
+      "image": "Extreme close-up of June's hand hovering over the terminal's rewind control at the private date. The metal shelf pin lies beside the keyboard. Screen light outlines her olive cuff; focus on the unpressed control, with no lock, warning or external rule preventing use.",
+      "edit": "At \"June can settle the mystery by going...\", cut to the full still and hold the unpressed rewind control clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "None."
+    },
+    {
+      "id": "S13",
+      "paragraph": 7,
+      "part": 2,
+      "beat": "The easy investigation",
+      "function": "choice_setup",
+      "narration": "The access clause is broad, and June has signed it. She reads the clause again. It describes what the equipment will let her do. It says nothing about how she will stand beside Ada in the stairwell afterward.",
+      "purpose": "Distinguish permitted access from a relationship decision.",
+      "image": "Overhead lease insert showing the broad historical-access clause beside the shelf pin and terminal edge. June's olive-cuffed hand rests on the paper rather than the controls. A warm counter lamp keeps the clause readable; no legal citation or invented prohibition decides for her.",
+      "edit": "At \"The access clause is broad, and June...\", cut to this still. Begin on the full composition, then make one restrained crop toward the historical-access clause; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "ACCESS IS AVAILABLE"
+    },
+    {
+      "id": "S14",
+      "paragraph": 8,
+      "part": 1,
+      "beat": "Useful voices, exposed lives",
+      "function": "widening",
+      "narration": "The maintenance bookmarks explain why people want the system. Someone once spoke the paint mixture aloud. Someone taught a child how to turn off the water. Instructions outlive the person who remembers where the stopcock is.",
+      "purpose": "Acknowledge why the system remains attractive.",
+      "image": "Still of three practical maintenance cards for paint mixture, water shutoff and cupboard repair arranged on the kitchen counter. The sink and cupboard give context behind. Neutral window light exposes paper and metal textures; focus on useful instructions without replaying private speakers.",
+      "edit": "At \"The maintenance bookmarks explain why people want...\", cut to this still. Begin on the full composition, then make one restrained crop toward the maintenance bookmark cards; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "MAINTENANCE KNOWLEDGE"
+    },
+    {
+      "id": "S15",
+      "paragraph": 8,
+      "part": 2,
+      "beat": "Useful voices, exposed lives",
+      "function": "widening",
+      "narration": "But the same dates contain arguments, apologies, and a visitor asking for help. There is no special drawer for the parts future tenants deserve. Residents can write private messages or step outside to talk. They cannot arrange an entire life around leaving no spoken trace at home.",
+      "purpose": "Show useful and private speech sharing the same index.",
+      "image": "Dark graphic still of one date timeline containing ordinary maintenance markers among unplayed audio intervals, beside simple writing and outdoor-conversation icons. Restrained white and red on charcoal, no reenacted argument. Keep the unplayed intervals plain rather than labeling them as classified secrets.",
+      "edit": "At \"But the same dates contain arguments, apologies...\", cut to the full still and hold the shared timeline clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "USEFUL INSTRUCTIONS / PRIVATE LIVES"
+    },
+    {
+      "id": "S16",
+      "paragraph": 9,
+      "part": 1,
+      "beat": "An honest disclosure",
+      "function": "decision",
+      "narration": "The next morning, June takes the shelf pin upstairs. She tells Ada about the cupboard recording and the sentence after it. She tells her exactly where she stopped. She does not ask for the rest of the argument.",
+      "purpose": "Move the choice from recording controls to honest disclosure.",
+      "image": "Landing medium two-shot: June in olive offers the shelf pin and a handwritten timestamp to Ada in rust. There is no playback device between them. Soft stairwell light falls on their hands and the paper; maintain a respectful gap and the same apartment doorway in depth.",
+      "edit": "At \"The next morning, June takes the shelf...\", cut to this still. Begin on the full composition, then make one restrained crop toward the timestamp offered beside shelf pin; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S17",
+      "paragraph": 9,
+      "part": 2,
+      "beat": "An honest disclosure",
+      "function": "decision",
+      "narration": "Ada sits down on the stair and checks the date June has written. She recognizes it. For a while she says nothing. June can fill that silence with an investigation downstairs, or she can leave it with the person whose silence it is. She waits.",
+      "purpose": "Let Ada retain the silence and the context.",
+      "image": "Static medium still of Ada in rust seated on a stair with the written date in her hands; June in olive waits nearby without reaching toward her. A practical landing light leaves both figures readable. Focus on the paper and open space between them, with no terminal visible.",
+      "edit": "At \"Ada sits down on the stair and...\", cut to the full still and hold the Ada's held timestamp clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "None."
+    },
+    {
+      "id": "S18",
+      "paragraph": 10,
+      "part": 1,
+      "beat": "Ada chooses the context",
+      "function": "answer",
+      "narration": "Ada explains that her younger sister had stayed in the apartment during a separation. Ada had needed her own space and had been ashamed of needing it. The sentence was hers. So was the care that came before and after it.",
+      "purpose": "Allow context to arrive through Ada's chosen telling.",
+      "image": "Eye-level landing two-shot of Ada in rust holding the folded timestamp while June in olive listens with her hands still. The shelf pin lies on a small board beside them. Gentle daylight from a stairwell window gives natural fabric texture; no historical flashback intrudes.",
+      "edit": "At \"Ada explains that her younger sister had...\", cut to the full still and hold the Ada holding the folded note clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "None."
+    },
+    {
+      "id": "S19",
+      "paragraph": 10,
+      "part": 2,
+      "beat": "Ada chooses the context",
+      "function": "answer",
+      "narration": "She does not invite June to replay those months. Instead, she asks if the cupboard is working. June says it is. Ada shows her how the spare pin fits the shelf. The explanation arrives in a conversation between neighbors, with room for Ada to stop.",
+      "purpose": "Restore a useful exchange between neighbors.",
+      "image": "Close view of Ada's rust-cuffed hand demonstrating how the metal pin fits a spare shelf board, with June's olive-cuffed hand holding the board steady. Soft landing daylight defines the wood and metal contact; keep the timestamp folded and secondary in June's other hand.",
+      "edit": "At \"She does not invite June to replay...\", cut to this still. Begin on the full composition, then make one restrained crop toward the pin fitting the board; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S20",
+      "paragraph": 11,
+      "part": 1,
+      "beat": "A different checkbox",
+      "function": "payoff",
+      "narration": "June asks the landlord for a narrower service setting. Maintenance bookmarks stay available. General history playback will require a separate request. It is an inconvenience she can reverse, not a machine that makes her virtuous. All forty years remain in the rooms.",
+      "purpose": "Keep maintenance available while narrowing the default service.",
+      "image": "Countertop still of June's lease amendment beside the revised maintenance card and a dark terminal. Olive-cuffed hands hold the page flat. A desk lamp makes the two service options readable together; show no deleted archive icon or physically erased timeline.",
+      "edit": "At \"June asks the landlord for a narrower...\", cut to this still. Begin on the full composition, then make one restrained crop toward the two service settings; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "MAINTENANCE BOOKMARKS: AVAILABLE / GENERAL HISTORY PLAYBACK: OFF BY REQUEST"
+    },
+    {
+      "id": "S21",
+      "paragraph": 11,
+      "part": 2,
+      "beat": "A different checkbox",
+      "function": "payoff",
+      "narration": "Ada knows that. June knows it too. Here is the changed lease: history playback is no longer included by default. The box that once promised everything now records a boundary June has chosen, with no guarantee anyone else will choose it after her.",
+      "purpose": "Pay off the opening checkbox with a chosen boundary.",
+      "image": "Match the opening lease macro: the key and paper remain in the same composition, now with the history-playback amendment clearly attached. June's olive cuff is at the bottom edge. Warm light sharpens the changed checkbox; the terminal and cupboard stay softly recognizable behind.",
+      "edit": "At \"Ada knows that. June knows it too...\", cut to the full still and hold the amended checkbox clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "GENERAL HISTORY PLAYBACK: OFF BY REQUEST"
+    },
+    {
+      "id": "S22",
+      "paragraph": 12,
+      "part": 1,
+      "beat": "The room is still listening",
+      "function": "close",
+      "narration": "When Ada next brings something downstairs, June opens the door wider. They talk about a shelf, then about where to buy bread. Their voices join the history of apartment 4B. Somewhere in its future, another tenant may be able to listen.",
+      "purpose": "Let a new ordinary conversation enter the same imperfect world.",
+      "image": "Warm kitchen medium-wide of June in olive and Ada in rust sitting near the repaired cupboard with bread and the fitted shelf. The terminal is dark beside them. Window light softens the room; open doorway and relaxed hand positions replace the earlier guarded threshold.",
+      "edit": "At \"When Ada next brings something downstairs, June...\", cut to this still. Begin on the full composition, then make one restrained crop toward the welcoming kitchen table; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S23",
+      "paragraph": 12,
+      "part": 2,
+      "beat": "The room is still listening",
+      "function": "close",
+      "narration": "The terminal stays dark beside the cupboard. June cannot give the room a better memory. She can give her neighbor a better afternoon. If you inherited this apartment, which part of its history would you choose to leave unheard?",
+      "purpose": "Close with neighborly care rather than an erased past.",
+      "image": "Close still of the dark terminal beside the working cupboard and securely fitted shelf pin. Two cups and a bread bag sit softly in the kitchen background. Warm daylight makes the pin and latch readable; reserve a quiet margin for the final question without adding a final playback.",
+      "edit": "At \"The terminal stays dark beside the cupboard...\", cut to the full still and hold the fitted shelf pin clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "Which part of its history would you choose to leave unheard?"
+    }
+  ],
+  "hook_formula": "The Direct Address + The Question; the public-research application is a story hypothesis, not a promise of virality.",
+  "best_excerpt": {
+    "start": "S02",
+    "end": "S05",
+    "reason": "A complete early turn from useful repair instructions to an accidentally heard private sentence and recognition of the neighbor. It opens the story's question without fabricating its answer."
+  }
+}

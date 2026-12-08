@@ -1,0 +1,67 @@
+[
+  {
+    "hook": "If your dinner were already free, what would you pay a restaurant for? Davi's bill names the service he almost walked past.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 96,
+      "STAKES": 22,
+      "CURIOSITY": 58,
+      "BREVITY": 100
+    },
+    "verdict": 47,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "Before he retired, Davi knew where to eat dinner. Afterward, the meal was still free, but he wanted somewhere to arrive.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 26,
+      "STAKES": 48,
+      "CURIOSITY": 58,
+      "BREVITY": 100
+    },
+    "verdict": 44,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "The food on this restaurant bill cost zero. Across the street, you could eat the same meal without paying the twelve-unit charge.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 46,
+      "STAKES": 48,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 41,
+    "band": "WEAK",
+    "formula": "The Impossible Claim"
+  },
+  {
+    "hook": "Here is the bill for a free meal. The restaurant charged twelve units, and the customer knew the price before sitting down.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 48,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 41,
+    "band": "WEAK",
+    "formula": "The Reveal"
+  },
+  {
+    "hook": "This restaurant survived without selling its food. Its most important menu item was printed on a small reservation card.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 34,
+    "band": "WEAK",
+    "formula": "The Impossible Claim"
+  }
+]

@@ -1,0 +1,206 @@
+{
+  "number": 9,
+  "title": "You Get 100 Words a Day. Choose Your Last Three.",
+  "keyword": "100 Words a Day",
+  "world": "WORDS",
+  "premise": "On moving day, Nina spends ninety-seven spoken words on ordinary, deliberate needs. Her unfinished voice message has room for an invitation her father already understands in writing.",
+  "audience_promise": "Account for all one hundred words, respect writing and gesture, and deliver the last three as a complete emotional choice.",
+  "world_card": {
+    "baseline": "Hearing, writing, sign, gesture, text, recordings and ordinary technology remain.",
+    "altered_rule": "Each person can utter at most one hundred words in each fixed reference day.",
+    "scope": "Everyone's live biological speech; narrator is an external storytelling voice, not Nina speaking.",
+    "timing": "Always true; everyone resets at the same fixed reference midnight, so travel cannot replenish speech.",
+    "mechanics": "An attempted hundred-and-first intelligible word cannot be voiced until reset. Familiar lexical words count once per utterance, including repetitions; contractions are single ordinary words. The plot avoids disputed boundaries, numbers and compounds. Singing words also spends them. Silent thought and writing do not. Playback and synthetic reading of text do not spend biological words.",
+    "alternatives": "Unlimited writing, signing, gestures, text chat and recorded/synthetic speech remain available. Prior code words can convey agreed meanings; no claim that information becomes scarce.",
+    "adaptations": "Nina uses a manual speech ledger, text services and a moving checklist. Ledger is a record, not a supernatural measuring power.",
+    "tradeoff": "Information remains easy to exchange; a person may still prefer a particular live voice for a particular moment.",
+    "status": "Proposed fiction; no analogy equates speech limits with diminished intelligence."
+  },
+  "packaging": [
+    {
+      "title": "You Get 100 Words a Day. Choose Your Last Three.",
+      "thumbnail": "Speech ledger at 97/100 beside an unfinished voice message."
+    },
+    {
+      "title": "She Had Three Words Left for Her Father",
+      "thumbnail": "Phone record button beside typed invitation: ALREADY SENT."
+    }
+  ],
+  "hooks": [
+    {
+      "text": "You have 3 words left today. Your father already has the message in writing. What do you say aloud?",
+      "formula": "The Direct Address",
+      "reason": "Invites the exact emotional decision without pretending text is unavailable."
+    },
+    {
+      "text": "Here is Nina's speech ledger: 97 words used. The unfinished message needs the three she has left.",
+      "formula": "The Reveal",
+      "reason": "Shows counted artifact and clear payoff."
+    },
+    {
+      "text": "She could write him a book without spending a word. Why did her final three spoken words still matter?",
+      "formula": "The Question",
+      "reason": "Establishes a workaround as part of the question."
+    },
+    {
+      "text": "This was a day with 100 spoken words. This is the message Nina saved room to finish.",
+      "formula": "Before and After",
+      "reason": "Uses ledger progression and a real ending."
+    },
+    {
+      "text": "Nina's last three words did not carry news. Her father knew everything on the moving list except how to answer them.",
+      "formula": "The Impossible Claim",
+      "reason": "Keeps mystery in relationship, not missing communication technology."
+    }
+  ],
+  "causal_outline": [
+    "Unfinished message and 97 total -> daily speech rule defined.",
+    "Moving day spends 12 + 8 + 31 -> father interaction spends 26.",
+    "Mover instruction spends 20 -> all practical information still available by text.",
+    "Final invitation uses 3 -> exact ledger reaches 100 and father makes a visible choice."
+  ],
+  "beats": [
+    {
+      "name": "Three remaining",
+      "function": "hook",
+      "narration": "[HOOK] Here, each person can speak one hundred words per day. Writing remains unlimited. Nina's ledger records what she said, not everything she communicated.",
+      "on_screen": "Immediate handwritten ledger 97/100; blank voice-message waveform. A fictional case from The Else Archive.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Nina blue canvas jacket; father Arun tan cardigan. Ledger manual.",
+      "production": "Typeset legible arithmetic, no magical glowing counter.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "One moving day",
+      "function": "turn",
+      "narration": "Follow the ledger from breakfast, and those last three words acquire a place to go. Nina was moving from her father's house into a flat near the river. He had helped measure the furniture and then stopped answering questions about lunch. They were not prevented from talking by the rule. They could write, sign, use a screen, or play a prepared message. They did all of those things. The difficulty was deciding which words Nina wanted her father to hear from her live voice on a day neither of them wanted to call an ending.",
+      "on_screen": "Moving list, accessible text chat, father measuring table.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "House and new flat are distinct; no unavailable emergency service.",
+      "production": "Two home sets and phone UI.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "Twelve at breakfast",
+      "function": "body",
+      "narration": "At breakfast she used twelve. The van arrives after lunch. Please leave the little table for me. She could have written it. She chose speech because he was washing a cup and she was carrying a box. Her father nodded and placed a paper label on the table. Twelve used, eighty-eight remaining. The world did not require this particular ledger; Nina liked to keep one on days with many people in them. It made choices visible before the limit made them final for the evening.",
+      "on_screen": "Exact quoted line appears as 12 numbered word tokens; ledger 12/100.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Sentence count exactly 12; no other live Nina speech in scene.",
+      "production": "Words: The van arrives after lunch. Please leave the little table for me.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "Eight on the tram",
+      "function": "body",
+      "narration": "She took the tram to collect a key. A route sign had been moved during repairs. She could have checked the map on her phone, but a conductor was already beside her. Does this tram stop near the river market? Eight words. Twenty used altogether. After that, she sent her father a photograph of the key and a long written note about which boxes could wait. The photograph and the note spent nothing. Nobody had lost the ability to explain a complicated plan simply because their voice had a daily boundary.",
+      "on_screen": "Eight numbered tokens; ledger 20/100; text note visibly longer.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Question exactly 8; narrator explanations do not debit Nina.",
+      "production": "Tram represented by seat detail and route board, no crowd.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "Thirty-one at the workshop",
+      "function": "body",
+      "narration": "At the small workshop where she shared a bench, she left a message for her colleagues. Thank you for keeping my place while I packed. I will still be here on Mondays, and the spare drawer can hold somebody else's tools from the start of next week. Thirty-one words, bringing the total to fifty-one. She wrote the detailed storage plan afterward. The spoken part was a thank-you she wanted to make while everyone was there. The practical instructions would remain on the drawer when everyone had forgotten which shelf she meant.",
+      "on_screen": "Exact message typeset in grouped numbered words; ledger 51/100; drawer plan.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Contraction else's one ordinary word; total31 verified.",
+      "production": "Use desk insert and hands; colleagues need no separate models.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "Twenty-six at the house",
+      "function": "body",
+      "narration": "Back at the house, she found her father had labeled the table but not his own chair. She used twenty-six words. The new place has room for your chair. I know you do not want to move. You can visit without deciding anything about the house today. Seventy-seven used. He wrote that he understood, and then that the chair was comfortable where it was. Both statements could be true. Nina did not spend more words trying to make them mean he had agreed to visit. She left the invitation open.",
+      "on_screen": "26 numbered tokens; ledger77; father writes two answers beside chair.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "No implied inability to read; he understands invitation.",
+      "production": "Same house chair and table; no facial performance.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "Twenty for the movers",
+      "function": "body",
+      "narration": "When the van arrived, Nina gave one instruction aloud. Please take the narrow table upstairs first. The chair can stay downstairs until my father decides where he wants it. Twenty words. Ninety-seven used, three remaining. She showed the movers the address and access instructions in writing. The narrow table left. The chair stayed. Nothing about the limit trapped her father in that room. He had keys, transport, a working phone and an invitation. A chair could remain downstairs because the person who used it had not yet chosen to go upstairs somewhere else.",
+      "on_screen": "20 numbered tokens; ledger97; written access instructions and chair.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Mover sentence exactly20; no additional spoken Nina line.",
+      "production": "Van can be implied through box movement and window detail.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "What could wait",
+      "function": "body",
+      "narration": "At the flat, Nina typed everything her father might need: the route, the door number, the spare key arrangement, and where she had put the kettle. She offered to meet him at the tram stop. She could send a synthetic voice reading the whole note. She could wait until midnight on the city's common clock, when everyone's allowance would reset. That was hours away, and nothing disastrous would happen if she waited. This was not a rescue with an artificial shortage of ways to ask for help. It was a quiet evening she wanted to share with someone who was still deciding.",
+      "on_screen": "Long typed invitation; text-to-speech option visible, not used as cliffhanger.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Reset universal fixed midnight on the city's common clock; no time-zone workaround.",
+      "production": "Show choices calmly with no crisis countdown.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The unfinished recording",
+      "function": "decision",
+      "narration": "Her first impulse was to record that she was fine. She did not say it. Thinking and rehearsing silently spent no words. Her father already knew the flat was ready. He had replied to the note with the practical question of whether the spare key worked. She answered in writing. Then she opened the voice-message recorder and left it waiting. Three words could not explain their whole afternoon, and did not need to. The unfinished message would ask for a small action now, without asking him to decide what to do with the house.",
+      "on_screen": "Recorder waiting at zero; typed key answer already delivered.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "No audible rehearsal, greeting or filler; count stays97.",
+      "production": "Maintain zero waveform until next beat.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The last three",
+      "function": "payoff",
+      "narration": "She pressed record. Come for tea. Three words. One hundred used. That is the message the empty recording was waiting for. She sent it with the written invitation already above it. Her father could read everything he needed to know, and now could hear the part she had chosen to say. The file did not magically make him agree. For a while, no reply arrived. Nina unpacked two cups instead of staring at the screen. She had made an invitation, not placed a claim on what he had to do next.",
+      "on_screen": "COME / FOR / TEA numbered98/99/100; waveform; send.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Exact final phrase three words; allowance reaches100.",
+      "production": "Only narrator required; character words may be read in narration without extra generated voice.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The answer at the door",
+      "function": "return",
+      "narration": "Later, her father appeared with the small cushion from his chair. The chair itself was still at the house. He held up a written question about where to put the cushion, and Nina pointed to the seat beside the table. She did not find a secret extra word. They made tea, moved the table a little, and used their phones when pointing was insufficient. The ledger stayed at one hundred. The evening continued anyway. His visit was not a decision about forever. It was the answer to the invitation she had actually made.",
+      "on_screen": "Father at flat door with cushion; ledger100 beside two cups.",
+      "sound": "Narration only; allow 2 seconds of quiet after this beat.",
+      "continuity": "No live speech from Nina after100; house remains his.",
+      "production": "Two adult poses and familiar props.",
+      "pause_seconds": 2
+    },
+    {
+      "name": "The record of choices",
+      "function": "close",
+      "narration": "The ledger begins as an account of a scarce voice. It ends as a record of five ordinary exchanges and one invitation. The writing around it is much longer. If your last three spoken words were a choice rather than a necessity, what would you save them for?",
+      "on_screen": "Show totals12+8+31+26+20+3=100; final blank comment line outside fiction.",
+      "sound": "Narration only; allow 2 seconds of quiet after this beat.",
+      "continuity": "One viewer ask; external narrator not bound in-world.",
+      "production": "Hold exact arithmetic; avoid erasing written workarounds.",
+      "pause_seconds": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "W3C WAI — Speech in Diverse Abilities and Barriers",
+      "url": "https://www.w3.org/WAI/people-use-web/abilities-barriers/speech/",
+      "supports": "Background only: speech-only services create barriers; text chat, email and forms are alternative communication modes. Helps keep alternative modes present and avoid implying silence means lack of understanding. Direct HTTP read 7 December 2026."
+    }
+  ],
+  "fact_fiction_note": "The universal100-word limit, counting mechanics, people, budget and moving day are invented. No real speech disorder is used as the cause or equated with intelligence. Source is background; search failed HTTP400 and page was read directly.",
+  "canon_update": [
+    "WORDS has one fixed global reference-day reset.",
+    "Nina's exact budget12+8+31+26+20+3=100.",
+    "Writing, sign, playback and text-to-speech remain unrestricted.",
+    "Final live words: Come for tea."
+  ],
+  "production_requirements": [
+    "Two home sets; tram and workshop can be document/prop inserts.",
+    "Exact numbered word tokens checked against listed six utterances.",
+    "All other Nina communication must be visibly silent text or gesture.",
+    "Do not add greetings, sigh-words, improvised dialogue or voiceover attributed to Nina."
+  ],
+  "ending_audit": "Opening unfinished message is completed exactly with the promised three words. Father's cushion answers the invitation without pretending all grief or housing choices are resolved. Ledger becomes a record of preferences rather than blocked information.",
+  "continuity_review": "Manual ledger and exact lexical counts checked; contracted else's is one word. No other in-world Nina dialogue, audible rehearsal, word loophole or emergency access barrier. Narrator's words do not count as protagonist speech."
+}

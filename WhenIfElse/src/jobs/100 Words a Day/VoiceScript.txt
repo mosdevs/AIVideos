@@ -1,0 +1,67 @@
+[FORMAT: Gemini TTS handoff. STYLE lines are non-spoken delivery metadata for the passage that follows; map them to speech_metadata.style. Send only narration and inline pause tags as text. Select the channel's warm Archivist voice in the voice settings. Do not submit this whole file as a verbatim transcript.]
+
+[STYLE: Warm, curious and measured; give the opening question personal weight and gently emphasize 3 words.]
+You have 3 words left today. Your father already has the message in writing. What do you say aloud? <short pause> 
+
+[STYLE: Calm explanatory precision; emphasize one hundred and make the rule easy to follow.]
+Here, each person can speak one hundred words per day. Writing remains unlimited. Nina's ledger records what she said, not everything she communicated.
+
+[STYLE: Gentle, observant storytelling; let the unease of moving day emerge without rushing.]
+Follow the ledger from breakfast, and those last three words acquire a place to go. Nina was moving from her father's house into a flat near the river. He had helped measure the furniture and then stopped answering questions about lunch. They were not prevented from talking by the rule. They could write, sign, use a screen, or play a prepared message. They did all of those things. 
+
+[STYLE: More intimate and slightly slower; put weight on wanted and live voice.]
+The difficulty was deciding which words Nina wanted her father to hear from her live voice on a day neither of them wanted to call an ending.
+
+[STYLE: Conversational and practical; give the ledger totals clean, unhurried articulation.]
+At breakfast she used twelve. The van arrives after lunch. Please leave the little table for me. She could have written it. She chose speech because he was washing a cup and she was carrying a box. Her father nodded and placed a paper label on the table. 
+
+[STYLE: Even ledger-reading cadence; make both numbers distinct without sounding mechanical.]
+Twelve used, eighty-eight remaining. The world did not require this particular ledger; Nina liked to keep one on days with many people in them. It made choices visible before the limit made them final for the evening.
+
+[STYLE: Lightly brisk, matter-of-fact; make the ordinary convenience of speaking feel natural.]
+She took the tram to collect a key. A route sign had been moved during repairs. She could have checked the map on her phone, but a conductor was already beside her. Does this tram stop near the river market? Eight words. Twenty used altogether. After that, she sent her father a photograph of the key and a long written note about which boxes could wait. 
+
+[STYLE: Light reassurance; gently emphasize nothing, then return to a flowing explanation.]
+The photograph and the note spent nothing. Nobody had lost the ability to explain a complicated plan simply because their voice had a daily boundary.
+
+[STYLE: Warm appreciation; let the thank-you feel sincere while keeping the instructions clear.]
+At the small workshop where she shared a bench, she left a message for her colleagues. Thank you for keeping my place while I packed. I will still be here on Mondays, and the spare drawer can hold somebody else's tools from the start of next week. Thirty-one words, bringing the total to fifty-one. She wrote the detailed storage plan afterward. The spoken part was a thank-you she wanted to make while everyone was there. The practical instructions would remain on the drawer when everyone had forgotten which shelf she meant.
+
+[STYLE: Tender and restrained, with a little pressure beneath the invitation; soften the pace.]
+Back at the house, she found her father had labeled the table but not his own chair. She used twenty-six words. The new place has room for your chair. I know you do not want to move. You can visit without deciding anything about the house today. 
+
+[STYLE: Briefly factual, then compassionate; allow the father to keep his uncertainty.]
+Seventy-seven used. He wrote that he understood, and then that the chair was comfortable where it was. Both statements could be true. Nina did not spend more words trying to make them mean he had agreed to visit. She left the invitation open. <short pause>
+
+[STYLE: Practical moving-day delivery; gradually narrow attention toward three remaining.]
+When the van arrived, Nina gave one instruction aloud. Please take the narrow table upstairs first. The chair can stay downstairs until my father decides where he wants it. 
+
+[STYLE: Slow the count slightly; concentrate the tension on three remaining without alarm.]
+Twenty words. Ninety-seven used, three remaining. <short pause> She showed the movers the address and access instructions in writing. The narrow table left. The chair stayed. Nothing about the limit trapped her father in that room. He had keys, transport, a working phone and an invitation. A chair could remain downstairs because the person who used it had not yet chosen to go upstairs somewhere else.
+
+[STYLE: Reassuring and clear; treat the available alternatives as real, ordinary options.]
+At the flat, Nina typed everything her father might need: the route, the door number, the spare key arrangement, and where she had put the kettle. She offered to meet him at the tram stop. She could send a synthetic voice reading the whole note. She could wait until midnight on the city's common clock, when everyone's allowance would reset. That was hours away, and nothing disastrous would happen if she waited. 
+
+[STYLE: Quiet, grounded reassurance; settle into the ordinary emotional stakes.]
+This was not a rescue with an artificial shortage of ways to ask for help. It was a quiet evening she wanted to share with someone who was still deciding.
+
+[STYLE: Quietly hesitant; leave breathing room for the unsent message and the choice forming.]
+Her first impulse was to record that she was fine. She did not say it. Thinking and rehearsing silently spent no words. Her father already knew the flat was ready. He had replied to the note with the practical question of whether the spare key worked. She answered in writing. Then she opened the voice-message recorder and left it waiting. <short pause> Three words could not explain their whole afternoon, and did not need to. The unfinished message would ask for a small action now, without asking him to decide what to do with the house.
+
+[STYLE: Intimate and deliberate; approach the invitation with gentle emotional resolve.]
+She pressed record. 
+
+[STYLE: Soft, inviting and direct; let each of the three words have room.]
+Come for tea. <short pause> 
+
+[STYLE: Return to measured narration; give the completed count quiet significance, then retain the warmth of the invitation.]
+Three words. One hundred used. That is the message the empty recording was waiting for. She sent it with the written invitation already above it. Her father could read everything he needed to know, and now could hear the part she had chosen to say. 
+
+[STYLE: Release the pressure; patient and respectful, with a natural speaking rhythm.]
+The file did not magically make him agree. For a while, no reply arrived. Nina unpacked two cups instead of staring at the screen. She had made an invitation, not placed a claim on what he had to do next.
+
+[STYLE: Soft relief and everyday warmth; let the small actions carry the reunion.]
+Later, her father appeared with the small cushion from his chair. The chair itself was still at the house. He held up a written question about where to put the cushion, and Nina pointed to the seat beside the table. She did not find a secret extra word. They made tea, moved the table a little, and used their phones when pointing was insufficient. The ledger stayed at one hundred. <short pause> The evening continued anyway. His visit was not a decision about forever. It was the answer to the invitation she had actually made.
+
+[STYLE: Reflective and spacious; ask the closing question as a personal invitation to think.]
+The ledger begins as an account of a scarce voice. It ends as a record of five ordinary exchanges and one invitation. The writing around it is much longer. If your last three spoken words were a choice rather than a necessity, what would you save them for?

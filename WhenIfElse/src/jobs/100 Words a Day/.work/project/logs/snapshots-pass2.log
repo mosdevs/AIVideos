@@ -1,0 +1,64 @@
+◆  Capturing 15 frames at [4s, 45s, 77s, 98s, 115s, 135s, 150s, 180s, 240s, 280s, 300s, 315s, 325s, 360s, 400s] from project
+[HyperFrames] Not inlining "assets/pics/1.jpg" (2.7 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/2.jpg" (2.1 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/3.jpg" (2.1 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/4.jpg" (2.2 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/5.jpg" (2.7 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/6.jpg" (2.3 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/7.jpg" (2.4 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/8.jpg" (2.4 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/9.jpg" (3.1 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/10.jpg" (2.2 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/11.jpg" (2.4 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/12.jpg" (2.3 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/13.jpg" (2.2 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/14.jpg" (2.7 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/15.jpg" (2.2 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/14.jpg" (2.7 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/16.jpg" (2.1 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/16.jpg" (2.1 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/17.jpg" (2.1 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/18.jpg" (2.2 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/19.jpg" (2.3 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/pics/20.jpg" (2.8 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+
+   Fonts: 2 loaded
+   Note: added an end-of-timeline frame at 412.12s. Short beats between your --at times may still be skipped — pass them explicitly.
+[hyperframes] snapshot: frame 1/16 at 4s
+[hyperframes] snapshot: frame 2/16 at 45s
+[hyperframes] snapshot: frame 3/16 at 77s
+[hyperframes] snapshot: frame 4/16 at 98s
+[hyperframes] snapshot: frame 5/16 at 115s
+[hyperframes] snapshot: frame 6/16 at 135s
+[hyperframes] snapshot: frame 7/16 at 150s
+[hyperframes] snapshot: frame 8/16 at 180s
+[hyperframes] snapshot: frame 9/16 at 240s
+[hyperframes] snapshot: frame 10/16 at 280s
+[hyperframes] snapshot: frame 11/16 at 300s
+[hyperframes] snapshot: frame 12/16 at 315s
+[hyperframes] snapshot: frame 13/16 at 325s
+[hyperframes] snapshot: frame 14/16 at 360s
+[hyperframes] snapshot: frame 15/16 at 400s
+[hyperframes] snapshot: frame 16/16 at 412.117s
+   Revision: none (inputs-changed)
+   State: C:\Users\Administrator\Desktop\AI Videos\WhenIfElse\src\jobs\100 Words a Day\.work\project\.hyperframes\video-state.json
+
+◇  16 snapshots saved to C:\Users\Administrator\Desktop\AI Videos\WhenIfElse\src\jobs\100 Words a Day\.work\project\snapshots-pass2
+   C:\Users\Administrator\Desktop\AI Videos\WhenIfElse\src\jobs\100 Words a Day\.work\project\snapshots-pass2\frame-00-at-4s.png
+   C:\Users\Administrator\Desktop\AI Videos\WhenIfElse\src\jobs\100 Words a Day\.work\project\snapshots-pass2\frame-01-at-45s.png
+   C:\Users\Administrator\Desktop\AI Videos\WhenIfElse\src\jobs\100 Words a Day\.work\project\snapshots-pass2\frame-02-at-77s.png
+   C:\Users\Administrator\Desktop\AI Videos\WhenIfElse\src\jobs\100 Words a Day\.work\project\snapshots-pass2\frame-03-at-98s.png
+   C:\Users\Administrator\Desktop\AI Videos\WhenIfElse\src\jobs\100 Words a Day\.work\project\snapshots-pass2\frame-04-at-115s.png
+   C:\Users\Administrator\Desktop\AI Videos\WhenIfElse\src\jobs\100 Words a Day\.work\project\snapshots-pass2\frame-05-at-135s.png
+   C:\Users\Administrator\Desktop\AI Videos\WhenIfElse\src\jobs\100 Words a Day\.work\project\snapshots-pass2\frame-06-at-150s.png
+   C:\Users\Administrator\Desktop\AI Videos\WhenIfElse\src\jobs\100 Words a Day\.work\project\snapshots-pass2\frame-07-at-180s.png
+   C:\Users\Administrator\Desktop\AI Videos\WhenIfElse\src\jobs\100 Words a Day\.work\project\snapshots-pass2\frame-08-at-240s.png
+   C:\Users\Administrator\Desktop\AI Videos\WhenIfElse\src\jobs\100 Words a Day\.work\project\snapshots-pass2\frame-09-at-280s.png
+   C:\Users\Administrator\Desktop\AI Videos\WhenIfElse\src\jobs\100 Words a Day\.work\project\snapshots-pass2\frame-10-at-300s.png
+   C:\Users\Administrator\Desktop\AI Videos\WhenIfElse\src\jobs\100 Words a Day\.work\project\snapshots-pass2\frame-11-at-315s.png
+   C:\Users\Administrator\Desktop\AI Videos\WhenIfElse\src\jobs\100 Words a Day\.work\project\snapshots-pass2\frame-12-at-325s.png
+   C:\Users\Administrator\Desktop\AI Videos\WhenIfElse\src\jobs\100 Words a Day\.work\project\snapshots-pass2\frame-13-at-360s.png
+   C:\Users\Administrator\Desktop\AI Videos\WhenIfElse\src\jobs\100 Words a Day\.work\project\snapshots-pass2\frame-14-at-400s.png
+   C:\Users\Administrator\Desktop\AI Videos\WhenIfElse\src\jobs\100 Words a Day\.work\project\snapshots-pass2\frame-15-at-412.117s.png
+   C:\Users\Administrator\Desktop\AI Videos\WhenIfElse\src\jobs\100 Words a Day\.work\project\snapshots-pass2\contact-sheet-1.jpg (grid view for AI review)
+   C:\Users\Administrator\Desktop\AI Videos\WhenIfElse\src\jobs\100 Words a Day\.work\project\snapshots-pass2\contact-sheet-2.jpg (grid view for AI review)

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "historyId": "5e0feef9-61cb-44cb-bf9f-a5713d8328bd",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/fonts/Inter-400.woff2": {
+      "hash": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "content": "C:\\Users\\Administrator\\.cache\\hyperframes\\history\\5e0feef9-61cb-44cb-bf9f-a5713d8328bd\\blobs\\89\\8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc"
+    },
+    "assets/fonts/Inter-700.woff2": {
+      "hash": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+      "content": "C:\\Users\\Administrator\\.cache\\hyperframes\\history\\5e0feef9-61cb-44cb-bf9f-a5713d8328bd\\blobs\\6f\\6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491"
+    },
+    "assets/lib/gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "C:\\Users\\Administrator\\.cache\\hyperframes\\history\\5e0feef9-61cb-44cb-bf9f-a5713d8328bd\\blobs\\92\\92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "compositions/plate.html": {
+      "hash": "10972239ef77a8a35786d05250a84b794befd2950d3815e3ad3eea965d54a1f9",
+      "content": "C:\\Users\\Administrator\\.cache\\hyperframes\\history\\5e0feef9-61cb-44cb-bf9f-a5713d8328bd\\blobs\\10\\10972239ef77a8a35786d05250a84b794befd2950d3815e3ad3eea965d54a1f9"
+    },
+    "index.html": {
+      "hash": "be137de373b8e17e2fb50cac47f0f77b2fc188736d05e127a62043dc24fc2e34",
+      "content": "C:\\Users\\Administrator\\.cache\\hyperframes\\history\\5e0feef9-61cb-44cb-bf9f-a5713d8328bd\\blobs\\be\\be137de373b8e17e2fb50cac47f0f77b2fc188736d05e127a62043dc24fc2e34"
+    },
+    "assets/plate.jpg": {
+      "hash": "bcb950c87cedbad8725279b1a989c75045a7399dd9b2abaed859b7dada6623f9",
+      "content": "C:\\Users\\Administrator\\.cache\\hyperframes\\history\\5e0feef9-61cb-44cb-bf9f-a5713d8328bd\\blobs\\bc\\bcb950c87cedbad8725279b1a989c75045a7399dd9b2abaed859b7dada6623f9"
+    },
+    "assets/test-tone.wav": {
+      "hash": "4e24fdb02c9a0496482f7ad3c7a18429ba6e1a9f7ae56e4a29e3d819704a752f",
+      "content": "C:\\Users\\Administrator\\.cache\\hyperframes\\history\\5e0feef9-61cb-44cb-bf9f-a5713d8328bd\\blobs\\4e\\4e24fdb02c9a0496482f7ad3c7a18429ba6e1a9f7ae56e4a29e3d819704a752f"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "1438607f-25e9-4401-b480-c3f1d836e7df",
+      "completedAt": 1796672975028,
+      "output": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\template\\.validation\\range-29-31.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

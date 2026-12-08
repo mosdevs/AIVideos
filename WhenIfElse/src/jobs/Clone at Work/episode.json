@@ -1,0 +1,195 @@
+{
+  "number": 2,
+  "title": "He Sent His Clone to Work. It Quit.",
+  "keyword": "Clone at Work",
+  "world": "COPY",
+  "premise": "A resignation letter reveals why Dev's independent copy refuses the job Dev made him to escape, forcing both to negotiate an affordable life as equals.",
+  "audience_promise": "Discover why a copy with the same memories makes the opposite choice, and who works on Tuesday.",
+  "world_card": {
+    "baseline": "Ordinary scarcity, employment, rent, independent adult consent and physical bodies remain.",
+    "altered_rule": "An adult can once create an independent adult physical copy with the same memories at creation.",
+    "scope": "Each adult person, including a registered copy, has one lifetime initiation; no chains occur here.",
+    "timing": "Copying is established; local registration and waiting periods prevent immediate repeat initiation.",
+    "mechanics": "Copies diverge immediately. No obedience, telepathy, synchronization or duplicated property. New person gets a distinct civic ID.",
+    "alternatives": "Decline substitution, negotiate hours, find separate work, share expenses by consent.",
+    "adaptations": "This city's employers require separately signed assignments; paid trial cover can be ended before permanent acceptance. These are fictional local choices.",
+    "tradeoff": "A hoped-for escape creates another person with the same need to escape and new living costs.",
+    "status": "Proposed fiction, including institutional rules; not approved production canon. Instant adult copying is not real reproductive cloning."
+  },
+  "packaging": [
+    {
+      "title": "He Sent His Clone to Work. It Quit.",
+      "thumbnail": "Two identical employee photographs; one resignation letter across them. Text: HIS FIRST DAY."
+    },
+    {
+      "title": "He Copied Himself to Escape Monday",
+      "thumbnail": "Two identical adults each pushing the same work badge away; one empty office chair."
+    }
+  ],
+  "hooks": [
+    {
+      "text": "Dev sent his clone to work on Monday. By lunch, the clone had quit. The resignation named someone else.",
+      "formula": "The Reveal",
+      "reason": "Promises the letter's specific disputed identity and delivers it in the opening."
+    },
+    {
+      "text": "If you copied yourself to escape work, why would your copy want the job? Dev's resignation letter answers that.",
+      "formula": "The Direct Address",
+      "reason": "Invites the precise fantasy this episode dismantles without denying the copy's agency."
+    },
+    {
+      "text": "This is the resignation letter Dev never wrote. His clone delivered it before the end of its first shift.",
+      "formula": "The Receipt",
+      "reason": "Fictional artifact-first adaptation, visibly labeled fiction rather than claimed real evidence."
+    },
+    {
+      "text": "Dev used to hate his job alone. After making a clone, he had someone to argue with about quitting.",
+      "formula": "Before and After",
+      "reason": "The visual pair makes the new complication immediately legible."
+    },
+    {
+      "text": "Dev made someone who could do his job without training. He forgot that person would remember wanting to leave.",
+      "formula": "The Impossible Claim",
+      "reason": "States the genuine fictional benefit and plants the motive for refusal."
+    }
+  ],
+  "causal_outline": [
+    "A letter signed by a new civic ID points to the copy's independent employment choice.",
+    "Shared memories explain shared dislike; separately signed trial cover explains why resignation is possible.",
+    "Two people need resources, so neither unilateral command nor instant quitting solves the budget.",
+    "Different first-day experiences create different preferences; separate contracts produce a smaller but workable shared arrangement.",
+    "The letter is preserved as the first decision that belongs only to Ari."
+  ],
+  "beats": [
+    {
+      "name": "The wrong signature",
+      "function": "hook",
+      "narration": "[HOOK] Adults here can make one independent physical copy, with matching memories. Their lives separate immediately. This letter records the first decision that belonged to only one of them.",
+      "on_screen": "Immediate resignation letter, new civic ID and two identical photographs. Opening label: A fictional case from The Else Archive. The two figures separate from one shared memory timeline.",
+      "sound": "Narration only; no character voices required.",
+      "continuity": "Dev and the copy initially wear identical slate shirts; civic IDs differ.",
+      "production": "Typeset letter and simple split-timeline graphic; no magical smoke.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "A practical plan",
+      "function": "turn",
+      "narration": "Dev works in a delivery office, correcting addresses that customers have entered incorrectly and managers have promised are correct. He knows the system, the shortcuts, and which printer needs its tray held shut. He also wants to spend a Monday at home. Copying costs him most of his savings. He calls it an investment in freedom. On the kitchen table, beside the paperwork, he leaves one mug, one badge, and a list titled Instructions for Me.",
+      "on_screen": "Kitchen table; one mug beside two identical adults. Push onto the handwritten heading, then the delivery-office badge.",
+      "sound": "Narration only.",
+      "continuity": "Same chipped green mug will return at the end.",
+      "production": "One kitchen set and close prop inserts.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The missing ownership clause",
+      "function": "discovery",
+      "narration": "The new person reads the instructions. He remembers writing them. He remembers the small pleasure of imagining somebody else dealing with the printer. That pleasure has survived the procedure on both sides of the table. The registration clerk has already explained the inconvenient part: the new adult is a person, with a separate identity. Dev has created neither an employee nor a spare body. The apartment, bank balance, and employment contract have not multiplied with him.",
+      "on_screen": "Two hands reach for the same instruction sheet. Diagram duplicates the person, leaves apartment and bank balance single.",
+      "sound": "Narration only.",
+      "continuity": "Property stays single; there is no body-control interface.",
+      "production": "White icons and restrained red links on dark ground.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "What he agreed to",
+      "function": "discovery",
+      "narration": "The delivery office offers a paid trial shift. Its substitution form needs a signature from the person actually doing the work. This is the city's chosen employment rule, not a consequence of identical faces. Dev's copy signs. He wants money of his own, and one day seems a reasonable place to begin. The form says permanent acceptance comes later. Dev notices the hourly rate. The copy notices the line beneath it: continuing employment requires a separate agreement. The office also issues a temporary badge tied to his own number. Dev's badge stays at home. They look alike, but the payroll clerk needs to know whose hours she is paying. Ari later keeps that first payslip beside the letter. It is the first money earned after their lives separated.",
+      "on_screen": "Trial-cover form: PAID TRIAL; PERMANENT ROLE REQUIRES SEPARATE ACCEPTANCE. Follow the copy's hand to his own signature.",
+      "sound": "Narration only.",
+      "continuity": "Trial shift pays actual hours and can end; no false promise of a permanent job.",
+      "production": "Legible invented form without real government branding.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The same morning twice",
+      "function": "consequence",
+      "narration": "By eleven, he has corrected an address that Dev corrected last week. By noon, the printer has opened its tray. His manager thanks him for being so familiar with the job. Familiar is exactly the problem. Nothing about this first day feels like a beginning. He remembers years of wanting a different life, and now he is being congratulated for returning to the old one. He finishes the parcels already assigned to him, then asks for paper that the printer cannot eat.",
+      "on_screen": "Office wide, recurring parcel address, held printer tray; letter written by hand away from the machine.",
+      "sound": "Narration only; let the paper insert breathe.",
+      "continuity": "No new memories pass back to Dev.",
+      "production": "Restrained hand poses; no complex typing montage.",
+      "pause_seconds": 1
+    },
+    {
+      "name": "The letter",
+      "function": "reveal",
+      "narration": "The letter begins with Dev's name, crossed out. Beneath it, he has written Ari. He tells the manager he will not take the permanent role. He resigns from the cover arrangement at the end of the hours already agreed. The manager calls Dev to say his replacement has quit. Dev points out that he cannot have quit, because he is at home. The manager, who has already filed two identical photographs, asks which he means by he.",
+      "on_screen": "DEV struck once, ARI beneath, distinct civic number; split screen of office phone and Dev's kitchen phone.",
+      "sound": "Single narrator recounts exchange; no generated dialogue voices.",
+      "continuity": "Ari chooses a new name after copying; same body and memories remain.",
+      "production": "Phone screens and document text carry the joke.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "An expensive extra chair",
+      "function": "stakes",
+      "narration": "At dinner, Dev puts the copying invoice on the table. Ari puts down the trial-shift payment. Neither amount settles the argument. Dev paid to create a second person. Ari never agreed that being created made him responsible for repaying that decision with his working life. There is still one apartment, and now there are two people needing food and space. Dev could order him out. Ari could refuse to contribute. Both remember having nowhere cheap to go.",
+      "on_screen": "Invoice and shift receipt beside a budget sheet. Second chair crowds the small kitchen table.",
+      "sound": "Narration only.",
+      "continuity": "Shared expenses require an agreement; Ari inherits no magical debt.",
+      "production": "Use budget labels rather than unverifiable real-world cost figures.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The first different afternoon",
+      "function": "widening",
+      "narration": "While Dev was arguing with the delivery office, Ari visited a furniture workshop advertising for an inventory clerk. He liked the smell of wood and the fact that a mislabeled chair stayed a chair. Dev says that sounds tedious. Ari agrees it might be. He would like to discover that for himself. This is the first thing in the conversation Dev cannot remember experiencing. Their pasts match. Their afternoons already do not. Ari brings home an application instead of another instruction sheet. Dev asks whether Ari chose the workshop because Dev would dislike it. Ari cannot promise that rivalry played no part. He says the application also asks a question the delivery office never asked him: when would you like to start? He leaves that space blank until he has discussed the rent.",
+      "on_screen": "Workshop shown through a document photograph and inventory application, avoiding a third full set; separate timeline branches lengthen.",
+      "sound": "Narration only.",
+      "continuity": "Ari's workshop visit is his own experience; Dev learns only through conversation.",
+      "production": "Supporting workplace illustration or code-built prop vignette; no source-film imagery.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "A smaller freedom",
+      "function": "decision",
+      "narration": "They make a budget together. Two full wages would be comfortable. One would be tight. Dev's employer has an unfilled three-day position, with lower pay and no supervisory duties. He had dismissed it before, because living alone on that income would be difficult. Sharing costs changes that calculation. Ari applies for part-time inventory work. Neither job is a gift from the copying machine. Neither application is guaranteed. Until Ari is hired, Dev keeps his existing hours and both postpone buying a second desk.",
+      "on_screen": "Budget alternatives; three-day vacancy notice; two separate applications. Cross out second desk as deferred spending.",
+      "sound": "Narration only.",
+      "continuity": "Reduced hours start only after Ari gets a real offer; no instant duplicated income.",
+      "production": "Readable budget comparison, not a claims chart about employment economics.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "Separate signatures",
+      "function": "payoff",
+      "narration": "The workshop eventually offers Ari the shifts. Dev accepts the shorter week. Their written household arrangement covers rent, groceries, and when either can leave. It does not divide every unpleasant task equally. Ari likes cooking. Dev prefers fixing things. They learn this through trying, then changing their minds. The resignation did not make the work disappear. It forced the person who wanted freedom to recognize that the person he created wanted some too. That is why the first plan failed, and why the second has two signatures.",
+      "on_screen": "Signed job offers and household arrangement; two different personal workspaces within the same room.",
+      "sound": "Narration only; brief pause after two signatures.",
+      "continuity": "Ari's preferences are later developments, not an inexplicable personality rewrite at creation.",
+      "production": "Time passage through dated documents and changed outfit accessories.",
+      "pause_seconds": 2
+    },
+    {
+      "name": "The retained copy",
+      "function": "close",
+      "narration": "Ari keeps a copy of his resignation above the new desk. Dev has the original. The first name remains visible beneath the crossing-out; neither wants to erase it. On Tuesday, Dev leaves for the delivery office. Ari leaves for the workshop. There are two mugs by the sink now. The letter began as evidence that copying himself had not worked. It became the first record of somebody else deciding what his own life would contain. Which part of your life would your copy refuse to inherit?",
+      "on_screen": "Return to opening letter, then two mugs and two exits in one wide. Final question over the letter's two visible names.",
+      "sound": "Narration only; hold the last image without an added musical ending.",
+      "continuity": "Green chipped mug plus a second distinct mug; crossed-out DEV remains legible.",
+      "production": "Return camera angle matches opening document insert.",
+      "pause_seconds": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "NHGRI — Cloning Fact Sheet",
+      "url": "https://www.genome.gov/about-genomics/fact-sheets/Cloning-Fact-Sheet",
+      "supports": "Background only: real reproductive cloning involves developmental processes and genetic copying, not immediate adults with copied memories. Page read by HTTP on 7 December 2026 after web tool rejected requests; no real cloning claim appears in narration."
+    }
+  ],
+  "fact_fiction_note": "All people, dates, employment rules and events are invented. Shared adult memories are the impossible rule; ordinary reproductive cloning is not offered as its mechanism. No actual jurisdiction's employment rights are asserted.",
+  "canon_update": [
+    "COPY: separate civic identities, no duplicated assets, no inherited obedience; no mind synchronization.",
+    "Dev creates Ari; Ari ends a paid cover shift and declines permanent substitution; both later sign separate employment and household agreements.",
+    "Local registration includes waiting periods for further licensed initiations; neither character makes another copy."
+  ],
+  "production_requirements": [
+    "Two identical adult mannequins, distinguishable later by Ari's ochre overshirt.",
+    "Kitchen and delivery office; workshop represented through documents.",
+    "Typeset resignation, substitution agreement, invoice, budget, job offers."
+  ],
+  "ending_audit": "Opening asks why the clone quit and whose name the letter carries. Early acceptance clause makes refusal lawful in this fictional setting; independent agency and shared dislike explain the choice. Tuesday's separate jobs resolve practical stakes. Crossed-out name changes from confusion to a record of independence.",
+  "continuity_review": "Both begin with shared memories, then learn separately. Copying creates no money, property, obedience or experiences. Initial shift is voluntary and paid; reduced hours await a real second income. One final audience ask. No facial acting."
+}

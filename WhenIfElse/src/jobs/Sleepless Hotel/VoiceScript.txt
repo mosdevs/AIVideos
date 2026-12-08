@@ -1,0 +1,67 @@
+[FORMAT: Gemini TTS handoff. STYLE lines are non-spoken delivery metadata for the passage that follows; map them to speech_metadata.style. Send only narration and inline pause tags as text. Select the channel's warm Archivist voice in the voice settings. Do not submit this whole file as a verbatim transcript.]
+
+[STYLE: curious and welcoming; give the opening question a light lift, then explain the sleep rule plainly]
+If you never needed sleep, would you still pay for a hotel? Look at what this guest asked Mara to remove. Humans here stay healthy without sleep, but can still choose it. We will follow one reservation to find what remains useful when the need for a bed disappears.
+
+[STYLE: conversational and lightly wry; keep the failed business plan brisk enough for the repeated unused details to register]
+Mara inherited a small hotel above a bakery. When sleep became optional, she removed half the beds and installed desks. Her advertisements offered another eight productive hours. Guests could already find those almost anywhere. The desks were unused. The beds were unused. 
+
+[STYLE: dryly amused; give the aside a slight smile, then restore curiosity for the customer's unexpected request]
+The bills, which had never shown any interest in sleeping, continued to arrive. Mara considered closing. Then a customer called to ask whether she had a room without a screen. Mara had to check which ones could be unplugged.
+
+[STYLE: empathetic with a hint of fatigue in the rhythm; distinguish an ended shift from messages that keep arriving]
+The customer was Nessa, who coordinated deliveries for a cooperative. Her office ran around the clock in shifts. The shifts ended; the messages did not. Nobody thought of each request as an intrusion. It would only take a moment, and Nessa was awake. At home, she shared a small room with someone who taught music remotely. She could turn off her phone. She could not turn a small apartment into somewhere else. 
+
+[STYLE: quieter and more deliberate; let the simple need carry the emotional weight, with gentle stress on closed]
+What she wanted from Mara was ordinary: a door that closed. <short pause>
+
+[STYLE: lightly amused and observant; let each offered convenience give way to the simpler request]
+Mara offered a larger monitor. Nessa asked her to remove the monitor. Mara offered a desk with charging ports. Nessa asked whether the desk could go too. They settled on a chair near the window, a kettle, and a room key. 
+
+[STYLE: observant with growing recognition; give blank a small pause in the cadence and read the service description precisely]
+The booking form still had a box for the purpose of the visit. Nessa left it blank. <short pause> Mara almost asked. Instead, she wrote down the actual service: eight uninterrupted hours, with a contact route for a genuine emergency.
+
+[STYLE: clear, measured and reassuring; give the emergency arrangements careful articulation]
+That sentence needed some small print. The hotel could decline routine calls. It could not suspend other people's rights or conceal a real emergency. Before arriving, Nessa arranged a named colleague to handle the next shift. Her family had the reception number. Mara would knock only for the agreed urgent reasons. If Nessa wanted to leave, she could leave. The door locked from inside. The invoice purchased a service, not permission for Mara to decide what counted as a worthwhile life. 
+
+[STYLE: practical and quietly firm; emphasize the guest decides, then let the agreement feel mutual]
+Mara adds another sentence after Nessa reads the draft: the guest decides which routine messages to collect at checkout. She will not have to listen to all of them before being allowed to leave. Nessa signs beneath that line. <short pause> The difference between postponing an obligation and choosing one has become part of the booking.
+
+[STYLE: quietly tense but controlled; keep the supervisor's request ordinary and the response firm]
+During the reservation, a supervisor called. A customer wanted an answer from Nessa specifically. Mara asked whether anyone was in danger. No. Was the named colleague unavailable? Also no. The caller said Nessa would probably prefer to handle it. 
+
+[STYLE: calmly assertive; give already expressed a preference settled emphasis, then soften toward the upstairs scene]
+Mara looked at the signed form and said the guest had already expressed a preference. She took a message. It was a very small act of hospitality. <short pause> Upstairs, Nessa turned a page in a book she had begun several months earlier.
+
+[STYLE: unhurried and reflective; relax the tempo as the guest watches the light and makes tea]
+Mara had expected the guest to accomplish something. A book finished, perhaps. A plan, or a new qualification. Nessa did not finish the book. She watched the light move across the wall. She remained awake, then got up and made tea. She could have chosen to sleep; her body needed neither option more than the other. The room was useful either way. 
+
+[STYLE: gentle conviction; place measured stress on her task and let the final clause settle naturally]
+For those hours, another person's request did not become her task simply because she was conscious enough to hear it.
+
+[STYLE: fair and grounded; widen the view to other ways people can find quiet]
+The hotel was not the only answer. A public reading room offered free quiet sessions. Some households made their own agreements. At Nessa's cooperative, people were beginning to leave one another alone after a shift ended. Mara put the reading room's opening hours on her counter. Someone might use them instead of buying a room. 
+
+[STYLE: sober and compassionate; state the limit plainly, with no accusation or easy reassurance]
+A closed door with privacy still cost money, and not everyone could afford it. She could acknowledge that without pretending her little hotel could solve the city's housing problem.
+
+[STYLE: warm and interested; give the new reservations a modest sense of possibility]
+More reservations arrived. A pair wanted to talk somewhere neither had chores. A traveler wanted a room to practice a difficult conversation aloud. 
+
+[STYLE: thoughtful with renewed concern; tighten the rhythm slightly as the boundary problem reaches the staff]
+Mara was pleased until a clerk asked when reception was allowed to be unavailable. Keeping everyone else's boundary could become another endless shift. They set staffing blocks, recorded handovers, and closed the desk for a short interval when nobody was checking in. Urgent calls had an agreed duty person. Healthy without sleep did not mean employed without an ending. <short pause> 
+
+[STYLE: warm and lightly wry; let both uses of the room sound equally acceptable, then dryly land the improvement line]
+One regular guest later spends an entire reservation doing accounts. Mara does not stop him. On another visit he does nothing visible at all. Both stays cost the same. She removes a proposed line from the advertising that promised customers would return improved. Nobody has agreed to be inspected for improvement at reception.
+
+[STYLE: gentle and attentive; return to the invoice as the visit comes to an ordinary close]
+When Nessa checked out, Mara asked whether the room had been satisfactory. Nessa said yes and returned the key. The invoice listed the room, the length of stay, and messages held at reception. Under purpose, the box was still blank. 
+
+[STYLE: quietly revealing; slow a little on the blank requiring no explanation, with calm emphasis on available hours]
+Here is what the reservation had bought: a place where that blank did not require an explanation. <short pause> The hotel filled because waking hours and available hours had become confused, and some people wanted a practical way to tell them apart.
+
+[STYLE: warm and settled; let the remaining beds and the unfinished book feel comfortable in their incompleteness]
+Mara kept one bed in every remaining room. Some guests used them. Some moved a chair closer to the window. The sign outside said fully booked, although the hotel had never contained less activity. Nessa took the unfinished book home. Its place marker had moved only a little. At her next shift, a colleague handled the first message without asking whether she had checked it during her stay. 
+
+[STYLE: gentle and personal; ask without urgency, leaving the listener room to choose]
+Which hours of your day would you keep, even if you no longer needed to sleep?

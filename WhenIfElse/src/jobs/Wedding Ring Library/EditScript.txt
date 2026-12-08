@@ -1,0 +1,230 @@
+The Library That Loaned Wedding Rings
+EDIT SCRIPT / IMAGE SCENE PLAN
+Episode 20 | World: LOAN | Source: script.txt | Prepared: December 7, 2026
+
+SCOPE AND TIMING
+21 visual scenes. The complete 984-word source narration is retained in its original order.
+This is a text-anchored visual edit plan. No voiceover, footage, SRT, VTT or aligned transcript was supplied in these folders. Scene numbers and paragraph references are editorial anchors, not audio timecodes. Align each exact narration passage to the final voiceover before cutting or exporting.
+yt-edit: timed DEAD / FILLER / REPEAT detection was not run because these are untimed authored scripts. No dead-air duration, speech-cut percentage, retake finding or measured final runtime is claimed. Retain natural breaths and deliberate reveal pauses when aligning real audio; do not cut a visual hold merely because no words are spoken.
+
+STORY
+Lea and Joel visit a goods library to choose a wedding ring. A circulating ring's checkout card offers seven previous weddings and a Monday return date, making them choose between keeping a familiar object close and joining a story that continues without them.
+
+SCENES TO PRIORITIZE FOR CURIOSITY AND SHARING
+These selections are editorial hypotheses, not measured retention results or guaranteed viral scenes.
+Hook reading: The Reveal + Before and After (creative hypothesis): one ring, seven prior weddings, a Monday due date; the closing card records an eighth wedding rather than an expired relationship.
+- S01 — Opening hook: A wedding ring on a return-dated library card communicates the impossible social rule immediately.
+- S10 — Shareable reveal: The anonymous next reservation makes permanent retention cost someone else a ceremony, while preserving the long-use option.
+- S16 — Emotional payoff: Returning the exact marked object fulfills the real obligation after the wedding has made it personal.
+- S19 — Emotional payoff: The repaired-edge note and ill-fitting-finger joke add a small human story to the shared artifact without making it preachy.
+Contiguous highlight candidate: S16 through S19. The return, seventh-to-eighth card change, and anonymous tactile/joking note form a complete compact payoff once the short-loan premise is introduced.
+Excerpt length must be measured after audio alignment. Keep necessary rule, agency and outcome context; a highlighted passage is not automatically a finished standalone Short.
+
+EDITORIAL DECISIONS
+- Open with the marked band over a seven-entry checkout card and a large Monday return field; match that composition at the end with eight entries to make the emotional change visible.
+- Give both trays equal illumination. The next reservation supplies the actual cost of keeping this ring, while the similar long-use alternative remains available without moral ranking.
+- Use hand contact and the repaired edge for emotional continuity: first discovered through a practical note, later touched at the wedding, then named in the anonymous eighth slip.
+
+IMAGE STYLE AND CONTINUITY
+Use this shared style block plus the relevant character/prop locks below and the individual scene IMAGE brief. The IMAGE field describes a still; EDIT describes later editorial work. OVERLAY text is added separately after generation.
+Create one finished 16:9 cinematic 3D documentary reconstruction still. People are pale off-white glossy faceless mannequins with natural proportions, elongated oval heads, subtle molded contours, no visible eyes, mouth or hair, plausible hands and no exposed toy joints. Use textured matte fabric, grounded real-scale sets and props, contact shadows, controlled plastic reflections, motivated window or practical light, deep readable shadows and intentional photographic depth. Use age-appropriate proportions when the scene explicitly includes a child. For object inserts and diagrams omit irrelevant people. Render one fixed visible moment, not a collage or a camera move. Keep the scene's specific outfit, object and geography. Leave document faces and screen areas clean for exact editable type in post; do not bake captions, logos, watermarks or guessed small print into the image.
+Visual references: ../../reference-assets/ImageGenerationStyle.md and ../../reference-assets/MANNEQUIN.md. These documents and their reference stills define the look; attach selected actual references when generating. No reference image inspection or generated-image approval is implied by this text plan.
+- Lea wears a green wool coat; Joel a dark brown woven jacket; librarian a slate vest. Maintain the same pale glossy faceless mannequin build and clothes at counter, ceremony, and return unless approved later.
+- Hero object is one narrow gold band with a small repaired mark on its outer edge. Keep its width, gold tone, repair location, and associated thick checkout card consistent across inserts.
+- There are seven previous weddings before Lea and Joel’s Saturday ceremony; their wedding is the eighth. Return is Monday after Saturday; later next reservation remains anonymous.
+- Personal-use rings have long renewable terms and remain an equally legitimate option. Only this ceremony collection circulates briefly; objects do not bind relationships or enforce affection.
+- Borrower story notes are voluntary and anonymous, not magical memories or complete relationship records. Keep names and private custody records off-screen; retain the failed-marriage note without villain or curse imagery.
+- Keep framing consistent with the 16:9 delivery default. Use character/outfit references for related scenes; repeat the named character lock when sending each separate image request.
+- For any depicted past event, identify an illustrative reconstruction clearly. Do not turn a factual note, room audio trace, personal memory or dream into authenticated real-world footage.
+- One primary image per scene is listed below. Where EDIT calls for an internal close view, derive a clean crop from adequate source resolution or generate a matching insert from the same IMAGE brief and continuity locks.
+- Change crop or editable emphasis at the narrated discovery so a long passage need not remain visually static. Do not invent a camera orbit or a new viewpoint from a single flat image.
+- Keep the opening label A fictional case from The Else Archive readable. This plan adds no new spoken dialogue, music, sound effects or narration.
+
+BEGIN COPY-READY SCENE HANDOFF
+
+S01 — Due after the wedding / part 1
+SOURCE: script.txt paragraph 1 | Story function: hook
+PURPOSE: Open on a familiar symbol carrying an unexpected due date.
+NARRATION: Here is the card for a ring nobody could keep forever. Seven couples had borrowed it before Lea and Joel chose their wedding. In this society, physical goods come with periods of use rather than permanent ownership. A ring can stay on a hand for years. This particular ring is meant to keep moving.
+IMAGE: Close oblique library-counter still of a narrow gold wedding band resting on a worn checkout card with seven reserved entry rows. Its small repaired outer-edge mark faces the light. A green wool cuff borders the frame. Soft window daylight reveals gold scratches and paper thickness; focus on ring and due-date area.
+EDIT: Open directly on the card at "Here is the card"; reframe to the return-date space as the narration distinguishes this circulating ring.
+OVERLAY (editable, not generated into image): A fictional case from The Else Archive | LOAN; PREVIOUS WEDDINGS: 7; EVENT: SATURDAY; RETURN: MONDAY.
+
+S02 — Two trays, two kinds of time / part 1
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Establish the legitimate long-use alternative before the special ceremony ring.
+NARRATION: Follow Lea and Joel to the library counter, where the first choice is simpler than it sounds. One tray contains plain rings for long personal use. Their terms can be renewed under the library's ordinary allocation rules.
+IMAGE: Medium-wide library-counter view of Lea in a green wool coat and Joel in a dark brown woven jacket facing a clerk in a slate vest. A tray of plain rings occupies the near counter. Diffuse window daylight illuminates wood grain and glossy plastic hands; focus on the equally accessible tray.
+EDIT: Cut at "first choice" to the available long-use tray; keep its terms clear before introducing ceremony objects.
+OVERLAY (editable, not generated into image): LONG PERSONAL USE — RENEWABLE UNDER ORDINARY ALLOCATION RULES.
+
+S03 — Two trays, two kinds of time / part 2
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Identify the marked band, anonymous notes, and nonnegotiable return date.
+NARRATION: The second holds ceremony pieces, borrowed briefly so other couples can have a turn. Lea asks to see a narrow gold band from that tray. It has a small mark near the edge and a card thick with folded notes. The return date is printed in the largest type.
+IMAGE: Close high-oblique view of the ceremony tray holding the narrow marked gold band and a checkout card thickened by folded slips. Lea’s green-sleeved plastic fingers rest beside the tray, not on the notes. Soft side-window light catches the repaired edge; focus on that mark and the large due-date space.
+EDIT: Cut on "The second holds" to the ceremony tray; reframe from repaired edge to due-date area on "largest type".
+OVERLAY (editable, not generated into image): CEREMONY COLLECTION; RETURN MONDAY.
+
+S04 — What the rule does not share / part 1
+SOURCE: script.txt paragraph 3 | Story function: explanation
+PURPOSE: Keep allocation of objects visibly separate from freely chosen relationships.
+NARRATION: This is how the society handles objects, not how it assigns relationships. Lea does not borrow Joel. Neither owes the other affection because a clerk has entered a date. Homes, coats, tools and jewelry have different use terms because people need different kinds of continuity.
+IMAGE: Medium library-counter still of Lea in her green coat and Joel in his brown jacket standing side by side with a natural gap, their hands relaxed beside the ring tray. The slate-vested clerk remains behind the counter. Soft window light describes plastic heads and matte fabric; focus on people and separate object tray.
+EDIT: Cut on "not how it assigns relationships" to the couple; keep paperwork confined to the goods tray, with no tags attached to people.
+OVERLAY (editable, not generated into image): USE TERMS APPLY TO OBJECTS.
+
+S05 — What the rule does not share / part 2
+SOURCE: script.txt paragraph 3 | Story function: explanation
+PURPOSE: Show that different objects legitimately have different periods of use.
+NARRATION: The system can provide a long stay in a home without calling the home permanent property. A frequently worn ring can receive a long allocation too. The short loan here is a collection choice, made so these particular objects can take part in many ceremonies.
+IMAGE: High oblique library worktable still of a house-key set, a plain daily-use ring, and the ceremony ring in three separate grounded dishes, each beside a blank allocation card. No people are necessary. Broad daylight reveals brass, gold, paper, and wood distinctly; focus across all three cards.
+EDIT: Cut on "The system can provide" to the three-object comparison; emphasize the ceremony term at "collection choice".
+OVERLAY (editable, not generated into image): HOME — LONG TERM; DAILY RING — RENEWABLE TERM; CEREMONY RING — SHORT LOAN.
+
+S06 — The first note / part 1
+SOURCE: script.txt paragraph 4 | Story function: discovery
+PURPOSE: Introduce anonymous notes as voluntary human details rather than magical memories.
+NARRATION: The notes are voluntary and anonymous. The library keeps names out of the public card. One borrower describes choosing the ring after losing a different one on the way to the ceremony. Another says it was the only band that fitted without an adjustment.
+IMAGE: Overhead still of Lea’s green-sleeved pale plastic hand opening one folded anonymous slip beside the marked gold ring on the checkout card. Other slips remain folded, with no identifying records visible. Soft library window light reveals paper creases and a gold reflection; focus on the opened note and ring.
+EDIT: Cut on "voluntary and anonymous"; show the two ordinary examples as separate typeset note excerpts, without flashbacks to identifiable borrowers.
+OVERLAY (editable, not generated into image): ANONYMOUS NOTES — OPTIONAL; LOST ANOTHER RING ON THE WAY; THIS ONE FIT WITHOUT ADJUSTMENT.
+
+S07 — The first note / part 2
+SOURCE: script.txt paragraph 4 | Story function: discovery
+PURPOSE: Let an ordinary repair turn a flaw into an inherited detail.
+NARRATION: A third thanks the person who repaired the edge before their wedding. Lea had expected seven small love stories. Some are practical, almost disappointingly ordinary. Then she notices that the repair note explains the mark near the edge. Someone's inconvenience has become part of the ring she likes.
+IMAGE: Macro oblique still of the gold band resting against Lea’s off-white plastic fingertip above a folded note, with the same small repaired outer-edge mark sharply visible. Her green wool cuff stays soft behind it. Side-window light grazes the repair and fine scratches; focus tightly on contact and the marked edge.
+EDIT: Cut on "repaired the edge" to the mark; complete a bounded crop toward it at "part of the ring she likes".
+OVERLAY (editable, not generated into image): ANONYMOUS NOTE: THANKS TO THE PERSON WHO REPAIRED THE EDGE.
+
+S08 — Seven weddings are not a guarantee / part 1
+SOURCE: script.txt paragraph 5 | Story function: complication
+PURPOSE: Complicate the ring’s history without turning a failed marriage into a curse.
+NARRATION: Another note was added years after its wedding. The writer says the marriage ended, and that returning the ring was not what ended it. They still remember the friend who fetched it for them and the rain that stopped just before the guests arrived. The library did not remove the note to keep the object romantic. The card can hold a failed marriage alongside a good afternoon.
+IMAGE: Overhead library-counter still of a single opened anonymous note laid beside the gold ring and six folded slips. Lea’s green cuff and Joel’s brown cuff sit at opposite edges. Gentle daylight keeps the page and worn card readable, with no ominous color shift; focus on the retained note.
+EDIT: Cut at "marriage ended" to the retained note; preserve the same calm lighting through "good afternoon", with no broken-ring imagery.
+OVERLAY (editable, not generated into image): ADDED BY A FORMER BORROWER; MARRIAGE ENDED. RETURNING THE RING WAS NOT WHAT ENDED IT.
+
+S09 — Seven weddings are not a guarantee / part 2
+SOURCE: script.txt paragraph 5 | Story function: complication
+PURPOSE: Show Lea considering the history without treating it as a prediction.
+NARRATION: Lea turns the ring between her fingers. Its history is becoming more interesting, and less useful as a promise that theirs will work. The clerk does not ask which note they like best. Choosing a ring is not an examination in optimism. Lea can value the object without borrowing every former wearer's explanation of what it meant.
+IMAGE: Close table-height still of Lea in her green coat holding the marked gold band gently between thumb and forefinger over its tray. The slate-vested clerk remains softly behind the counter, waiting. Diffuse daylight reveals glossy fingers and wool weave; focus on the ring’s familiar repaired edge.
+EDIT: Cut on "Lea turns the ring" to one held orientation; keep the clerk waiting through "not an examination in optimism".
+OVERLAY (editable, not generated into image): None.
+
+S10 — The wish to keep it / part 1
+SOURCE: script.txt paragraph 6 | Story function: choice_setup
+PURPOSE: Make the next reservation and equally valid alternative visible at the decision point.
+NARRATION: Lea asks whether this one could become a personal-use ring after the wedding. The clerk checks the card. It is already reserved for another ceremony later that week. There is no hidden extra price that will make that reservation disappear. The clerk offers a similar band from the long-use tray instead.
+IMAGE: High oblique counter still of the ceremony ring with its anonymous reservation card beside a similar plain ring from the long-use tray. The slate-vested clerk’s plastic hand rests between the two dishes. Balanced daylight illuminates both equally; focus on the two bands and the reserved next-use area.
+EDIT: Cut on "already reserved" to the next reservation; reframe to the similar plain band at "instead", without suggesting a purchasable queue override.
+OVERLAY (editable, not generated into image): CEREMONY RING: NEXT RESERVATION LATER THAT WEEK; SIMILAR BAND: LONG PERSONAL USE.
+
+S11 — The wish to keep it / part 2
+SOURCE: script.txt paragraph 6 | Story function: choice_setup
+PURPOSE: Give the alternative room to feel legitimate, then allow a private decision pause.
+NARRATION: Lea could wear it for an agreed term, request renewal later, and build a history close to her own hand. Nothing about that choice would make her less generous or her wedding less meaningful. She asks for a moment to decide.
+IMAGE: Medium side view of Lea in a green coat and Joel in a brown jacket at the library counter, a plain long-use ring available nearest them and the ceremony tray still visible. Lea’s hands rest apart from both. Soft daylight shapes quiet postures and woven fabric; focus on the untouched choices.
+EDIT: Cut at "Nothing about that choice" to equally lit options; keep the composition still at "a moment to decide".
+OVERLAY (editable, not generated into image): None.
+
+S12 — What will remain / part 1
+SOURCE: script.txt paragraph 7 | Story function: decision
+PURPOSE: Give Lea’s desire for a lasting tactile reminder a specific image.
+NARRATION: Joel asks what Lea wants to have afterward. She says she likes the thought of touching the same object when she needs to remember the day. He understands. He also likes the small repair and the notes, including the difficult one.
+IMAGE: Close three-quarter counter still of Lea’s green-sleeved plastic hand resting palm-down beside the marked ring while Joel’s brown-sleeved hand stays nearby without touching it. Folded anonymous notes remain behind. Gentle window light reveals fabric and lacquer reflections; focus on her empty ring finger and the separate band.
+EDIT: Cut on "touching the same object" to Lea’s hand beside the ring; retain both hands in frame when Joel acknowledges the difficult note.
+OVERLAY (editable, not generated into image): None.
+
+S13 — What will remain / part 2
+SOURCE: script.txt paragraph 7 | Story function: decision
+PURPOSE: Make the short loan a chosen place in circulation rather than a forced sacrifice.
+NARRATION: They cannot keep all of that history close without taking this ring out of the circulation that made it. After a while, they decide to borrow it for the ceremony. They can choose daily rings another time. For Saturday, they want this brief place in a longer record.
+IMAGE: Overhead library-counter still of Lea’s green-sleeved hand signing the short-loan checkout card, the marked gold ceremony band in its dish and the similar long-use band returned neatly to its tray. Joel’s brown sleeve rests beside her. Daylight reveals pen contact and paper texture; focus on the agreed term.
+EDIT: Cut at "they decide to borrow it" to the signature; emphasize the Saturday/Monday agreement at "brief place in a longer record".
+OVERLAY (editable, not generated into image): CEREMONY LOAN — SATURDAY EVENT / MONDAY RETURN.
+
+S14 — Saturday / part 1
+SOURCE: script.txt paragraph 8 | Story function: consequence
+PURPOSE: Deliver the wedding as a warm, ordinary human event beyond the card’s promises.
+NARRATION: At the ceremony, Joel places the ring on Lea's hand. Later, she lets him try it and discovers it fits badly enough to make them laugh. The day supplies details the checkout card could never guarantee: a sleeve caught on a chair, bread passed down a table, a friend who remembers the wrong version of how they met.
+IMAGE: Medium-close civil-ceremony still of brown-jacketed Joel placing the narrow marked gold band gently onto green-coated Lea’s extended plastic hand. A wooden chair and soft table setting establish the modest room. Warm window daylight shapes lacquered fingers and woven sleeves; focus on ring placement and natural hand contact.
+EDIT: Cut on "At the ceremony" to the ring placement; use a restrained crop to the hand as the narrated ordinary details accumulate.
+OVERLAY (editable, not generated into image): SATURDAY.
+
+S15 — Saturday / part 2
+SOURCE: script.txt paragraph 8 | Story function: consequence
+PURPOSE: Let the repaired edge become Lea’s own tactile detail.
+NARRATION: The ring is part of those moments. It is not responsible for holding them together. By evening, the repair mark has become a place Lea keeps finding with her thumb.
+IMAGE: Close evening table still of Lea’s ringed plastic hand beside a bread plate, her thumb lightly touching the band’s familiar repaired outer edge. Green wool cuff and Joel’s brown sleeve remain nearby. Warm window light and soft room fill reveal gold wear and cloth weave; focus on thumb-to-mark contact.
+EDIT: Cut at "By evening" to the thumb finding the mark; hold its quiet contact through the end of the scene.
+OVERLAY (editable, not generated into image): None.
+
+S16 — Monday / part 1
+SOURCE: script.txt paragraph 9 | Story function: payoff
+PURPOSE: Make the Monday return emotionally concrete while honoring the agreed loan.
+NARRATION: On Monday, bringing it back is harder than signing for it. Lea pauses outside the library and touches the mark once more. Then she puts the ring in its tray. The clerk checks its condition against the original note and records the return.
+IMAGE: Close oblique library-counter still of Lea’s green-sleeved plastic fingers resting beside the marked gold ring now in its original tray, with the condition note under the slate-vested clerk’s hand. Joel’s brown cuff appears nearby. Cool daylight matches the first visit; focus on the returned band and familiar mark.
+EDIT: Cut at "Then she puts the ring in its tray" to the returned object; reframe to the condition record at "records the return".
+OVERLAY (editable, not generated into image): MONDAY — RETURNED; CONDITION CHECKED AGAINST ORIGINAL NOTE.
+
+S17 — Monday / part 2
+SOURCE: script.txt paragraph 9 | Story function: payoff
+PURPOSE: Change the card’s count from seven previous weddings to their eighth without changing their relationship.
+NARRATION: Their wedding becomes the eighth entry. Nothing happens to their marriage when the ring leaves her hand. What changes is who can use the object next. They have kept the agreement they made at this counter, which is a different agreement from the one they made on Saturday.
+IMAGE: Overhead still of the returned gold band beside the checkout card, seven completed rows above a newly reserved eighth entry. Lea’s green sleeve and Joel’s brown sleeve remain together at the counter edge. Clear window daylight preserves paper grain and gold reflections; focus on the eighth row.
+EDIT: Match the opening card framing at "eighth entry"; update only the wedding count and return status, keeping marriage outside the ledger.
+OVERLAY (editable, not generated into image): WEDDINGS RECORDED: 8; RETURN COMPLETE.
+
+S18 — The new note / part 1
+SOURCE: script.txt paragraph 10 | Story function: return
+PURPOSE: Let Lea choose one modest anonymous contribution instead of an imposed moral.
+NARRATION: The clerk offers a blank story slip. Lea does not write that borrowing taught them the correct meaning of love. She writes that she kept touching the repaired edge, and that the person who wears it next may notice the same thing.
+IMAGE: Close desk-height still of Lea’s green-sleeved plastic hand writing on a fresh story slip, the marked ring resting beyond it in the tray. A folded example note sits off to the side. Soft window light reveals pen pressure, paper fibers, and woven cuff; focus on the voluntary new slip.
+EDIT: Cut on "blank story slip" to the new page; reveal Lea’s actual note at "She writes", with no claim that borrowing proves a correct meaning of love.
+OVERLAY (editable, not generated into image): OPTIONAL ANONYMOUS NOTE: I KEPT FINDING THE REPAIRED EDGE.
+
+S19 — The new note / part 2
+SOURCE: script.txt paragraph 10 | Story function: return
+PURPOSE: Add their understated humor while preserving anonymity and the next reader’s choice.
+NARRATION: Joel adds that it did not fit his finger. They leave their names off. The card that first seemed to limit their wedding now holds a small part of it, offered freely to a stranger. The next borrower can read the note or leave it folded.
+IMAGE: Overhead library-counter still of Joel’s brown-sleeved plastic hand beside the new anonymous slip, its upper section reserved for Lea’s note and lower section for his addition. The slip is partly folded beside the thick checkout card. Soft daylight reveals paper layers and the gold band; focus on the open note.
+EDIT: Cut at "Joel adds" to the lower note area; finish on the fold at "read the note or leave it folded".
+OVERLAY (editable, not generated into image): I KEPT FINDING THE REPAIRED EDGE. / IT DID NOT FIT HIS FINGER. [No names.]
+
+S20 — After possession / part 1
+SOURCE: script.txt paragraph 11 | Story function: close
+PURPOSE: Show the object continuing its route while the couple continues its own life.
+NARRATION: Lea and Joel leave the library without the ring. They still have decisions to make about a home, daily objects, and how to share their time. The ceremony has not answered those for them. Behind the counter, the band is prepared for another pair of hands.
+IMAGE: Wide library-counter still with the marked gold band and thick card sharp in the foreground tray, Lea in green and Joel in brown leaving together through the background doorway. The slate-vested clerk remains beside the tray. Cool window light anchors wood, fabric, and plastic; focus favors the ready ring.
+EDIT: Cut at "leave the library" to the depth composition; retain the ring in foreground through "another pair of hands".
+OVERLAY (editable, not generated into image): READY FOR NEXT RESERVATION.
+
+S21 — After possession / part 2
+SOURCE: script.txt paragraph 11 | Story function: close
+PURPOSE: Return the opening due date as a fulfilled agreement and leave both ring choices meaningful.
+NARRATION: Its return date was real. So was the wedding. One object has moved on while the people who borrowed it continue choosing what to keep between them. Would you choose a ring that stayed with you longer, or this short place in its history?
+IMAGE: Close oblique return to the opening gold-ring and checkout-card arrangement, now with eight entry rows and the new anonymous folded slip tucked into the card. The small repaired edge catches the same window light. Paper wear and gold scratches stay consistent; focus on the returned band and next reservation space.
+EDIT: Match the opening at "Its return date was real"; end on the ring and eighth entry during the final choice question.
+OVERLAY (editable, not generated into image): 8 WEDDINGS; RETURNED MONDAY; KEEP IT LONGER, OR JOIN ITS HISTORY?
+
+END COPY-READY SCENE HANDOFF
+
+YT-VIRAL RESEARCH BASIS
+Public listing snapshot: December 7, 2026. Sample: 30 latest listed DUST videos and 30 latest listed What If videos. Approximate sampled medians: DUST 154,000 views; What If 380,000 views. Each multiple below is displayed views divided by that same channel's sample median; rounded public counts and unequal upload ages limit comparisons. These are adjacent formats, not tested matches for this channel.
+1. If All Humans Vanished, How Long Until Earth Erased Every Trace Of Us? — What If — about 7.11x; title formula: The Question. https://www.youtube.com/watch?v=Y7uddd-OtwU
+2. Planet | Sci-Fi Short Film | DUST — DUST — about 6.12x; title formula: Unclassified. https://www.youtube.com/watch?v=5ex-TziGcfA
+3. 096 | Sci-Fi Short Film | DUST — DUST — about 4.51x; title formula: Unclassified. https://www.youtube.com/watch?v=iQ5gf8iVsJ4
+4. Why it’s impossible to go above and below the Solar System — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=lEXocAzb4Ck
+5. What If Earth Became a Type III Civilization? — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=VGLSPU8lprc
+Ranks 4 and 5 tie at the precision of the displayed counts. Formula labels are title-pattern judgments, not explanations of why the videos performed. Unclassified means the tool found no matching formula; it does not mean the title lacks a creative structure.
+One shared observable structure: a single speculative subject or curiosity thread in the packaging. Listings do not establish common scene structure, editing rhythm, CTR or viewer retention. The feasible adaptation here is one ordinary artifact, one impossible rule and one human cost, followed to the existing character choice. Use the scene priorities above as tests of that creative approach.
+Full method, linked sample, saved-evidence paths and limitations: ../EDIT_RESEARCH.md.
+
+COPY-READY IMAGE REQUEST TEMPLATE
+```text
+Create one image for [SCENE ID]. Apply the IMAGE STYLE block, the named character/outfit/prop locks, and this scene's IMAGE brief. Produce one fixed 16:9 still. Leave exact document/screen text for editable overlays in post. Use the NARRATION for context only; do not put narration or EDIT camera instructions into the picture.
+```
+ship it, or change it?

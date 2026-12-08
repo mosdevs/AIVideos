@@ -1,0 +1,67 @@
+[
+  {
+    "hook": "If you knew a witness couldn't lie, which question would you stop asking? That gap let Owen leave the interview unchallenged.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 96,
+      "STAKES": 48,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 56,
+    "band": "WORKABLE",
+    "formula": "The Mistake"
+  },
+  {
+    "hook": "Owen could not lie. His alibi still hid the missing money. The mistake sits in the question, before his answer.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 26,
+      "STAKES": 48,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 42,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "Here is the true statement that put Owen in the meeting. It never said he stayed there.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 26,
+      "STAKES": 48,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 39,
+    "band": "WEAK",
+    "formula": "The Reveal"
+  },
+  {
+    "hook": "Everyone thought a truthful alibi meant an innocent treasurer. The meeting-room door log showed what they had skipped.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 36,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "This is the alibi that cleared Owen without a single lie. Read the question above the answer everyone trusted.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 35,
+    "band": "WEAK",
+    "formula": "The Receipt"
+  }
+]

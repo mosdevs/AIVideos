@@ -1,0 +1,67 @@
+[
+  {
+    "hook": "Here is his 30-year skill certificate. The rejection explains what the certificate never claimed to sell.",
+    "properties": {
+      "SPECIFICITY": 62,
+      "ADDRESS": 26,
+      "STAKES": 62,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 45,
+    "band": "WEAK",
+    "formula": "The Impossible Claim"
+  },
+  {
+    "hook": "You could buy the technique in this world. What Tomas needed was written on the other side of the work order.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 76,
+      "STAKES": 22,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 43,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "He bought skills built over 30 years. His hands passed the interview, but the rest of his application did not.",
+    "properties": {
+      "SPECIFICITY": 62,
+      "ADDRESS": 26,
+      "STAKES": 36,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 42,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "Why did a repair shop reject a man who could already do its most difficult repair?",
+    "properties": {
+      "SPECIFICITY": 34,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 59,
+      "BREVITY": 100
+    },
+    "verdict": 38,
+    "band": "WEAK",
+    "formula": "The Question"
+  },
+  {
+    "hook": "This was a broken instrument. This is Tomas's repair. The interviewer still marked the exercise unsuccessful.",
+    "properties": {
+      "SPECIFICITY": 52,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 36,
+    "band": "WEAK",
+    "formula": "Before and After"
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "text": "The ledger begins as an account of a scarce voice",
+    "position": 0.22,
+    "duration": 3.75,
+    "confidence": 0.71850026,
+    "words": [
+      {
+        "text": "The",
+        "position": 0.0,
+        "duration": 0.21,
+        "confidence": 0.54273254
+      },
+      {
+        "text": "ledger",
+        "position": 0.21,
+        "duration": 0.38,
+        "confidence": 0.85623044
+      },
+      {
+        "text": "begins",
+        "position": 0.59,
+        "duration": 0.87,
+        "confidence": 0.5526183
+      },
+      {
+        "text": "as",
+        "position": 1.49,
+        "duration": 0.15,
+        "confidence": 0.95569235
+      },
+      {
+        "text": "an",
+        "position": 1.64,
+        "duration": 0.1,
+        "confidence": 0.9476451
+      },
+      {
+        "text": "account",
+        "position": 1.74,
+        "duration": 0.56,
+        "confidence": 0.90698874
+      },
+      {
+        "text": "of",
+        "position": 2.32,
+        "duration": 0.13,
+        "confidence": 0.9507963
+      },
+      {
+        "text": "a",
+        "position": 2.45,
+        "duration": 0.07,
+        "confidence": 0.52701193
+      },
+      {
+        "text": "scarce",
+        "position": 2.52,
+        "duration": 0.55,
+        "confidence": 0.9507195
+      },
+      {
+        "text": "voice",
+        "position": 3.07,
+        "duration": 0.57,
+        "confidence": 0.40328842
+      }
+    ]
+  },
+  {
+    "text": "It ends as a record of five ordinary exchanges and one invitation",
+    "position": 0.29,
+    "duration": 5.68,
+    "confidence": 0.91902196,
+    "words": [
+      {
+        "text": "It",
+        "position": 0.0,
+        "duration": 0.16,
+        "confidence": 0.93231344
+      },
+      {
+        "text": "ends",
+        "position": 0.2,
+        "duration": 0.55,
+        "confidence": 0.807814
+      },
+      {
+        "text": "as",
+        "position": 0.77,
+        "duration": 0.2,
+        "confidence": 0.9335051
+      },
+      {
+        "text": "a",
+        "position": 0.97,
+        "duration": 0.08,
+        "confidence": 0.6904989
+      },
+      {
+        "text": "record",
+        "position": 1.07,
+        "duration": 0.41,
+        "confidence": 0.91982347
+      },
+      {
+        "text": "of",
+        "position": 1.5,
+        "duration": 0.16,
+        "confidence": 0.95044315
+      },
+      {
+        "text": "five",
+        "position": 1.66,
+        "duration": 0.56,
+        "confidence": 0.93227065
+      },
+      {
+        "text": "ordinary",
+        "position": 2.32,
+        "duration": 0.61,
+        "confidence": 0.9520939
+      },
+      {
+        "text": "exchanges",
+        "position": 2.93,
+        "duration": 0.83,
+        "confidence": 0.9254738
+      },
+      {
+        "text": "and",
+        "position": 4.12,
+        "duration": 0.22,
+        "confidence": 0.94827193
+      },
+      {
+        "text": "one",
+        "position": 4.34,
+        "duration": 0.41,
+        "confidence": 0.9339094
+      },
+      {
+        "text": "invitation",
+        "position": 4.77,
+        "duration": 0.84,
+        "confidence": 0.94709355
+      }
+    ]
+  },
+  {
+    "text": "The writing around it is much longer",
+    "position": 0.43,
+    "duration": 2.59,
+    "confidence": 0.90690017,
+    "words": [
+      {
+        "text": "The",
+        "position": 0.0,
+        "duration": 0.14,
+        "confidence": 0.90276724
+      },
+      {
+        "text": "writing",
+        "position": 0.14,
+        "duration": 0.4,
+        "confidence": 0.9415492
+      },
+      {
+        "text": "around",
+        "position": 0.54,
+        "duration": 0.45,
+        "confidence": 0.79213023
+      },
+      {
+        "text": "it",
+        "position": 0.99,
+        "duration": 0.23,
+        "confidence": 0.94731176
+      },
+      {
+        "text": "is",
+        "position": 1.42,
+        "duration": 0.18,
+        "confidence": 0.9513342
+      },
+      {
+        "text": "much",
+        "position": 1.6,
+        "duration": 0.36,
+        "confidence": 0.94370884
+      },
+      {
+        "text": "longer",
+        "position": 1.96,
+        "duration": 0.56,
+        "confidence": 0.920867
+      }
+    ]
+  },
+  {
+    "text": "If your last three spoken words were a choice rather than a necessity what would you save them for",
+    "position": 0.97,
+    "duration": 7.46,
+    "confidence": 0.7713299,
+    "words": [
+      {
+        "text": "If",
+        "position": 0.0,
+        "duration": 0.18,
+        "confidence": 0.94081956
+      },
+      {
+        "text": "your",
+        "position": 0.18,
+        "duration": 0.26,
+        "confidence": 0.660765
+      },
+      {
+        "text": "last",
+        "position": 0.46,
+        "duration": 0.49,
+        "confidence": 0.9451867
+      },
+      {
+        "text": "three",
+        "position": 0.95,
+        "duration": 0.47,
+        "confidence": 0.9410003
+      },
+      {
+        "text": "spoken",
+        "position": 1.42,
+        "duration": 0.59,
+        "confidence": 0.9464191
+      },
+      {
+        "text": "words",
+        "position": 2.01,
+        "duration": 0.49,
+        "confidence": 0.9495231
+      },
+      {
+        "text": "were",
+        "position": 2.5,
+        "duration": 0.22,
+        "confidence": 0.0037434292
+      },
+      {
+        "text": "a",
+        "position": 2.72,
+        "duration": 0.09,
+        "confidence": 0.91446674
+      },
+      {
+        "text": "choice",
+        "position": 2.81,
+        "duration": 0.72,
+        "confidence": 0.11111264
+      },
+      {
+        "text": "rather",
+        "position": 3.73,
+        "duration": 0.35,
+        "confidence": 0.83528405
+      },
+      {
+        "text": "than",
+        "position": 4.08,
+        "duration": 0.19,
+        "confidence": 0.9490125
+      },
+      {
+        "text": "a",
+        "position": 4.27,
+        "duration": 0.05,
+        "confidence": 0.9513698
+      },
+      {
+        "text": "necessity",
+        "position": 4.32,
+        "duration": 0.71,
+        "confidence": 0.94707894
+      },
+      {
+        "text": "what",
+        "position": 5.92,
+        "duration": 0.27,
+        "confidence": 0.43780702
+      },
+      {
+        "text": "would",
+        "position": 6.19,
+        "duration": 0.14,
+        "confidence": 0.87918645
+      },
+      {
+        "text": "you",
+        "position": 6.33,
+        "duration": 0.1,
+        "confidence": 0.8172303
+      },
+      {
+        "text": "save",
+        "position": 6.43,
+        "duration": 0.34,
+        "confidence": 0.9472074
+      },
+      {
+        "text": "them",
+        "position": 6.77,
+        "duration": 0.21,
+        "confidence": 0.9189993
+      },
+      {
+        "text": "for",
+        "position": 6.98,
+        "duration": 0.45,
+        "confidence": 0.91278416
+      }
+    ]
+  }
+]

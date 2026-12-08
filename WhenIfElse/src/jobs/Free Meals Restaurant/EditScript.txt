@@ -1,0 +1,229 @@
+The Restaurant That Charged for Free Meals
+EDIT SCRIPT / IMAGE SCENE PLAN
+Episode 15 | World: FOOD | Source: script.txt | Prepared: December 7, 2026
+
+SCOPE AND TIMING
+21 visual scenes. The complete 967-word source narration is retained in its original order.
+This is a text-anchored visual edit plan. No voiceover, footage, SRT, VTT or aligned transcript was supplied in these folders. Scene numbers and paragraph references are editorial anchors, not audio timecodes. Align each exact narration passage to the final voiceover before cutting or exporting.
+yt-edit: timed DEAD / FILLER / REPEAT detection was not run because these are untimed authored scripts. No dead-air duration, speech-cut percentage, retake finding or measured final runtime is claimed. Retain natural breaths and deliberate reveal pauses when aligning real audio; do not cut a visual hold merely because no words are spoken.
+
+STORY
+On his first evening after retirement, Davi considers paying a restaurant to serve the same meal available free across the street. Its advance price notice and a reservation slip reveal exactly what a voluntary hospitality charge can buy.
+
+SCENES TO PRIORITIZE FOR CURIOSITY AND SHARING
+These selections are editorial hypotheses, not measured retention results or guaranteed viral scenes.
+Hook reading: The Question / a concrete price contradiction: editorial premise judgment, not proof of viral causation.
+- S01 — Opening hook: The itemized contradiction makes the premise understandable in one glance.
+- S11 — Shareable reveal: Last day at work becomes first evening retired, a small wording change with emotional meaning.
+- S18 — Emotional payoff: The bill delivers the exact answer promised at the opening.
+- S21 — Closing discussion: The free table remains a real choice, supporting a nuanced service-value discussion.
+Contiguous highlight candidate: S18 through S21. The contiguous ending answers the bill, shows Davi next-day free meal and leaves a specific question about paid hosting.
+Excerpt length must be measured after audio alignment. Keep necessary rule, agency and outcome context; a highlighted passage is not automatically a finished standalone Short.
+
+EDITORIAL DECISIONS
+- Show FOOD 0 / HOSTING 12 immediately, then cross the street to establish the genuine free alternative before explaining the restaurant.
+- Keep meal framing and food identical between locations; show value through table service, choice and occasion rather than inventing luxury food.
+- Use the jacket removal and changed occasion wording as the central visual turn; return to the public table after the paid evening.
+
+IMAGE STYLE AND CONTINUITY
+Use this shared style block plus the relevant character/prop locks below and the individual scene IMAGE brief. The IMAGE field describes a still; EDIT describes later editorial work. OVERLAY text is added separately after generation.
+Create one finished 16:9 cinematic 3D documentary reconstruction still. People are pale off-white glossy faceless mannequins with natural proportions, elongated oval heads, subtle molded contours, no visible eyes, mouth or hair, plausible hands and no exposed toy joints. Use textured matte fabric, grounded real-scale sets and props, contact shadows, controlled plastic reflections, motivated window or practical light, deep readable shadows and intentional photographic depth. Use age-appropriate proportions when the scene explicitly includes a child. For object inserts and diagrams omit irrelevant people. Render one fixed visible moment, not a collage or a camera move. Keep the scene's specific outfit, object and geography. Leave document faces and screen areas clean for exact editable type in post; do not bake captions, logos, watermarks or guessed small print into the image.
+Visual references: ../../reference-assets/ImageGenerationStyle.md and ../../reference-assets/MANNEQUIN.md. These documents and their reference stills define the look; attach selected actual references when generating. No reference image inspection or generated-image approval is implied by this text plan.
+- Davi wears a navy work jacket over a plain grey shirt; after S11 the jacket hangs visibly until he leaves carrying it over his arm. Sana wears a cream apron.
+- Both dining rooms serve identical lentils, roast vegetables, bread and fruit from batch L-24. Public-kitchen tables are welcoming, clean and socially useful; no premium restaurant garnish.
+- Food costs the guest 0 units. Agreed hosting costs 12 units for two hours, with no hidden extra purchase, gratuity or surprise fee. The public provision still uses real resources.
+- Sana offers limited service and optional conversation while serving other guests; no promised friendship, therapy or purchase of happiness. Reuse the farewell timetable and occasion slip.
+- Keep framing consistent with the 16:9 delivery default. Use character/outfit references for related scenes; repeat the named character lock when sending each separate image request.
+- For any depicted past event, identify an illustrative reconstruction clearly. Do not turn a factual note, room audio trace, personal memory or dream into authenticated real-world footage.
+- One primary image per scene is listed below. Where EDIT calls for an internal close view, derive a clean crop from adequate source resolution or generate a matching insert from the same IMAGE brief and continuity locks.
+- Change crop or editable emphasis at the narrated discovery so a long passage need not remain visually static. Do not invent a camera orbit or a new viewpoint from a single flat image.
+- Keep the opening label A fictional case from The Else Archive readable. This plan adds no new spoken dialogue, music, sound effects or narration.
+
+BEGIN COPY-READY SCENE HANDOFF
+
+S01 — Zero plus twelve / part 1
+SOURCE: script.txt paragraph 1 | Story function: hook
+PURPOSE: A free dinner has a non-food charge.
+NARRATION: If your dinner were already free, what would you pay a restaurant for? Davi's bill names the service he almost walked past. In this world, a public meal system feeds everyone without charging at the counter. Food still takes work and resources. The policy pays for the staples. This restaurant sells something alongside them.
+IMAGE: Overhead close-up of an itemized restaurant bill beside a plain lentil bowl, bread and water on a textured wooden table. Davi navy work-jacket cuff lies at one edge. Warm window light focuses on the food and hosting rows, with no luxury garnish.
+EDIT: Cut on "If your dinner were already free, what..."; Start on the itemized answer as a visual puzzle; keep narration explaining its limits.
+OVERLAY (editable, not generated into image): A fictional case from The Else Archive. FOOD 0 / HOSTING 12 / TOTAL 12. FOOD.
+
+S02 — Cross the street first / part 1
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: The free alternative serves the same batch.
+NARRATION: To understand the bill, cross the street before entering the restaurant. The public kitchen has the same lentils, roast vegetables, bread, and fruit. A delivery label identifies the shared batch. There are tables inside. People talk, clear their places, and occasionally stay longer than the meal requires.
+IMAGE: Wide eye-level public-kitchen still: a shared table holds lentils, roast vegetables, bread and fruit, with an L-24 delivery label nearby. Davi navy jacket is a familiar figure near the counter. Broad window light and clean worn surfaces give the room equal dignity.
+EDIT: Cut on "To understand the bill, cross the street..."; Establish the welcoming room before cropping to the shared-batch label.
+OVERLAY (editable, not generated into image): BATCH L-24; FREE AT THE COUNTER.
+
+S03 — Cross the street first / part 2
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Retirement leaves tonight without a shift.
+NARRATION: Nobody must buy company elsewhere to sit here. Davi knows the kitchen well. For years, he has collected dinner on the way to dispatch buses. Tonight he has no shift to get to. He retired that afternoon.
+IMAGE: Medium public-kitchen doorway view of Davi in a navy work jacket holding a farewell timetable beside his empty meal container. Shared tables with relaxed diners fill the background. Soft daylight and a wall clock establish ordinary routine without invented distress.
+EDIT: Cut on "Nobody must buy company elsewhere to sit..."; Hold the container and timetable together; let retirement change their meaning.
+OVERLAY (editable, not generated into image): RETIRED THIS AFTERNOON.
+
+S04 — A gap after the last shift / part 1
+SOURCE: script.txt paragraph 3 | Story function: person
+PURPOSE: Caring plans still leave this evening open.
+NARRATION: His colleagues have given him a timetable with his name on it. They have also offered dinner next week, when their shifts overlap. It is a kind plan. It leaves this evening open. At home, Davi has a table, a working lamp, and a meal container he could fill for nothing.
+IMAGE: Close table-level still of the farewell timetable beside a note offering colleagues dinner next week. Davi navy sleeve rests by a plain reusable meal container; an ordinary home lamp and table occupy the background. Warm practical light preserves a modest, functional home.
+EDIT: Cut on "His colleagues have given him a timetable..."; Crop from next-week note to the open space beside tonight meal container.
+OVERLAY (editable, not generated into image): DINNER NEXT WEEK.
+
+S05 — A gap after the last shift / part 2
+SOURCE: script.txt paragraph 3 | Story function: person
+PURPOSE: The window offers a chosen occasion.
+NARRATION: What he lacks is a reason to put the container on a plate. Then he sees the restaurant's window. Under the price, a small notice offers a table for an occasion, including an occasion nobody else has remembered.
+IMAGE: Street-side medium view of Davi navy-jacket shoulder at a restaurant window, a simple advance-price notice above a neatly set table. The public kitchen remains visible across the narrow street. Window light reveals linen, glass and paper without suggesting exclusive luxury.
+EDIT: Cut on "What he lacks is a reason to..."; Cut to the notice on the restaurant-window sentence; retain the public alternative in depth.
+OVERLAY (editable, not generated into image): RESERVED TABLE / HOSTING 12 / FOOD 0 / ASK US ABOUT AN OCCASION.
+
+S06 — The price before the chair / part 1
+SOURCE: script.txt paragraph 4 | Story function: discovery
+PURPOSE: He receives the price before taking the chair.
+NARRATION: Sana, the owner, explains the charge before offering him a chair. Twelve units reserve a table for two hours, cover service and clearing, and include help arranging a modest occasion. The meal comes from the same provision system across the street. There is no required extra purchase. Davi can leave, take the free meal home, or sit with the people at the public kitchen.
+IMAGE: Medium-wide doorway still of Sana in a cream apron indicating an advance-price card while Davi in navy remains standing beside an unoccupied chair. The exit stays clearly visible. Warm practical lighting makes the terms and unblocked path equally readable.
+EDIT: Cut on "Sana, the owner, explains the charge before..."; Hold the standing choice; crop toward the price card only after Sana explanation begins.
+OVERLAY (editable, not generated into image): 12 UNITS; 2 HOURS; FOOD 0; NO REQUIRED EXTRA PURCHASE.
+
+S07 — The price before the chair / part 2
+SOURCE: script.txt paragraph 4 | Story function: discovery
+PURPOSE: Agreement can be given without hunger as leverage.
+NARRATION: Sana gives him time to choose. She is selling a service that needs his agreement. Hunger has already been taken out of the negotiation. Davi reads the notice once more. He is relieved that the choice can be made before anyone has served him. Walking away would mean declining a reservation, not refusing to pay for food he had already needed to eat.
+IMAGE: Eye-level two-shot beside the empty table, Sana cream apron stepping visually back from the chair while Davi navy sleeve holds the notice. The doorway and public kitchen window remain beyond him. Soft warm light emphasizes room to choose.
+EDIT: Cut on "Sana gives him time to choose. She..."; Keep both exit and empty chair in frame through the refusal alternative.
+OVERLAY (editable, not generated into image): CHOICE BEFORE SERVICE.
+
+S08 — What hosting means / part 1
+SOURCE: script.txt paragraph 5 | Story function: explanation
+PURPOSE: Hosting can mark an occasion for one.
+NARRATION: Davi asks what happens if he has nobody to invite. Sana shows him a table beside the window. She will bring the dishes when he is ready. She will remember what he says the evening is for.
+IMAGE: Medium view of the window table set for Davi alone, Sana cream-apron figure beside it with an ordinary serving tray. A plain reservation slip rests near the place setting. Daylight across the wood and linen creates a welcoming, limited service offer.
+EDIT: Cut on "Davi asks what happens if he has..."; Crop from single place setting to the occasion field; avoid an empty-chair rejection motif.
+OVERLAY (editable, not generated into image): OCCASION: [blank].
+
+S09 — What hosting means / part 2
+SOURCE: script.txt paragraph 5 | Story function: explanation
+PURPOSE: Conversation is optional and bounded by work.
+NARRATION: If he wants conversation, she can make room for it between the work of serving other tables. She cannot supply a lost friendship, promise a new one, or abandon everyone else's dinner. The service is ordinary and limited. That makes it easier to understand than the promise of feeling less alone.
+IMAGE: Wide restaurant still with Davi navy jacket at the window table and Sana cream apron positioned between his table and another occupied table needing service. Warm ceiling lights keep both areas readable. A small conversation card sits discreetly beside the place setting.
+EDIT: Cut on "If he wants conversation, she can make..."; Hold both service obligations in the same frame; do not isolate Sana as a private companion.
+OVERLAY (editable, not generated into image): CONVERSATION WELCOME.
+
+S10 — The reservation question / part 1
+SOURCE: script.txt paragraph 6 | Story function: choice_setup
+PURPOSE: The old work identity fills the first description.
+NARRATION: The reservation slip asks what the occasion is. Davi starts to write last day at work. Then he looks at the farewell timetable. For most of his adult life, arriving on time has meant being useful to someone. Tomorrow, he can arrive late or nowhere at all.
+IMAGE: Overhead insert of Davi navy cuffs beside the farewell timetable and reservation slip, pen resting at the first occasion wording. Warm table-lamp light isolates paper fibers, his work-jacket cuff and the timetable route lines.
+EDIT: Cut on "The reservation slip asks what the occasion..."; Show the first wording before the next scene changes it; keep the timetable beside it.
+OVERLAY (editable, not generated into image): LAST DAY AT WORK.
+
+S11 — The reservation question / part 2
+SOURCE: script.txt paragraph 6 | Story function: choice_setup
+PURPOSE: He chooses the beginning rather than the ending.
+NARRATION: The freedom pleases him. It also leaves him unsure how to introduce himself. He turns the slip over and tries a different description: first evening retired. Sana asks whether he would like the work jacket hung up. He says yes.
+IMAGE: Close table-level still of the reservation slip with a revised occasion field, Sana cream-apron hands holding a hanger beside Davi plain grey shirt. His navy jacket rests ready to hang. Soft window light focuses on the amended words and garment change.
+EDIT: Cut on "The freedom pleases him. It also leaves..."; Crop to revised wording; cut to the hanger only when the jacket is mentioned.
+OVERLAY (editable, not generated into image): FIRST EVENING RETIRED.
+
+S12 — The same dinner, served differently / part 1
+SOURCE: script.txt paragraph 7 | Story function: consequence
+PURPOSE: The food is unchanged; the preference is his.
+NARRATION: Nothing happens to the lentils. They remain the same lentils. Sana brings them in a bowl and asks whether Davi would like the bread now or with the meal. The question is small, but he has spent years eating according to the next departure.
+IMAGE: Overhead close-up of identical lentils, vegetables, bread and water at the restaurant table, Davi grey-shirt cuff near the plate. His navy jacket hangs in the background. Warm daylight shows the same humble ingredients with ordinary service, no premium additions.
+EDIT: Cut on "Nothing happens to the lentils. They remain..."; Keep the meal fixed; crop toward bread as the choice is asked.
+OVERLAY (editable, not generated into image): SAME BATCH L-24.
+
+S13 — The same dinner, served differently / part 2
+SOURCE: script.txt paragraph 7 | Story function: consequence
+PURPOSE: Both rooms meet different needs well.
+NARRATION: He chooses now. Across the street, a volunteer opens another table for a family. Both rooms are doing useful work. One guarantees the meal. This one has agreed to shape an evening around a particular person's preferences, within a price and a time they both know.
+IMAGE: Wide restaurant-window view of Davi in grey choosing bread at his place while the public kitchen across the street opens another shared table. Sana cream apron and a distant volunteer each perform ordinary service. Balanced daylight gives both interiors dignity.
+EDIT: Cut on "He chooses now. Across the street, a..."; Use the window geography to compare functions; hold the restaurant preference without degrading the other room.
+OVERLAY (editable, not generated into image): MEAL PROVIDED / OCCASION HOSTED.
+
+S14 — What the money supports / part 1
+SOURCE: script.txt paragraph 8 | Story function: widening
+PURPOSE: Free at the counter does not mean costless.
+NARRATION: The arrangement does not make cooking, farming, or washing dishes cost nothing. The staple system is publicly funded. Sana still pays staff for work beyond that provision, maintains the room, and takes the risk of empty tables.
+IMAGE: Still overhead explanatory layout on a dark tabletop: a public-staples card beside a food crate, a separate restaurant-service card beside an apron and room-maintenance notebook. Neutral task light gives physical weight to every prop. Leave clean areas for editable connectors.
+EDIT: Cut on "The arrangement does not make cooking, farming,..."; Reveal provision and additional service costs in separate steps with narration.
+OVERLAY (editable, not generated into image): PUBLIC STAPLE PROVISION / STAFF; ROOM; SERVICE.
+
+S15 — What the money supports / part 2
+SOURCE: script.txt paragraph 8 | Story function: widening
+PURPOSE: This price identifies a limited service model.
+NARRATION: Her price names those services instead of hiding them in the food. Another restaurant might sell a different experience. A community group might organize an evening for free. This particular business has found enough customers who want to decide the occasion and leave its practical care to someone else.
+IMAGE: Medium-wide restaurant still of Sana in a cream apron tending an ordinary room, with reservation book, cleared glasses and an empty table in foreground. Davi grey shirt remains by the window, navy jacket on its hook. Warm lamps keep useful work visible.
+EDIT: Cut on "Her price names those services instead of..."; Crop from reservation book to empty table; avoid invented profits or market-size graphics.
+OVERLAY (editable, not generated into image): ROOM / SERVICE / OCCASION.
+
+S16 — A small toast / part 1
+SOURCE: script.txt paragraph 9 | Story function: payoff
+PURPOSE: Davi imagines riding a familiar route.
+NARRATION: Near the end, Sana asks what Davi plans to do with his first free morning. He has no answer ready. She leaves the question there while she clears another table. When she returns, he says he may take a bus to the end of a route he has dispatched for years but never ridden.
+IMAGE: Close view of Davi grey cuff tracing the end of a route on his farewell timetable beside an unhurried water glass. Sana cream apron is softly visible clearing another table. Window light highlights the route endpoint and his relaxed hand.
+EDIT: Cut on "Near the end, Sana asks what Davi..."; Keep the question open visually; finish the crop at the route final stop.
+OVERLAY (editable, not generated into image): FIRST FREE MORNING.
+
+S17 — A small toast / part 2
+SOURCE: script.txt paragraph 9 | Story function: payoff
+PURPOSE: A small toast marks his new plan.
+NARRATION: Sana brings water and raises her glass briefly. The toast is to the first passenger trip. It is not a performance of intimacy. Someone has heard his plan and marked it as a beginning.
+IMAGE: Medium restaurant still of Sana in a cream apron briefly holding up a water glass across from Davi in a grey shirt, farewell timetable beside his bowl. Other tables remain visible behind her. Warm light keeps the gesture small and grounded.
+EDIT: Cut on "Sana brings water and raises her glass..."; Hold one restrained shared gesture; end before it becomes a staged celebration.
+OVERLAY (editable, not generated into image): FIRST PASSENGER TRIP.
+
+S18 — The itemized answer / part 1
+SOURCE: script.txt paragraph 10 | Story function: return
+PURPOSE: The bill now names what he actually bought.
+NARRATION: Here is the bill that brought us in. Food, zero. Hosting, twelve. Beside the reservation number, Sana has written first evening retired. Davi checks it, pays the agreed amount, and folds it into the farewell timetable. The bill cannot prove he has bought happiness.
+IMAGE: Matched overhead opening-bill view, now including a handwritten occasion beside the reservation number. Davi grey cuff folds the bill into the farewell timetable; navy jacket lies over his forearm. Warm window light keeps the unchanged totals in sharp focus.
+EDIT: Cut on "Here is the bill that brought us..."; Match the opening bill framing and reveal the occasion line before the total.
+OVERLAY (editable, not generated into image): FOOD 0 / HOSTING 12 / TOTAL 12. FIRST EVENING RETIRED.
+
+S19 — The itemized answer / part 2
+SOURCE: script.txt paragraph 10 | Story function: return
+PURPOSE: He bought practical care for an evening.
+NARRATION: It shows a simpler transaction completed honestly: the meal was provided freely, and he paid people to help him give an ordinary evening a shape. He leaves with the jacket over his arm instead of putting it back on.
+IMAGE: Eye-level doorway still of Davi in grey carrying his navy jacket over one arm and folded timetable in the other hand. Sana cream apron remains inside serving the room. Warm interior light meets cool evening daylight at the threshold.
+EDIT: Cut on "It shows a simpler transaction completed honestly:..."; Widen from the folded receipt to his departure; no happiness-meter or instant-life-change montage.
+OVERLAY (editable, not generated into image): None.
+
+S20 — Another room tomorrow / part 1
+SOURCE: script.txt paragraph 11 | Story function: close
+PURPOSE: The next meal and conversation can be free.
+NARRATION: The next day, Davi rides the route. On his way back, he eats at the public kitchen and tells someone at the shared table about the view from the final stop. He does not need another receipt to do that. The restaurant has a place in this world.
+IMAGE: Wide public-kitchen still of Davi in his grey shirt seated at a welcoming shared table with his navy jacket on a chair, showing the timetable to another diner. The same lentil meal and L-24 label establish continuity. Soft daylight supports ordinary conversation.
+EDIT: Cut on "The next day, Davi rides the route...."; Establish the return to the free table after the bus trip is narrated.
+OVERLAY (editable, not generated into image): NEXT DAY — PUBLIC KITCHEN.
+
+S21 — Another room tomorrow / part 2
+SOURCE: script.txt paragraph 11 | Story function: close
+PURPOSE: Food access and an occasion can coexist.
+NARRATION: So does the free table across the street. A dinner can be available to everyone while an occasion remains something people build in different ways. If the food were already provided, what part of a restaurant evening would you choose to pay for?
+IMAGE: Fixed street-level wide view showing the restaurant window and public-kitchen entrance across the same narrow street. Both contain warmly lit occupied tables; neither room dominates the frame. A bus-stop pole provides a familiar scale reference. Leave clear space for the closing question.
+EDIT: Cut on "So does the free table across the..."; End on both rooms together; let the question remain over the resolved geography.
+OVERLAY (editable, not generated into image): What part of the evening would you pay for?
+
+END COPY-READY SCENE HANDOFF
+
+YT-VIRAL RESEARCH BASIS
+Public listing snapshot: December 7, 2026. Sample: 30 latest listed DUST videos and 30 latest listed What If videos. Approximate sampled medians: DUST 154,000 views; What If 380,000 views. Each multiple below is displayed views divided by that same channel's sample median; rounded public counts and unequal upload ages limit comparisons. These are adjacent formats, not tested matches for this channel.
+1. If All Humans Vanished, How Long Until Earth Erased Every Trace Of Us? — What If — about 7.11x; title formula: The Question. https://www.youtube.com/watch?v=Y7uddd-OtwU
+2. Planet | Sci-Fi Short Film | DUST — DUST — about 6.12x; title formula: Unclassified. https://www.youtube.com/watch?v=5ex-TziGcfA
+3. 096 | Sci-Fi Short Film | DUST — DUST — about 4.51x; title formula: Unclassified. https://www.youtube.com/watch?v=iQ5gf8iVsJ4
+4. Why it’s impossible to go above and below the Solar System — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=lEXocAzb4Ck
+5. What If Earth Became a Type III Civilization? — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=VGLSPU8lprc
+Ranks 4 and 5 tie at the precision of the displayed counts. Formula labels are title-pattern judgments, not explanations of why the videos performed. Unclassified means the tool found no matching formula; it does not mean the title lacks a creative structure.
+One shared observable structure: a single speculative subject or curiosity thread in the packaging. Listings do not establish common scene structure, editing rhythm, CTR or viewer retention. The feasible adaptation here is one ordinary artifact, one impossible rule and one human cost, followed to the existing character choice. Use the scene priorities above as tests of that creative approach.
+Full method, linked sample, saved-evidence paths and limitations: ../EDIT_RESEARCH.md.
+
+COPY-READY IMAGE REQUEST TEMPLATE
+```text
+Create one image for [SCENE ID]. Apply the IMAGE STYLE block, the named character/outfit/prop locks, and this scene's IMAGE brief. Produce one fixed 16:9 still. Leave exact document/screen text for editable overlays in post. Use the NARRATION for context only; do not put narration or EDIT camera instructions into the picture.
+```
+ship it, or change it?

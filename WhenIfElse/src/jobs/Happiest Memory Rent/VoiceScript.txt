@@ -1,0 +1,70 @@
+[FORMAT: Gemini TTS handoff. STYLE lines are non-spoken delivery metadata for the passage that follows; map them to speech_metadata.style. Send only narration and inline pause tags as text. Select the channel's warm Archivist voice in the voice settings. Do not submit this whole file as a verbatim transcript.]
+
+[STYLE: warm, quietly searching; ask the opening question directly and unhurriedly; give the receipt details precise weight]
+What would you lose to keep your home? Lena sold her daughter's first word, but the receipt stayed on the refrigerator. The balance is zero. <short pause> Under payment received: Tess, first word, kitchen. Below it is Lena's instruction: Please leave the description unchanged.
+
+[STYLE: calm and explanatory; articulate the transfer rules cleanly, with natural space between the short sentences]
+In this world, a person can transfer a memory to somebody else. The experience moves; it does not make a copy. Sell a particular afternoon and you can still know where you went. You can keep the photograph. You cannot step back inside that afternoon in your mind. Other afternoons remain yours. Skills remain yours. 
+
+[STYLE: reassuring and exact; soften the delivery before the personal image, with warmth on Mama]
+Lena would still know her daughter. The offer concerned a single moment when Tess was small enough to sit inside the laundry basket, and called her Mama for the first time.
+
+[STYLE: compassionate and grounded; let the financial pressure register through a slightly tighter rhythm]
+Lena was short of the rent after the workshop cut her shifts. Work had resumed, but the next payment would arrive after the due date. She had already asked the landlord for time. He offered a short extension; the wages would still arrive later. Her sister could lend part of the difference. Selling the old sewing machine would cover another part, but that machine also brought in repair work. 
+
+[STYLE: sober and balanced; give each alternative equal weight, with gentle stress on a different hole]
+None of these choices was impossible. Each left a different hole. Moving meant a deposit she did not have.
+
+[STYLE: curious and observant; describe the exchange plainly, with a reserved documentary cadence]
+Vale Exchange stood between a repair shop and a bakery. Its window offered payment for recollections that belonged to somebody else. Iona, the clerk, did not experience a sample. Lena supplied descriptions: a train journey, an afternoon swimming, the first word. The train offer was small. There were many pleasant journeys for sale. The first word attracted a buyer who wanted the experience of being recognized by a child. 
+
+[STYLE: firm but composed; make preference and right clearly distinct, then release the pressure on could refuse]
+That buyer's reason was recorded as a preference, not a right to Lena's life. Lena could refuse every offer and leave.
+
+[STYLE: measured with growing concern; gently stress the remaining rent and the precise boundaries of the event]
+The first-word offer would cover the remaining rent. Lena called it her happiest memory, then asked whether she would lose the whole day. Iona drew a line around the agreed event: the basket, the cup, the word, Lena's immediate response. Breakfast afterward was separate. So was every later time Tess called for her. The form described those boundaries before anything moved. 
+
+[STYLE: quieter and serious; slow slightly on indefinitely and agreement, allowing the permanent cost to register]
+It also warned that a buyer might keep the experience indefinitely. A later return required the buyer's agreement. Earning the money again would not require them to sell it back. <short pause>
+
+[STYLE: intimate and reflective; soften the pace as Lena writes down the small kitchen details]
+Lena went home without signing. She wrote down what happened. Tess had been reaching for the yellow cup. Lena had thought the word was meant for somebody behind her. She had turned, although nobody else was there. 
+
+[STYLE: restrained sadness; distinguish the written account from the lost feeling, keeping the emotion beneath the words]
+Writing preserved an account. It could not preserve the feeling of being the person who heard it. Lena knew that distinction in advance. She read the page once, folded it, and put it with the family photographs. Then she compared the offer with the sewing machine again. One could help pay next month's rent.
+
+[STYLE: composed and sober; allow the decision to feel deliberate, giving chose the memory gentle emphasis]
+The following morning, she chose the memory. <short pause> Iona read the boundaries back. Lena corrected the cup's color on the draft, then signed. The experience moved into the exchange's locked custody until delivery to its buyer. No copy remained behind the counter. Vale paid the agreed amount into Lena's rent account and printed the receipt. 
+
+[STYLE: precise and quietly insistent; emphasize longer version and exactly which moment as the receipt becomes personal]
+The event description had been shortened to childhood memory. Lena asked for the longer version. If she could no longer remember the moment, she wanted the record to say exactly which moment had kept them here.
+
+[STYLE: warm and domestic at first; let the familiar yellow cup open the scene without sentimentality]
+That evening, Tess found the old yellow cup. She was older now and liked stories about the person she had been before she could remember being anyone. Tell me the basket story, she said. Lena knew the answer. She had written it yesterday. She could describe turning toward an empty doorway. 
+
+[STYLE: hushed in volume but fully voiced; let the absence land, then read the admission with gentle honesty]
+But there was no remembered kitchen behind the words. She reached for the folded page, then stopped pretending she had only forgotten a detail. I sold that memory, she told Tess. I still know the story. I cannot remember being there. <short pause>
+
+[STYLE: gentle and careful; state that the memory will not return with sympathetic finality]
+Tess asked whether saying Mama again would bring it back. It would not. Another person could describe the event, too, if anyone else had witnessed it. A recording could show it. Neither could return Lena's first-person memory. Tess looked at the receipt and asked whether she had been sold. 
+
+[STYLE: warm and reassuring; give no a settled ending, and deliver Her daughter belonged to herself with uncomplicated certainty]
+Lena said no. Her daughter belonged to herself. <short pause> An experience from Lena's life had moved to someone else. The distinction mattered to the contract. Saying it aloud mattered more to the small person sitting across the table.
+
+[STYLE: warm, lightly amused; brighten the description of the basket with a small smile in the voice]
+They read Lena's note together. Tess objected to the description of her basket: it sounded much too small. Lena fetched it from the cupboard. It was too small now. Tess tried putting one foot inside and had to hold the table. Lena laughed, then asked her to step out before the handle broke. 
+
+[STYLE: tender and steady; let the smile recede into acceptance, with restrained emphasis on its own]
+This evening would not replace the sold one. It had its own cup, its own awkward movement, its own reason for laughing. Lena would remember it without needing to pretend that something had been restored.
+
+[STYLE: quietly resolute; return to the receipt with clarity, allowing its purpose to settle]
+That is why the receipt stayed on the refrigerator. It did not contain a hidden route back to the first word. It named what Lena had paid, and the home that payment had kept open. She left the account of the old moment in the photograph envelope. The receipt belonged beside the shopping list and Tess's school drawing, among things still happening. 
+
+[STYLE: plain and unflinching; separate the three short factual sentences without rushing or adding a triumphant lift]
+When the workshop wages arrived, she paid the next rent with money. She kept the sewing machine. The buyer kept the memory. The story did not make those costs disappear. <short pause>
+
+[STYLE: bittersweet and reflective; slow slightly on what the first word now represents]
+Lena had once called that moment her happiest. She could still tell you why. On the refrigerator, a child's first word now described something more than a beginning: it described a difficult decision to preserve room for what came next. 
+
+[STYLE: gentle and inviting; turn toward the listener, leaving both choices equally open and the question unresolved]
+If the choice were yours, which would you protect: the memory, or the place where you could make another?

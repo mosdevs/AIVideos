@@ -1,0 +1,230 @@
+Nobody Needed Sleep. The Hotel Was Fully Booked.
+EDIT SCRIPT / IMAGE SCENE PLAN
+Episode 03 | World: WAKE | Source: script.txt | Prepared: December 7, 2026
+
+SCOPE AND TIMING
+21 visual scenes. The complete 972-word source narration is retained in its original order.
+This is a text-anchored visual edit plan. No voiceover, footage, SRT, VTT or aligned transcript was supplied in these folders. Scene numbers and paragraph references are editorial anchors, not audio timecodes. Align each exact narration passage to the final voiceover before cutting or exporting.
+yt-edit: timed DEAD / FILLER / REPEAT detection was not run because these are untimed authored scripts. No dead-air duration, speech-cut percentage, retake finding or measured final runtime is claimed. Retain natural breaths and deliberate reveal pauses when aligning real audio; do not cut a visual hold merely because no words are spoken.
+
+STORY
+Hotel owner Mara follows an invoice for eight uninterrupted hours to discover why healthy, permanently wakeful guests still reserve rooms.
+
+SCENES TO PRIORITIZE FOR CURIOSITY AND SHARING
+These selections are editorial hypotheses, not measured retention results or guaranteed viral scenes.
+Hook reading: The Question / The Impossible Claim: why pay for a room when sleep is optional? Editorial interpretation only.
+- S01 — Opening hook: A hotel booking in a world without necessary sleep is a clear contradiction.
+- S06 — Shareable reveal: The guest rejects the upgrades and asks for fewer things, making the actual service visual.
+- S11 — Boundary test: The signed preference answers the caller without a new rule.
+- S19 — Emotional payoff: The blank purpose field finally reads as the service purchased, rather than missing information.
+Contiguous highlight candidate: S10 through S13. The routine call, the signed refusal and Nessa's uneventful stay make a contiguous miniature about availability. Include the established booking context in any excerpt caption.
+Excerpt length must be measured after audio alignment. Keep necessary rule, agency and outcome context; a highlighted passage is not automatically a finished standalone Short.
+
+EDITORIAL DECISIONS
+- Show the unused bed and changed service before widening into social commentary. The repeated removal requests supply the quiet comic reveal.
+- Stage the routine phone call against the already-established agreement; keep emergency exceptions visible before the caller tests them.
+- Use light, page and bookmark inserts to distinguish time passing from accomplishment. Return to the blank purpose field instead of making rest earn a productivity result.
+
+IMAGE STYLE AND CONTINUITY
+Use this shared style block plus the relevant character/prop locks below and the individual scene IMAGE brief. The IMAGE field describes a still; EDIT describes later editorial work. OVERLAY text is added separately after generation.
+Create one finished 16:9 cinematic 3D documentary reconstruction still. People are pale off-white glossy faceless mannequins with natural proportions, elongated oval heads, subtle molded contours, no visible eyes, mouth or hair, plausible hands and no exposed toy joints. Use textured matte fabric, grounded real-scale sets and props, contact shadows, controlled plastic reflections, motivated window or practical light, deep readable shadows and intentional photographic depth. Use age-appropriate proportions when the scene explicitly includes a child. For object inserts and diagrams omit irrelevant people. Render one fixed visible moment, not a collage or a camera move. Keep the scene's specific outfit, object and geography. Leave document faces and screen areas clean for exact editable type in post; do not bake captions, logos, watermarks or guessed small print into the image.
+Visual references: ../../reference-assets/ImageGenerationStyle.md and ../../reference-assets/MANNEQUIN.md. These documents and their reference stills define the look; attach selected actual references when generating. No reference image inspection or generated-image approval is implied by this text plan.
+- Mara: glossy faceless adult mannequin, olive cardigan; Nessa: distinct adult mannequin, rust jacket. Reception clerk wears muted charcoal. Keep names visually separated from other episodes.
+- Room 6 contains a chair near the window, kettle, book and one remaining bed. The bed stays made throughout Nessa's stay. Remove the monitor and desk before her reservation.
+- Humans need no sleep to stay healthy, but may sleep voluntarily. No exhaustion, health penalty or universal ban on beds.
+- Booking is eight uninterrupted hours with agreed genuine-emergency contact via reception. The door locks from inside; Nessa can leave and choose which routine messages to collect.
+- Privacy is not surveillance: show no camera in the guest room. Free reading-room alternative and staffed reception boundaries remain visible.
+- Keep framing consistent with the 16:9 delivery default. Use character/outfit references for related scenes; repeat the named character lock when sending each separate image request.
+- For any depicted past event, identify an illustrative reconstruction clearly. Do not turn a factual note, room audio trace, personal memory or dream into authenticated real-world footage.
+- One primary image per scene is listed below. Where EDIT calls for an internal close view, derive a clean crop from adequate source resolution or generate a matching insert from the same IMAGE brief and continuity locks.
+- Change crop or editable emphasis at the narrated discovery so a long passage need not remain visually static. Do not invent a camera orbit or a new viewpoint from a single flat image.
+- Keep the opening label A fictional case from The Else Archive readable. This plan adds no new spoken dialogue, music, sound effects or narration.
+
+BEGIN COPY-READY SCENE HANDOFF
+
+S01 — The untouched bed / part 1
+SOURCE: script.txt paragraph 1 | Story function: hook
+PURPOSE: Set up the hotel paradox.
+NARRATION: If you never needed sleep, would you still pay for a hotel? Look at what this guest asked Mara to remove. Humans here stay healthy without sleep, but can still choose it. We will follow one reservation to find what remains useful when the need for a bed disappears.
+IMAGE: Close high-angle view of Room 6's invoice on a bedside table, a perfectly made bed behind it and an empty chair by the window. Cool morning daylight; focus on the room-service line.
+EDIT: Open on the invoice; widen to the untouched bed on 'need for a bed disappears'. Do not begin with an empty branding card.
+OVERLAY (editable, not generated into image): ROOM 6. Opening corner label: A fictional case from The Else Archive; NO NEED FOR SLEEP ≠ NO ABILITY TO SLEEP.
+
+S02 — The wrong renovation / part 1
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Show the failed assumption.
+NARRATION: Mara inherited a small hotel above a bakery. When sleep became optional, she removed half the beds and installed desks. Her advertisements offered another eight productive hours. Guests could already find those almost anywhere. The desks were unused. The beds were unused.
+IMAGE: Wide symmetrical view of an empty hotel room with an unused desk, monitor and made bed; Mara in an olive cardigan stands in the doorway. Broad window light shows ordinary worn furniture and no guests.
+EDIT: Cut on 'removed half the beds'; use a clean layout overlay for the earlier renovation, then return to the unoccupied room.
+OVERLAY (editable, not generated into image): ANOTHER EIGHT PRODUCTIVE HOURS — OLD ADVERTISEMENT.
+
+S03 — The wrong renovation / part 2
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Make the practical problem concrete.
+NARRATION: The bills, which had never shown any interest in sleeping, continued to arrive. Mara considered closing. Then a customer called to ask whether she had a room without a screen. Mara had to check which ones could be unplugged.
+IMAGE: Reception-counter close view: unpaid hotel bills beside an old booking sheet, a telephone and Mara's olive sleeve. A warm counter lamp makes the paper legible; the room behind is quiet and empty.
+EDIT: Cut to the bills at the dry joke; end on the telephone at the request for a room without a screen.
+OVERLAY (editable, not generated into image): REQUEST: ROOM WITHOUT A SCREEN.
+
+S04 — The customer's request / part 1
+SOURCE: script.txt paragraph 3 | Story function: discovery
+PURPOSE: Show availability mistaken for duty.
+NARRATION: The customer was Nessa, who coordinated deliveries for a cooperative. Her office ran around the clock in shifts. The shifts ended; the messages did not. Nobody thought of each request as an intrusion. It would only take a moment, and Nessa was awake.
+IMAGE: Over-shoulder view of Nessa in a rust jacket at a cooperative office desk, her completed shift card next to a phone with stacked neutral message blocks. Cool overhead office light; no readable invented messages.
+EDIT: Cut on 'Nessa'; isolate the ended shift and active message pile in one frame. Keep the body alert rather than exhausted.
+OVERLAY (editable, not generated into image): SHIFT ENDED; MESSAGES CONTINUE.
+
+S05 — The customer's request / part 2
+SOURCE: script.txt paragraph 3 | Story function: discovery
+PURPOSE: Explain why a door matters.
+NARRATION: At home, she shared a small room with someone who taught music remotely. She could turn off her phone. She could not turn a small apartment into somewhere else. What she wanted from Mara was ordinary: a door that closed.
+IMAGE: Wide domestic view of a compact shared room: Nessa in rust sits beside a closed book while a housemate's remote-music workstation occupies the far side. Daylight and layered furniture show limited space without caricature.
+EDIT: Cut at 'At home'; keep both uses of the room visible. Match the doorframe shape into the hotel scene at the end of the passage.
+OVERLAY (editable, not generated into image): None.
+
+S06 — The list of removals / part 1
+SOURCE: script.txt paragraph 4 | Story function: discovery
+PURPOSE: Reveal the real request.
+NARRATION: Mara offered a larger monitor. Nessa asked her to remove the monitor. Mara offered a desk with charging ports. Nessa asked whether the desk could go too. They settled on a chair near the window, a kettle, and a room key.
+IMAGE: Medium-wide Room 6 after the removals: Nessa in rust stands beside a chair, kettle and key, with an empty desk footprint against the wall and a made bed at the edge. Soft window light.
+EDIT: On the repeated removal requests, use labeled editorial silhouettes that disappear individually. Finish on the actual still with chair, kettle and key.
+OVERLAY (editable, not generated into image): REMOVE MONITOR; REMOVE DESK.
+
+S07 — The list of removals / part 2
+SOURCE: script.txt paragraph 4 | Story function: discovery
+PURPOSE: Turn absence into a service.
+NARRATION: The booking form still had a box for the purpose of the visit. Nessa left it blank. Mara almost asked. Instead, she wrote down the actual service: eight uninterrupted hours, with a contact route for a genuine emergency.
+IMAGE: Macro booking form under the reception lamp: purpose box empty, service line beside an ordinary brass Room 6 key. Mara's olive cuff remains outside the writing area; focus favors the empty box.
+EDIT: Cut on 'booking form'; leave the purpose field blank. Move the crop to the service line only when Mara writes what is actually provided.
+OVERLAY (editable, not generated into image): PURPOSE: [leave blank]; SERVICE: EIGHT UNINTERRUPTED HOURS.
+
+S08 — What interruption means / part 1
+SOURCE: script.txt paragraph 5 | Story function: mechanics
+PURPOSE: Establish the limits before the test.
+NARRATION: That sentence needed some small print. The hotel could decline routine calls. It could not suspend other people's rights or conceal a real emergency. Before arriving, Nessa arranged a named colleague to handle the next shift. Her family had the reception number. Mara would knock only for the agreed urgent reasons. If Nessa wanted to leave, she could leave. The door locked from inside.
+IMAGE: Overhead reception-counter view of the agreement, contact card and Room 6 key. Mara's olive sleeve and Nessa's rust sleeve flank the paper. Light from the counter lamp clearly separates routine and urgent contact sections.
+EDIT: Reveal each agreed exception with its narration. Finish on the key at 'door locked from inside'; do not imply confinement.
+OVERLAY (editable, not generated into image): ROUTINE MESSAGES HELD; URGENT CONTACT VIA RECEPTION; GUEST MAY LEAVE.
+
+S09 — What interruption means / part 2
+SOURCE: script.txt paragraph 5 | Story function: mechanics
+PURPOSE: Let the guest own the decision.
+NARRATION: The invoice purchased a service, not permission for Mara to decide what counted as a worthwhile life. Mara adds another sentence after Nessa reads the draft: the guest decides which routine messages to collect at checkout. She will not have to listen to all of them before being allowed to leave. Nessa signs beneath that line. The difference between postponing an obligation and choosing one has become part of the booking.
+IMAGE: Close oblique booking-form view: Nessa's glossy hand with rust cuff rests beside her signature below a new message-collection line. The unchanged blank purpose box remains visible higher on the page.
+EDIT: Reframe from the contact section to the new line on 'guest decides'; hold the signature without adding a compulsory message pile.
+OVERLAY (editable, not generated into image): GUEST CHOOSES ROUTINE MESSAGES TO COLLECT AT CHECKOUT.
+
+S10 — The first held message / part 1
+SOURCE: script.txt paragraph 6 | Story function: test
+PURPOSE: Test the promise.
+NARRATION: During the reservation, a supervisor called. A customer wanted an answer from Nessa specifically. Mara asked whether anyone was in danger. No. Was the named colleague unavailable? Also no. The caller said Nessa would probably prefer to handle it.
+IMAGE: Medium reception view of Mara in olive cardigan with phone at her ear, one hand beside the signed agreement and urgent-contact checklist. A warm lamp isolates the working counter; stairs lead to the guest rooms behind her.
+EDIT: Cut at 'supervisor called'; stay at reception while the criteria are checked. Keep the signed form visible as the reason for the decision.
+OVERLAY (editable, not generated into image): DANGER? NO. COVER COLLEAGUE AVAILABLE? YES.
+
+S11 — The first held message / part 2
+SOURCE: script.txt paragraph 6 | Story function: test
+PURPOSE: Pay off the signed preference.
+NARRATION: Mara looked at the signed form and said the guest had already expressed a preference. She took a message. It was a very small act of hospitality. Upstairs, Nessa turned a page in a book she had begun several months earlier.
+IMAGE: Close reception-counter still: Mara's olive cuff beside a routine message slip and the guest's signed preference. The phone rests in its cradle; a soft pool of lamp light isolates the slip without menace.
+EDIT: Cut to the signature on 'already expressed a preference'; match the slip's rectangle to Nessa's open book on the last sentence.
+OVERLAY (editable, not generated into image): ROUTINE MESSAGE HELD.
+
+S12 — An unmeasured stay / part 1
+SOURCE: script.txt paragraph 7 | Story function: widening
+PURPOSE: Release the demand to accomplish.
+NARRATION: Mara had expected the guest to accomplish something. A book finished, perhaps. A plan, or a new qualification. Nessa did not finish the book. She watched the light move across the wall. She remained awake, then got up and made tea.
+IMAGE: Medium side view of Nessa in rust sitting awake in the window chair, unfinished book open loosely on her lap. A made bed remains background, and a long band of sunlight crosses the plain wall.
+EDIT: Begin with the book; widen to the still guest and shifting-light area when she watches the wall. Keep the book visibly unfinished.
+OVERLAY (editable, not generated into image): None.
+
+S13 — An unmeasured stay / part 2
+SOURCE: script.txt paragraph 7 | Story function: widening
+PURPOSE: Clarify the actual benefit.
+NARRATION: She could have chosen to sleep; her body needed neither option more than the other. The room was useful either way. For those hours, another person's request did not become her task simply because she was conscious enough to hear it.
+IMAGE: Close bedside still life with kettle, cup, Room 6 key and the partly read book; the made bed and empty chair are softly visible behind. Daylight shapes the handle and paper without a health graphic.
+EDIT: Cut on 'could have chosen to sleep'; hold bed and chair in the same composition. End on the closed door boundary at 'task'.
+OVERLAY (editable, not generated into image): AWAKE DOES NOT MEAN AVAILABLE.
+
+S14 — A service others can provide / part 1
+SOURCE: script.txt paragraph 8 | Story function: alternatives
+PURPOSE: Keep alternatives honest.
+NARRATION: The hotel was not the only answer. A public reading room offered free quiet sessions. Some households made their own agreements. At Nessa's cooperative, people were beginning to leave one another alone after a shift ended. Mara put the reading room's opening hours on her counter.
+IMAGE: Reception-counter close view of a free public reading-room card beside the hotel's invoice and opening-hours sheet. Mara's olive sleeve is just visible; warm lamp light treats both options equally.
+EDIT: Cut on 'not the only answer'; reveal the free option before returning to the hotel's service.
+OVERLAY (editable, not generated into image): PUBLIC READING ROOM — FREE QUIET SESSIONS.
+
+S15 — A service others can provide / part 2
+SOURCE: script.txt paragraph 8 | Story function: alternatives
+PURPOSE: Show a real limit to the service.
+NARRATION: Someone might use them instead of buying a room. A closed door with privacy still cost money, and not everyone could afford it. She could acknowledge that without pretending her little hotel could solve the city's housing problem.
+IMAGE: Medium-wide hotel reception: Mara in olive cardigan sets the reading-room card in a clear holder beside an ordinary price list. A modest worn counter and small staircase give the business a believable scale.
+EDIT: Hold both price and free-alternative card together on 'instead'; do not use a triumphant occupancy montage.
+OVERLAY (editable, not generated into image): PRIVACY ROOM: PAID SERVICE; FREE ALTERNATIVE AVAILABLE.
+
+S16 — Who guards the guard / part 1
+SOURCE: script.txt paragraph 9 | Story function: decision
+PURPOSE: Extend the boundary to workers.
+NARRATION: More reservations arrived. A pair wanted to talk somewhere neither had chores. A traveler wanted a room to practice a difficult conversation aloud. Mara was pleased until a clerk asked when reception was allowed to be unavailable. Keeping everyone else's boundary could become another endless shift. They set staffing blocks, recorded handovers, and closed the desk for a short interval when nobody was checking in.
+IMAGE: Overhead reception worktable with staffing blocks, a handover notebook and a clerk's charcoal sleeve pointing at an unstaffed interval. Warm counter light; check-in ledger and duty-contact card remain separate.
+EDIT: Transition from the growing reservation sheet to the rota at the clerk's question. Stop the crop on the protected off-duty block.
+OVERLAY (editable, not generated into image): STAFFING BLOCKS; HANDOVER; DESK CLOSED BETWEEN CHECK-INS.
+
+S17 — Who guards the guard / part 2
+SOURCE: script.txt paragraph 9 | Story function: decision
+PURPOSE: Remove the improvement test.
+NARRATION: Urgent calls had an agreed duty person. Healthy without sleep did not mean employed without an ending. One regular guest later spends an entire reservation doing accounts. Mara does not stop him. On another visit he does nothing visible at all. Both stays cost the same. She removes a proposed line from the advertising that promised customers would return improved. Nobody has agreed to be inspected for improvement at reception.
+IMAGE: Close counter view of a draft hotel advertisement with the improvement promise struck once, beside the duty-contact sheet and two identical-priced invoices. Mara's olive cuff holds the draft flat under a desk lamp.
+EDIT: Emphasize the duty person first; reframe to the crossed-out advertising promise only when Mara removes it.
+OVERLAY (editable, not generated into image): RETURN IMPROVED — [crossed out]; SAME STAY PRICE.
+
+S18 — The line on the bill / part 1
+SOURCE: script.txt paragraph 10 | Story function: payoff
+PURPOSE: Close the transaction plainly.
+NARRATION: When Nessa checked out, Mara asked whether the room had been satisfactory. Nessa said yes and returned the key. The invoice listed the room, the length of stay, and messages held at reception. Under purpose, the box was still blank.
+IMAGE: Eye-level medium reception view: Nessa in rust returns the Room 6 key to Mara in olive. The checkout invoice lies between them, purpose box still blank; warm counter light and calm posture.
+EDIT: Match the check-in counter orientation; cut to the invoice after the key touches the desk. Do not add a satisfaction score.
+OVERLAY (editable, not generated into image): ROOM 6; MESSAGES HELD; PURPOSE: [leave blank].
+
+S19 — The line on the bill / part 2
+SOURCE: script.txt paragraph 10 | Story function: payoff
+PURPOSE: Reveal what the blank means.
+NARRATION: Here is what the reservation had bought: a place where that blank did not require an explanation. The hotel filled because waking hours and available hours had become confused, and some people wanted a practical way to tell them apart.
+IMAGE: Macro of the same checkout invoice from the opening angle, with the purpose field empty and the room-service line complete. Key and folded message slips sit beyond the text area in shallow focus.
+EDIT: Return to S01's paper angle on 'Here is what'; crop from purchased service to the blank field and stop.
+OVERLAY (editable, not generated into image): WAKING HOURS ≠ AVAILABLE HOURS.
+
+S20 — The available room / part 1
+SOURCE: script.txt paragraph 11 | Story function: close
+PURPOSE: Let occupancy look quiet.
+NARRATION: Mara kept one bed in every remaining room. Some guests used them. Some moved a chair closer to the window. The sign outside said fully booked, although the hotel had never contained less activity. Nessa took the unfinished book home.
+IMAGE: Wide Room 6 view after checkout: one made bed, window chair, kettle and no monitor. Foreground doorway frames Mara in olive inspecting the quiet room; soft late daylight.
+EDIT: Cut on 'kept one bed'; use a separate editable occupancy label when the sign is mentioned, while keeping the room inactive.
+OVERLAY (editable, not generated into image): HOTEL: FULLY BOOKED.
+
+S21 — The available room / part 2
+SOURCE: script.txt paragraph 11 | Story function: close
+PURPOSE: Carry the change home.
+NARRATION: Its place marker had moved only a little. At her next shift, a colleague handled the first message without asking whether she had checked it during her stay. Which hours of your day would you keep, even if you no longer needed to sleep?
+IMAGE: Close domestic tabletop: Nessa's rust cuff beside the same unfinished book, its bookmark only slightly advanced, and her next-shift card. Daylight creates a calm, ordinary end frame with room for the question.
+EDIT: Match the book from S12; hold the small bookmark change, then let the viewer question finish over the still.
+OVERLAY (editable, not generated into image): WHICH HOURS WOULD YOU KEEP?
+
+END COPY-READY SCENE HANDOFF
+
+YT-VIRAL RESEARCH BASIS
+Public listing snapshot: December 7, 2026. Sample: 30 latest listed DUST videos and 30 latest listed What If videos. Approximate sampled medians: DUST 154,000 views; What If 380,000 views. Each multiple below is displayed views divided by that same channel's sample median; rounded public counts and unequal upload ages limit comparisons. These are adjacent formats, not tested matches for this channel.
+1. If All Humans Vanished, How Long Until Earth Erased Every Trace Of Us? — What If — about 7.11x; title formula: The Question. https://www.youtube.com/watch?v=Y7uddd-OtwU
+2. Planet | Sci-Fi Short Film | DUST — DUST — about 6.12x; title formula: Unclassified. https://www.youtube.com/watch?v=5ex-TziGcfA
+3. 096 | Sci-Fi Short Film | DUST — DUST — about 4.51x; title formula: Unclassified. https://www.youtube.com/watch?v=iQ5gf8iVsJ4
+4. Why it’s impossible to go above and below the Solar System — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=lEXocAzb4Ck
+5. What If Earth Became a Type III Civilization? — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=VGLSPU8lprc
+Ranks 4 and 5 tie at the precision of the displayed counts. Formula labels are title-pattern judgments, not explanations of why the videos performed. Unclassified means the tool found no matching formula; it does not mean the title lacks a creative structure.
+One shared observable structure: a single speculative subject or curiosity thread in the packaging. Listings do not establish common scene structure, editing rhythm, CTR or viewer retention. The feasible adaptation here is one ordinary artifact, one impossible rule and one human cost, followed to the existing character choice. Use the scene priorities above as tests of that creative approach.
+Full method, linked sample, saved-evidence paths and limitations: ../EDIT_RESEARCH.md.
+
+COPY-READY IMAGE REQUEST TEMPLATE
+```text
+Create one image for [SCENE ID]. Apply the IMAGE STYLE block, the named character/outfit/prop locks, and this scene's IMAGE brief. Produce one fixed 16:9 still. Leave exact document/screen text for editable overlays in post. Use the NARRATION for context only; do not put narration or EDIT camera instructions into the picture.
+```
+ship it, or change it?

@@ -1,0 +1,376 @@
+[
+  {
+    "scene": "S01",
+    "image": "assets/pics/1.jpg",
+    "start": 0.0,
+    "end": 20.133333333333333,
+    "narration": "You have 3 words left today. Your father already has the message in writing. What do you say aloud? Here, each person can speak one hundred words per day. Writing remains unlimited. Nina's ledger records what she said, not everything she communicated.",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1,
+      "x": 0,
+      "y": 0
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S02",
+    "image": "assets/pics/2.jpg",
+    "start": 20.133333333333333,
+    "end": 38.0,
+    "narration": "Follow the ledger from breakfast, and those last three words acquire a place to go. Nina was moving from her father's house into a flat near the river. He had helped measure the furniture and then stopped answering questions about lunch. They were not prevented from talking by the rule.",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1.08,
+      "x": -26,
+      "y": -15
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S03",
+    "image": "assets/pics/3.jpg",
+    "start": 38.0,
+    "end": 54.46666666666667,
+    "narration": "They could write, sign, use a screen, or play a prepared message. They did all of those things. The difficulty was deciding which words Nina wanted her father to hear from her live voice on a day neither of them wanted to call an ending.",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1.1,
+      "x": 20,
+      "y": 0
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S04",
+    "image": "assets/pics/4.jpg",
+    "start": 54.46666666666667,
+    "end": 68.5,
+    "narration": "At breakfast she used twelve. The van arrives after lunch. Please leave the little table for me. She could have written it. She chose speech because he was washing a cup and she was carrying a box.",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1.06,
+      "x": 0,
+      "y": 0
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S05",
+    "image": "assets/pics/5.jpg",
+    "start": 68.5,
+    "end": 86.0,
+    "narration": "Her father nodded and placed a paper label on the table. Twelve used, eighty-eight remaining. The world did not require this particular ledger; Nina liked to keep one on days with many people in them. It made choices visible before the limit made them final for the evening.",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1,
+      "x": 0,
+      "y": 0
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S06",
+    "image": "assets/pics/6.jpg",
+    "start": 86.0,
+    "end": 104.06666666666666,
+    "narration": "She took the tram to collect a key. A route sign had been moved during repairs. She could have checked the map on her phone, but a conductor was already beside her. Does this tram stop near the river market? Eight words. Twenty used altogether.",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1.08,
+      "x": -30,
+      "y": 0
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S07",
+    "image": "assets/pics/7.jpg",
+    "start": 104.06666666666666,
+    "end": 124.53333333333333,
+    "narration": "After that, she sent her father a photograph of the key and a long written note about which boxes could wait. The photograph and the note spent nothing. Nobody had lost the ability to explain a complicated plan simply because their voice had a daily boundary.",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1.1,
+      "x": 10,
+      "y": -15
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S08",
+    "image": "assets/pics/8.jpg",
+    "start": 124.53333333333333,
+    "end": 139.73333333333332,
+    "narration": "At the small workshop where she shared a bench, she left a message for her colleagues. Thank you for keeping my place while I packed. I will still be here on Mondays, and the spare drawer can hold somebody else's tools from the start of next week.",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1.08,
+      "x": -12,
+      "y": -22
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S09",
+    "image": "assets/pics/9.jpg",
+    "start": 139.73333333333332,
+    "end": 157.83333333333334,
+    "narration": "Thirty-one words, bringing the total to fifty-one. She wrote the detailed storage plan afterward. The spoken part was a thank-you she wanted to make while everyone was there. The practical instructions would remain on the drawer when everyone had forgotten which shelf she meant.",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1.08,
+      "x": -15,
+      "y": 12
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S10",
+    "image": "assets/pics/10.jpg",
+    "start": 157.83333333333334,
+    "end": 174.9,
+    "narration": "Back at the house, she found her father had labeled the table but not his own chair. She used twenty-six words. The new place has room for your chair. I know you do not want to move. You can visit without deciding anything about the house today.",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1.07,
+      "x": -20,
+      "y": -15
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S11",
+    "image": "assets/pics/11.jpg",
+    "start": 174.9,
+    "end": 190.93333333333334,
+    "narration": "Seventy-seven used. He wrote that he understood, and then that the chair was comfortable where it was. Both statements could be true. Nina did not spend more words trying to make them mean he had agreed to visit. She left the invitation open.",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1,
+      "x": 0,
+      "y": 0
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S12",
+    "image": "assets/pics/12.jpg",
+    "start": 190.93333333333334,
+    "end": 209.9,
+    "narration": "When the van arrived, Nina gave one instruction aloud. Please take the narrow table upstairs first. The chair can stay downstairs until my father decides where he wants it. Twenty words. Ninety-seven used, three remaining. She showed the movers the address and access instructions in writing.",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1.06,
+      "x": -18,
+      "y": 0
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S13",
+    "image": "assets/pics/13.jpg",
+    "start": 209.9,
+    "end": 233.06666666666666,
+    "narration": "The narrow table left. The chair stayed. Nothing about the limit trapped her father in that room. He had keys, transport, a working phone and an invitation. A chair could remain downstairs because the person who used it had not yet chosen to go upstairs somewhere else.",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1,
+      "x": 0,
+      "y": 0
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S14",
+    "image": "assets/pics/14.jpg",
+    "start": 233.06666666666666,
+    "end": 250.1,
+    "narration": "At the flat, Nina typed everything her father might need: the route, the door number, the spare key arrangement, and where she had put the kettle. She offered to meet him at the tram stop. She could send a synthetic voice reading the whole note.",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1.1,
+      "x": 22,
+      "y": 0
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S15",
+    "image": "assets/pics/15.jpg",
+    "start": 250.1,
+    "end": 271.46666666666664,
+    "narration": "She could wait until midnight on the city's common clock, when everyone's allowance would reset. That was hours away, and nothing disastrous would happen if she waited. This was not a rescue with an artificial shortage of ways to ask for help. It was a quiet evening she wanted to share with someone who was still deciding.",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1,
+      "x": 0,
+      "y": 0
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S16",
+    "image": "assets/pics/14.jpg",
+    "start": 271.46666666666664,
+    "end": 290.06666666666666,
+    "narration": "Her first impulse was to record that she was fine. She did not say it. Thinking and rehearsing silently spent no words. Her father already knew the flat was ready. He had replied to the note with the practical question of whether the spare key worked.",
+    "motion": {
+      "scale_start": 1.14,
+      "scale_end": 1.14,
+      "x": 30,
+      "y": 0
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S17",
+    "image": "assets/pics/16.jpg",
+    "start": 290.06666666666666,
+    "end": 310.8666666666667,
+    "narration": "She answered in writing. Then she opened the voice-message recorder and left it waiting. Three words could not explain their whole afternoon, and did not need to. The unfinished message would ask for a small action now, without asking him to decide what to do with the house.",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1,
+      "x": 0,
+      "y": 0
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S18",
+    "image": "assets/pics/16.jpg",
+    "start": 310.8666666666667,
+    "end": 333.73333333333335,
+    "narration": "She pressed record. Come for tea. Three words. One hundred used. That is the message the empty recording was waiting for. She sent it with the written invitation already above it. Her father could read everything he needed to know, and now could hear the part she had chosen to say.",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1,
+      "x": 0,
+      "y": 0
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S19",
+    "image": "assets/pics/17.jpg",
+    "start": 333.73333333333335,
+    "end": 350.4,
+    "narration": "The file did not magically make him agree. For a while, no reply arrived. Nina unpacked two cups instead of staring at the screen. She had made an invitation, not placed a claim on what he had to do next.",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1,
+      "x": 0,
+      "y": 0
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S20",
+    "image": "assets/pics/18.jpg",
+    "start": 350.4,
+    "end": 368.56666666666666,
+    "narration": "Later, her father appeared with the small cushion from his chair. The chair itself was still at the house. He held up a written question about where to put the cushion, and Nina pointed to the seat beside the table. She did not find a secret extra word.",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1.07,
+      "x": 14,
+      "y": 0
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S21",
+    "image": "assets/pics/19.jpg",
+    "start": 368.56666666666666,
+    "end": 389.3333333333333,
+    "narration": "They made tea, moved the table a little, and used their phones when pointing was insufficient. The ledger stayed at one hundred. The evening continued anyway. His visit was not a decision about forever. It was the answer to the invitation she had actually made.",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1,
+      "x": 0,
+      "y": 0
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  },
+  {
+    "scene": "S22",
+    "image": "assets/pics/20.jpg",
+    "start": 389.3333333333333,
+    "end": 412.3666666666667,
+    "narration": "The ledger begins as an account of a scarce voice. It ends as a record of five ordinary exchanges and one invitation. The writing around it is much longer. If your last three spoken words were a choice rather than a necessity, what would you save them for?",
+    "motion": {
+      "scale_start": 1,
+      "scale_end": 1,
+      "x": 0,
+      "y": 0
+    },
+    "continuity": "Fixed supplied viewpoint; Nina blue/tan, father charcoal; table moves, original chair stays; cushion visits.",
+    "lighting": "Preserved supplied light",
+    "focus": "Preserved optical focus; editable registered surfaces and readable callouts",
+    "continuing_action": "S17/S18 same static plate; cuts follow narration, independent of export boundaries"
+  }
+]

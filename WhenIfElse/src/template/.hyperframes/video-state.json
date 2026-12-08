@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "historyId": "89e5df4e-dc09-4892-9b11-dd8f8362d3c4",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "README.md": {
+      "hash": "eae864d2591c9e28171bbe19697f5d8f34c3287fd7b743821e7d24bef02c912a",
+      "content": "C:\\Users\\Administrator\\.cache\\hyperframes\\history\\89e5df4e-dc09-4892-9b11-dd8f8362d3c4\\blobs\\ea\\eae864d2591c9e28171bbe19697f5d8f34c3287fd7b743821e7d24bef02c912a"
+    },
+    "assets/fonts/Inter-400.woff2": {
+      "hash": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "content": "C:\\Users\\Administrator\\.cache\\hyperframes\\history\\89e5df4e-dc09-4892-9b11-dd8f8362d3c4\\blobs\\89\\8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc"
+    },
+    "assets/fonts/Inter-700.woff2": {
+      "hash": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+      "content": "C:\\Users\\Administrator\\.cache\\hyperframes\\history\\89e5df4e-dc09-4892-9b11-dd8f8362d3c4\\blobs\\6f\\6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491"
+    },
+    "assets/lib/gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "C:\\Users\\Administrator\\.cache\\hyperframes\\history\\89e5df4e-dc09-4892-9b11-dd8f8362d3c4\\blobs\\92\\92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "assets/plate.svg": {
+      "hash": "7c129b6381b47846ef57550d106e42bd47cda22b94d6025ece9bcae6d9d470c9",
+      "content": "C:\\Users\\Administrator\\.cache\\hyperframes\\history\\89e5df4e-dc09-4892-9b11-dd8f8362d3c4\\blobs\\7c\\7c129b6381b47846ef57550d106e42bd47cda22b94d6025ece9bcae6d9d470c9"
+    },
+    "compositions/plate.html": {
+      "hash": "6b20bcd1a32829d0135071a1753cdf87ce281bb35a3115b4a50adfa44457a40f",
+      "content": "C:\\Users\\Administrator\\.cache\\hyperframes\\history\\89e5df4e-dc09-4892-9b11-dd8f8362d3c4\\blobs\\6b\\6b20bcd1a32829d0135071a1753cdf87ce281bb35a3115b4a50adfa44457a40f"
+    },
+    "hyperframes.json": {
+      "hash": "1e98a2259c82b541024f7f8df506450e09676cb5917bbd8bdf8ff7a88115138f",
+      "content": "C:\\Users\\Administrator\\.cache\\hyperframes\\history\\89e5df4e-dc09-4892-9b11-dd8f8362d3c4\\blobs\\1e\\1e98a2259c82b541024f7f8df506450e09676cb5917bbd8bdf8ff7a88115138f"
+    },
+    "index.html": {
+      "hash": "dd05ddf475336b32344c954c7688f4b7c452c9aa7dba7c922a4389f9d03f0b07",
+      "content": "C:\\Users\\Administrator\\.cache\\hyperframes\\history\\89e5df4e-dc09-4892-9b11-dd8f8362d3c4\\blobs\\dd\\dd05ddf475336b32344c954c7688f4b7c452c9aa7dba7c922a4389f9d03f0b07"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "2f0b23c3-b428-4751-84e0-93755850c15d"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "2f0b23c3-b428-4751-84e0-93755850c15d",
+        "scope": "project",
+        "report": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\template\\.hyperframes\\artifacts\\checks\\2f0b23c3-b428-4751-84e0-93755850c15d.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 5,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796672526828,
+        "contentHash": "ddb3088bd39e255b0ae806a2368d0b72da8634adc851a8260273d3fb6b5b76fe",
+        "revision": null,
+        "inputFingerprint": "0cd8fa1f67219fc9c51fafac49ab36b92719265085598f2ae6c3aa9a5d5e6679",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  }
+}

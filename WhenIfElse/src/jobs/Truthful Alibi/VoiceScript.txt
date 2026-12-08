@@ -1,0 +1,67 @@
+[FORMAT: Gemini TTS handoff. STYLE lines are non-spoken delivery metadata for the passage that follows; map them to speech_metadata.style. Send only narration and inline pause tags as text. Select the channel's warm Archivist voice in the voice settings. Do not submit this whole file as a verbatim transcript.]
+
+[STYLE: calmly probing; ask the opening question with precise curiosity, then establish the rule at an even pace]
+If you knew a witness couldn't lie, which question would you stop asking? That gap let Owen leave the interview unchallenged. Nobody here can knowingly lie. Silence, sincere errors and selective answers remain possible. This transcript shows how one true moment came to stand for an entire evening.
+
+[STYLE: observant and factual; present the hall, tin and evacuation in a clear chronological sequence]
+The case begins at a neighborhood hall. Volunteers have collected a cash repair fund in a blue tin. During the evening meeting, a faulty kitchen sensor rings the evacuation bell. Once everyone returns, the hall's caretaker checks the office and finds the tin gone. The meeting minutes record the bell at eight fifteen. 
+
+[STYLE: more deliberate; gently emphasize time of theft and first error so the mistaken assumption is audible]
+On the interview form, someone copies that time into a box headed time of theft. Lea does not cross it out. That is the first error, before Owen says anything. <short pause>
+
+[STYLE: patient and analytical; distinguish the badge record from any claim about intention]
+Owen is the volunteer treasurer. He has office access, and he attended the meeting. The room's door reader records people entering and leaving because the hall charges groups by use. It is an ordinary imperfect record of badge movements, not a machine that knows anyone's intentions. 
+
+[STYLE: slow, clean enumeration; make each time distinct and let three minutes later follow without rushing]
+Owen's lines are simple: entered at eight, left at eight oh five, returned at eight twelve. The bell rang three minutes later. Keep that small list beside the transcript. Lea had both in front of her. 
+
+[STYLE: careful and even; keep the alternative explanations open, then give witnesses confirm precise emphasis]
+The log is useful within its limits. Someone might hold a door for another person. A badge could be carried through by somebody else. Here, witnesses confirm Owen used his own badge on returning. Lea marks that distinction instead of treating a device as a second kind of person who cannot lie.
+
+[STYLE: controlled and exact; separate each question and answer clearly while keeping the same narrator voice]
+She asks whether Owen was in the meeting when the bell rang. Yes. Did anyone see him there? The chair and the person beside him. Did he take any of the repair money out of the building that evening? No. 
+
+[STYLE: quietly uneasy; allow true to land before showing how certainty exceeds what the witnesses confirmed]
+Every answer is true. The chair confirms the first one, and Lea draws a line through Owen's name on her working list. She knows his badge recorded an absence, but treats the witnesses as an answer to it. They have only confirmed his return. <short pause>
+
+[STYLE: balanced and explanatory; acknowledge the usefulness of truthfulness before tracing its limits]
+Truthfulness is genuinely useful here. Lea does not need to wonder whether Owen invented seeing the chair. But that answer cannot tell her where he stood earlier. The original form makes all the answers look equally complete: one question, one line, one space for yes or no. There is nowhere to mark which minutes each answer covers. The certainty comes from the arrangement of the page as much as from the people reading it. 
+
+[STYLE: quieter and pointed; slow slightly on empty interval and explanation, retaining a factual tone]
+An empty interval has acquired the appearance of an explanation.
+
+[STYLE: curious and attentive; let the caretaker's familiar observation begin the change in understanding]
+The hall's caretaker asks for the tin's description to post on a noticeboard. Lea gives her the form. The caretaker points at time of theft. 
+
+[STYLE: plain and exact; distinguish when it disappeared from when she looked, then brighten slightly with recognition]
+She says she does not know when it disappeared. She only knows when she looked. <short pause> Lea checks her notes. The caretaker has said exactly that from the beginning. Nothing new has been discovered about the world. A familiar sentence has finally been allowed its full meaning. Lea puts a question mark beside eight fifteen and reopens the door log.
+
+[STYLE: measured and investigative; articulate the seven-minute interval and each possible route clearly]
+Between eight oh five and eight twelve, Owen was outside the meeting room. That does not prove he took anything. It gives Lea a question she has not asked. The office lies along the same corridor. So does a service cupboard. The front door is farther away. Owen could have moved the tin between those rooms without leaving the building, then returned before the bell. The explanation fits his answers and the badge log. 
+
+[STYLE: restrained and cautious; give possibility gentle stress and finish with an open, investigative cadence]
+It remains a possibility until something besides the shape of a sentence supports it.
+
+[STYLE: quietly tense and focused; make the physical search concrete, then let the discovery register]
+With the caretaker, Lea checks the hall's shared storage spaces under its ordinary access arrangements. Behind folded tablecloths in the service cupboard is the blue tin. The repair money is inside. <short pause> 
+
+[STYLE: firmly analytical; keep where it went separate from who put it there, then soften on the right to decline]
+The discovery answers where it went. It does not, by itself, identify who put it there. Lea brings Owen back and asks him to account for the seven minutes. She explains that he may decline. The inability to lie has never given her the ability to make another person speak.
+
+[STYLE: sober and direct; state the admission plainly, keeping Owen's explanation distinct from approval]
+Owen chooses to answer. He moved the tin. <short pause> The committee had delayed reimbursing volunteers, and he wanted the missing fund to force a reckoning. He had planned to return it after someone noticed. His motive explains his choice without authorizing it. 
+
+[STYLE: sober with contained concern; let the consequences carry weight before calmly examining the selective denial]
+Other volunteers spent the evening searching and suspecting one another. Owen had relied on their knowing he could not lie. Lea had relied on it too. When he said he took no money out of the building, both knew a listener might hear a broader denial. Asked why he did not simply challenge the delayed payments in the meeting, Owen says he expected another postponement. The caretaker produces a reimbursement request that was already awaiting approval. His act interrupted a process that had problems; it did not establish that concealing the fund was the only way to change it.
+
+[STYLE: clear and conclusive; read the complete alibi as a simple sequence the listener can now evaluate]
+Here is the complete alibi. At eight fifteen, Owen was in the meeting. Earlier, he had hidden the fund inside the same building. Nobody had asked a question covering that earlier action. No lie was necessary. <short pause> The hall recovered its money and dealt separately with Owen's conduct and the unpaid claims. 
+
+[STYLE: accountable and reflective; emphasize original questions and incorrect time with steady candor]
+Lea attached the original questions to her final account, including the incorrect time she had accepted. Rewriting only the answers would have made the record neater and the lesson impossible to see.
+
+[STYLE: reflective and precise; return to the transcript, giving smaller and unknown gentle weight]
+The Archive keeps the transcript with its untidy margin. The true word yes has not changed. The question above it has become much smaller. Lea's revised form includes a place for what remains unknown, and a line asking which part of the timeline each answer actually supports. It is less reassuring to look at. It is a better account of what she knows. 
+
+[STYLE: curious and direct; invite a considered answer, leaving a natural rise at the end]
+Which question would you have asked Owen before crossing out his name?

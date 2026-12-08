@@ -1,0 +1,238 @@
+He Bought 30 Years of Experience. He Failed the Interview.
+EDIT SCRIPT / IMAGE SCENE PLAN
+Episode 08 | World: SKILL | Source: script.txt | Prepared: December 7, 2026
+
+SCOPE AND TIMING
+22 visual scenes. The complete 1002-word source narration is retained in its original order.
+This is a text-anchored visual edit plan. No voiceover, footage, SRT, VTT or aligned transcript was supplied in these folders. Scene numbers and paragraph references are editorial anchors, not audio timecodes. Align each exact narration passage to the final voiceover before cutting or exporting.
+yt-edit: timed DEAD / FILLER / REPEAT detection was not run because these are untimed authored scripts. No dead-air duration, speech-cut percentage, retake finding or measured final runtime is claimed. Retain natural breaths and deliberate reveal pauses when aligning real audio; do not cut a visual hold merely because no words are spoken.
+
+STORY
+A buyer with genuine transferred instrument-repair skill fails a coordinator interview because the customer's requirements and team handoff matter as much as his impressive bench work.
+
+SCENES TO PRIORITIZE FOR CURIOSITY AND SHARING
+These selections are editorial hypotheses, not measured retention results or guaranteed viral scenes.
+Hook reading: The Reveal + The Comparison; editorial title-pattern judgment, not a measured explanation of views.
+- S01 — Opening hook: A thirty-year certificate and a failed interview occupy one frame.
+- S10 — Shareable reveal: The original part is safely in an envelope, yet that is precisely the wrong interpretation of the brief.
+- S14 — Explanatory payoff: A passed bench column and two failed coordination columns explain the contradiction without devaluing the skill.
+- S18 — Emotional payoff: Work order first, tool second makes Tomas's changed question visible.
+Contiguous highlight candidate: S08 through S15. A contiguous demonstration of the stated customer goal, the technically good substitution, the wrong handover and the specific assessment result. The excerpt contains both the error and its explanation.
+Excerpt length must be measured after audio alignment. Keep necessary rule, agency and outcome context; a highlighted passage is not automatically a finished standalone Short.
+
+EDITORIAL DECISIONS
+- Show certificate and rejection together from the first image; let the technical repair succeed visibly so the title contradiction is fair.
+- Plant the retain-original requirement at S08 before the substitution and let the envelope expose the misunderstanding at S10. Reuse the front/back work order as the investigative spine.
+- Keep BENCH: PASS legible alongside the failed coordination headings. The smaller job offer and the later question must read as useful next steps, without treating purchased ability as fake or promising future promotion.
+
+IMAGE STYLE AND CONTINUITY
+Use this shared style block plus the relevant character/prop locks below and the individual scene IMAGE brief. The IMAGE field describes a still; EDIT describes later editorial work. OVERLAY text is added separately after generation.
+Create one finished 16:9 cinematic 3D documentary reconstruction still. People are pale off-white glossy faceless mannequins with natural proportions, elongated oval heads, subtle molded contours, no visible eyes, mouth or hair, plausible hands and no exposed toy joints. Use textured matte fabric, grounded real-scale sets and props, contact shadows, controlled plastic reflections, motivated window or practical light, deep readable shadows and intentional photographic depth. Use age-appropriate proportions when the scene explicitly includes a child. For object inserts and diagrams omit irrelevant people. Render one fixed visible moment, not a collage or a camera move. Keep the scene's specific outfit, object and geography. Leave document faces and screen areas clean for exact editable type in post; do not bake captions, logos, watermarks or guessed small print into the image.
+Visual references: ../../reference-assets/ImageGenerationStyle.md and ../../reference-assets/MANNEQUIN.md. These documents and their reference stills define the look; attach selected actual references when generating. No reference image inspection or generated-image approval is implied by this text plan.
+- Proposed cast lock: Tomas wears a charcoal woven work shirt; assistant wears the source-specified teal apron; interviewer wears a muted grey jacket. Use the same generic keyed instrument, test bench, original part, substitute part and parts envelope throughout the exercise.
+- Real bench procedures transfer, with the seller losing precisely those routines. No autobiography, professional relationships, formal qualifications or all-purpose judgment transfer; do not illustrate the purchase as thirty years of shared autobiographical footage.
+- The customer explicitly needs the original mechanism retained in the demonstration instrument, not merely saved in an envelope. Show that sentence before the substitution. The written rubric already includes BENCH / BRIEF / HANDOVER.
+- Tomas fails this coordinator interview; he passes bench technique and later accepts paid supervised bench work. The second assignment is a different customer job, not a secret redo that erases the first assessment.
+- Keep repair images generic and non-instructional. Do not present a hazardous instrument-repair tutorial, real qualification, salary statistic or guaranteed promotion.
+- Keep framing consistent with the 16:9 delivery default. Use character/outfit references for related scenes; repeat the named character lock when sending each separate image request.
+- For any depicted past event, identify an illustrative reconstruction clearly. Do not turn a factual note, room audio trace, personal memory or dream into authenticated real-world footage.
+- One primary image per scene is listed below. Where EDIT calls for an internal close view, derive a clean crop from adequate source resolution or generate a matching insert from the same IMAGE brief and continuity locks.
+- Change crop or editable emphasis at the narrated discovery so a long passage need not remain visually static. Do not invent a camera orbit or a new viewpoint from a single flat image.
+- Keep the opening label A fictional case from The Else Archive readable. This plan adds no new spoken dialogue, music, sound effects or narration.
+
+BEGIN COPY-READY SCENE HANDOFF
+
+S01 — Two verdicts / part 1
+SOURCE: script.txt paragraph 1 | Story function: hook
+PURPOSE: Present the contradiction the story must explain.
+NARRATION: Here is his 30-year skill certificate. The rejection explains what the certificate never claimed to sell. Here, practiced skills can move between people. The seller spent thirty years learning the listed repair routines. Tomas bought the routines, not a work history.
+IMAGE: Overhead still of Tomas's skill certificate beside a workshop assessment on a worn wooden bench. His charcoal cuff enters beside a generic keyed instrument. Neutral work-lamp light keeps the impressive heading and the passed/failed columns equally readable; no real certification seal.
+EDIT: At "Here is his 30-year skill certificate. The...", cut to the full still and hold the certificate beside assessment clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): A fictional case from The Else Archive; 30 YEARS / BENCH: PASS / COORDINATION: FAIL
+
+S02 — What he could do / part 1
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Prove that the purchased technique works.
+NARRATION: The reason for the rejection sits on a work order, so begin there. Tomas had applied to coordinate repairs at a community instrument workshop. At the test bench, he aligned a sticking key mechanism with steady hands. He replaced a worn pad and adjusted the spring until the movement was clean.
+IMAGE: Bench-level close view of Tomas's charcoal-clad forearms making one controlled adjustment on a generic keyed instrument. An interviewer's grey sleeve rests beside a rubric. Bright task light gives the metal and pad contact convincing detail; avoid an instructive step-by-step mechanism diagram.
+EDIT: At "The reason for the rejection sits on...", cut to this still. Begin on the full composition, then make one restrained crop toward the steady hands at the test bench; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S03 — What he could do / part 2
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Separate real ability from a borrowed autobiography.
+NARRATION: These were genuine skills. The purchased routines worked. He did not need to pretend to remember the lessons in which their previous owner had learned them. The interviewer watched the mechanism settle and put a mark in the first column.
+IMAGE: Close still of the settled instrument mechanism beside the first checked assessment column. Tomas's charcoal cuff and the interviewer's grey cuff stay at opposite edges. Neutral workshop light makes the clean mechanism and ordinary checkmark sharp together; no floating remembered classroom scenes.
+EDIT: At "These were genuine skills. The purchased routines...", cut to this still. Begin on the full composition, then make one restrained crop toward the checked bench-technique column; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): BENCH TECHNIQUE: PASS
+
+S04 — The actual purchase / part 1
+SOURCE: script.txt paragraph 3 | Story function: body
+PURPOSE: Bound the purchase to listed procedures.
+NARRATION: His certificate listed the transferred procedures one by one. The seller would no longer be able to perform those particular routines without learning them again. Tomas had read that part carefully. The large heading called the package thirty years of experience.
+IMAGE: Macro of the certificate's itemized bench routines beneath its large thirty-year heading, lying beside a signed transfer inventory. Tomas's charcoal-cuffed hand holds the page flat. A work lamp reveals paper and ink; show ordinary editable list typography rather than magical skill icons.
+EDIT: At "His certificate listed the transferred procedures one...", cut to this still. Begin on the full composition, then make one restrained crop toward the procedure inventory; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): PRACTICED BENCH TECHNIQUES
+
+S05 — The actual purchase / part 2
+SOURCE: script.txt paragraph 3 | Story function: body
+PURPOSE: Expose the gap between a headline and its scope.
+NARRATION: Beneath it, the smaller description said practiced bench techniques. It did not contain the seller's childhood, professional friendships, customer history, or every decision the seller had ever made. The transaction was real. Its headline was simply much easier to carry in your head than its inventory.
+IMAGE: Still of the full certificate on the bench, with clear room around the heading and smaller inventory. A closed personal-photo album and plain contacts notebook sit outside its boundary as editorial props, without source memories displayed. Neutral task light keeps the inventory dominant.
+EDIT: At "Beneath it, the smaller description said practiced...", cut to this still. Begin on the full composition, then make one restrained crop toward the bounded inventory; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): TRANSFERS: LISTED ROUTINES / EXCLUDES: WORK HISTORY, RELATIONSHIPS, QUALIFICATIONS
+
+S06 — What the job required / part 1
+SOURCE: script.txt paragraph 4 | Story function: body
+PURPOSE: Establish the coordinator role before judging it.
+NARRATION: The coordinator's posting had also been specific. Repair work was one part of the role. Another was agreeing what the customer needed, allocating parts, and leaving the next worker a usable record. Tomas had spent years handling stock at a different business.
+IMAGE: Overhead of the job posting and familiar rubric beside the keyed instrument and a parts tray. Tomas's charcoal cuff points to three headings on the page. Cool workshop daylight gives even legibility, avoiding a concealed back-page condition or surprise test reveal.
+EDIT: At "The coordinator's posting had also been specific...", cut to this still. Begin on the full composition, then make one restrained crop toward the three advertised responsibilities; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): BENCH / BRIEF / HANDOVER
+
+S07 — What the job required / part 2
+SOURCE: script.txt paragraph 4 | Story function: body
+PURPOSE: Show that the same assessment applies from the beginning.
+NARRATION: He expected that experience, combined with the bought routines, would be enough. It was a reasonable possibility to test. It was not something the certificate could settle. The workshop gave him the same written exercise and rating headings used for its other applicants. No surprise criterion was waiting behind the door.
+IMAGE: Medium tabletop still of Tomas seated at the test bench with the complete written exercise and three-column rating sheet plainly before him. Grey-jacket interviewer sits across; the teal-apron assistant remains beyond. Neutral daylight makes all pages visible, without ominous hidden paperwork.
+EDIT: At "He expected that experience, combined with the...", cut to the full still and hold the exercise and rating sheet clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): SAME EXERCISE / SAME HEADINGS
+
+S08 — The customer's sentence / part 1
+SOURCE: script.txt paragraph 5 | Story function: body
+PURPOSE: Plant the original-part requirement before the error.
+NARRATION: The exercise involved an instrument due for a community demonstration. A supplied substitute part would make the mechanism smoother. The customer's work order asked the shop to retain the original part for the demonstration, where its worn motion would help explain an old playing technique.
+IMAGE: Close overhead of a work order beside an original worn part and a smoother substitute in separate bench trays. Tomas's charcoal cuff is just outside the instruction line. Task light keeps the requested demonstration goal and original part in one sharp plane.
+EDIT: At "The exercise involved an instrument due for...", cut to this still. Begin on the full composition, then make one restrained crop toward the retain-original requirement; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): RETAIN THE ORIGINAL PART FOR THE DEMONSTRATION
+
+S09 — The customer's sentence / part 2
+SOURCE: script.txt paragraph 5 | Story function: body
+PURPOSE: Show the overlooked consultation step.
+NARRATION: If that requirement could not be met, the coordinator was to contact the customer before substituting anything. The instruction was on the front page. The reverse held the handover section. Tomas read the repair description and began measuring. He had noticed the words. He had not yet made them the goal.
+IMAGE: Oblique work-order insert with the customer's substitution condition visible on the front page and handover section turned partly underneath. Tomas's measuring tool rests beside the page. Work-lamp light reveals the paper thickness and text; focus on the required contact-before-substitution sentence.
+EDIT: At "If that requirement could not be met...", cut to this still. Begin on the full composition, then make one restrained crop toward the consultation instruction; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): CONTACT THE CUSTOMER BEFORE SUBSTITUTING
+
+S10 — A good repair to the wrong brief / part 1
+SOURCE: script.txt paragraph 6 | Story function: body
+PURPOSE: Make a technically good repair visibly miss its brief.
+NARRATION: He fitted the substitute part. The instrument responded beautifully. When a workshop assistant asked whether the original needed to be retained, Tomas said he would keep it in the parts envelope. That answered a different question. Keeping the removed piece was not the same as leaving it in the instrument for a demonstration.
+IMAGE: Bench close-up of the installed smooth substitute in the instrument while the removed original rests in a labeled parts envelope. Tomas wears charcoal; the assistant's teal-apron edge appears nearby. Task light makes both locations clear, with the retain-original work order still beside them.
+EDIT: At "He fitted the substitute part. The instrument...", cut to the full still and hold the original part in envelope clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): KEPT IN ENVELOPE ≠ RETAINED IN THE INSTRUMENT
+
+S11 — A good repair to the wrong brief / part 2
+SOURCE: script.txt paragraph 6 | Story function: body
+PURPOSE: Keep the assistant's role transparent and fair.
+NARRATION: The assistant did not secretly sabotage the test or conceal an answer. She recorded the exchange and let him complete the task. In a real assignment she would have paused the handoff. Here, the object stayed on the test bench.
+IMAGE: Medium test-bench view of the teal-apron assistant recording the exchange on a clipboard while Tomas in charcoal completes the object. The interviewer in grey remains at the same table. Broad neutral light, restrained poses and all paperwork in view; no concealed trick or sabotaged tool.
+EDIT: At "The assistant did not secretly sabotage the...", cut to this still. Begin on the full composition, then make one restrained crop toward the assistant's observation note; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S12 — The second page / part 1
+SOURCE: script.txt paragraph 7 | Story function: body
+PURPOSE: Turn the performance claim back toward the customer goal.
+NARRATION: The handover page asked what had changed and whether the customer's approval had been obtained. Tomas wrote that performance was improved. The interviewer asked improved for which purpose. Only then did he turn back to the first page. The new mechanism was better at the task he had selected.
+IMAGE: Macro of the reversed work order with Tomas's handover entry beside the interviewer's grey-cuffed hand. The first-page demonstration request remains visible along the fold. Work-lamp light keeps the note and requested purpose legible together; instrument softly beyond.
+EDIT: At "The handover page asked what had changed...", cut to this still. Begin on the full composition, then make one restrained crop toward the handover performance claim; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): PERFORMANCE IMPROVED / IMPROVED FOR WHICH PURPOSE?
+
+S13 — The second page / part 2
+SOURCE: script.txt paragraph 7 | Story function: body
+PURPOSE: Show that fixing the object cannot undo the assessment.
+NARRATION: It was worse at the specific demonstration someone had requested. He could reinstall the original, and offered to do so. That would repair the test object. It would not change what the exercise had revealed about how he was using information from other people.
+IMAGE: Still of Tomas's charcoal-clad hand beside the removable substitute and preserved original, with the work order open to the demonstration requirement. The instrument stays on the test bench. Neutral light reveals all parts accounted for; no customer is shown receiving a wrong repair.
+EDIT: At "It was worse at the specific demonstration...", cut to this still. Begin on the full composition, then make one restrained crop toward the original and substitute parts; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): TEST OBJECT CAN BE RESTORED
+
+S14 — What failed / part 1
+SOURCE: script.txt paragraph 8 | Story function: decision
+PURPOSE: Explain the specific failure instead of condemning the person.
+NARRATION: The interviewer showed him the completed headings. Bench technique passed. Interpreting the brief and coordinating the handover did not. That was why he had failed this interview for this role. It did not prove that purchased skill was worthless or that Tomas could never become a coordinator.
+IMAGE: Overhead assessment beside the certificate: one passed heading and two failed headings are aligned for comparison. Tomas's charcoal cuffs rest below the documents. Even task light gives each result equal clarity; leave out a large blanket rejection stamp across the person's name.
+EDIT: At "The interviewer showed him the completed headings...", cut to the full still and hold the three assessment results clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): BENCH: PASS / BRIEF: FAIL / HANDOVER: FAIL
+
+S15 — What failed / part 2
+SOURCE: script.txt paragraph 8 | Story function: decision
+PURPOSE: Let Tomas read the gap without defending the headline.
+NARRATION: It showed a gap between a package of procedures and the particular responsibility he had applied to carry. He asked to see the rubric again. This time he read it without trying to fit it around the impressive thing he could already do.
+IMAGE: Medium-close of Tomas in his charcoal work shirt seated quietly at the workshop desk, looking down toward the complete rubric. The certificate is visible but secondary. Soft side daylight shapes the blank head and cloth folds; focus on his open hands beside the assessment.
+EDIT: At "It showed a gap between a package...", cut to the full still and hold the unobscured rubric clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): None.
+
+S16 — The offer he nearly refused / part 1
+SOURCE: script.txt paragraph 9 | Story function: decision
+PURPOSE: Make the smaller offer a real emotional decision.
+NARRATION: The workshop did not offer him the coordinator position. It did have a paid bench opening, supervised by the person responsible for customer briefs. Tomas nearly refused. He had spent money expecting to arrive further along, and the smaller title made the purchase feel smaller too.
+IMAGE: Top-down still of a paid bench-role offer beside the coordinator assessment and certificate. Tomas's charcoal-cuffed hand holds the offer at one edge rather than signing yet. Warm work-lamp light makes the smaller title and supervision line readable without invented salary amounts.
+EDIT: At "The workshop did not offer him the...", cut to this still. Begin on the full composition, then make one restrained crop toward the paid bench-role offer; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): PAID BENCH ROLE / SUPERVISED CUSTOMER BRIEFS
+
+S17 — The offer he nearly refused / part 2
+SOURCE: script.txt paragraph 9 | Story function: decision
+PURPOSE: Match the new role to the ability actually purchased.
+NARRATION: Then he compared the job with the actual inventory on his certificate. This was work for which the new ability was immediately useful. He would still have to learn the workshop's records, parts system and ways of consulting customers. None of that made his steady hands disappear.
+IMAGE: Close still of the bench offer aligned beside the certificate's procedure inventory, with a plain workshop records folder beyond. Tomas's charcoal sleeve enters from below. Neutral task light keeps the matching routine names and the new learning folder distinct; no purchased skill disappears.
+EDIT: At "Then he compared the job with the...", cut to this still. Begin on the full composition, then make one restrained crop toward the inventory beside bench offer; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): USEFUL ABILITY / FURTHER LEARNING
+
+S18 — A different question / part 1
+SOURCE: script.txt paragraph 10 | Story function: payoff
+PURPOSE: Show a better question preceding tool choice.
+NARRATION: He accepted the bench role. On his next assignment, he placed the work order beside the instrument before choosing a tool. The customer wanted a stiff action preserved for a particular player. Tomas asked which part of the stiffness mattered. The coordinator checked, and together they identified a smaller repair that kept it.
+IMAGE: Bench-level medium still of Tomas in charcoal with a new customer work order placed between his resting hands and an unopened tool roll. The coordinator's grey sleeve indicates the requested part. Work-lamp light highlights paper first, instrument second, with the specified original mechanism still fitted.
+EDIT: At "He accepted the bench role. On his...", cut to this still. Begin on the full composition, then make one restrained crop toward the work order before tool roll; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S19 — A different question / part 2
+SOURCE: script.txt paragraph 10 | Story function: payoff
+PURPOSE: Let ability serve the agreed purpose.
+NARRATION: This time, his technical ability served the requested result. The certificate had supplied a useful way to act. A question supplied the missing reason for choosing that action. He could practice both, but they had not arrived through the same transaction.
+IMAGE: Close still of the second assignment's instrument with the requested stiff action preserved and only the smaller agreed repair marked on its work sheet. Tomas's charcoal cuff rests beside the original part. Neutral light keeps the work order and mechanism sharp without a detailed repair tutorial.
+EDIT: At "This time, his technical ability served the...", cut to this still. Begin on the full composition, then make one restrained crop toward the preserved specified mechanism; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): ASK THE PURPOSE / SELECT THE ACTION
+
+S20 — Thirty years on paper / part 1
+SOURCE: script.txt paragraph 11 | Story function: return
+PURPOSE: Retain both success and failure as working references.
+NARRATION: The certificate remained on the shelf above his bench. Tomas did not tear it up or alter the heading. Under it he placed the assessment with its two failed columns, where he could find it before applying again.
+IMAGE: Medium-wide of Tomas's occupied bench with the thirty-year certificate and three-column assessment displayed together above it. His charcoal shirt and teal-apron colleague remain recognizable. Warm workshop light gives the two documents and well-used tools equal weight; neither page is torn or hidden.
+EDIT: At "The certificate remained on the shelf above...", cut to this still. Begin on the full composition, then make one restrained crop toward the certificate and assessment together; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S21 — Thirty years on paper / part 2
+SOURCE: script.txt paragraph 11 | Story function: return
+PURPOSE: Leave the next year open rather than promise a promotion.
+NARRATION: The seller's thirty years had shaped the routines he now possessed. His own next year would include mistakes, customers, colleagues, and decisions that no one had sold him. The file gives no date for a second interview. A beginning does not need to pretend to be a guaranteed promotion.
+IMAGE: Quiet workshop medium view of Tomas in charcoal at a lived-in bench with work orders, parts system folder and certificate overhead. A blank future application folder sits closed to the side. Soft daylight illuminates daily work, not a staged second-interview acceptance.
+EDIT: At "The seller's thirty years had shaped the...", cut to the full still and hold the ordinary work orders clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): None.
+
+S22 — The inventory / part 1
+SOURCE: script.txt paragraph 12 | Story function: close
+PURPOSE: Return the certificate to a valuable, bounded inventory.
+NARRATION: At first, the certificate looked like a shortcut around a working life. At the end, it reads as an inventory: valuable, specific, and incomplete. What part of a job would you want someone to demonstrate even if they had already bought the technical skill?
+IMAGE: Macro of the certificate's readable procedure list with the assessment partly visible below on the same shelf. Worn paper and wood are lit by the task lamp; no figure is required. Leave a clean side margin for the final competence question, retaining the original heading.
+EDIT: At "At first, the certificate looked like a...", cut to the full still and hold the procedure inventory clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): WHAT THIS TRANSFERS
+
+END COPY-READY SCENE HANDOFF
+
+YT-VIRAL RESEARCH BASIS
+Public listing snapshot: December 7, 2026. Sample: 30 latest listed DUST videos and 30 latest listed What If videos. Approximate sampled medians: DUST 154,000 views; What If 380,000 views. Each multiple below is displayed views divided by that same channel's sample median; rounded public counts and unequal upload ages limit comparisons. These are adjacent formats, not tested matches for this channel.
+1. If All Humans Vanished, How Long Until Earth Erased Every Trace Of Us? — What If — about 7.11x; title formula: The Question. https://www.youtube.com/watch?v=Y7uddd-OtwU
+2. Planet | Sci-Fi Short Film | DUST — DUST — about 6.12x; title formula: Unclassified. https://www.youtube.com/watch?v=5ex-TziGcfA
+3. 096 | Sci-Fi Short Film | DUST — DUST — about 4.51x; title formula: Unclassified. https://www.youtube.com/watch?v=iQ5gf8iVsJ4
+4. Why it’s impossible to go above and below the Solar System — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=lEXocAzb4Ck
+5. What If Earth Became a Type III Civilization? — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=VGLSPU8lprc
+Ranks 4 and 5 tie at the precision of the displayed counts. Formula labels are title-pattern judgments, not explanations of why the videos performed. Unclassified means the tool found no matching formula; it does not mean the title lacks a creative structure.
+One shared observable structure: a single speculative subject or curiosity thread in the packaging. Listings do not establish common scene structure, editing rhythm, CTR or viewer retention. The feasible adaptation here is one ordinary artifact, one impossible rule and one human cost, followed to the existing character choice. Use the scene priorities above as tests of that creative approach.
+Full method, linked sample, saved-evidence paths and limitations: ../EDIT_RESEARCH.md.
+
+COPY-READY IMAGE REQUEST TEMPLATE
+```text
+Create one image for [SCENE ID]. Apply the IMAGE STYLE block, the named character/outfit/prop locks, and this scene's IMAGE brief. Produce one fixed 16:9 still. Leave exact document/screen text for editable overlays in post. Use the NARRATION for context only; do not put narration or EDIT camera instructions into the picture.
+```
+ship it, or change it?

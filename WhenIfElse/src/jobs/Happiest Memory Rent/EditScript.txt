@@ -1,0 +1,237 @@
+She Paid Rent With Her Happiest Memory
+EDIT SCRIPT / IMAGE SCENE PLAN
+Episode 01 | World: MEMORY | Source: script.txt | Prepared: December 7, 2026
+
+SCOPE AND TIMING
+22 visual scenes. The complete 995-word source narration is retained in its original order.
+This is a text-anchored visual edit plan. No voiceover, footage, SRT, VTT or aligned transcript was supplied in these folders. Scene numbers and paragraph references are editorial anchors, not audio timecodes. Align each exact narration passage to the final voiceover before cutting or exporting.
+yt-edit: timed DEAD / FILLER / REPEAT detection was not run because these are untimed authored scripts. No dead-air duration, speech-cut percentage, retake finding or measured final runtime is claimed. Retain natural breaths and deliberate reveal pauses when aligning real audio; do not cut a visual hold merely because no words are spoken.
+
+STORY
+A rent receipt lists Tess's first word as Lena's payment. Faced with a shortfall, Lena must decide which experience she can live without; the paid receipt eventually becomes a record of a choice rather than a way to recover what she sold.
+
+SCENES TO PRIORITIZE FOR CURIOSITY AND SHARING
+These selections are editorial hypotheses, not measured retention results or guaranteed viral scenes.
+Hook reading: The Question / The Impossible Claim: a familiar housing need paid with one intimate event; editorial classification only.
+- S01 — Opening hook: A daughter first word listed as rent payment gives the impossible rule a familiar cost.
+- S13 — Shareable reveal: Lena asks to keep the precise receipt wording because the ordinary record will outlast access to the event.
+- S17 — Central dilemma: Tess asks if she was sold; the person-versus-experience distinction becomes emotionally necessary.
+- S19 — Emotional payoff: A new awkward basket evening shows ongoing life without undoing the sacrifice.
+Contiguous highlight candidate: S14 through S19. This contiguous family exchange includes the honest explanation, Tess concern and a new memory; it offers a complete emotional turn instead of a disconnected shock line.
+Excerpt length must be measured after audio alignment. Keep necessary rule, agency and outcome context; a highlighted passage is not automatically a finished standalone Short.
+
+EDITORIAL DECISIONS
+- Open on the actual receipt detail and return to that exact framing, gradually widening to the home it helped preserve.
+- Show alternatives and the unsigned first visit before commitment. The decision is difficult because the work tool and the experience each have value.
+- Make the emotional reveal Lena honest distinction between knowing the story and remembering being there. End with a genuinely new basket moment, without a recovery effect.
+
+IMAGE STYLE AND CONTINUITY
+Use this shared style block plus the relevant character/prop locks below and the individual scene IMAGE brief. The IMAGE field describes a still; EDIT describes later editorial work. OVERLAY text is added separately after generation.
+Create one finished 16:9 cinematic 3D documentary reconstruction still. People are pale off-white glossy faceless mannequins with natural proportions, elongated oval heads, subtle molded contours, no visible eyes, mouth or hair, plausible hands and no exposed toy joints. Use textured matte fabric, grounded real-scale sets and props, contact shadows, controlled plastic reflections, motivated window or practical light, deep readable shadows and intentional photographic depth. Use age-appropriate proportions when the scene explicitly includes a child. For object inserts and diagrams omit irrelevant people. Render one fixed visible moment, not a collage or a camera move. Keep the scene's specific outfit, object and geography. Leave document faces and screen areas clean for exact editable type in post; do not bake captions, logos, watermarks or guessed small print into the image.
+Visual references: ../../reference-assets/ImageGenerationStyle.md and ../../reference-assets/MANNEQUIN.md. These documents and their reference stills define the look; attach selected actual references when generating. No reference image inspection or generated-image approval is implied by this text plan.
+- Lena wears a rust knitted cardigan. Iona wears charcoal knit at Vale Exchange. Tess is a school-age child mannequin with age-appropriate proportions; show hands and posture rather than adult anatomy at smaller scale.
+- Recurring objects: yellow cup, small laundry basket, sewing machine, photograph envelope and refrigerator receipt. The receipt always names Tess, first word, kitchen and retains Please leave the description unchanged.
+- Only one bounded first-word experience transfers. Facts, photographs, skills, affection, later memories and Tess herself remain; no experiential sample, hidden copy or automatic refund.
+- Any basket-and-cup vignette illustrates an account rather than objective playback. The new basket evening does not restore the sold moment. Buyer still holds the memory at the ending.
+- Keep framing consistent with the 16:9 delivery default. Use character/outfit references for related scenes; repeat the named character lock when sending each separate image request.
+- For any depicted past event, identify an illustrative reconstruction clearly. Do not turn a factual note, room audio trace, personal memory or dream into authenticated real-world footage.
+- One primary image per scene is listed below. Where EDIT calls for an internal close view, derive a clean crop from adequate source resolution or generate a matching insert from the same IMAGE brief and continuity locks.
+- Change crop or editable emphasis at the narrated discovery so a long passage need not remain visually static. Do not invent a camera orbit or a new viewpoint from a single flat image.
+- Keep the opening label A fictional case from The Else Archive readable. This plan adds no new spoken dialogue, music, sound effects or narration.
+
+BEGIN COPY-READY SCENE HANDOFF
+
+S01 — The impossible payment / part 1
+SOURCE: script.txt paragraph 1 | Story function: hook
+PURPOSE: The receipt names an impossible rent payment.
+NARRATION: What would you lose to keep your home? Lena sold her daughter's first word, but the receipt stayed on the refrigerator. The balance is zero. Under payment received: Tess, first word, kitchen. Below it is Lena's instruction: Please leave the description unchanged.
+IMAGE: Macro refrigerator still of a rent receipt pinned beside a child school drawing, Lena rust-cardigan cuff holding its lower corner. A yellow cup sits on the kitchen counter below. Window light makes the payment row and unchanged-description instruction the sharp focal plane.
+EDIT: Cut on "What would you lose to keep your..."; Begin on the payment detail; widen only enough to establish the home.
+OVERLAY (editable, not generated into image): A fictional case from The Else Archive. BALANCE 0; Tess, first word, kitchen; Please leave the description unchanged.
+
+S02 — What moves / part 1
+SOURCE: script.txt paragraph 2 | Story function: rule / turn
+PURPOSE: Transfer moves one experience without copying.
+NARRATION: In this world, a person can transfer a memory to somebody else. The experience moves; it does not make a copy. Sell a particular afternoon and you can still know where you went. You can keep the photograph.
+IMAGE: Fixed overhead explanatory still: one event card lies between two plain person markers, while a photograph and several separate memory cards remain beside the donor. A lamp makes paper edges tactile against dark wood. No glowing brain or copied event appears.
+EDIT: Cut on "In this world, a person can transfer..."; Use one editable transfer arrow with the rule sentence; retain all other cards in place.
+OVERLAY (editable, not generated into image): ONE EXPERIENCE; NO COPY. FACTS AND PHOTOGRAPHS REMAIN.
+
+S03 — What moves / part 2
+SOURCE: script.txt paragraph 2 | Story function: rule / turn
+PURPOSE: The item is one first-word moment.
+NARRATION: You cannot step back inside that afternoon in your mind. Other afternoons remain yours. Skills remain yours. Lena would still know her daughter. The offer concerned a single moment when Tess was small enough to sit inside the laundry basket, and called her Mama for the first time.
+IMAGE: Single object vignette of a small laundry basket and yellow cup on a kitchen floor, Lena rust-cardigan sleeve at the frame edge. Soft morning window light highlights the cup handle and basket weave. No replay screen or reconstructed spoken child face appears.
+EDIT: Cut on "You cannot step back inside that afternoon..."; Hold the bounded objects; clarify this is an illustration of the described event.
+OVERLAY (editable, not generated into image): ILLUSTRATION OF THE DESCRIBED EVENT.
+
+S04 — The shortage / part 1
+SOURCE: script.txt paragraph 3 | Story function: person / objective
+PURPOSE: Income timing creates the shortage.
+NARRATION: Lena was short of the rent after the workshop cut her shifts. Work had resumed, but the next payment would arrive after the due date. She had already asked the landlord for time. He offered a short extension; the wages would still arrive later.
+IMAGE: Overhead kitchen table still of a pay calendar, rent due notice and short-extension message beside Lena rust sleeves. A sewing machine stands in depth. Warm household light focuses on the gap between due date and expected wages without inventing sums.
+EDIT: Cut on "Lena was short of the rent after..."; Move the crop between the two dates; stop on the remaining gap.
+OVERLAY (editable, not generated into image): RENT DUE / WAGES LATER.
+
+S05 — The shortage / part 2
+SOURCE: script.txt paragraph 3 | Story function: person / objective
+PURPOSE: Available alternatives each have a cost.
+NARRATION: Her sister could lend part of the difference. Selling the old sewing machine would cover another part, but that machine also brought in repair work. None of these choices was impossible. Each left a different hole. Moving meant a deposit she did not have.
+IMAGE: Medium table-level still of Lena in rust beside a sister loan note, sewing machine and moving-deposit sheet. The yellow cup sits nearest her hand. Window light keeps the useful machine materially convincing and the alternatives equally visible.
+EDIT: Cut on "Her sister could lend part of the..."; Hold all three alternatives before cropping to the work tool.
+OVERLAY (editable, not generated into image): PARTIAL LOAN / SELL WORK TOOL / MOVING DEPOSIT.
+
+S06 — The offers / part 1
+SOURCE: script.txt paragraph 4 | Story function: first discovery
+PURPOSE: Vale values descriptions rather than previews.
+NARRATION: Vale Exchange stood between a repair shop and a bakery. Its window offered payment for recollections that belonged to somebody else. Iona, the clerk, did not experience a sample. Lena supplied descriptions: a train journey, an afternoon swimming, the first word. The train offer was small.
+IMAGE: Medium-wide Vale Exchange still: charcoal-knit Iona stands behind a wood counter, rust-cardigan Lena opposite with three offer slips. A bakery window is visible beyond the shop entrance. Cool daylight and a desk lamp focus on the ordinary paperwork.
+EDIT: Cut on "Vale Exchange stood between a repair shop..."; Cut to counter descriptions; keep all memory-preview imagery absent.
+OVERLAY (editable, not generated into image): TRAIN JOURNEY / SWIMMING / FIRST WORD. DESCRIPTIONS ONLY.
+
+S07 — The offers / part 2
+SOURCE: script.txt paragraph 4 | Story function: first discovery
+PURPOSE: A buyer preference creates the larger offer.
+NARRATION: There were many pleasant journeys for sale. The first word attracted a buyer who wanted the experience of being recognized by a child. That buyer's reason was recorded as a preference, not a right to Lena's life. Lena could refuse every offer and leave.
+IMAGE: Close overhead counter view of three valuation slips, the first-word description nearer Lena rust cuff and the train slip farther away. Iona charcoal sleeve remains withdrawn. Task-lamp light makes the offers readable while the shop exit stays soft in depth.
+EDIT: Cut on "There were many pleasant journeys for sale...."; Crop toward the first-word offer only as the buyer preference is stated.
+OVERLAY (editable, not generated into image): BUYER PREFERENCE; OFFER MAY BE REFUSED.
+
+S08 — The boundary / part 1
+SOURCE: script.txt paragraph 5 | Story function: widening consequence
+PURPOSE: They define exactly what would leave.
+NARRATION: The first-word offer would cover the remaining rent. Lena called it her happiest memory, then asked whether she would lose the whole day. Iona drew a line around the agreed event: the basket, the cup, the word, Lena's immediate response. Breakfast afterward was separate.
+IMAGE: Overhead still of a scope form beside physical basket-and-cup icon cards, with the breakfast card deliberately outside an event bracket. Lena rust and Iona charcoal sleeves frame the paper. Neutral desk light isolates the unsigned boundary field.
+EDIT: Cut on "The first-word offer would cover the remaining..."; Build the editable event bracket in narration order; leave breakfast outside it.
+OVERLAY (editable, not generated into image): BASKET; CUP; FIRST WORD; IMMEDIATE RESPONSE.
+
+S09 — The boundary / part 2
+SOURCE: script.txt paragraph 5 | Story function: widening consequence
+PURPOSE: Later calls stay; return requires agreement.
+NARRATION: So was every later time Tess called for her. The form described those boundaries before anything moved. It also warned that a buyer might keep the experience indefinitely. A later return required the buyer's agreement. Earning the money again would not require them to sell it back.
+IMAGE: Fixed close view of the scope form and separate later-memory cards on the counter, Lena rust cuff beside a return-condition strip. The yellow-cup event is one bounded card, distinct from every later occasion. Cool window light keeps the condition sharp.
+EDIT: Cut on "So was every later time Tess called..."; Keep retained events visible as the return condition is added.
+OVERLAY (editable, not generated into image): RETURN REQUIRES HOLDER CONSENT.
+
+S10 — The preparation / part 1
+SOURCE: script.txt paragraph 6 | Story function: choice preparation
+PURPOSE: Before signing she preserves an account.
+NARRATION: Lena went home without signing. She wrote down what happened. Tess had been reaching for the yellow cup. Lena had thought the word was meant for somebody behind her. She had turned, although nobody else was there. Writing preserved an account.
+IMAGE: Overhead home-table still of Lena rust sleeves writing beside the yellow cup, small basket and open photograph envelope. The unsigned offer lies farther from her hand. Warm lamp light focuses on ordinary handwritten paper, not a memory-storage device.
+EDIT: Cut on "Lena went home without signing. She wrote..."; Hold the unsigned offer behind the written account; cut at the new paragraph.
+OVERLAY (editable, not generated into image): WRITTEN ACCOUNT — BEFORE TRANSFER.
+
+S11 — The preparation / part 2
+SOURCE: script.txt paragraph 6 | Story function: choice preparation
+PURPOSE: The written account cannot preserve first-person feeling.
+NARRATION: It could not preserve the feeling of being the person who heard it. Lena knew that distinction in advance. She read the page once, folded it, and put it with the family photographs. Then she compared the offer with the sewing machine again. One could help pay next month's rent.
+IMAGE: Medium still of Lena in rust holding a folded note beside the photograph envelope, sewing machine occupying the opposite side of the table. A yellow cup catches a warm lamp reflection. Focus separates the useful work tool from the factual account.
+EDIT: Cut on "It could not preserve the feeling of..."; Move the crop from folded paper to sewing machine; end between the alternatives.
+OVERLAY (editable, not generated into image): FACTUAL ACCOUNT / WORK TOOL.
+
+S12 — The signature / part 1
+SOURCE: script.txt paragraph 7 | Story function: decision
+PURPOSE: A precise signature precedes transfer.
+NARRATION: The following morning, she chose the memory. Iona read the boundaries back. Lena corrected the cup's color on the draft, then signed. The experience moved into the exchange's locked custody until delivery to its buyer. No copy remained behind the counter.
+IMAGE: Macro counter view of Lena rust cuff beside a corrected yellow-cup description and signed scope form; Iona charcoal sleeve rests beyond the paperwork. A sealed custody tile sits at the edge. Desk-lamp light makes the correction and signature sharp.
+EDIT: Cut on "The following morning, she chose the memory...."; Show the correction before the single transfer indicator; never duplicate the event card.
+OVERLAY (editable, not generated into image): YELLOW CUP; AGREED EVENT BOUNDARY; LOCKED CUSTODY.
+
+S13 — The signature / part 2
+SOURCE: script.txt paragraph 7 | Story function: decision
+PURPOSE: She asks the receipt to name the lost moment.
+NARRATION: Vale paid the agreed amount into Lena's rent account and printed the receipt. The event description had been shortened to childhood memory. Lena asked for the longer version. If she could no longer remember the moment, she wanted the record to say exactly which moment had kept them here.
+IMAGE: Close overhead Vale counter still of a receipt with a broad description crossed once and a longer replacement field beneath. Lena rust sleeve indicates the detail; Iona charcoal sleeve holds a pen clear of the text. Warm task light emphasizes the requested wording.
+EDIT: Cut on "Vale paid the agreed amount into Lena's..."; Reveal shortened description, then typeset the precise replacement as requested.
+OVERLAY (editable, not generated into image): Tess, first word, kitchen. Please leave the description unchanged.
+
+S14 — The familiar story / part 1
+SOURCE: script.txt paragraph 8 | Story function: consequence
+PURPOSE: Tess requests the familiar story.
+NARRATION: That evening, Tess found the old yellow cup. She was older now and liked stories about the person she had been before she could remember being anyone. Tell me the basket story, she said. Lena knew the answer. She had written it yesterday.
+IMAGE: Eye-level kitchen-table still of school-age Tess hands holding the old yellow cup opposite Lena rust-cardigan hands beside the photograph envelope. A basket rests under a cupboard. Warm evening lamp light concentrates attention on cup, note and the space between them.
+EDIT: Cut on "That evening, Tess found the old yellow..."; Cut to the cup before the request; hold both generations hands without face acting.
+OVERLAY (editable, not generated into image): None.
+
+S15 — The familiar story / part 2
+SOURCE: script.txt paragraph 8 | Story function: consequence
+PURPOSE: Knowing the story differs from remembering being there.
+NARRATION: She could describe turning toward an empty doorway. But there was no remembered kitchen behind the words. She reached for the folded page, then stopped pretending she had only forgotten a detail. I sold that memory, she told Tess. I still know the story. I cannot remember being there.
+IMAGE: Tight table-level still of Lena's rust cuff and glossy hand resting beside the folded note, with Tess's smaller hands near the cup. The receipt is visible in the background. Soft lamplight sharply defines the factual paper rather than an imagined flashback.
+EDIT: Cut on "She could describe turning toward an empty..."; Keep the present table visible through the admission; no recovered-kitchen dissolve.
+OVERLAY (editable, not generated into image): I still know the story. I cannot remember being there.
+
+S16 — What Tess asks / part 1
+SOURCE: script.txt paragraph 9 | Story function: relationship turn
+PURPOSE: Repetition cannot return the first-person event.
+NARRATION: Tess asked whether saying Mama again would bring it back. It would not. Another person could describe the event, too, if anyone else had witnessed it. A recording could show it. Neither could return Lena's first-person memory.
+IMAGE: Single overhead still of the yellow cup, Lena factual note and a simple event card marked as held elsewhere. Tess child-sized hands rest beside the cup, Lena rust cuffs opposite. Warm light leaves no mystical reflection or returning-image effect.
+EDIT: Cut on "Tess asked whether saying Mama again would..."; Use a static diagram insert; keep the event card with its holder.
+OVERLAY (editable, not generated into image): NEW WORDS ≠ RETURNED EXPERIENCE.
+
+S17 — What Tess asks / part 2
+SOURCE: script.txt paragraph 9 | Story function: relationship turn
+PURPOSE: Tess herself was never part of the sale.
+NARRATION: Tess looked at the receipt and asked whether she had been sold. Lena said no. Her daughter belonged to herself. An experience from Lena's life had moved to someone else. The distinction mattered to the contract. Saying it aloud mattered more to the small person sitting across the table.
+IMAGE: Medium kitchen-table still with Lena rust-cardigan open hand near Tess smaller hand, the receipt and yellow cup placed to one side. Each figure has their own clear personal space. Warm practical light gives the people priority over the transfer paperwork.
+EDIT: Cut on "Tess looked at the receipt and asked..."; Hold the open hand and separate event prop as the distinction is spoken.
+OVERLAY (editable, not generated into image): PERSON ≠ TRANSFERRED EXPERIENCE.
+
+S18 — Another evening / part 1
+SOURCE: script.txt paragraph 10 | Story function: earned relief
+PURPOSE: The old basket reveals how much she has grown.
+NARRATION: They read Lena's note together. Tess objected to the description of her basket: it sounded much too small. Lena fetched it from the cupboard. It was too small now. Tess tried putting one foot inside and had to hold the table.
+IMAGE: Low fixed kitchen view of school-age Tess testing one foot inside the same small laundry basket while steadying a hand on the table. Lena rust sleeve rests nearby, ready to help. Warm household light reveals basket scale and plausible balance.
+EDIT: Cut on "They read Lena's note together. Tess objected..."; Keep the supporting hand and basket visible; no shrinking or age-transformation transition.
+OVERLAY (editable, not generated into image): None.
+
+S19 — Another evening / part 2
+SOURCE: script.txt paragraph 10 | Story function: earned relief
+PURPOSE: This evening becomes its own memory.
+NARRATION: Lena laughed, then asked her to step out before the handle broke. This evening would not replace the sold one. It had its own cup, its own awkward movement, its own reason for laughing. Lena would remember it without needing to pretend that something had been restored.
+IMAGE: Medium kitchen still of Tess stepping safely out of the basket as Lena rust-cardigan shoulders relax, yellow cup on the table in foreground. The old written account remains folded nearby. Warm lamplight carries relief through hands and posture without a restored-memory glow.
+EDIT: Cut on "Lena laughed, then asked her to step..."; Widen from basket to present-day table; hold the new ordinary moment.
+OVERLAY (editable, not generated into image): A NEW EVENING — NOT A REPLACEMENT.
+
+S20 — The paid receipt / part 1
+SOURCE: script.txt paragraph 11 | Story function: payoff / artifact return
+PURPOSE: The receipt records a cost and a home.
+NARRATION: That is why the receipt stayed on the refrigerator. It did not contain a hidden route back to the first word. It named what Lena had paid, and the home that payment had kept open. She left the account of the old moment in the photograph envelope.
+IMAGE: Matched opening refrigerator close-up of the unchanged receipt, now with Lena rust sleeve closing the photograph envelope below. The yellow cup and school drawing remain fixed. Window light focuses on the exact payment description and surrounding lived-in kitchen.
+EDIT: Cut on "That is why the receipt stayed on..."; Match the opening receipt crop before widening to the retained home.
+OVERLAY (editable, not generated into image): Tess, first word, kitchen.
+
+S21 — The paid receipt / part 2
+SOURCE: script.txt paragraph 11 | Story function: payoff / artifact return
+PURPOSE: Later wages do not erase the original price.
+NARRATION: The receipt belonged beside the shopping list and Tess's school drawing, among things still happening. When the workshop wages arrived, she paid the next rent with money. She kept the sewing machine. The buyer kept the memory. The story did not make those costs disappear.
+IMAGE: Wide kitchen still: the receipt hangs beside a shopping list and school drawing; Lena rust-cardigan figure sits near the sewing machine with an ordinary next-rent payment note. The yellow cup stays on the counter. Clear daylight supports ongoing life rather than a financial miracle.
+EDIT: Cut on "The receipt belonged beside the shopping list..."; Widen to machine and next-rent note only as each outcome is narrated.
+OVERLAY (editable, not generated into image): NEXT RENT: MONEY. BUYER RETAINS THE MEMORY.
+
+S22 — One question / part 1
+SOURCE: script.txt paragraph 12 | Story function: close
+PURPOSE: The choice protected room for what comes next.
+NARRATION: Lena had once called that moment her happiest. She could still tell you why. On the refrigerator, a child's first word now described something more than a beginning: it described a difficult decision to preserve room for what came next. If the choice were yours, which would you protect: the memory, or the place where you could make another?
+IMAGE: Final fixed kitchen still with yellow cup beneath the exact receipt and school drawing, small laundry basket by the cupboard and sewing machine in depth. Warm window light keeps the home readable. Leave modest lower-frame space for the viewer question.
+EDIT: Cut on "Lena had once called that moment her..."; Hold the resolved home image beneath the question; avoid a new recovery tease.
+OVERLAY (editable, not generated into image): The memory, or the place where you could make another?
+
+END COPY-READY SCENE HANDOFF
+
+YT-VIRAL RESEARCH BASIS
+Public listing snapshot: December 7, 2026. Sample: 30 latest listed DUST videos and 30 latest listed What If videos. Approximate sampled medians: DUST 154,000 views; What If 380,000 views. Each multiple below is displayed views divided by that same channel's sample median; rounded public counts and unequal upload ages limit comparisons. These are adjacent formats, not tested matches for this channel.
+1. If All Humans Vanished, How Long Until Earth Erased Every Trace Of Us? — What If — about 7.11x; title formula: The Question. https://www.youtube.com/watch?v=Y7uddd-OtwU
+2. Planet | Sci-Fi Short Film | DUST — DUST — about 6.12x; title formula: Unclassified. https://www.youtube.com/watch?v=5ex-TziGcfA
+3. 096 | Sci-Fi Short Film | DUST — DUST — about 4.51x; title formula: Unclassified. https://www.youtube.com/watch?v=iQ5gf8iVsJ4
+4. Why it’s impossible to go above and below the Solar System — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=lEXocAzb4Ck
+5. What If Earth Became a Type III Civilization? — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=VGLSPU8lprc
+Ranks 4 and 5 tie at the precision of the displayed counts. Formula labels are title-pattern judgments, not explanations of why the videos performed. Unclassified means the tool found no matching formula; it does not mean the title lacks a creative structure.
+One shared observable structure: a single speculative subject or curiosity thread in the packaging. Listings do not establish common scene structure, editing rhythm, CTR or viewer retention. The feasible adaptation here is one ordinary artifact, one impossible rule and one human cost, followed to the existing character choice. Use the scene priorities above as tests of that creative approach.
+Full method, linked sample, saved-evidence paths and limitations: ../EDIT_RESEARCH.md.
+
+COPY-READY IMAGE REQUEST TEMPLATE
+```text
+Create one image for [SCENE ID]. Apply the IMAGE STYLE block, the named character/outfit/prop locks, and this scene's IMAGE brief. Produce one fixed 16:9 still. Leave exact document/screen text for editable overlays in post. Use the NARRATION for context only; do not put narration or EDIT camera instructions into the picture.
+```
+ship it, or change it?

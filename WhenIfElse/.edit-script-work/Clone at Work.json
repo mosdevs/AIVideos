@@ -1,0 +1,303 @@
+{
+  "folder": "Clone at Work",
+  "title": "He Sent His Clone to Work. It Quit.",
+  "number": 2,
+  "world": "COPY",
+  "source_sha256": "8a77ce29e40297ba4ccc3b1d3a1a54f58f27b9aff0b711c420a3c6a950ab3a7d",
+  "source_words": 952,
+  "premise": "A resignation letter reveals why Dev's independent copy refuses the job Dev made him to escape, forcing both to negotiate an affordable life as equals.",
+  "continuity": [
+    "Dev and his copy begin as identical adult mannequins with matching body proportions and memories. Proposed starting outfit: muted blue work shirt and dark trousers for both. Later Ari wears the source-specified ochre overshirt; do not change his face or body to indicate a new personality.",
+    "Ari has a separate civic ID and temporary paid-trial badge; Dev's badge remains at home. No obedience, telepathy, synchronized new memories, duplicated bank balance, property or employment contract.",
+    "Hero resignation: DEV lightly crossed out once, ARI beneath; the original name remains readable in every later image. Dev keeps the original; Ari later displays a copy above his new desk.",
+    "Keep the kitchen, delivery-office printer tray, one original chipped green mug, later second distinct mug, copy invoice, payslip, budget and separate signatures consistent. The second desk is postponed until employment is secured.",
+    "Workshop visit can be a clearly fictional document illustration or application insert, avoiding an extra full set. Ari's workshop experience is his own, never a memory Dev silently receives. All workplace rules and offers are fictional local arrangements."
+  ],
+  "editorial_notes": [
+    "Open with the resignation artifact and matching photographs, then follow the supplied chronology. Keep the crossed-out original name available for the later reveal rather than replacing it with a generic QUIT stamp.",
+    "Plant separate acceptance and separate payroll before the familiar printer turns the hoped-for beginning into repetition. The manager's he confusion can land through matching ID photographs without extra dialogue voices.",
+    "Use the crowded second chair and delayed desk to retain the cost of copying. Resolve the plot through actual job offers and two signatures; do not imply the machine created income or erased work."
+  ],
+  "priorities": [
+    {
+      "scene": "S01",
+      "role": "Opening hook",
+      "reason": "A resignation belongs to someone who looks like the employee but now has a separate decision."
+    },
+    {
+      "scene": "S10",
+      "role": "Shareable reveal",
+      "reason": "Crossed-out DEV and newly written ARI turn quitting into the first personal record."
+    },
+    {
+      "scene": "S11",
+      "role": "Comic payoff",
+      "reason": "The manager's two identical photographs make the ambiguous he instantly visual."
+    },
+    {
+      "scene": "S19",
+      "role": "Emotional payoff",
+      "reason": "Two household signatures replace the original instruction sheet's one-sided plan."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "paragraph": 1,
+      "part": 1,
+      "beat": "The wrong signature",
+      "function": "hook",
+      "narration": "If you copied yourself to escape work, why would your copy want the job? Dev's resignation letter answers that. Adults here can make one independent physical copy, with matching memories. Their lives separate immediately. This letter records the first decision that belonged to only one of them.",
+      "purpose": "Present two identical people and one independent decision.",
+      "image": "Overhead of a resignation letter beside two matching employee photographs with distinct civic-ID fields on a kitchen table. A blue cuff rests near the document; the original name remains lightly visible under one strike. Warm lamp light makes paper and ID boundaries legible.",
+      "edit": "At \"If you copied yourself to escape work...\", cut to the full still and hold the letter beside matching photographs clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "A fictional case from The Else Archive; TWO IDENTITIES / ONE RESIGNATION"
+    },
+    {
+      "id": "S02",
+      "paragraph": 2,
+      "part": 1,
+      "beat": "A practical plan",
+      "function": "turn",
+      "narration": "Dev works in a delivery office, correcting addresses that customers have entered incorrectly and managers have promised are correct. He knows the system, the shortcuts, and which printer needs its tray held shut. He also wants to spend a Monday at home.",
+      "purpose": "Show the job Dev wants a break from.",
+      "image": "Delivery-office medium view of Dev in a muted blue work shirt at an address-correction desk beside a printer with a visibly troublesome tray. Parcels and a few misaddressed labels ground the work. Cool office daylight lights paper stacks and his restrained, tired posture.",
+      "edit": "At \"Dev works in a delivery office, correcting...\", cut to this still. Begin on the full composition, then make one restrained crop toward the printer tray and address labels; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S03",
+      "paragraph": 2,
+      "part": 2,
+      "beat": "A practical plan",
+      "function": "turn",
+      "narration": "Copying costs him most of his savings. He calls it an investment in freedom. On the kitchen table, beside the paperwork, he leaves one mug, one badge, and a list titled Instructions for Me.",
+      "purpose": "Make the escape plan visibly one-sided.",
+      "image": "Kitchen overhead still of a copying invoice, one chipped green mug, one work badge and an instruction sheet beside Dev's blue-cuffed hand. Warm domestic light picks out paper and ceramic wear; the heading is clear, with no second paid contract or duplicated cash.",
+      "edit": "At \"Copying costs him most of his savings...\", cut to this still. Begin on the full composition, then make one restrained crop toward the instruction-sheet heading; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "INSTRUCTIONS FOR ME"
+    },
+    {
+      "id": "S04",
+      "paragraph": 3,
+      "part": 1,
+      "beat": "The missing ownership clause",
+      "function": "discovery",
+      "narration": "The new person reads the instructions. He remembers writing them. He remembers the small pleasure of imagining somebody else dealing with the printer. That pleasure has survived the procedure on both sides of the table.",
+      "purpose": "Give the copy the same desire for freedom.",
+      "image": "Eye-level kitchen two-shot of identical blue-shirted adult mannequins seated across one instruction sheet. Their glossy hands rest near the page and the single chipped green mug. Warm window light shapes matching heads and cloth; neither figure wears a servant marker or restraint.",
+      "edit": "At \"The new person reads the instructions. He...\", cut to the full still and hold the shared instruction sheet clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "None."
+    },
+    {
+      "id": "S05",
+      "paragraph": 3,
+      "part": 2,
+      "beat": "The missing ownership clause",
+      "function": "discovery",
+      "narration": "The registration clerk has already explained the inconvenient part: the new adult is a person, with a separate identity. Dev has created neither an employee nor a spare body. The apartment, bank balance, and employment contract have not multiplied with him.",
+      "purpose": "Separate a copied person from uncopied assets.",
+      "image": "Dark documentary diagram showing two matching adult silhouettes with distinct civic IDs beside one apartment, one bank account and one employment contract. White shapes with restrained red boundaries; no machine or magical duplication effect. Keep the person count and asset count immediately comparable.",
+      "edit": "At \"The registration clerk has already explained the...\", cut to the full still and hold the one set of assets clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "TWO PEOPLE / PROPERTY AND CONTRACTS NOT DUPLICATED"
+    },
+    {
+      "id": "S06",
+      "paragraph": 4,
+      "part": 1,
+      "beat": "What he agreed to",
+      "function": "discovery",
+      "narration": "The delivery office offers a paid trial shift. Its substitution form needs a signature from the person actually doing the work. This is the city's chosen employment rule, not a consequence of identical faces. Dev's copy signs. He wants money of his own, and one day seems a reasonable place to begin. The form says permanent acceptance comes later. Dev notices the hourly rate.",
+      "purpose": "Establish a paid trial rather than compulsory substitution.",
+      "image": "Close desk view of the copy's blue-cuffed hand signing the paid-trial form at the delivery office. A permanent-acceptance line remains visible below; the employer's neutral sleeve holds the page. Cool office light keeps the signature and separate future agreement readable.",
+      "edit": "At \"The delivery office offers a paid trial...\", cut to this still. Begin on the full composition, then make one restrained crop toward the paid-trial signature; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "PAID TRIAL / PERMANENT ROLE REQUIRES SEPARATE ACCEPTANCE"
+    },
+    {
+      "id": "S07",
+      "paragraph": 4,
+      "part": 2,
+      "beat": "What he agreed to",
+      "function": "discovery",
+      "narration": "The copy notices the line beneath it: continuing employment requires a separate agreement. The office also issues a temporary badge tied to his own number. Dev's badge stays at home. They look alike, but the payroll clerk needs to know whose hours she is paying. Ari later keeps that first payslip beside the letter. It is the first money earned after their lives separated.",
+      "purpose": "Plant the distinct payroll identity.",
+      "image": "Overhead office still of a temporary badge with the copy's distinct civic number beside his first payslip and the separate-acceptance clause. A blue cuff rests near the papers. Neutral task light gives all three fields equal clarity; Dev's original badge is absent.",
+      "edit": "At \"The copy notices the line beneath it:...\", cut to this still. Begin on the full composition, then make one restrained crop toward the temporary badge and payslip; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "OWN CIVIC ID / OWN HOURS / OWN PAY"
+    },
+    {
+      "id": "S08",
+      "paragraph": 5,
+      "part": 1,
+      "beat": "The same morning twice",
+      "function": "consequence",
+      "narration": "By eleven, he has corrected an address that Dev corrected last week. By noon, the printer has opened its tray. His manager thanks him for being so familiar with the job. Familiar is exactly the problem. Nothing about this first day feels like a beginning.",
+      "purpose": "Make familiarity feel like returning to the same unwanted day.",
+      "image": "Delivery-office medium still of the copy in the same blue shirt holding the familiar printer tray shut beside corrected address sheets. A clock and parcels suggest ordinary work, not a countdown. Cool overhead light reveals plastic, paper and fixed posture without frantic motion.",
+      "edit": "At \"By eleven, he has corrected an address...\", cut to this still. Begin on the full composition, then make one restrained crop toward the held printer tray; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S09",
+      "paragraph": 5,
+      "part": 2,
+      "beat": "The same morning twice",
+      "function": "consequence",
+      "narration": "He remembers years of wanting a different life, and now he is being congratulated for returning to the old one. He finishes the parcels already assigned to him, then asks for paper that the printer cannot eat.",
+      "purpose": "Turn remembered dissatisfaction into an authored choice.",
+      "image": "Close still of the copy's blue-cuffed hand reaching for blank paper away from the troublesome printer. Completed parcels sit to one side, respecting the assigned shift. A desk lamp lights the blank page and pen, with the open printer tray softly beyond.",
+      "edit": "At \"He remembers years of wanting a different...\", cut to this still. Begin on the full composition, then make one restrained crop toward the blank paper away from printer; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S10",
+      "paragraph": 6,
+      "part": 1,
+      "beat": "The letter",
+      "function": "reveal",
+      "narration": "The letter begins with Dev's name, crossed out. Beneath it, he has written Ari. He tells the manager he will not take the permanent role. He resigns from the cover arrangement at the end of the hours already agreed.",
+      "purpose": "Reveal the name chosen by the new person.",
+      "image": "Extreme close-up of the handwritten resignation: DEV struck once, ARI beneath, beside the copy's separate civic-ID field. A blue cuff and held pen frame the page. Cool office task light keeps both names readable; no paper shredding or erased original identity.",
+      "edit": "At \"The letter begins with Dev's name, crossed...\", cut to the full still and hold the crossed-out DEV and new ARI clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "DEV [single strike-through] / ARI"
+    },
+    {
+      "id": "S11",
+      "paragraph": 6,
+      "part": 2,
+      "beat": "The letter",
+      "function": "reveal",
+      "narration": "The manager calls Dev to say his replacement has quit. Dev points out that he cannot have quit, because he is at home. The manager, who has already filed two identical photographs, asks which he means by he.",
+      "purpose": "Land the manager's identity confusion visually.",
+      "image": "Office desk close view of the manager's phone beside two identical employee photographs in separate civic-ID folders. Cool office light makes the matching portraits and different numbers sharp; the resignation sits nearby. No split-screen conversation or added character voices are needed.",
+      "edit": "At \"The manager calls Dev to say his...\", cut to the full still and hold the two matching photographs clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "WHICH HE?"
+    },
+    {
+      "id": "S12",
+      "paragraph": 7,
+      "part": 1,
+      "beat": "An expensive extra chair",
+      "function": "stakes",
+      "narration": "At dinner, Dev puts the copying invoice on the table. Ari puts down the trial-shift payment. Neither amount settles the argument. Dev paid to create a second person. Ari never agreed that being created made him responsible for repaying that decision with his working life.",
+      "purpose": "Put the cost and the copy's earnings on equal footing.",
+      "image": "Kitchen medium two-shot of Dev in blue and Ari, now in an ochre overshirt, facing a copying invoice and first payslip on the table. Warm lamp light reveals textured clothing and open hands. The papers face both people; neither is signed over to the other.",
+      "edit": "At \"At dinner, Dev puts the copying invoice...\", cut to this still. Begin on the full composition, then make one restrained crop toward the invoice beside payslip; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S13",
+      "paragraph": 7,
+      "part": 2,
+      "beat": "An expensive extra chair",
+      "function": "stakes",
+      "narration": "There is still one apartment, and now there are two people needing food and space. Dev could order him out. Ari could refuse to contribute. Both remember having nowhere cheap to go.",
+      "purpose": "Show one small apartment now holding two needs.",
+      "image": "Medium-wide of the familiar kitchen with a second chair crowding the small table. Dev in blue and Ari in ochre sit apart beside groceries and their shared budget. Warm domestic light keeps the cramped floor space legible; no duplicated apartment or extra income appears.",
+      "edit": "At \"There is still one apartment, and now...\", cut to this still. Begin on the full composition, then make one restrained crop toward the crowded second chair; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S14",
+      "paragraph": 8,
+      "part": 1,
+      "beat": "The first different afternoon",
+      "function": "widening",
+      "narration": "While Dev was arguing with the delivery office, Ari visited a furniture workshop advertising for an inventory clerk. He liked the smell of wood and the fact that a mislabeled chair stayed a chair. Dev says that sounds tedious. Ari agrees it might be. He would like to discover that for himself. This is the first thing in the conversation Dev cannot remember experiencing. Their pasts match.",
+      "purpose": "Let Ari have an experience Dev did not share.",
+      "image": "Close still of a furniture-workshop inventory application and a clearly fictional workshop illustration on the kitchen table. Ari's ochre cuff rests by it; Dev's blue cuff stays across the table. Warm light sharpens timber shown in the illustration and the new application.",
+      "edit": "At \"While Dev was arguing with the delivery...\", cut to this still. Begin on the full composition, then make one restrained crop toward the workshop application; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "ARI'S OWN AFTERNOON"
+    },
+    {
+      "id": "S15",
+      "paragraph": 8,
+      "part": 2,
+      "beat": "The first different afternoon",
+      "function": "widening",
+      "narration": "Their afternoons already do not. Ari brings home an application instead of another instruction sheet. Dev asks whether Ari chose the workshop because Dev would dislike it. Ari cannot promise that rivalry played no part. He says the application also asks a question the delivery office never asked him: when would you like to start? He leaves that space blank until he has discussed the rent.",
+      "purpose": "Leave the new start subject to a real discussion.",
+      "image": "Macro of the workshop application's blank start-date field beside the household rent sheet. Ari's ochre sleeve and Dev's blue sleeve frame the papers. Warm table-lamp light keeps the blank field clear; no prefilled acceptance or magically known shared afternoon.",
+      "edit": "At \"Their afternoons already do not. Ari brings...\", cut to this still. Begin on the full composition, then make one restrained crop toward the blank start field; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "WHEN WOULD YOU LIKE TO START?"
+    },
+    {
+      "id": "S16",
+      "paragraph": 9,
+      "part": 1,
+      "beat": "A smaller freedom",
+      "function": "decision",
+      "narration": "They make a budget together. Two full wages would be comfortable. One would be tight. Dev's employer has an unfilled three-day position, with lower pay and no supervisory duties. He had dismissed it before, because living alone on that income would be difficult.",
+      "purpose": "Make reduced hours possible through a budget, not copying magic.",
+      "image": "Overhead of the household budget beside a three-day vacancy notice, with Dev's blue-cuffed hand indicating the reduced-pay option. Ari's ochre cuff rests beside groceries and rent columns. Neutral warm light makes alternatives clear without invented wages or financial statistics.",
+      "edit": "At \"They make a budget together. Two full...\", cut to this still. Begin on the full composition, then make one restrained crop toward the three-day vacancy beside budget; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "THREE-DAY ROLE / LOWER PAY / NO SUPERVISORY DUTIES"
+    },
+    {
+      "id": "S17",
+      "paragraph": 9,
+      "part": 2,
+      "beat": "A smaller freedom",
+      "function": "decision",
+      "narration": "Sharing costs changes that calculation. Ari applies for part-time inventory work. Neither job is a gift from the copying machine. Neither application is guaranteed. Until Ari is hired, Dev keeps his existing hours and both postpone buying a second desk.",
+      "purpose": "Keep uncertainty and the deferred desk visible.",
+      "image": "Kitchen tabletop still of two separate job applications beside the budget and a crossed-off second-desk purchase note. Blue and ochre cuffs remain distinct. Warm lamp light exposes the ordinary paperwork and unopened household catalogue; no second desk is installed yet.",
+      "edit": "At \"Sharing costs changes that calculation. Ari applies...\", cut to this still. Begin on the full composition, then make one restrained crop toward the deferred desk note; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "APPLICATIONS PENDING / SECOND DESK POSTPONED"
+    },
+    {
+      "id": "S18",
+      "paragraph": 10,
+      "part": 1,
+      "beat": "Separate signatures",
+      "function": "payoff",
+      "narration": "The workshop eventually offers Ari the shifts. Dev accepts the shorter week. Their written household arrangement covers rent, groceries, and when either can leave. It does not divide every unpleasant task equally. Ari likes cooking. Dev prefers fixing things.",
+      "purpose": "Resolve employment through actual offers.",
+      "image": "Close still of separate signed job offers and a household agreement covering rent, groceries and exit terms on the kitchen table. Blue and ochre cuffs sit at opposite signature lines. Warm light keeps each person's document distinct; a cooking spoon and small repair tool sit beyond.",
+      "edit": "At \"The workshop eventually offers Ari the shifts...\", cut to this still. Begin on the full composition, then make one restrained crop toward the separate offers and household terms; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "SEPARATE JOBS / AGREED HOUSEHOLD TERMS"
+    },
+    {
+      "id": "S19",
+      "paragraph": 10,
+      "part": 2,
+      "beat": "Separate signatures",
+      "function": "payoff",
+      "narration": "They learn this through trying, then changing their minds. The resignation did not make the work disappear. It forced the person who wanted freedom to recognize that the person he created wanted some too. That is why the first plan failed, and why the second has two signatures.",
+      "purpose": "Replace one person's instructions with two people's agreement.",
+      "image": "Overhead comparison of the old instruction sheet partly under a new household agreement with two separate signatures. Dev's blue sleeve and Ari's ochre sleeve frame the newer page. Warm desk light highlights the signatures, keeping the original one-sided heading visible without burning or shredding it.",
+      "edit": "At \"They learn this through trying, then changing...\", cut to the full still and hold the two signatures clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "TWO SIGNATURES"
+    },
+    {
+      "id": "S20",
+      "paragraph": 11,
+      "part": 1,
+      "beat": "The retained copy",
+      "function": "close",
+      "narration": "Ari keeps a copy of his resignation above the new desk. Dev has the original. The first name remains visible beneath the crossing-out; neither wants to erase it. On Tuesday, Dev leaves for the delivery office. Ari leaves for the workshop.",
+      "purpose": "Show the resignation retained as a record of a separate life.",
+      "image": "Medium view of Ari's new desk with a copy of the resignation pinned above it, DEV still readable beneath the strike-through. His ochre overshirt hangs nearby; Dev's blue-shirted figure is near the kitchen exit. Morning light marks ordinary Tuesday preparations without synchronized motion.",
+      "edit": "At \"Ari keeps a copy of his resignation...\", cut to this still. Begin on the full composition, then make one restrained crop toward the retained resignation copy; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S21",
+      "paragraph": 11,
+      "part": 2,
+      "beat": "The retained copy",
+      "function": "close",
+      "narration": "There are two mugs by the sink now. The letter began as evidence that copying himself had not worked. It became the first record of somebody else deciding what his own life would contain. Which part of your life would your copy refuse to inherit?",
+      "purpose": "End with a small material sign of two lives.",
+      "image": "Close still of two distinct mugs by the kitchen sink, including Dev's original chipped green mug, with the resignation visible softly beyond. Morning window light catches ceramic and metal textures; no figure is required. Leave clear space for the final copy-inheritance question.",
+      "edit": "At \"There are two mugs by the sink...\", cut to the full still and hold the two distinct mugs clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "Which part of your life would your copy refuse to inherit?"
+    }
+  ],
+  "hook_formula": "The Direct Address + The Question, with an impossible-premise title reversal. These are editorial classifications, not measured retention.",
+  "best_excerpt": {
+    "start": "S08",
+    "end": "S11",
+    "reason": "A contiguous mini-story: the same familiar printer, remembered desire to escape, a self-chosen name and the manager's confusion. It includes the quit payoff rather than stopping before it."
+  }
+}

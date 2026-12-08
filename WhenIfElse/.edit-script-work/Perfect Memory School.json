@@ -1,0 +1,314 @@
+{
+  "folder": "Perfect Memory School",
+  "title": "The School Where Nobody Ever Forgets a Mistake",
+  "number": 10,
+  "world": "RECALL",
+  "source_sha256": "c17ee16a2a9d537f6ad415252baed9c93d58c6fc4bf0a6502f8c3d897d547821",
+  "source_words": 1013,
+  "premise": "A student whose first fraction answer remains perfectly recallable needs a report that shows what she can do now. Her teacher adds evidence of changed reasoning without pretending to erase the original moment.",
+  "continuity": [
+    "Etta is a school-age mannequin in a mustard knitted school cardigan with age-appropriate body proportions. Teacher Ren is an adult in a grey woven shirt. Do not use a scaled adult body for the child.",
+    "Reuse one classroom desk, report, club application, paper circles, blocks and a small room model. Private reassessment takes place without classmates watching.",
+    "Perfect recall concerns attended experiences, not universal knowledge or understanding. Etta can choose what to think about; embarrassment is not shown as permanent involuntary torment.",
+    "Equal-whole diagrams must show 1/3 larger than 1/4. Unequal-whole comparisons need visibly different whole sizes; use editable precise diagrams. Keep room-plan units consistent and avoid unapproved numerical dimensions."
+  ],
+  "editorial_notes": [
+    "Show first mark and later dated correction together at the start; the question concerns what a record should mean, not whether a mistake can be magically erased.",
+    "Use exact recollection of a crooked diagram line to distinguish visual memory from understanding. Keep the child dignified; no replayed laughter or humiliation montage.",
+    "Build the payoff through a corrected doorway-unit problem and the teacher own correction, so both pupil and institution demonstrate learning."
+  ],
+  "priorities": [
+    {
+      "scene": "S01",
+      "role": "Opening hook",
+      "reason": "Two dated marks make a school where nobody forgets immediately personal."
+    },
+    {
+      "scene": "S05",
+      "role": "Shareable reveal",
+      "reason": "The crooked line stays perfectly remembered while the idea is still wrong, a concise visual distinction."
+    },
+    {
+      "scene": "S16",
+      "role": "Central discovery",
+      "reason": "Etta notices and repairs inconsistent units instead of receiving a miraculous new ability."
+    },
+    {
+      "scene": "S20",
+      "role": "Emotional payoff",
+      "reason": "The teacher records his own learning beside the child correction, extending the idea without claiming universal reform."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "paragraph": 1,
+      "part": 1,
+      "beat": "The two dates",
+      "function": "hook",
+      "narration": "The correction changed her grade. In a school where nobody forgets, what could it change about the mistake? Here, everyone retains access to attended experiences. Remembering a lesson does not guarantee understanding. Etta's report had begun to confuse the two.",
+      "purpose": "A correction changes what the first mark means.",
+      "image": "Overhead school-desk close-up of Etta report with an original fraction warning and a later dated field, mustard-cardigan child-sized cuff near the page. Paper circles sit nearby. Soft classroom window light focuses on the two dates rather than a red failure stamp.",
+      "edit": "Cut on \"The correction changed her grade. In a...\"; Open with both fields visible; crop between dates while preserving the original mark.",
+      "overlay": "A fictional case from The Else Archive. FIRST ATTEMPT / LATER EVIDENCE."
+    },
+    {
+      "id": "S02",
+      "paragraph": 2,
+      "part": 1,
+      "beat": "The application",
+      "function": "turn",
+      "narration": "Read the correction beside the first grade, and we can see what the teacher was trying to preserve. Etta wanted a place in the school's model-building club. The application asked for a current mathematics report. Her report carried a warning about fractions, written after her first lesson.",
+      "purpose": "An old warning now affects a wanted opportunity.",
+      "image": "Close desk-level still of a model-building-club application beside Etta mathematics report, mustard sleeves carefully aligning the papers. A small unfinished room model sits in background. Clear window light links the application requirement to the old fraction warning.",
+      "edit": "Cut on \"Read the correction beside the first grade,...\"; Move the crop from club application to the report warning; stop before classmates enter focus.",
+      "overlay": "CURRENT MATHEMATICS REPORT REQUIRED."
+    },
+    {
+      "id": "S03",
+      "paragraph": 2,
+      "part": 2,
+      "beat": "The application",
+      "function": "turn",
+      "narration": "She could recall the teacher's diagrams, the scrape of her chair, and the laughter when she gave her answer. So could the classmates who had attended that moment. None of those memories supplied the explanation she had missed. Her report treated that first attempt as though it remained her only attempt.",
+      "purpose": "Remembering the scene cannot supply understanding.",
+      "image": "Medium classroom still of Etta in mustard seated with a carefully copied lesson diagram and the club application. Empty desks and a soft blackboard remain behind her. Daylight keeps her posture thoughtful rather than ashamed; no laughing classmates are staged.",
+      "edit": "Cut on \"She could recall the teacher's diagrams, the...\"; Hold the remembered diagram and current application together without a humiliation flashback.",
+      "overlay": "RECALL ≠ UNDERSTANDING."
+    },
+    {
+      "id": "S04",
+      "paragraph": 3,
+      "part": 1,
+      "beat": "The first mistake",
+      "function": "body",
+      "narration": "The problem had compared one third and one quarter of the same-sized cake. Etta had chosen the quarter because four was greater than three. She remembered that reasoning exactly. She could also recall Ren saying that more pieces meant smaller pieces when the whole stayed the same.",
+      "purpose": "Her original reasoning misread the denominator.",
+      "image": "Overhead desk still of two precisely editable equal-sized cake-circle diagrams, one partitioned into thirds and one into quarters. Etta mustard cuff rests beside her original answer area. Neutral classroom light keeps equal outer diameters and one marked share in each circle sharp.",
+      "edit": "Cut on \"The problem had compared one third and...\"; Reveal the original choice as an error; show the equal-whole condition beside the comparison.",
+      "overlay": "EQUAL WHOLES: 1/3 > 1/4. ORIGINAL ANSWER: 1/4."
+    },
+    {
+      "id": "S05",
+      "paragraph": 3,
+      "part": 2,
+      "beat": "The first mistake",
+      "function": "body",
+      "narration": "But retaining a sentence was not the same as being able to use it. At home she copied the remembered diagram with extraordinary accuracy, including a crooked line on the plate. Then she got a differently drawn example wrong. The crooked line had stayed. The idea still needed work.",
+      "purpose": "Accurate copying preserves a detail, not the idea.",
+      "image": "Close overhead still of Etta mustard sleeves beside an accurately copied circle diagram with one crooked plate line and a differently arranged comparison sheet. A pencil lies between them. Warm home-lamp light sharply reveals the unnecessary crooked detail and unanswered new problem.",
+      "edit": "Cut on \"But retaining a sentence was not the...\"; Crop to the crooked line, then widen to the different example; do not imply instant mastery.",
+      "overlay": "THE LINE WAS REMEMBERED; THE IDEA NEEDED WORK."
+    },
+    {
+      "id": "S06",
+      "paragraph": 4,
+      "part": 1,
+      "beat": "What memory made useful",
+      "function": "body",
+      "narration": "Permanent recall had helped her in other ways. She could revisit a demonstration after the room was quiet. She could remember which step came before another and find the place where she became confused. It did not mean she watched every memory all the time, or that embarrassment remained equally sharp forever.",
+      "purpose": "Recall can be a useful chosen tool.",
+      "image": "Medium desk still of Etta in mustard revisiting a lesson sketch beside numbered demonstration cards, small blocks arranged within reach. A closed recall-note folder sits nearby. Soft classroom daylight makes her chosen focus and practical materials readable without intrusive floating memories.",
+      "edit": "Cut on \"Permanent recall had helped her in other...\"; Use a static materials view; highlight only the step the narration discusses.",
+      "overlay": "CHOSEN RECALL; FIND THE CONFUSING STEP."
+    },
+    {
+      "id": "S07",
+      "paragraph": 4,
+      "part": 2,
+      "beat": "What memory made useful",
+      "function": "body",
+      "narration": "Etta spent plenty of afternoons thinking about other things. The trouble arose when the club application made one old judgment consequential again. She did not need a cure for remembering. She needed someone to ask what she understood now.",
+      "purpose": "The present task calls for present evidence.",
+      "image": "Medium-wide classroom still of Etta mustard cardigan beside a small building model, club application and old report on her desk. Other ordinary activities fill the background softly. Window light emphasizes the current work instead of trapping her inside the old memory.",
+      "edit": "Cut on \"Etta spent plenty of afternoons thinking about...\"; Return crop to the application when it becomes consequential again.",
+      "overlay": "WHAT DOES SHE UNDERSTAND NOW?"
+    },
+    {
+      "id": "S08",
+      "paragraph": 5,
+      "part": 1,
+      "beat": "The teacher's offer",
+      "function": "body",
+      "narration": "Ren offered another assessment. Etta asked whether he would remove the first mark if she passed. He could change the report, he said, but he could not change what had happened in the room. Crossing out a grade would not make anyone forget hearing it.",
+      "purpose": "A private reassessment can change the report.",
+      "image": "Eye-level two-shot at an otherwise empty classroom desk, adult Ren in a grey shirt opposite school-age Etta in mustard. The original report lies between them. Quiet window daylight keeps their hands and report clear, with no observing class.",
+      "edit": "Cut on \"Ren offered another assessment. Etta asked whether...\"; Hold the private conversation space; keep original mark visible throughout.",
+      "overlay": "PRIVATE REASSESSMENT."
+    },
+    {
+      "id": "S09",
+      "paragraph": 5,
+      "part": 2,
+      "beat": "The teacher's offer",
+      "function": "body",
+      "narration": "He proposed two dates and two fields: what she had said then, and what she could explain now. Etta wanted the new result sent to the club. She did not want her first answer performed for the class again. Ren agreed. A reassessment did not need an audience to count.",
+      "purpose": "Two dates preserve history and current reasoning.",
+      "image": "Overhead desk insert of a new two-field assessment page beside the original report; Ren grey sleeve rests by the headings, Etta mustard sleeve by a disclosure note. A shaded desk lamp focuses on blank current-work space and separate dated first attempt.",
+      "edit": "Cut on \"He proposed two dates and two fields:...\"; Reveal the two headings in order, then stop on the private current-result field.",
+      "overlay": "FIRST ATTEMPT / CURRENT REASONING. SHARE NEW RESULT WITH CLUB."
+    },
+    {
+      "id": "S10",
+      "paragraph": 6,
+      "part": 1,
+      "beat": "The second problem",
+      "function": "body",
+      "narration": "He placed two paper circles on the desk. One third or one quarter: which was larger? Etta gave the corrected answer and explained the equal whole. Then Ren changed one circle for a much larger one. Etta paused. The fractions alone could no longer settle the size of the pieces.",
+      "purpose": "Understanding includes identifying the whole.",
+      "image": "Fixed overhead classroom desk still of two equal paper circles with exact third and quarter portions, plus a clearly larger spare circle to the side. Etta mustard cuff holds a pencil; Ren grey cuff rests beyond the papers. Daylight preserves precise geometry.",
+      "edit": "Cut on \"He placed two paper circles on the...\"; Show equal-whole answer first; on the swap sentence replace only the editable whole diagram, keeping scale obvious.",
+      "overlay": "EQUAL WHOLES: 1/3 > 1/4. THEN CHANGE THE WHOLE."
+    },
+    {
+      "id": "S11",
+      "paragraph": 6,
+      "part": 2,
+      "beat": "The second problem",
+      "function": "body",
+      "narration": "She had learned a useful rule, but it had a condition. This time the pause mattered more than a quick confident answer. She asked whether she could draw the pieces. Ren gave her another sheet instead of marking hesitation as failure.",
+      "purpose": "A considered pause reveals a condition.",
+      "image": "Close desk-level still of Etta mustard sleeve beginning a fresh drawing beside two visibly unequal paper circles, with Ren grey sleeve offering another sheet. Window light isolates pencil, paper edges and different whole sizes. Neither sheet carries a failure stamp.",
+      "edit": "Cut on \"She had learned a useful rule, but...\"; Hold the pause, then crop toward the new drawing paper; do not punish hesitation visually.",
+      "overlay": "COMPARE ACTUAL PIECES WHEN WHOLES DIFFER."
+    },
+    {
+      "id": "S12",
+      "paragraph": 7,
+      "part": 1,
+      "beat": "A different kind of evidence",
+      "function": "body",
+      "narration": "Over the next lessons, she practiced explaining what counted as the whole. Sometimes she used blocks. Sometimes she drew. Ren asked her to show why a tempting answer failed, rather than repeat a remembered correction. She made new mistakes.",
+      "purpose": "Practice asks for explanations, not a remembered slogan.",
+      "image": "Overhead still of several dated practice sheets with blocks, diagrams and written reasoning areas on Etta desk, mustard cuff beside a pencil. Ren grey sleeve remains at the far edge. Classroom daylight reveals distinct attempts without a steep improvement graph.",
+      "edit": "Cut on \"Over the next lessons, she practiced explaining...\"; Move the crop across dated attempts; keep new mistakes visible alongside revisions.",
+      "overlay": "EXPLAIN WHY; IDENTIFY THE WHOLE."
+    },
+    {
+      "id": "S13",
+      "paragraph": 7,
+      "part": 2,
+      "beat": "A different kind of evidence",
+      "function": "body",
+      "narration": "Those remained available to recall too, along with the reasons she later changed them. A memory could now point to a revision instead of only a verdict. The school had not found a way around its world's rule. The teacher was deciding what to do with the additional evidence the rule left available.",
+      "purpose": "Recall now includes reasons for revision.",
+      "image": "Close still of paired practice pages, one mistaken comparison and a later explanation attached beside it, Etta mustard cuff resting at the margin. Soft desk light sharpens their linked dates. The folder contains both pages rather than a shredded or vanished old answer.",
+      "edit": "Cut on \"Those remained available to recall too, along...\"; Hold both pages; reveal the later-reason field without deleting the first attempt.",
+      "overlay": "MISTAKE + REASON FOR REVISION."
+    },
+    {
+      "id": "S14",
+      "paragraph": 8,
+      "part": 1,
+      "beat": "The old label returns",
+      "function": "decision",
+      "narration": "The club coordinator initially returned the report with the original warning highlighted. Places were limited, and first-attempt marks were easy to compare. That was a real administrative convenience. It was also an incomplete reason to decide whether Etta could measure a model now.",
+      "purpose": "A convenient old label still blocks assessment.",
+      "image": "Overhead insert of the returned club application with the original warning highlighted, a small room model visible at its edge. Etta mustard sleeve holds the corner without covering the old mark. Neutral window light keeps the administrative obstacle ordinary rather than sinister.",
+      "edit": "Cut on \"The club coordinator initially returned the report...\"; Cut directly to returned application; crop from warning to the club task requirement.",
+      "overlay": "ORIGINAL WARNING / CURRENT REQUIREMENTS."
+    },
+    {
+      "id": "S15",
+      "paragraph": 8,
+      "part": 2,
+      "beat": "The old label returns",
+      "function": "decision",
+      "narration": "Ren could simply ask for an exception. Instead, he asked the coordinator to review the current task against the club's stated requirements. Etta would build and explain a small scale drawing. The same route would be offered to any applicant whose old report did not reflect current work.",
+      "purpose": "The fair route tests work against shared criteria.",
+      "image": "Top-down still of a scale-drawing task sheet beside the club stated requirements and a note offering the same review route to other applicants. Ren grey cuff and Etta mustard cuff occupy opposite edges. Clear classroom light keeps the common criteria central.",
+      "edit": "Cut on \"Ren could simply ask for an exception....\"; Hold the shared criteria before moving to Etta blank task sheet.",
+      "overlay": "CURRENT TASK REVIEW — SAME ROUTE FOR APPLICANTS."
+    },
+    {
+      "id": "S16",
+      "paragraph": 9,
+      "part": 1,
+      "beat": "The task she could explain",
+      "function": "decision",
+      "narration": "Etta drew a room and chose a scale. When Ren asked about the doorway, she noticed she had used two different units. She stopped, labeled them, and corrected the drawing. The old Etta had also been capable of noticing things. This task did not reveal a new species of child.",
+      "purpose": "She catches inconsistent units in a new task.",
+      "image": "Close overhead desk still of Etta mustard sleeve correcting unit labels on a small room-and-doorway plan, a ruler and model wall beside it. Ren grey sleeve rests clear of her pencil. Daylight focuses on two mismatched unit fields before correction.",
+      "edit": "Cut on \"Etta drew a room and chose a...\"; Highlight the mismatch as she notices it; replace labels only after the correction sentence.",
+      "overlay": "UNIT MISMATCH → CONSISTENT UNITS."
+    },
+    {
+      "id": "S17",
+      "paragraph": 9,
+      "part": 2,
+      "beat": "The task she could explain",
+      "function": "decision",
+      "narration": "It showed particular work she had practiced and a particular error she could now diagnose. The coordinator checked the revised measurements against the model. They fit. Etta had supplied the evidence the club actually needed. Her first fraction answer was neither denied nor relevant to every later line she drew.",
+      "purpose": "Her explanation can be checked against the model.",
+      "image": "Low desk-level still of Etta mustard cuffs beside a corrected room plan and matching model doorway, with a coordinator hand placing a ruler alongside the model. Window light sharply reveals the fit, paper labels and physical scale reference.",
+      "edit": "Cut on \"It showed particular work she had practiced...\"; Crop from corrected plan to fitting doorway; no sweeping claim about all future ability.",
+      "overlay": "CHECK CURRENT DRAWING AGAINST MODEL."
+    },
+    {
+      "id": "S18",
+      "paragraph": 10,
+      "part": 1,
+      "beat": "What the correction said",
+      "function": "payoff",
+      "narration": "She was offered a place. Here is what the correction changed. Under the original fraction mark, Ren wrote that Etta could identify the whole, explain the comparison, and detect inconsistent units in a new task. He added the assessment date and the work itself.",
+      "purpose": "The revised report records particular competence.",
+      "image": "Overhead still of an accepted club application and revised mathematics report, original fraction mark still above a dated current-evidence field. Etta mustard cuff rests beside her scale drawing. Soft classroom light keeps the work itself visible as support.",
+      "edit": "Cut on \"She was offered a place. Here is...\"; Reveal acceptance after evidence has been shown; finish on the dated competence field.",
+      "overlay": "IDENTIFIES THE WHOLE; EXPLAINS COMPARISON; DETECTS INCONSISTENT UNITS."
+    },
+    {
+      "id": "S19",
+      "paragraph": 10,
+      "part": 2,
+      "beat": "What the correction said",
+      "function": "payoff",
+      "narration": "The first answer remained part of the record, but it was no longer allowed to impersonate the present. Everyone who had heard it could still remember it. Etta could now remember the afternoon she corrected a drawing well enough for someone else to build from it.",
+      "purpose": "The old answer cannot stand for the present.",
+      "image": "Medium classroom desk view of Etta mustard cardigan holding the corrected plan beside the report, with the model doorway in foreground. The original warning remains on the page in context. Bright readable window light supports accomplishment without implying the old memory disappeared.",
+      "edit": "Cut on \"The first answer remained part of the...\"; Hold original and current work together; crop toward the new dated evidence.",
+      "overlay": "FIRST ANSWER RETAINED; CURRENT EVIDENCE ADDED."
+    },
+    {
+      "id": "S20",
+      "paragraph": 11,
+      "part": 1,
+      "beat": "The teacher's line",
+      "function": "return",
+      "narration": "At the next staff review, Ren changed the report template. He kept a field for first attempts when they helped explain learning, and added space for later evidence. Beside his own earlier warning about Etta, he wrote that the warning had been too broad.",
+      "purpose": "Ren corrects his own earlier warning.",
+      "image": "Macro desk still of Ren grey cuff beside a revised report template and his dated correction under the broad warning. Etta current work lies nearby as evidence. A practical desk lamp focuses on the teacher new line rather than a redacted old record.",
+      "edit": "Cut on \"At the next staff review, Ren changed...\"; Cut to his pen and correction line when staff review begins; keep original wording visible.",
+      "overlay": "EARLIER WARNING TOO BROAD. LATER EVIDENCE."
+    },
+    {
+      "id": "S21",
+      "paragraph": 11,
+      "part": 2,
+      "beat": "The teacher's line",
+      "function": "return",
+      "narration": "He could remember writing it. He wanted the record to show he had learned something as well. Etta did not have to forgive him on schedule, or demonstrate that she had become immune to embarrassment. She went to the club and began measuring its next small room.",
+      "purpose": "Learning changes the next ordinary task.",
+      "image": "Medium-wide club-room still of school-age Etta in mustard measuring a new small model room with a ruler. Her revised report sits closed at the desk edge, adult Ren grey figure distant and unobtrusive. Soft daylight gives her current activity priority over compulsory reconciliation.",
+      "edit": "Cut on \"He could remember writing it. He wanted...\"; Widen from paperwork to the next measurement; no required forgiveness pose.",
+      "overlay": "None."
+    },
+    {
+      "id": "S22",
+      "paragraph": 12,
+      "part": 1,
+      "beat": "Both pages",
+      "function": "close",
+      "narration": "The report contains a mistake nobody in that classroom can forget. It also contains a correction they do not have to ignore. If every first attempt stayed available, what would you want a school to record beside it?",
+      "purpose": "A remembered mistake can coexist with a correction.",
+      "image": "Final overhead still of both report pages beside Etta scale drawing and a small model wall, mustard cardigan cuff near the current-evidence field. Warm classroom light keeps all pages readable. Leave clear lower-frame space for the single closing question.",
+      "edit": "Cut on \"The report contains a mistake nobody in...\"; Hold both pages rather than fading out the first; end on space for later evidence.",
+      "overlay": "What should a school record beside a first attempt?"
+    }
+  ],
+  "best_excerpt": {
+    "start": "S18",
+    "end": "S22",
+    "reason": "This contiguous ending contains the club outcome, the revised evidence and the teacher learning before the final question."
+  },
+  "hook_formula": "The Question / a two-state record: correction without erasure; editorial classification only."
+}

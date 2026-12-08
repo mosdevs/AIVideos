@@ -1,0 +1,195 @@
+{
+  "number": 3,
+  "title": "Nobody Needed Sleep. The Hotel Was Fully Booked.",
+  "keyword": "Sleepless Hotel",
+  "world": "WAKE",
+  "premise": "Hotel owner Mara follows an invoice for eight uninterrupted hours to discover why healthy, permanently wakeful guests still reserve rooms.",
+  "audience_promise": "Explain what a guest purchased while leaving the bed untouched, and how a hotel can sell a boundary without making rest compulsory.",
+  "world_card": {
+    "baseline": "People still need food, shelter, relationships and chosen privacy; ordinary resources are scarce.",
+    "altered_rule": "Humans remain healthy without needing sleep, while voluntary sleep remains possible.",
+    "scope": "All humans; no hidden sleep-deprivation penalty or mandatory exhaustion.",
+    "timing": "The change began twenty years before this story; institutions have adapted unevenly.",
+    "mechanics": "Wakefulness does not damage health. Fatigue from sleep loss is absent; attention, preference and emotional demands are not infinitely available.",
+    "alternatives": "Stay home, use free quiet spaces, turn off devices, share time-off agreements, sleep voluntarily.",
+    "adaptations": "This hotel offers uninterrupted time, a door and screened messages; off-duty work rules and free alternatives are selected social branches, not universal physical effects.",
+    "tradeoff": "More available hours can expand opportunity while encouraging unreasonable expectations of availability.",
+    "status": "Proposed impossible fiction; sleep remains biologically necessary in our reality."
+  },
+  "packaging": [
+    {
+      "title": "Nobody Needed Sleep. The Hotel Was Fully Booked.",
+      "thumbnail": "Untouched bed, FULLY BOOKED sign, invoice for 8 HOURS."
+    },
+    {
+      "title": "The Hotel Guest Who Paid to Do Nothing",
+      "thumbnail": "Seated guest beside an unplugged phone; invoice line: INTERRUPTION: 0."
+    }
+  ],
+  "hooks": [
+    {
+      "text": "Nobody needed sleep, but Mara's hotel was full. One guest's invoice explains why the bed was never touched.",
+      "formula": "The Impossible Claim",
+      "reason": "The untouched bed supplies the visual contradiction and a promised explanation."
+    },
+    {
+      "text": "This is the hotel invoice for eight hours without interruption. The guest stayed awake for every one of them.",
+      "formula": "The Receipt",
+      "reason": "A clearly fictional invoice anchors what the customer actually bought."
+    },
+    {
+      "text": "If you never needed sleep, would you still pay for a hotel? Look at what this guest asked Mara to remove.",
+      "formula": "The Direct Address",
+      "reason": "An accessible personal question points to a concrete request rather than a grand dystopia."
+    },
+    {
+      "text": "Mara used to sell beds. After nobody needed sleep, she found a reason to keep the doors open.",
+      "formula": "Before and After",
+      "reason": "A visual change in the room establishes the owner's practical investigation."
+    },
+    {
+      "text": "Here is the room that saved Mara's hotel. Its first successful guest asked for fewer things, not more.",
+      "formula": "The Reveal",
+      "reason": "Promises an immediate room reveal and reserves the reason for the story."
+    }
+  ],
+  "causal_outline": [
+    "An invoice lists protected time but no sleep-related service.",
+    "A guest removes the desk, screen and message display; the owner stops selling productivity.",
+    "An interruption tests the guarantee and reveals that privacy requires a concrete handoff of responsibility.",
+    "Staff boundaries and accessible alternatives show a chosen service rather than a new biological need.",
+    "The same invoice records time that the guest did not have to justify."
+  ],
+  "beats": [
+    {
+      "name": "The untouched bed",
+      "function": "hook",
+      "narration": "[HOOK] Humans here stay healthy without sleep, but can still choose it. We will follow one reservation to find what remains useful when the need for a bed disappears.",
+      "on_screen": "Immediate invoice and perfectly made bed. Label: A fictional case from The Else Archive. Rule card distinguishes NO NEED from NO ABILITY.",
+      "sound": "Narration only.",
+      "continuity": "Invoice belongs to room 6; bed remains made throughout guest's stay.",
+      "production": "Typeset invoice and one textured hotel room.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The wrong renovation",
+      "function": "turn",
+      "narration": "Mara inherited a small hotel above a bakery. When sleep became optional, she removed half the beds and installed desks. Her advertisements offered another eight productive hours. Guests could already find those almost anywhere. The desks were unused. The beds were unused. The bills, which had never shown any interest in sleeping, continued to arrive. Mara considered closing. Then a customer called to ask whether she had a room without a screen. Mara had to check which ones could be unplugged.",
+      "on_screen": "Old bed layout replaced by desks in a restrained floorplan; booking sheet remains mostly empty. Mara checks a wall socket.",
+      "sound": "Narration only; dry humor stays in delivery.",
+      "continuity": "Mara wears olive cardigan; guest will occupy room 6.",
+      "production": "Reception and one reconfigurable room; bakery conveyed by exterior sign only.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The customer's request",
+      "function": "discovery",
+      "narration": "The customer was Nessa, who coordinated deliveries for a cooperative. Her office ran around the clock in shifts. The shifts ended; the messages did not. Nobody thought of each request as an intrusion. It would only take a moment, and Nessa was awake. At home, she shared a small room with someone who taught music remotely. She could turn off her phone. She could not turn a small apartment into somewhere else. What she wanted from Mara was ordinary: a door that closed.",
+      "on_screen": "Incoming messages accumulate beside an off-duty schedule. A compact shared-room diagram explains the housing constraint; cut to hotel door closing.",
+      "sound": "Narration only; no message-alert layer.",
+      "continuity": "Nessa's issue is availability and space, not a biological need to recover sleep.",
+      "production": "Supporting diagrams avoid another full office or apartment set.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The list of removals",
+      "function": "discovery",
+      "narration": "Mara offered a larger monitor. Nessa asked her to remove the monitor. Mara offered a desk with charging ports. Nessa asked whether the desk could go too. They settled on a chair near the window, a kettle, and a room key. The booking form still had a box for the purpose of the visit. Nessa left it blank. Mara almost asked. Instead, she wrote down the actual service: eight uninterrupted hours, with a contact route for a genuine emergency.",
+      "on_screen": "Desk and monitor leave the room; chair and kettle stay. Form fields: PURPOSE left blank; SERVICE: 8 UNINTERRUPTED HOURS.",
+      "sound": "Narration only.",
+      "continuity": "No camera or surveillance in the room; only requested objects remain.",
+      "production": "Simple held poses and prop swaps; readable form.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "What interruption means",
+      "function": "mechanics",
+      "narration": "That sentence needed some small print. The hotel could decline routine calls. It could not suspend other people's rights or conceal a real emergency. Before arriving, Nessa arranged a named colleague to handle the next shift. Her family had the reception number. Mara would knock only for the agreed urgent reasons. If Nessa wanted to leave, she could leave. The door locked from inside. The invoice purchased a service, not permission for Mara to decide what counted as a worthwhile life. Mara adds another sentence after Nessa reads the draft: the guest decides which routine messages to collect at checkout. She will not have to listen to all of them before being allowed to leave. Nessa signs beneath that line. The difference between postponing an obligation and choosing one has become part of the booking.",
+      "on_screen": "Booking agreement with ROUTINE MESSAGES HELD; URGENT CONTACT VIA RECEPTION; GUEST MAY LEAVE. Key turns from inside.",
+      "sound": "Narration only.",
+      "continuity": "Emergency exceptions are defined before the test; no surprise absolute silence promise.",
+      "production": "Typeset local hotel agreement, no real legal seal.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The first held message",
+      "function": "test",
+      "narration": "During the reservation, a supervisor called. A customer wanted an answer from Nessa specifically. Mara asked whether anyone was in danger. No. Was the named colleague unavailable? Also no. The caller said Nessa would probably prefer to handle it. Mara looked at the signed form and said the guest had already expressed a preference. She took a message. It was a very small act of hospitality. Upstairs, Nessa turned a page in a book she had begun several months earlier.",
+      "on_screen": "Reception's paper message slip; the agreed urgent criteria remain visible beside the phone. Upstairs, Nessa turns one book page.",
+      "sound": "Single narrator recounts call; no additional voices.",
+      "continuity": "The work issue is routine and covered by another employee; no harm hidden for a plot trick.",
+      "production": "No elaborate customer scene; reception prop close-ups.",
+      "pause_seconds": 1
+    },
+    {
+      "name": "An unmeasured stay",
+      "function": "widening",
+      "narration": "Mara had expected the guest to accomplish something. A book finished, perhaps. A plan, or a new qualification. Nessa did not finish the book. She watched the light move across the wall. She remained awake, then got up and made tea. She could have chosen to sleep; her body needed neither option more than the other. The room was useful either way. For those hours, another person's request did not become her task simply because she was conscious enough to hear it.",
+      "on_screen": "Light crosses the wall; Nessa sits awake, then kettle and unfinished bookmark. Bed stays untouched. No health-meter graphic.",
+      "sound": "Narration only; room for a quiet visual pause.",
+      "continuity": "This guest stays awake; others may choose sleep. Narration denies a health requirement.",
+      "production": "Time passage through light and prop positions; no facial animation.",
+      "pause_seconds": 2
+    },
+    {
+      "name": "A service others can provide",
+      "function": "alternatives",
+      "narration": "The hotel was not the only answer. A public reading room offered free quiet sessions. Some households made their own agreements. At Nessa's cooperative, people were beginning to leave one another alone after a shift ended. Mara put the reading room's opening hours on her counter. Someone might use them instead of buying a room. A closed door with privacy still cost money, and not everyone could afford it. She could acknowledge that without pretending her little hotel could solve the city's housing problem.",
+      "on_screen": "Counter card for a fictional free reading room and a home off-duty sign, beside hotel's price list.",
+      "sound": "Narration only.",
+      "continuity": "Free alternatives exist but do not provide every feature of a private room.",
+      "production": "Graphic cards clearly belong to this invented city.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "Who guards the guard",
+      "function": "decision",
+      "narration": "More reservations arrived. A pair wanted to talk somewhere neither had chores. A traveler wanted a room to practice a difficult conversation aloud. Mara was pleased until a clerk asked when reception was allowed to be unavailable. Keeping everyone else's boundary could become another endless shift. They set staffing blocks, recorded handovers, and closed the desk for a short interval when nobody was checking in. Urgent calls had an agreed duty person. Healthy without sleep did not mean employed without an ending. One regular guest later spends an entire reservation doing accounts. Mara does not stop him. On another visit he does nothing visible at all. Both stays cost the same. She removes a proposed line from the advertising that promised customers would return improved. Nobody has agreed to be inspected for improvement at reception.",
+      "on_screen": "A varied booking list; staff schedule gains clear start/end blocks and named handovers. Mara puts down her own reception badge.",
+      "sound": "Narration only.",
+      "continuity": "Staff remain healthy and awake; schedule limits are negotiated work arrangements.",
+      "production": "Reuse reception and timetable assets; additional guests represented by reservation cards.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The line on the bill",
+      "function": "payoff",
+      "narration": "When Nessa checked out, Mara asked whether the room had been satisfactory. Nessa said yes and returned the key. The invoice listed the room, the length of stay, and messages held at reception. Under purpose, the box was still blank. Here is what the reservation had bought: a place where that blank did not require an explanation. The hotel filled because waking hours and available hours had become confused, and some people wanted a practical way to tell them apart.",
+      "on_screen": "Return to invoice; highlight time, held routine messages, and blank PURPOSE box. Made bed appears behind the document.",
+      "sound": "Narration only; pause on the blank box.",
+      "continuity": "Room number 6, eight-hour service and untouched bedding match opening.",
+      "production": "Match opening invoice angle for meaningful visual return.",
+      "pause_seconds": 2
+    },
+    {
+      "name": "The available room",
+      "function": "close",
+      "narration": "Mara kept one bed in every remaining room. Some guests used them. Some moved a chair closer to the window. The sign outside said fully booked, although the hotel had never contained less activity. Nessa took the unfinished book home. Its place marker had moved only a little. At her next shift, a colleague handled the first message without asking whether she had checked it during her stay. Which hours of your day would you keep, even if you no longer needed to sleep?",
+      "on_screen": "Warm room wide; chair near window; book returning to bag. FULLY BOOKED sign, then invoice's blank purpose field.",
+      "sound": "Narration only; hold final artifact.",
+      "continuity": "Nessa's bookmark advances slightly; no productivity reveal rewards the stay.",
+      "production": "One end image, no extra subscribe card.",
+      "pause_seconds": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "NINDS â€” Brain Basics: Understanding Sleep",
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+      "supports": "Background boundary only: in reality sleep supports brain and bodily health. Page read by ordinary HTTP on 7 December 2026 after web-tool rejection. No claim that real humans can safely avoid sleep; the story explicitly changes this requirement."
+    }
+  ],
+  "fact_fiction_note": "Wakefulness without health cost is the impossible fictional rule. Hotel, cooperative, emergency policy, reading room, names and social choices are invented. Workplace availability is depicted through these characters, with no universal claim about productivity or health.",
+  "canon_update": [
+    "WAKE begins twenty years after the change; voluntary sleep remains possible.",
+    "Mara's hotel sells privacy and agreed contact screening; a booked eight-hour stay need not involve sleep.",
+    "Free quiet spaces and staff off-duty boundaries coexist with the paid service."
+  ],
+  "production_requirements": [
+    "Mara in olive cardigan; Nessa in rust jacket; faceless mannequin posture acting.",
+    "Reception and one room with chair, kettle, bed and book.",
+    "Invoice, booking agreement, staff rota and public reading-room card."
+  ],
+  "ending_audit": "The untouched bed mystery resolves as a privacy and availability service; the blank purpose field is planted early and becomes the emotional payoff. The health rule stays beneficial and unchanged.",
+  "continuity_review": "No sleep-deprivation illness, fatigue rescue or enforced need for sleep. Emergency arrangements precede the interruption. Free alternatives and housing costs remain visible. One final ask; optional sounds require later approval."
+}

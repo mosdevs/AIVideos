@@ -1,0 +1,61 @@
+[FORMAT: Gemini TTS handoff. STYLE lines are non-spoken delivery metadata for the passage that follows; map them to speech_metadata.style. Send only narration and inline pause tags as text. Select the channel's warm Archivist voice in the voice settings. Do not submit this whole file as a verbatim transcript.]
+
+[STYLE: Curious, welcoming and exact; place the mystery in the paperwork as well as the changed face.]
+If your face changed every morning, how would you prove who you were? Noor could do that. Something else stopped her paperwork. Everyone's face changes at sunrise here. Fingerprints, voice and memories stay continuous. 
+
+[STYLE: Focused and gently insistent; direct attention toward the two surnames.]
+Look below the portraits, at two surnames that should be linked. <short pause>
+
+[STYLE: Observant and gently dry; make the passport desk feel like an ordinary working office.]
+Noor is going to her granddaughter's school performance across the border. She reaches the passport desk with a travel booking, her current document, and a folded receipt from an earlier appointment. Sana, the clerk, checks her fingerprints against the existing passport record. They match. The civic number matches too. Sana does not ask her to look more like yesterday's photograph. 
+
+[STYLE: A small dry smile in the delivery; keep the observation understated.]
+That would be a strange request in an office where nobody has kept yesterday's face, including the clerk.
+
+[STYLE: Patient explanatory delivery; distinguish established identity from a verified surname change.]
+The match tells Sana that this is the person enrolled under the existing record. It does not tell her whether the surname on today's booking has been formally linked to that record. The passport says Noor Vale. The ticket says Noor Reed. Noor changed her surname earlier that year. She completed the appointment and was told the update would follow. The folded receipt has the same civic number and an archive reference. Her account is plausible. Sana still needs the issuer's completed entry, rather than an assumption about what happened next.
+
+[STYLE: Composed investigation; let the filing mismatch become a concrete, solvable problem.]
+The new registry index finds no link under Reed. Its record migration is incomplete, and the old index uses the name registered before an update. Sana checks the normal civic-number lookup. It retrieves Noor's established identity, but the name-change attachment was stored in a separate paper batch that has not yet been cross-referenced. 
+
+[STYLE: Plain reassurance; give the clarification a settled, confident cadence.]
+The machine has not forgotten who Noor is. Two filing systems have failed to point to the same page. <short pause> It is a smaller problem, and a more solvable one.
+
+[STYLE: Practical reassurance; give the fallback option enough weight to lower the pressure.]
+Noor could travel on the existing passport if the carrier corrected her booking to Vale. Sana calls the carrier with Noor's permission and confirms that option is available before departure. There is a small amendment fee. Noor can afford it, and Sana writes down the booking reference. 
+
+[STYLE: Release the urgency; warm and practical, with emphasis on no longer.]
+The trip no longer depends on a perfect archive search. <short pause> Noor asks whether they can still try to finish the update. Otherwise the same mismatch will be waiting for her the next time she goes somewhere.
+
+[STYLE: Focused discovery; read the receipt details clearly and follow the clerk's reasoning.]
+They flatten the old receipt. 
+
+[STYLE: Clear and deliberate; articulate the batch and entry as useful evidence.]
+The archive reference sits across the crease: batch forty-one, entry six. A note beneath it says filed under previous surname. Sana has seen the same instruction on other migration slips. She requests that specific batch from the records desk. No guess about Noor's personality is required. No witness has to swear that today's cheekbones belong to the person they love. A number on an unremarkable receipt tells the clerk where a formal decision should have been recorded. Sana records the missing cross-reference as a migration fault, so the next person with the same batch problem need not begin with an argument about their appearance. She gives Noor the request number. If the shift changes before the page arrives, another clerk can continue the check. 
+
+[STYLE: Quiet humane emphasis; slow slightly for this short observation.]
+Help should survive the person who first offered it. <short pause>
+
+[STYLE: Tender and lightly amused; let the crescent brooch introduce the family connection.]
+While they wait, Noor reads a message from her granddaughter. It asks whether she is wearing the crescent brooch. Noor is. The child likes to find her in a crowded arrival hall before checking the family meeting board. In a world of changing faces, people use voices, familiar objects and ordinary habits to find one another. None is perfect. Someone else could wear a brooch. Noor places the phone beside the passport. 
+
+[STYLE: Warm but precise; gently separate the two kinds of recognition.]
+A granddaughter's recognition and an official identity check are doing different jobs.
+
+[STYLE: Precise, with quiet satisfaction; clearly state what the recovered entry establishes.]
+The records clerk sends the scanned batch page through the office's internal system. Entry six is there under Vale, with Noor's civic number, the authorized change to Reed, and the issuing officer's completed certification. Sana checks the certification against the issuer record. 
+
+[STYLE: Brief quiet certainty, followed by an even explanatory pace.]
+It is valid. <short pause> The problem was the absent cross-reference. She can now attach the verified name change to the existing identity, instead of opening a second identity that would separate Noor from her own history.
+
+[STYLE: Steady and reassuring; slow enough for the final document checks to feel worthwhile.]
+Noor can leave with an interim correction or wait while Sana completes the replacement. They check the time against the confirmed departure and choose to finish it. The ticket fallback remains available if printing fails. Sana shows Noor the new surname before issuing the document. 
+
+[STYLE: Unhurried, lightly dry; let the ordinary check be the point of the moment.]
+Noor checks every letter. After a morning spent discussing remarkable changes of face, the final safeguard is a person noticing whether her own name has been typed correctly. She asks for a copy of the completed link to keep with her receipts. Noor puts the carrier's fallback reference back in her bag rather than tearing it up. It has done useful work already: she can check the new document without watching every passing minute as a threat to the trip. Sana asks her to compare the civic number as well as the name. Both match the verified source.
+
+[STYLE: Calm resolution; give the repaired record a clean, confident explanation.]
+The new passport carries today's portrait and the same civic number. It records Reed as the current name and links Vale as the earlier one. That is what was missing. The face change had not defeated the identity check; the fingerprints had done their job from the beginning. Sana needed another kind of evidence for another kind of question. She closes the case with a repaired record, not a judgment that Noor looks sufficiently like herself. Tomorrow's face will require no new explanation of that surname. <short pause>
+
+[STYLE: Warm recognition; soften the pace toward the family reunion and the final question.]
+At the arrival hall, Noor stands at the family's agreed meeting point. Her granddaughter spots the crescent, then hears her call. Later, she asks to see the new passport. She studies the recent portraits, then returns to the page where Noor's name is now correct. The office has recorded continuity with numbers and certified links. The child recognizes someone who always arrives carrying a folded program to save a seat. What detail would someone who loves you recognize if your face changed tomorrow?

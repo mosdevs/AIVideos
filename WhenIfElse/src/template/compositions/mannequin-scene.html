@@ -1,0 +1,425 @@
+<template>
+<style>
+  /* Inherits styles from threejs-shell */
+</style>
+<div id="root" data-composition-id="mannequin-scene" data-width="1920" data-height="1080" data-start="0" data-duration="30">
+  <!-- Three.js canvas and UI injected by threejs-shell -->
+</div>
+<script>
+// ============================================================
+// Mannequin Scene — Example Shot Composition
+// Extends threejs-shell with shot-specific configuration
+// ============================================================
+
+(function() {
+  'use strict';
+
+  // Wait for shell to be ready
+  function waitForShell() {
+    return new Promise((resolve) => {
+      const check = () => {
+        if (window.__threejsShell?.isReady()) {
+          resolve();
+        } else {
+          requestAnimationFrame(check);
+        }
+      };
+      check();
+    });
+  }
+
+  waitForShell().then(() => {
+    const shell = window.__threejsShell;
+    const CONFIG = shell.CONFIG;
+
+    // ---- Shot-Specific Configuration ----
+    Object.assign(CONFIG, {
+      camera: {
+        fov: 35,
+        near: 0.1,
+        far: 100,
+        position: new THREE.Vector3(0, 1.65, 4.2),
+        target: new THREE.Vector3(0, 1.2, 0)
+      },
+      mannequin: {
+        modelPath: 'assets/models/mannequin.glb',
+        scale: 1.0,
+        position: new THREE.Vector3(0, 0, 0),
+        rotation: new THREE.Euler(0, -0.15, 0)
+      },
+      lighting: {
+        hdriPath: 'assets/lighting/night-studio.hdr',
+        practicals: [
+          // Cool monitor light
+          {
+            type: 'rect',
+            position: [1.8, 1.4, -0.5],
+            width: 1.2,
+            height: 0.7,
+            color: 0x4488ff,
+            intensity: 8,
+            shadow: false
+          },
+          // Warm practical lamp
+          {
+            type: 'spot',
+            position: [-2.5, 2.8, 1.5],
+            target: [0, 1.3, 0],
+            color: 0xffcc88,
+            intensity: 12,
+            angle: Math.PI / 5,
+            penumbra: 0.4,
+            distance: 8,
+            shadow: true
+          },
+          // Subtle rim light
+          {
+            type: 'spot',
+            position: [0, 3.5, -3],
+            target: [0, 1.2, 0],
+            color: 0xffffff,
+            intensity: 4,
+            angle: Math.PI / 4,
+            penumbra: 0.5,
+            distance: 10,
+            shadow: false
+          }
+        ]
+      },
+      animation: {
+        idleEnabled: true,
+        idleIntensity: 0.25,
+        poseTransitionDuration: 1.0
+      },
+      cameraMoves: {
+        // CREEP_PUSH: Slow discovery push-in
+        creep_push: {
+          duration: 25,
+          setup: (camera, scene) => {
+            camera.position.set(0, 1.65, 4.8);
+            camera.lookAt(0, 1.2, 0);
+          },
+          update: (camera, scene, progress, t) => {
+            // Slow push from 4.8 to 3.2
+            const z = THREE.MathUtils.lerp(4.8, 3.2, progress);
+            camera.position.z = z;
+            // Slight vertical drift
+            camera.position.y = 1.65 + Math.sin(t * 0.15) * 0.02;
+            camera.lookAt(0, 1.2 + Math.sin(t * 0.1) * 0.03, 0);
+          }
+        },
+        // SLIDE: Parallax reveal across subject
+        slide: {
+          duration: 12,
+          setup: (camera, scene) => {
+            camera.position.set(-2.5, 1.6, 4.0);
+            camera.lookAt(0, 1.2, 0);
+          },
+          update: (camera, scene, progress, t) => {
+            const x = THREE.MathUtils.lerp(-2.5, 2.5, progress);
+            camera.position.x = x;
+            camera.lookAt(x * 0.3, 1.2, 0);
+          }
+        },
+        // PULL: Reveal context
+        pull: {
+          duration: 18,
+          setup: (camera, scene) => {
+            camera.position.set(0, 1.5, 2.8);
+            camera.lookAt(0, 1.2, 0);
+          },
+          update: (camera, scene, progress, t) => {
+            const z = THREE.MathUtils.lerp(2.8, 6.5, progress);
+            const y = THREE.MathUtils.lerp(1.5, 2.2, progress);
+            camera.position.set(0, y, z);
+            camera.lookAt(0, 1.0, 0);
+          }
+        },
+        // ORBIT_FROZEN: Inspect held moment
+        orbit_frozen: {
+          duration: 20,
+          setup: (camera, scene) => {
+            camera.position.set(0, 1.6, 4.0);
+            camera.lookAt(0, 1.2, 0);
+          },
+          update: (camera, scene, progress, t) => {
+            const radius = 4.0;
+            const angle = progress * Math.PI * 0.6 - Math.PI * 0.3; // -54° to +54°
+            camera.position.x = Math.sin(angle) * radius;
+            camera.position.z = Math.cos(angle) * radius;
+            camera.position.y = 1.6 + Math.sin(progress * Math.PI) * 0.1;
+            camera.lookAt(0, 1.2, 0);
+          }
+        }
+      }
+    });
+
+    // Re-initialize with new config
+    reinitializeShell(CONFIG);
+
+    // ---- Shot Timeline ----
+    const shotTimeline = gsap.timeline({paused: true});
+
+    // 0-2s: Establish with CREEP_PUSH
+    shell.playCameraMove('creep_push');
+    shell.setLabel('SUBJECT IDENTIFIED', 'MANNEQUIN UNIT 734 — ACTIVE');
+    shell.setScrambleText('MANNEQUIN UNIT 734 — ACTIVE', 0.5, 1.2, 0x734);
+
+    // 2-6s: Hold, subtle idle
+    shotTimeline.to({}, {duration: 4});
+
+    // 6-10s: SLIDE to reveal document prop
+    shotTimeline.call(() => {
+      shell.playCameraMove('slide');
+      shell.setLabel('EVIDENCE LOG', 'CASE FILE #2024-0891 RECOVERED');
+      shell.setScrambleText('CASE FILE #2024-0891 RECOVERED', 6, 1.5, 0x891);
+    }, null, 6);
+
+    // 10-18s: PULL to show environment
+    shotTimeline.call(() => {
+      shell.playCameraMove('pull');
+      shell.setLabel('ENVIRONMENT', 'OBSERVATION ROOM — LEVEL 3');
+      shell.setScrambleText('OBSERVATION ROOM — LEVEL 3', 10, 1.5, 0x3);
+    }, null, 10);
+
+    // 18-25s: ORBIT_FROZEN on key moment
+    shotTimeline.call(() => {
+      shell.playCameraMove('orbit_frozen');
+      shell.setPose('hands_on_table', 1.2);
+      shell.setLabel('BEHAVIORAL NOTE', 'SUBJECT DISPLAYS CALM COMPLIANCE');
+      shell.setScrambleText('SUBJECT DISPLAYS CALM COMPLIANCE', 18, 2.0, 0xCALM);
+    }, null, 18);
+
+    // 25-30s: Final hold
+    shotTimeline.call(() => {
+      shell.setPose('idle', 1.5);
+    }, null, 25);
+
+    // Store timeline for HyperFrames
+    window.__timelines = window.__timelines || {};
+    window.__timelines['mannequin-scene'] = shotTimeline;
+
+    console.log('[Mannequin Scene] Shot composition ready');
+  });
+
+  // Re-initialize Three.js with new config
+  async function reinitializeShell(newConfig) {
+    const shell = window.__threejsShell;
+    const { getScene, getCamera, getRenderer, getMixer, getMannequin, onHfSeek } = shell;
+
+    // Dispose old
+    const oldMannequin = getMannequin();
+    const oldMixer = getMixer();
+    const scene = getScene();
+    const camera = getCamera();
+    const renderer = getRenderer();
+
+    if (oldMannequin) {
+      scene.remove(oldMannequin);
+      oldMannequin.traverse((child) => {
+        if (child.geometry) child.geometry.dispose();
+        if (child.material) {
+          if (Array.isArray(child.material)) {
+            child.material.forEach(m => m.dispose());
+          } else {
+            child.material.dispose();
+          }
+        }
+      });
+    }
+    if (oldMixer) {
+      oldMixer.uncacheRoot(oldMannequin);
+    }
+
+    // Update camera
+    camera.fov = newConfig.camera.fov;
+    camera.near = newConfig.camera.near;
+    camera.far = newConfig.camera.far;
+    camera.position.copy(newConfig.camera.position);
+    camera.lookAt(newConfig.camera.target);
+    camera.updateProjectionMatrix();
+
+    // Reload lighting
+    // Remove old practical lights
+    scene.children.forEach(child => {
+      if (child.isLight && child.userData?.isPractical) {
+        scene.remove(child);
+        if (child.target) scene.remove(child.target);
+      }
+    });
+
+    // Add new practicals
+    const loader = new THREE.RGBELoader();
+    loader.setDataType(THREE.HalfFloatType);
+    if (newConfig.lighting.hdriPath) {
+      try {
+        const hdri = await new Promise((resolve, reject) => {
+          loader.load(newConfig.lighting.hdriPath, resolve, undefined, reject);
+        });
+        hdri.mapping = THREE.EquirectangularReflectionMapping;
+        scene.environment = hdri;
+      } catch (e) {
+        console.warn('HDRI reload failed:', e.message);
+      }
+    }
+
+    newConfig.lighting.practicals.forEach((lightConfig, i) => {
+      let light;
+      switch (lightConfig.type) {
+        case 'spot':
+          light = new THREE.SpotLight(
+            lightConfig.color || 0xffffff,
+            lightConfig.intensity || 1,
+            lightConfig.distance || 10,
+            lightConfig.angle || Math.PI / 6,
+            lightConfig.penumbra || 0.3,
+            lightConfig.decay || 2
+          );
+          light.target.position.set(...(lightConfig.target || [0, 1.2, 0]));
+          scene.add(light.target);
+          break;
+        case 'rect':
+          light = new THREE.RectAreaLight(
+            lightConfig.color || 0xffffff,
+            lightConfig.intensity || 1,
+            lightConfig.width || 2,
+            lightConfig.height || 2
+          );
+          break;
+        case 'point':
+          light = new THREE.PointLight(
+            lightConfig.color || 0xffffff,
+            lightConfig.intensity || 1,
+            lightConfig.distance || 10,
+            lightConfig.decay || 2
+          );
+          break;
+      }
+      if (light) {
+        light.position.set(...(lightConfig.position || [0, 3, 2]));
+        light.castShadow = lightConfig.shadow !== false;
+        light.userData.isPractical = true;
+        if (light.castShadow) {
+          light.shadow.mapSize.set(2048, 2048);
+          light.shadow.camera.near = 0.1;
+          light.shadow.camera.far = 20;
+        }
+        scene.add(light);
+      }
+    });
+
+    // Reload mannequin
+    const gltfLoader = new THREE.GLTFLoader();
+    const gltf = await new Promise((resolve, reject) => {
+      gltfLoader.load(newConfig.mannequin.modelPath, resolve, undefined, reject);
+    });
+
+    const mannequin = gltf.scene;
+    mannequin.scale.setScalar(newConfig.mannequin.scale);
+    mannequin.position.copy(newConfig.mannequin.position);
+    mannequin.rotation.copy(newConfig.mannequin.rotation);
+    scene.add(mannequin);
+
+    mannequin.traverse((child) => {
+      if (child.isMesh) {
+        child.castShadow = true;
+        child.receiveShadow = true;
+        if (child.material && child.material.name?.includes('skin')) {
+          child.material = new THREE.MeshPhysicalMaterial({
+            color: 0xE2E4E8,
+            metalness: 0.02,
+            roughness: 0.22,
+            clearcoat: 1.0,
+            clearcoatRoughness: 0.06,
+            specularIntensity: 0.5
+          });
+        }
+      }
+    });
+
+    // New mixer
+    const mixer = new THREE.AnimationMixer(mannequin);
+    mannequin.animations = {};
+    gltf.animations.forEach((clip) => {
+      mannequin.animations[clip.name] = clip;
+    });
+
+    // Replace shell internals (hack — in production, use proper shell API)
+    shell.CONFIG = newConfig;
+    // Note: shell.getMixer() still returns old mixer — shot compositions
+    // should use the new mixer directly via closure or shell API update
+
+    // Start idle
+    if (newConfig.animation.idleEnabled && mannequin.animations?.idle) {
+      const idleAction = mixer.clipAction(mannequin.animations.idle);
+      idleAction.setLoop(THREE.LoopRepeat, Infinity);
+      idleAction.timeScale = newConfig.animation.idleIntensity;
+      idleAction.play();
+      mannequin.idleAction = idleAction;
+    }
+
+    // Override shell's onHfSeek to use new mixer
+    const originalOnHfSeek = shell.onHfSeek;
+    shell.onHfSeek = function(globalTime, deltaTime, isSeeking) {
+      const compStart = parseFloat(document.getElementById('root').dataset.start || '0');
+      const localTime = globalTime - compStart;
+      if (localTime < 0) return;
+
+      if (mixer && deltaTime > 0) {
+        mixer.update(deltaTime);
+      }
+
+      // Update camera move (uses shell's cameraMoveTimeline)
+      if (shell.CONFIG.cameraMoves && shell.cameraMoveTimeline) {
+        const move = shell.cameraMoveTimeline._hfMove;
+        const duration = shell.cameraMoveTimeline._hfDuration;
+        if (move && move.update) {
+          const progress = Math.min(localTime / duration, 1);
+          move.update(camera, scene, progress, localTime);
+        }
+      }
+
+      // Scramble
+      if (shell.scrambleTarget) {
+        const elapsed = localTime - (shell.scrambleStartTime || 0);
+        if (elapsed >= 0) {
+          const progress = Math.min(elapsed / (shell.scrambleDuration || 1.5), 1);
+          const ink = document.getElementById('scramble-ink');
+          if (ink) {
+            ink.textContent = scrambleText(shell.scrambleTarget, progress, shell.scrambleSeed);
+          }
+        }
+      }
+
+      renderer.render(scene, camera);
+    };
+
+    // Scramble helper
+    function scrambleText(targetText, progress, seed) {
+      const CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*()';
+      let result = '';
+      for (let i = 0; i < targetText.length; i++) {
+        const char = targetText[i];
+        if (char === ' ' || char === '\n') { result += char; continue; }
+        const rand = seededRandom(seed + i * 137);
+        if (rand < progress) {
+          result += char;
+        } else {
+          result += CHARS[Math.floor(seededRandom(seed + i * 997) * CHARS.length)];
+        }
+      }
+      return result;
+    }
+    function seededRandom(seed) {
+      let t = seed += 0x6D2B79F5;
+      t = Math.imul(t ^ (t >>> 15), t | 1);
+      t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    }
+
+    console.log('[Mannequin Scene] Reinitialized with shot config');
+  }
+
+})();
+</script>
+</template>

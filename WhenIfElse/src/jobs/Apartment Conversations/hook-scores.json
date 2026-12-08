@@ -1,0 +1,67 @@
+[
+  {
+    "hook": "If your apartment remembered every conversation, where would you stop listening? June found that point while trying to fix a cupboard.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 96,
+      "STAKES": 48,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 47,
+    "band": "WEAK",
+    "formula": "The Mistake"
+  },
+  {
+    "hook": "Before June played the repair bookmark, her new apartment seemed empty. Afterward, a private voice made the room feel occupied.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 26,
+      "STAKES": 48,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 42,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "Here is the feature June asked her landlord to disable. It remembered every conversation, including one she could never put back.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 26,
+      "STAKES": 48,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 39,
+    "band": "WEAK",
+    "formula": "The Reveal"
+  },
+  {
+    "hook": "Her apartment included forty years of conversations. The first useful recording ended with something her neighbor never meant her to hear.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 48,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 38,
+    "band": "WEAK",
+    "formula": "The Impossible Claim"
+  },
+  {
+    "hook": "This is the lease for June's apartment. The keys opened the door, but one checkbox opened every conversation spoken inside.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 37,
+    "band": "WEAK",
+    "formula": "The Receipt"
+  }
+]

@@ -1,0 +1,314 @@
+{
+  "folder": "100 Words a Day",
+  "title": "You Get 100 Words a Day. Choose Your Last Three.",
+  "number": 9,
+  "world": "WORDS",
+  "source_sha256": "97a21de8723c952dd48a250dd9489fab0d39975194e50d66d36c1665bd8500a7",
+  "source_words": 1015,
+  "premise": "On moving day, Nina spends ninety-seven spoken words on ordinary, deliberate needs. Her unfinished voice message has room for an invitation her father already understands in writing.",
+  "continuity": [
+    "Proposed visual lock: Nina wears a slate-blue cotton shirt and tan trousers; her father a charcoal wool cardigan. Keep the same faceless pale lacquered mannequins, outfits, phone, narrow wooden table and worn upholstered chair throughout the moving day.",
+    "The handwritten ledger is Nina's ordinary record, never a magical live counter. Exact cumulative totals: 12, 20, 51, 77, 97, 100. Word quota resets at a shared reference midnight; travel does not replenish it.",
+    "Writing, sign, text chat and synthetic speech remain available. Show communication alternatives in the images; do not create a rescue deadline or make Nina unable to communicate after her hundredth word.",
+    "Father brings only the small chair cushion to the flat. The chair stays at the house. The new flat contains two cups and the narrow table. Quote the six live utterances exactly in editable graphics; do not add spoken greetings."
+  ],
+  "editorial_notes": [
+    "Open on the 97/100 ledger and an empty voice message, then follow the existing chronological narration. The visual question is what Nina chooses to say, rather than whether she can communicate.",
+    "Use the chair and table as recurring visual anchors while the ledger supplies the arithmetic. Retain the free written alternatives wherever the narration names them, so the emotional stakes stay honest.",
+    "Give Come for tea a static, clean reveal; continue into the unanswered invitation and the cushion at the door so the father retains his agency. Close on the ledger and two cups rather than an extra explanatory title."
+  ],
+  "priorities": [
+    {
+      "scene": "S01",
+      "role": "Opening hook",
+      "reason": "A near-full ledger and an unsent recording make the impossible rule immediately legible."
+    },
+    {
+      "scene": "S18",
+      "role": "Shareable reveal",
+      "reason": "Come for tea resolves the saved three words with a small, recognizable emotional choice."
+    },
+    {
+      "scene": "S20",
+      "role": "Emotional payoff",
+      "reason": "The cushion arrives without the chair: a visit does not become a forced decision about moving."
+    },
+    {
+      "scene": "S22",
+      "role": "Closing question",
+      "reason": "The arithmetic and the longer written exchange invite viewers to choose their own final three words."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "paragraph": 1,
+      "part": 1,
+      "beat": "Three remaining",
+      "function": "hook",
+      "narration": "You have 3 words left today. Your father already has the message in writing. What do you say aloud? Here, each person can speak one hundred words per day. Writing remains unlimited. Nina's ledger records what she said, not everything she communicated.",
+      "purpose": "Establish the scarce live voice and the unanswered choice.",
+      "image": "Top-down macro of a worn speech ledger at 97/100 beside Nina's phone with a blank recorder waveform. Her blue cotton cuff rests near the phone. A desk lamp lights paper grain and glass; leave clean space above the ledger for the fictional-case label.",
+      "edit": "At \"You have 3 words left today. Your...\", cut to the full still and hold the 97/100 ledger clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "A fictional case from The Else Archive; 97/100; 3 WORDS LEFT"
+    },
+    {
+      "id": "S02",
+      "paragraph": 2,
+      "part": 1,
+      "beat": "One moving day",
+      "function": "turn",
+      "narration": "Follow the ledger from breakfast, and those last three words acquire a place to go. Nina was moving from her father's house into a flat near the river. He had helped measure the furniture and then stopped answering questions about lunch. They were not prevented from talking by the rule.",
+      "purpose": "Ground the quota in an ordinary moving day.",
+      "image": "Eye-level medium-wide of Nina in a slate-blue shirt holding a moving box in her father's warm house. Her father in a charcoal cardigan stands beside a narrow table and measuring tape. Window light defines wood grain; focus on the table between them.",
+      "edit": "At \"Follow the ledger from breakfast, and those...\", cut to this still. Begin on the full composition, then make one restrained crop toward the narrow table; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S03",
+      "paragraph": 2,
+      "part": 2,
+      "beat": "One moving day",
+      "function": "turn",
+      "narration": "They could write, sign, use a screen, or play a prepared message. They did all of those things. The difficulty was deciding which words Nina wanted her father to hear from her live voice on a day neither of them wanted to call an ending.",
+      "purpose": "Show that the practical information can travel silently.",
+      "image": "Over-shoulder view of Nina's phone displaying a long moving-day text thread, with a handwritten checklist beside it. Her father's cardigan and the table sit softly beyond. Warm window light keeps the phone and pencil marks sharp; no speaking pose.",
+      "edit": "At \"They could write, sign, use a screen...\", cut to this still. Begin on the full composition, then make one restrained crop toward the long text exchange; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "WRITING REMAINS UNLIMITED"
+    },
+    {
+      "id": "S04",
+      "paragraph": 3,
+      "part": 1,
+      "beat": "Twelve at breakfast",
+      "function": "body",
+      "narration": "At breakfast she used twelve. The van arrives after lunch. Please leave the little table for me. She could have written it. She chose speech because he was washing a cup and she was carrying a box.",
+      "purpose": "Make the first chosen live utterance concrete.",
+      "image": "Kitchen medium view: Nina in her blue shirt supports a packed box while her father washes a ceramic cup at the sink. The narrow table is visible through the doorway. Morning window light catches glossy hands; keep negative space beside the box for twelve editable word tokens.",
+      "edit": "At \"At breakfast she used twelve. The van...\", cut to this still. Begin on the full composition, then make one restrained crop toward the box and occupied hands; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "The van arrives after lunch. Please leave the little table for me."
+    },
+    {
+      "id": "S05",
+      "paragraph": 3,
+      "part": 2,
+      "beat": "Twelve at breakfast",
+      "function": "body",
+      "narration": "Her father nodded and placed a paper label on the table. Twelve used, eighty-eight remaining. The world did not require this particular ledger; Nina liked to keep one on days with many people in them. It made choices visible before the limit made them final for the evening.",
+      "purpose": "Register twelve used words without making the ledger supernatural.",
+      "image": "Close overhead of the table's paper label beside Nina's open ledger, manually marked 12/100. A pencil lies across the ruled page; her blue cuff is visible. Soft kitchen daylight keeps the written total and fibrous label in the same sharp plane.",
+      "edit": "At \"Her father nodded and placed a paper...\", cut to the full still and hold the handwritten total clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "12 USED / 88 REMAINING"
+    },
+    {
+      "id": "S06",
+      "paragraph": 4,
+      "part": 1,
+      "beat": "Eight on the tram",
+      "function": "body",
+      "narration": "She took the tram to collect a key. A route sign had been moved during repairs. She could have checked the map on her phone, but a conductor was already beside her. Does this tram stop near the river market? Eight words. Twenty used altogether.",
+      "purpose": "Give a routine spoken question a visible cost.",
+      "image": "Tram-seat medium detail of Nina in her slate-blue shirt beside a conductor's neutral sleeve and a temporarily moved route sign. Her phone map rests unused in her lap. Cool daylight through the tram window illuminates the sign and their held posture; avoid a crowd.",
+      "edit": "At \"She took the tram to collect a...\", cut to this still. Begin on the full composition, then make one restrained crop toward the route sign; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "Does this tram stop near the river market? / 20 USED"
+    },
+    {
+      "id": "S07",
+      "paragraph": 4,
+      "part": 2,
+      "beat": "Eight on the tram",
+      "function": "body",
+      "narration": "After that, she sent her father a photograph of the key and a long written note about which boxes could wait. The photograph and the note spent nothing. Nobody had lost the ability to explain a complicated plan simply because their voice had a daily boundary.",
+      "purpose": "Contrast a short spoken question with abundant free writing.",
+      "image": "Close over Nina's shoulder onto a phone showing a key photograph above a long written moving note. A brass key lies on her tan-trousered knee; tram upholstery supplies texture. Diffuse daylight makes the glass and key readable without adding an outgoing audio waveform.",
+      "edit": "At \"After that, she sent her father a...\", cut to this still. Begin on the full composition, then make one restrained crop toward the key photograph and note; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "PHOTO + TEXT: NO SPOKEN WORDS"
+    },
+    {
+      "id": "S08",
+      "paragraph": 5,
+      "part": 1,
+      "beat": "Thirty-one at the workshop",
+      "function": "body",
+      "narration": "At the small workshop where she shared a bench, she left a message for her colleagues. Thank you for keeping my place while I packed. I will still be here on Mondays, and the spare drawer can hold somebody else's tools from the start of next week.",
+      "purpose": "Make the workshop farewell personal rather than logistical.",
+      "image": "Medium-wide of Nina in her blue work shirt standing by a shared wooden workshop bench, packed tools and a spare drawer. Colleagues appear only as quiet background shoulders. Broad workroom daylight reveals timber and fabric; focus on Nina's hand resting beside the empty drawer.",
+      "edit": "At \"At the small workshop where she shared...\", cut to this still. Begin on the full composition, then make one restrained crop toward the spare drawer; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "Thank you for keeping my place while I packed. I will still be here on Mondays, and the spare drawer can hold somebody else's tools from the start of next week."
+    },
+    {
+      "id": "S09",
+      "paragraph": 5,
+      "part": 2,
+      "beat": "Thirty-one at the workshop",
+      "function": "body",
+      "narration": "Thirty-one words, bringing the total to fifty-one. She wrote the detailed storage plan afterward. The spoken part was a thank-you she wanted to make while everyone was there. The practical instructions would remain on the drawer when everyone had forgotten which shelf she meant.",
+      "purpose": "Separate the spoken thank-you from the written storage plan.",
+      "image": "Top-down close view of a detailed handwritten tool-storage plan resting inside the open workshop drawer. Nina's ledger reads 51/100 beside it; her blue sleeve holds the page flat. Neutral bench lighting keeps labels and pencil strokes distinct from the worn wood.",
+      "edit": "At \"Thirty-one words, bringing the total to fifty-one...\", cut to this still. Begin on the full composition, then make one restrained crop toward the storage plan beside ledger; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "31 WORDS / 51 USED"
+    },
+    {
+      "id": "S10",
+      "paragraph": 6,
+      "part": 1,
+      "beat": "Twenty-six at the house",
+      "function": "body",
+      "narration": "Back at the house, she found her father had labeled the table but not his own chair. She used twenty-six words. The new place has room for your chair. I know you do not want to move. You can visit without deciding anything about the house today.",
+      "purpose": "Offer a visit without requiring a move.",
+      "image": "House medium two-shot across the narrow table: Nina in blue gestures toward a spare space on her floor plan while her father in charcoal rests one hand on his familiar chair. Soft side-window light makes the chair and plan equally readable.",
+      "edit": "At \"Back at the house, she found her...\", cut to this still. Begin on the full composition, then make one restrained crop toward the chair beside the floor plan; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "The new place has room for your chair. I know you do not want to move. You can visit without deciding anything about the house today."
+    },
+    {
+      "id": "S11",
+      "paragraph": 6,
+      "part": 2,
+      "beat": "Twenty-six at the house",
+      "function": "body",
+      "narration": "Seventy-seven used. He wrote that he understood, and then that the chair was comfortable where it was. Both statements could be true. Nina did not spend more words trying to make them mean he had agreed to visit. She left the invitation open.",
+      "purpose": "Leave the father's answer visibly open.",
+      "image": "Close tabletop view of the father's written replies beside the chair label and Nina's ledger at 77/100. A charcoal cuff and blue cuff rest apart on the wood. Warm daylight creates a quiet gap between the notes; focus on the replies rather than either head.",
+      "edit": "At \"Seventy-seven used. He wrote that he understood...\", cut to the full still and hold the father's two notes clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "77 USED / 23 REMAINING"
+    },
+    {
+      "id": "S12",
+      "paragraph": 7,
+      "part": 1,
+      "beat": "Twenty for the movers",
+      "function": "body",
+      "narration": "When the van arrived, Nina gave one instruction aloud. Please take the narrow table upstairs first. The chair can stay downstairs until my father decides where he wants it. Twenty words. Ninety-seven used, three remaining. She showed the movers the address and access instructions in writing.",
+      "purpose": "Reach the last three words while preserving written logistics.",
+      "image": "Eye-level moving-day view of a mover holding the narrow table at the house doorway; the father's chair remains downstairs in frame. Nina in blue holds a written address sheet. Daylight from the open door lights the table's worn edge and her 97/100 ledger on a box.",
+      "edit": "At \"When the van arrived, Nina gave one...\", cut to this still. Begin on the full composition, then make one restrained crop toward the table crossing doorway; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "Please take the narrow table upstairs first. The chair can stay downstairs until my father decides where he wants it. / 97 USED"
+    },
+    {
+      "id": "S13",
+      "paragraph": 7,
+      "part": 2,
+      "beat": "Twenty for the movers",
+      "function": "body",
+      "narration": "The narrow table left. The chair stayed. Nothing about the limit trapped her father in that room. He had keys, transport, a working phone and an invitation. A chair could remain downstairs because the person who used it had not yet chosen to go upstairs somewhere else.",
+      "purpose": "Show that staying is a choice, not confinement.",
+      "image": "Static medium-wide of the father's chair left in the house beside a working phone, keys and a written invitation on a small side table. The father in his charcoal cardigan stands nearby. Readable afternoon window light, empty floor where the narrow table stood.",
+      "edit": "At \"The narrow table left. The chair stayed...\", cut to the full still and hold the chair with available keys and phone clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "None."
+    },
+    {
+      "id": "S14",
+      "paragraph": 8,
+      "part": 1,
+      "beat": "What could wait",
+      "function": "body",
+      "narration": "At the flat, Nina typed everything her father might need: the route, the door number, the spare key arrangement, and where she had put the kettle. She offered to meet him at the tram stop. She could send a synthetic voice reading the whole note.",
+      "purpose": "Put the complete practical invitation on screen first.",
+      "image": "Overhead still of Nina's phone on the new flat's narrow table, showing a long typed message with route, door, spare-key and kettle details. A key and two unpacked cups sit nearby. Late daylight picks out timber and paper; the text-to-speech control remains available.",
+      "edit": "At \"At the flat, Nina typed everything her...\", cut to this still. Begin on the full composition, then make one restrained crop toward the complete written invitation; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "TEXT INVITATION SENT"
+    },
+    {
+      "id": "S15",
+      "paragraph": 8,
+      "part": 2,
+      "beat": "What could wait",
+      "function": "body",
+      "narration": "She could wait until midnight on the city's common clock, when everyone's allowance would reset. That was hours away, and nothing disastrous would happen if she waited. This was not a rescue with an artificial shortage of ways to ask for help. It was a quiet evening she wanted to share with someone who was still deciding.",
+      "purpose": "Reject an artificial midnight emergency.",
+      "image": "Medium-wide of Nina in her blue shirt at the new flat's table, with phone, moving boxes and an ordinary wall clock. Gentle early-evening window light leaves the room usable and welcoming. The recorder is not running; the two cups remain unpacked beside a box.",
+      "edit": "At \"She could wait until midnight on the...\", cut to the full still and hold the calm flat and ordinary clock clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "None."
+    },
+    {
+      "id": "S16",
+      "paragraph": 9,
+      "part": 1,
+      "beat": "The unfinished recording",
+      "function": "decision",
+      "narration": "Her first impulse was to record that she was fine. She did not say it. Thinking and rehearsing silently spent no words. Her father already knew the flat was ready. He had replied to the note with the practical question of whether the spare key worked.",
+      "purpose": "Distinguish silent rehearsal from actual speech.",
+      "image": "Close over Nina's shoulder onto a typed answer about the spare key, already sent on her phone. The recorder application is available but has no waveform. Her blue cuff and key lie in focus under a practical table lamp; boxes remain softly behind.",
+      "edit": "At \"Her first impulse was to record that...\", cut to this still. Begin on the full composition, then make one restrained crop toward the written key answer; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "SILENT REHEARSAL: NO WORDS SPENT"
+    },
+    {
+      "id": "S17",
+      "paragraph": 9,
+      "part": 2,
+      "beat": "The unfinished recording",
+      "function": "decision",
+      "narration": "She answered in writing. Then she opened the voice-message recorder and left it waiting. Three words could not explain their whole afternoon, and did not need to. The unfinished message would ask for a small action now, without asking him to decide what to do with the house.",
+      "purpose": "Hold the open invitation before its exact wording.",
+      "image": "Macro still of the phone's voice-message recorder waiting at zero on the narrow table. Nina's glossy fingertip hovers beside record without touching it; the written invitation is visible above. A warm lamp reflects on glass, with blank message space sharp and two cups blurred beyond.",
+      "edit": "At \"She answered in writing. Then she opened...\", cut to the full still and hold the empty recording field clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "3 WORDS REMAIN"
+    },
+    {
+      "id": "S18",
+      "paragraph": 10,
+      "part": 1,
+      "beat": "The last three",
+      "function": "payoff",
+      "narration": "She pressed record. Come for tea. Three words. One hundred used. That is the message the empty recording was waiting for. She sent it with the written invitation already above it. Her father could read everything he needed to know, and now could hear the part she had chosen to say.",
+      "purpose": "Pay off the saved words in one clean message.",
+      "image": "Close phone insert on the narrow table: a short recorded waveform sits below Nina's already-sent written invitation, with her blue sleeve at the edge. Warm lamp light reveals the glass and wood. Reserve clear space for three large, separately numbered words added in editing.",
+      "edit": "At \"She pressed record. Come for tea. Three...\", cut to the full still and hold the three-word message clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "98 COME / 99 FOR / 100 TEA"
+    },
+    {
+      "id": "S19",
+      "paragraph": 10,
+      "part": 2,
+      "beat": "The last three",
+      "function": "payoff",
+      "narration": "The file did not magically make him agree. For a while, no reply arrived. Nina unpacked two cups instead of staring at the screen. She had made an invitation, not placed a claim on what he had to do next.",
+      "purpose": "Leave room for the father to decide.",
+      "image": "Eye-level medium view of Nina in blue unpacking two ceramic cups at the flat's table while her phone lies face-up, unanswered, to one side. Warm domestic light, cardboard boxes in depth; focus on her hands setting down the second cup rather than a notification.",
+      "edit": "At \"The file did not magically make him...\", cut to the full still and hold the second cup clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "None."
+    },
+    {
+      "id": "S20",
+      "paragraph": 11,
+      "part": 1,
+      "beat": "The answer at the door",
+      "function": "return",
+      "narration": "Later, her father appeared with the small cushion from his chair. The chair itself was still at the house. He held up a written question about where to put the cushion, and Nina pointed to the seat beside the table. She did not find a secret extra word.",
+      "purpose": "Answer the invitation without changing the father's home.",
+      "image": "Doorway medium two-shot: the father in his charcoal cardigan holds a small worn chair cushion; Nina in blue points toward a seat inside the new flat. The narrow table is visible behind her. Hall light meets warm interior light; focus on the cushion, with no chair in transit.",
+      "edit": "At \"Later, her father appeared with the small...\", cut to this still. Begin on the full composition, then make one restrained crop toward the cushion at the doorway; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S21",
+      "paragraph": 11,
+      "part": 2,
+      "beat": "The answer at the door",
+      "function": "return",
+      "narration": "They made tea, moved the table a little, and used their phones when pointing was insufficient. The ledger stayed at one hundred. The evening continued anyway. His visit was not a decision about forever. It was the answer to the invitation she had actually made.",
+      "purpose": "Show the evening continuing after speech reaches its limit.",
+      "image": "Warm eye-level two-shot at the narrow table: Nina and her father sit with tea, phones and the cushion on his seat. Her ledger remains 100/100 beside the cups. Lamp and window fill preserve glossy silhouettes; relaxed hands point to a phone without implied extra dialogue.",
+      "edit": "At \"They made tea, moved the table a...\", cut to the full still and hold the two cups and unchanged total clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "100/100"
+    },
+    {
+      "id": "S22",
+      "paragraph": 12,
+      "part": 1,
+      "beat": "The record of choices",
+      "function": "close",
+      "narration": "The ledger begins as an account of a scarce voice. It ends as a record of five ordinary exchanges and one invitation. The writing around it is much longer. If your last three spoken words were a choice rather than a necessity, what would you save them for?",
+      "purpose": "Return the quota to its meaning as chosen communication.",
+      "image": "Overhead closing still of the worn ledger beside two used teacups and a long written exchange on a phone. Blue and charcoal cuffs frame the narrow wooden table. Soft lamp light makes the six handwritten totals readable; reserve a clean margin for the final viewer question.",
+      "edit": "At \"The ledger begins as an account of...\", cut to the full still and hold the ledger with six totals clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "12 + 8 + 31 + 26 + 20 + 3 = 100"
+    }
+  ],
+  "hook_formula": "The Direct Address + The Clock, used as editorial descriptions of the premise; no measured retention claim.",
+  "best_excerpt": {
+    "start": "S16",
+    "end": "S21",
+    "reason": "A contiguous mini-story: the waiting recorder, the exact invitation, the unanswered interval and the father's voluntary visit. Include the established 100-word rule in accompanying context."
+  }
+}

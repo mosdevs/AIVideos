@@ -1,0 +1,234 @@
+[
+  {
+    "text": "At the flat Nina typed everything her father might need the route the door number the spare key arrangement and where she had put the kettle",
+    "position": 0.2,
+    "duration": 12.44,
+    "confidence": 0.8283867,
+    "words": [
+      {
+        "text": "At",
+        "position": 0.0,
+        "duration": 0.17,
+        "confidence": 0.9479501
+      },
+      {
+        "text": "the",
+        "position": 0.17,
+        "duration": 0.08,
+        "confidence": 0.8281225
+      },
+      {
+        "text": "flat",
+        "position": 0.25,
+        "duration": 0.58,
+        "confidence": 0.94855005
+      },
+      {
+        "text": "Nina",
+        "position": 1.15,
+        "duration": 0.45,
+        "confidence": 0.9472054
+      },
+      {
+        "text": "typed",
+        "position": 1.6,
+        "duration": 0.42,
+        "confidence": 0.9186594
+      },
+      {
+        "text": "everything",
+        "position": 2.07,
+        "duration": 0.62,
+        "confidence": 0.9518787
+      },
+      {
+        "text": "her",
+        "position": 2.69,
+        "duration": 0.17,
+        "confidence": 0.90601724
+      },
+      {
+        "text": "father",
+        "position": 2.86,
+        "duration": 0.35,
+        "confidence": 0.9551997
+      },
+      {
+        "text": "might",
+        "position": 3.21,
+        "duration": 0.22,
+        "confidence": 0.9557751
+      },
+      {
+        "text": "need",
+        "position": 3.43,
+        "duration": 0.45,
+        "confidence": 0.94877166
+      },
+      {
+        "text": "the",
+        "position": 4.39,
+        "duration": 0.19,
+        "confidence": 0.91149426
+      },
+      {
+        "text": "route",
+        "position": 4.6,
+        "duration": 0.55,
+        "confidence": 0.78475624
+      },
+      {
+        "text": "the",
+        "position": 5.42,
+        "duration": 0.17,
+        "confidence": 0.94730467
+      },
+      {
+        "text": "door",
+        "position": 5.61,
+        "duration": 0.29,
+        "confidence": 0.9466724
+      },
+      {
+        "text": "number",
+        "position": 5.9,
+        "duration": 0.62,
+        "confidence": 0.953133
+      },
+      {
+        "text": "the",
+        "position": 6.74,
+        "duration": 0.13,
+        "confidence": 0.9511723
+      },
+      {
+        "text": "spare",
+        "position": 6.87,
+        "duration": 0.36,
+        "confidence": 0.9520283
+      },
+      {
+        "text": "key",
+        "position": 7.23,
+        "duration": 0.23,
+        "confidence": 0.8949941
+      },
+      {
+        "text": "arrangement",
+        "position": 7.46,
+        "duration": 0.66,
+        "confidence": 0.95278245
+      },
+      {
+        "text": "and",
+        "position": 8.55,
+        "duration": 0.31,
+        "confidence": 0.79688966
+      },
+      {
+        "text": "where",
+        "position": 8.86,
+        "duration": 0.22,
+        "confidence": 0.94799674
+      },
+      {
+        "text": "she",
+        "position": 9.08,
+        "duration": 0.21,
+        "confidence": 0.827386
+      },
+      {
+        "text": "had",
+        "position": 9.68,
+        "duration": 0.15,
+        "confidence": 0.7729667
+      },
+      {
+        "text": "put",
+        "position": 11.39,
+        "duration": 0.16,
+        "confidence": 0.001
+      },
+      {
+        "text": "the",
+        "position": 11.55,
+        "duration": 0.26,
+        "confidence": 0.02696284
+      },
+      {
+        "text": "kettle",
+        "position": 11.92,
+        "duration": 0.42,
+        "confidence": 0.0032622644
+      }
+    ]
+  },
+  {
+    "text": "She could send a synthetic voice reading the whole note",
+    "position": 0.36,
+    "duration": 2.58,
+    "confidence": 0.90725976,
+    "words": [
+      {
+        "text": "She",
+        "position": 0.0,
+        "duration": 0.21,
+        "confidence": 0.9476259
+      },
+      {
+        "text": "could",
+        "position": 0.21,
+        "duration": 0.13,
+        "confidence": 0.9003261
+      },
+      {
+        "text": "send",
+        "position": 0.34,
+        "duration": 0.28,
+        "confidence": 0.95086306
+      },
+      {
+        "text": "a",
+        "position": 0.62,
+        "duration": 0.08,
+        "confidence": 0.999
+      },
+      {
+        "text": "synthetic",
+        "position": 0.7,
+        "duration": 0.51,
+        "confidence": 0.950378
+      },
+      {
+        "text": "voice",
+        "position": 1.21,
+        "duration": 0.47,
+        "confidence": 0.74557847
+      },
+      {
+        "text": "reading",
+        "position": 1.68,
+        "duration": 0.24,
+        "confidence": 0.94949305
+      },
+      {
+        "text": "the",
+        "position": 1.92,
+        "duration": 0.07,
+        "confidence": 0.9189552
+      },
+      {
+        "text": "whole",
+        "position": 1.99,
+        "duration": 0.21,
+        "confidence": 0.9190575
+      },
+      {
+        "text": "note",
+        "position": 2.2,
+        "duration": 0.36,
+        "confidence": 0.9446048
+      }
+    ]
+  }
+]

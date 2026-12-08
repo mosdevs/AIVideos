@@ -1,0 +1,67 @@
+[
+  {
+    "hook": "Here is the card for a ring nobody could keep forever. Seven couples had borrowed it before Lea and Joel chose their wedding.",
+    "properties": {
+      "SPECIFICITY": 52,
+      "ADDRESS": 26,
+      "STAKES": 48,
+      "CURIOSITY": 58,
+      "BREVITY": 100
+    },
+    "verdict": 44,
+    "band": "WEAK",
+    "formula": "The Reveal"
+  },
+  {
+    "hook": "If your wedding ring had a return date, what would make it yours? Lea found an answer on a library checkout card.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 76,
+      "STAKES": 22,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 42,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "Before their wedding, the ring belonged in a library tray. After Monday, it would return there. Their promise needed a different timetable.",
+    "properties": {
+      "SPECIFICITY": 52,
+      "ADDRESS": 26,
+      "STAKES": 48,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 42,
+    "band": "WEAK",
+    "formula": "Before and After"
+  },
+  {
+    "hook": "This wedding ring had been borrowed for seven weddings. Lea could wear it on Saturday, but someone else needed it after Monday.",
+    "properties": {
+      "SPECIFICITY": 52,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 38,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "They chose a wedding ring without owning it. The difficult part was not the ceremony, but the appointment to bring it back.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 36,
+    "band": "WEAK",
+    "formula": "The Impossible Claim"
+  }
+]

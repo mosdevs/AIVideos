@@ -1,0 +1,238 @@
+She Sold Her Fear. Then Wanted It Back.
+EDIT SCRIPT / IMAGE SCENE PLAN
+Episode 07 | World: EMOTION | Source: script.txt | Prepared: December 7, 2026
+
+SCOPE AND TIMING
+22 visual scenes. The complete 1042-word source narration is retained in its original order.
+This is a text-anchored visual edit plan. No voiceover, footage, SRT, VTT or aligned transcript was supplied in these folders. Scene numbers and paragraph references are editorial anchors, not audio timecodes. Align each exact narration passage to the final voiceover before cutting or exporting.
+yt-edit: timed DEAD / FILLER / REPEAT detection was not run because these are untimed authored scripts. No dead-air duration, speech-cut percentage, retake finding or measured final runtime is claimed. Retain natural breaths and deliberate reveal pauses when aligning real audio; do not cut a visual hold merely because no words are spoken.
+
+STORY
+A stage technician sells her capacity for fear and enjoys genuine freedom. Her return request meets a buyer who has a reason to keep it, forcing a negotiated restoration rather than a magical refund.
+
+SCENES TO PRIORITIZE FOR CURIOSITY AND SHARING
+These selections are editorial hypotheses, not measured retention results or guaranteed viral scenes.
+Hook reading: The Impossible Claim: a familiar emotion is a transferable item; title/formula judgment, not a measured performance cause.
+- S01 — Opening hook: Selling a familiar feeling creates an immediate, understandable contradiction.
+- S11 — Shareable dilemma: One capacity cannot satisfy two reasonable people; the visual makes the conflict portable.
+- S18 — Resolution: The return is chosen by both people, paying off the empty consent box.
+- S22 — Emotional payoff: Two signatures on the same certificate express two different informed preferences.
+Contiguous highlight candidate: S10 through S13. A contiguous explanation of the recipient, the cost of giving fear back, and why a refund cannot compel that choice. Retain all four scenes so Oren has a motive.
+Excerpt length must be measured after audio alignment. Keep necessary rule, agency and outcome context; a highlighted passage is not automatically a finished standalone Short.
+
+EDITORIAL DECISIONS
+- Open on the return-consent box alongside the sale record. The unresolved question is who must give something up, rather than a promised accident.
+- Preserve the genuine benefits of the sale before revealing the loose rung. Avoid a reckless montage that would contradict retained knowledge and competence.
+- Keep money and capacity as separate graphic tracks. Resolve the actual return, then let the second signature carry the cost to Oren.
+
+IMAGE STYLE AND CONTINUITY
+Use this shared style block plus the relevant character/prop locks below and the individual scene IMAGE brief. The IMAGE field describes a still; EDIT describes later editorial work. OVERLAY text is added separately after generation.
+Create one finished 16:9 cinematic 3D documentary reconstruction still. People are pale off-white glossy faceless mannequins with natural proportions, elongated oval heads, subtle molded contours, no visible eyes, mouth or hair, plausible hands and no exposed toy joints. Use textured matte fabric, grounded real-scale sets and props, contact shadows, controlled plastic reflections, motivated window or practical light, deep readable shadows and intentional photographic depth. Use age-appropriate proportions when the scene explicitly includes a child. For object inserts and diagrams omit irrelevant people. Render one fixed visible moment, not a collage or a camera move. Keep the scene's specific outfit, object and geography. Leave document faces and screen areas clean for exact editable type in post; do not bake captions, logos, watermarks or guessed small print into the image.
+Visual references: ../../reference-assets/ImageGenerationStyle.md and ../../reference-assets/MANNEQUIN.md. These documents and their reference stills define the look; attach selected actual references when generating. No reference image inspection or generated-image approval is implied by this text plan.
+- Sera: pale glossy faceless adult mannequin in a rust woven work shirt. Oren: distinct adult mannequin in a navy cardigan. Broker: neutral charcoal clothing. Keep outfits and body proportions consistent.
+- Certificate F-41 is the hero artifact. Its second transfer reverses the first; paper copies are permitted, duplicate emotional capacities are not.
+- Fear is a whole transferable capacity. Knowledge, judgment, other feelings and memories remain. Oren must lack fear after the return; no magical fearlessness cure or automatic refund.
+- Elevated theater views always show the secured safety line. Home ladder detail stays near floor level. Depict no fall, stunt, surgical procedure or identifiable nephew.
+- Any transfer arrow is an explanatory editorial graphic, not a visible supernatural beam in the room.
+- Keep framing consistent with the 16:9 delivery default. Use character/outfit references for related scenes; repeat the named character lock when sending each separate image request.
+- For any depicted past event, identify an illustrative reconstruction clearly. Do not turn a factual note, room audio trace, personal memory or dream into authenticated real-world footage.
+- One primary image per scene is listed below. Where EDIT calls for an internal close view, derive a clean crop from adequate source resolution or generate a matching insert from the same IMAGE brief and continuity locks.
+- Change crop or editable emphasis at the narrated discovery so a long passage need not remain visually static. Do not invent a camera orbit or a new viewpoint from a single flat image.
+- Keep the opening label A fictional case from The Else Archive readable. This plan adds no new spoken dialogue, music, sound effects or narration.
+
+BEGIN COPY-READY SCENE HANDOFF
+
+S01 — The return box / part 1
+SOURCE: script.txt paragraph 1 | Story function: hook
+PURPOSE: Introduce the unusual transaction.
+NARRATION: You can sell your fear here. Sera did, but someone else now needed the thing she wanted back. In this world, a person can transfer the capacity to feel one emotion. Sera sold fear. Her memories and knowledge stayed. The capacity went to another person.
+IMAGE: Macro, high three-quarter view of certificate F-41 under a broker's desk lamp; Sera's rust cuff rests beside the sale entry. One empty return-consent box is sharp, the payment entry softer behind it.
+EDIT: Start with the whole certificate; crop toward the empty box as the narration reaches the person who now holds the capacity. Stop before clipping its border.
+OVERLAY (editable, not generated into image): F-41; RECIPIENT CONSENT REQUIRED. Opening corner label: A fictional case from The Else Archive.
+
+S02 — What the sale bought / part 1
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Connect the form to a real job.
+NARRATION: The return box tells us why this was more complicated than buyer's remorse. Sera worked above a small theater stage, checking lights and replacing cables. She knew the equipment. She also dreaded the climb long before she touched a ladder.
+IMAGE: Medium-wide view from the theater floor: Sera in a rust shirt stands on a low secured work platform beside lighting cables; a clipped safety line is visible. Practical stage work lamps reveal fabric and scuffed timber.
+EDIT: Cut from the return box on 'Sera worked'; use a static composition that establishes stage and safe equipment before any detail crop.
+OVERLAY (editable, not generated into image): None.
+
+S03 — What the sale bought / part 2
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Show an informed initial choice.
+NARRATION: When the exchange offered payment for her capacity to feel fear, she read the terms twice. The certificate did not promise better judgment. It promised that fear would be absent. A buyer who currently lacked that capacity had already agreed to receive it. Sera signed, and the following Monday she climbed without the familiar dread.
+IMAGE: Overhead broker-desk insert with Sera's rust sleeve beside a signed sale certificate, a pen and a single recipient field. The lamp illuminates the knowledge-retention clause; no medical apparatus.
+EDIT: Reveal the clause on 'did not promise better judgment'; move attention to the signature only when she signs.
+OVERLAY (editable, not generated into image): KNOWLEDGE REMAINS; FEAR CAPACITY TRANSFERRED.
+
+S04 — A real benefit / part 1
+SOURCE: script.txt paragraph 3 | Story function: body
+PURPOSE: Let the benefit be real.
+NARRATION: She still clipped the safety line. She still inspected the ladder. Without fear, the work became easier for her, and that was a real benefit. She asked for the shift she had wanted. She introduced herself to a neighbor instead of rehearsing the conversation in the hallway.
+IMAGE: Close side view of Sera's glossy hand checking a fastened safety clip at the theater platform. Rust woven cuff, textured metal and cable are crisp; warm work lights soften into the background.
+EDIT: Match the pen-hand composition to the clip-hand composition; hold it through the safety checks, then reframe wider for her requested shift.
+OVERLAY (editable, not generated into image): None.
+
+S05 — A real benefit / part 2
+SOURCE: script.txt paragraph 3 | Story function: body
+PURPOSE: Separate regret from catastrophe.
+NARRATION: The money paid an overdue bill. No hidden clause made those gains false. A week later, when she opened the return form, she was not trying to erase a disastrous life. She was deciding which of two imperfect ways of living she preferred.
+IMAGE: Top-down domestic tabletop: paid bill, approved shift request and an uncompleted return form beside Sera's rust cuff. Warm window light; all three objects remain distinct with the return form nearest camera.
+EDIT: Cut to the paid bill on 'money'; shift the crop to the return form on 'two imperfect ways', without implying the earlier gains vanish.
+OVERLAY (editable, not generated into image): PAID; RETURN REQUEST.
+
+S06 — The loose rung / part 1
+SOURCE: script.txt paragraph 4 | Story function: body
+PURPOSE: Reveal the missing response safely.
+NARRATION: The first complication was a loose rung on a ladder at home. Sera noticed the movement and climbed down. She had not forgotten what a fall could do. What surprised her was how ordinary continuing had felt, even while she understood the risk.
+IMAGE: Floor-level close view of the home ladder's lowest rung and Sera's shoe firmly back on the floor. A loose fitting is visible; her rust cuff steadies the side rail. Neutral household daylight.
+EDIT: Cut on 'loose rung'; show the stable ground-level end state, not an invented fall. End with the loose fitting centered.
+OVERLAY (editable, not generated into image): None.
+
+S07 — The loose rung / part 2
+SOURCE: script.txt paragraph 4 | Story function: body
+PURPOSE: Show a deliberate substitute.
+NARRATION: That evening she wrote a rule: if the equipment moved unexpectedly, stop and inspect it. She could follow that rule. The next day she added another. Her knowledge remained useful, but she was finding places where she wanted a response she no longer had to be available alongside it.
+IMAGE: Over-shoulder close view of Sera at a wooden kitchen table writing an equipment rule in a small notebook. Rust work shirt, glossy hand, pencil and a simple ladder sketch; warm lamp focuses attention on the rule.
+EDIT: Begin wide enough to show her writing; crop only to the rule at 'stop and inspect it'. Leave the hand still after the line lands.
+OVERLAY (editable, not generated into image): IF EQUIPMENT MOVES: STOP AND INSPECT.
+
+S08 — The certificate's honest line / part 1
+SOURCE: script.txt paragraph 5 | Story function: body
+PURPOSE: Keep competence visible.
+NARRATION: At the theater, she told her supervisor what had changed. Together they revised a check sheet and assigned a second person to a particular rigging task. That was sensible work practice in this fictional theater, not evidence that she had become incapable. She could do the job.
+IMAGE: Medium two-person theater worktable view: Sera in rust and a colleague in gray examine a check sheet beside coiled cables. Both stand at ground level; a practical lamp makes the shared checklist readable.
+EDIT: Cut on 'told her supervisor'; maintain the shared table frame so support reads as collaboration.
+OVERLAY (editable, not generated into image): REVISED CHECK SHEET; SECOND PERSON ASSIGNED.
+
+S09 — The certificate's honest line / part 2
+SOURCE: script.txt paragraph 5 | Story function: body
+PURPOSE: Make the honest clause consequential.
+NARRATION: She could also decide that managing the absence was a job she did not want forever. On the certificate, beneath the payment, a plain sentence said that knowledge of consequences would remain. Sera underlined it. She now understood how much of the arrangement that sentence left for her to choose.
+IMAGE: Macro of F-41 beside the revised theater checklist. A pencil underline singles out the knowledge-retention clause, with Sera's rust cuff just outside the text area. Cool daylight and a warm desk lamp balance paper texture.
+EDIT: Match the checklist across the cut; finish the crop on the underlined clause when the narration distinguishes capacity from choice.
+OVERLAY (editable, not generated into image): KNOWLEDGE OF CONSEQUENCES REMAINS.
+
+S10 — Who had it / part 1
+SOURCE: script.txt paragraph 6 | Story function: body
+PURPOSE: Introduce the other person's claim.
+NARRATION: The broker could forward a request. It could not simply take back what another person now held. Oren, the recipient, agreed to meet. Years earlier he had sold his own fear during a difficult period. He had adapted, and had recently chosen to buy the capacity again.
+IMAGE: Eye-level medium-wide exchange desk: Sera in rust sits left, Oren in navy cardigan right, broker beyond them. The certificate lies between the two adults, with an unsigned return request nearest Sera.
+EDIT: Cut on 'Oren'; establish both sides of the desk before any close insert. Keep Sera left and Oren right in subsequent meeting views.
+OVERLAY (editable, not generated into image): OREN — CURRENT HOLDER.
+
+S11 — Who had it / part 2
+SOURCE: script.txt paragraph 6 | Story function: body
+PURPOSE: Expose an indivisible tradeoff.
+NARRATION: He was preparing to share care of his young nephew. He wanted the feeling available, even though he already understood his responsibilities. Buying Sera's fear had given him that option. Returning it would remove it from him. There was one capacity on this certificate, not an extra for every reasonable person at the table.
+IMAGE: Fixed overhead explanatory graphic on charcoal: one solid token sits at Oren's side, opposite an empty position at Sera's side. The certificate identifier anchors the center; restrained white connectors and one red outline.
+EDIT: Reveal Oren's need with his name; keep exactly one token throughout. On 'not an extra', hold both empty and occupied positions together.
+OVERLAY (editable, not generated into image): ONE CAPACITY; OREN / SERA.
+
+S12 — A refund was not a reversal / part 1
+SOURCE: script.txt paragraph 7 | Story function: decision
+PURPOSE: Distinguish repayment from return.
+NARRATION: Sera offered to repay the original price. Oren said that money was not his only concern. The broker explained the difference between a refund and a reverse transfer. A refund was an agreement about money. Restoring her fear required an available capacity and the current holder's consent.
+IMAGE: Overhead exchange-desk insert with two separate paper columns: money on the left, capacity on the right. Sera's repayment proposal lies left; Oren's empty consent box lies right under the lamp.
+EDIT: On 'refund', emphasize the money column. On 'reverse transfer', shift to the capacity column and stop on its blank signature.
+OVERLAY (editable, not generated into image): MONEY: REFUND AGREEMENT; CAPACITY: HOLDER CONSENT.
+
+S13 — A refund was not a reversal / part 2
+SOURCE: script.txt paragraph 7 | Story function: decision
+PURPOSE: Keep alternatives available.
+NARRATION: No checkbox could supply that consent for him. Sera could remain without fear. She could ask the broker to find another willing seller. She could wait. None of those alternatives was secretly forbidden. They were simply slower or less certain than the repair she had first imagined.
+IMAGE: Close oblique view of the unsigned form beside three neat option cards on the broker's desk. Sera's hand rests open at the table edge; Oren's navy sleeve stays beyond the signature line.
+EDIT: Cut to the blank box on 'No checkbox'; reveal the alternatives together rather than presenting a false countdown.
+OVERLAY (editable, not generated into image): REMAIN WITHOUT; SEEK WILLING SELLER; WAIT.
+
+S14 — What each could give / part 1
+SOURCE: script.txt paragraph 8 | Story function: decision
+PURPOSE: Give the negotiation room.
+NARRATION: They left the form unsigned at the first meeting. Oren did not owe a stranger the exact resolution of her regret. Sera did not owe him a performance proving that she had suffered enough. At the second meeting, Oren brought a practical proposal.
+IMAGE: Medium-wide exchange desk after the first meeting: the unsigned form sits foreground, Sera and Oren seated apart with their hands off the paper. Daylight falls across the table, leaving a clear gap between them.
+EDIT: Hold a static frame through 'unsigned'; cut back to the same angle at 'second meeting' with a proposal page added.
+OVERLAY (editable, not generated into image): FIRST MEETING: UNSIGNED; SECOND MEETING.
+
+S15 — What each could give / part 2
+SOURCE: script.txt paragraph 8 | Story function: decision
+PURPOSE: Make Oren's cost specific.
+NARRATION: His sister could postpone their new care arrangement for a week. If Sera could cover the broker's transfer fee and repay the sale price in installments, he would agree to return the capacity then. He would go back to the deliberate routines he had used before, while deciding whether to seek another offer.
+IMAGE: Top-down proposal page, seven-day calendar strip and installment sheet at the exchange desk; Oren's navy cuff points to the postponed appointment. Keep all amounts blank except the existing story terms.
+EDIT: Begin on the calendar at 'a week'; reframe to fee and installments on the repayment proposal. No invented price or due-date arithmetic.
+OVERLAY (editable, not generated into image): ONE-WEEK DELAY; TRANSFER FEE; SALE PRICE IN INSTALLMENTS.
+
+S16 — The waiting week / part 1
+SOURCE: script.txt paragraph 9 | Story function: body
+PURPOSE: Use the wait to show agency.
+NARRATION: Sera accepted. She arranged ground-level work for that week because it suited her, and kept the safety checks she had helped improve. She did not spend the interval pretending to be afraid. She knew the appointment mattered without feeling afraid that it might fail. That distinction was strange enough on its own.
+IMAGE: Medium theater-floor view of Sera in rust checking cables at a ground-level workbench, with the revised checklist pinned nearby. Warm practical work light and an empty elevated platform behind her.
+EDIT: Match the checklist from S08; hold Sera at ground level through the stated interval. Avoid reaction shots pretending she feels fear.
+OVERLAY (editable, not generated into image): GROUND-LEVEL WORK — AGREED WEEK.
+
+S17 — The waiting week / part 2
+SOURCE: script.txt paragraph 9 | Story function: body
+PURPOSE: Keep consent live.
+NARRATION: Oren spent the week writing down which decisions he wanted to discuss with his sister before the transfer. Neither person treated a feeling as a substitute for a plan. The broker recorded the agreement, but the consent signatures would still be taken at the appointment.
+IMAGE: Over-shoulder view of Oren in navy at his own table, writing a list beside the appointment agreement. Cool window light reveals the unfilled appointment signatures; the broker's earlier record is a separate sheet.
+EDIT: Cut to Oren on his name; move the crop from the personal list to the unfilled consent lines when the narration mentions the appointment.
+OVERLAY (editable, not generated into image): APPOINTMENT CONSENT: NOT YET SIGNED.
+
+S18 — The transfer back / part 1
+SOURCE: script.txt paragraph 10 | Story function: payoff
+PURPOSE: Deliver the return.
+NARRATION: At the appointment, both read the terms again and chose to proceed. The capacity moved from Oren to Sera. He no longer had it. She did. Here is the answer on the return form: she wanted back a response she valued, even after discovering that she could live without it.
+IMAGE: Overhead broker-desk close view of the completed return document, Sera's rust cuff at left and Oren's navy cuff at right. Both signed entries are in focus; ordinary stationery, no glowing machinery.
+EDIT: Reveal the two signatures only when both choose to proceed. Add a single editorial arrow from Oren to Sera during the transfer sentence.
+OVERLAY (editable, not generated into image): OREN → SERA; F-41 — RETURN TRANSFER COMPLETE.
+
+S19 — The transfer back / part 2
+SOURCE: script.txt paragraph 10 | Story function: payoff
+PURPOSE: Show fear without surrendering choice.
+NARRATION: The signature that made that possible belonged to someone who had also valued it. As Sera approached the theater ladder later, the familiar hesitation returned. She paused, checked the line, and climbed. The fear had come back. It had not become a command she had to obey.
+IMAGE: Close side view of Sera at the theater ladder's foot, rust shirt and secured safety line visible; one glossy hand rests on the checked clip. Work lights pick out the metal while her posture stays deliberate.
+EDIT: Cut on 'approached the theater ladder'; hold the paused hand, then widen to the checked line on 'climbed'.
+OVERLAY (editable, not generated into image): None.
+
+S20 — What stayed / part 1
+SOURCE: script.txt paragraph 11 | Story function: return
+PURPOSE: Preserve the gains of the week.
+NARRATION: Her confident conversation with the neighbor remained a memory. The overdue bill stayed paid. The improved check sheet stayed on the theater wall. Returning the capacity had not rewound the week or canceled what she had learned. Oren kept his copy of the agreement and his deliberate routines.
+IMAGE: Warm home-table still life: paid bill, improved theater check sheet and a personal note beside Sera's rust cuff. The papers overlap without hiding their headings; window light gives them a lived-in texture.
+EDIT: Match the earlier paid-bill insert; reveal unchanged documents on 'stayed'. End without any rewind effect.
+OVERLAY (editable, not generated into image): BILL: PAID; CHECK SHEET: RETAINED.
+
+S21 — What stayed / part 2
+SOURCE: script.txt paragraph 11 | Story function: return
+PURPOSE: Leave Oren's future open.
+NARRATION: The file records no replacement purchase for him, and we do not need to invent one to make the choice comfortable. For a little while, they had wanted the same thing. They had resolved that conflict by naming what each could give and what neither could demand.
+IMAGE: Medium close view of Oren in navy cardigan at his own table, keeping his copy of the agreement beside a deliberate-routine checklist. A plain empty folder lies closed; cool window light keeps the scene calm.
+EDIT: Cut on 'file records no replacement'; hold the closed folder. Do not visualize a replacement purchase that the story never establishes.
+OVERLAY (editable, not generated into image): REPLACEMENT PURCHASE: NOT RECORDED.
+
+S22 — The second signature / part 1
+SOURCE: script.txt paragraph 12 | Story function: close
+PURPOSE: Reinterpret the first artifact.
+NARRATION: The certificate now carries a second completed transfer. Its first signature records relief. Its second records a different preference, reached with more knowledge. Which would matter more to you in this exchange: the freedom from fear, or the freedom to feel it again?
+IMAGE: Return to the opening macro angle on certificate F-41, now showing the second completed transfer beside the original sale. Sera's rust cuff leaves the paper clear; the same desk lamp makes both entries legible.
+EDIT: Match S01's framing, then widen just enough to include both signatures. Hold their coexistence through the final viewer question.
+OVERLAY (editable, not generated into image): FIRST TRANSFER: RELIEF; SECOND TRANSFER: RETURN.
+
+END COPY-READY SCENE HANDOFF
+
+YT-VIRAL RESEARCH BASIS
+Public listing snapshot: December 7, 2026. Sample: 30 latest listed DUST videos and 30 latest listed What If videos. Approximate sampled medians: DUST 154,000 views; What If 380,000 views. Each multiple below is displayed views divided by that same channel's sample median; rounded public counts and unequal upload ages limit comparisons. These are adjacent formats, not tested matches for this channel.
+1. If All Humans Vanished, How Long Until Earth Erased Every Trace Of Us? — What If — about 7.11x; title formula: The Question. https://www.youtube.com/watch?v=Y7uddd-OtwU
+2. Planet | Sci-Fi Short Film | DUST — DUST — about 6.12x; title formula: Unclassified. https://www.youtube.com/watch?v=5ex-TziGcfA
+3. 096 | Sci-Fi Short Film | DUST — DUST — about 4.51x; title formula: Unclassified. https://www.youtube.com/watch?v=iQ5gf8iVsJ4
+4. Why it’s impossible to go above and below the Solar System — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=lEXocAzb4Ck
+5. What If Earth Became a Type III Civilization? — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=VGLSPU8lprc
+Ranks 4 and 5 tie at the precision of the displayed counts. Formula labels are title-pattern judgments, not explanations of why the videos performed. Unclassified means the tool found no matching formula; it does not mean the title lacks a creative structure.
+One shared observable structure: a single speculative subject or curiosity thread in the packaging. Listings do not establish common scene structure, editing rhythm, CTR or viewer retention. The feasible adaptation here is one ordinary artifact, one impossible rule and one human cost, followed to the existing character choice. Use the scene priorities above as tests of that creative approach.
+Full method, linked sample, saved-evidence paths and limitations: ../EDIT_RESEARCH.md.
+
+COPY-READY IMAGE REQUEST TEMPLATE
+```text
+Create one image for [SCENE ID]. Apply the IMAGE STYLE block, the named character/outfit/prop locks, and this scene's IMAGE brief. Produce one fixed 16:9 still. Leave exact document/screen text for editable overlays in post. Use the NARRATION for context only; do not put narration or EDIT camera instructions into the picture.
+```
+ship it, or change it?

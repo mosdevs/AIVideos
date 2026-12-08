@@ -1,0 +1,245 @@
+Your First Shift at the Memory Pawnshop
+EDIT SCRIPT / IMAGE SCENE PLAN
+Episode 14 | World: MEMORY | Source: script.txt | Prepared: December 7, 2026
+
+SCOPE AND TIMING
+23 visual scenes. The complete 1075-word source narration is retained in its original order.
+This is a text-anchored visual edit plan. No voiceover, footage, SRT, VTT or aligned transcript was supplied in these folders. Scene numbers and paragraph references are editorial anchors, not audio timecodes. Align each exact narration passage to the final voiceover before cutting or exporting.
+yt-edit: timed DEAD / FILLER / REPEAT detection was not run because these are untimed authored scripts. No dead-air duration, speech-cut percentage, retake finding or measured final runtime is claimed. Retain natural breaths and deliberate reveal pauses when aligning real audio; do not cut a visual hold merely because no words are spoken.
+
+STORY
+You are Vale Exchange's new clerk. A baker offers her first-love memory as collateral for an oven repair. The ticket's tiny scope field forces you to choose between a quick valid signature and a slower, more precise agreement that leaves the customer in charge.
+
+SCENES TO PRIORITIZE FOR CURIOSITY AND SHARING
+These selections are editorial hypotheses, not measured retention results or guaranteed viral scenes.
+Hook reading: The Direct Address / The Reveal: a blank artifact field carries a practical choice; editorial classification only.
+- S01 — Opening hook: One blank scope field turns first love into a concrete unresolved transaction.
+- S10 — Shareable reveal: Customer means the kiss while the valuation means an afternoon; both ordinary readings collide.
+- S14 — Central decision: Mara chooses the smaller loan and postpones the sign, preserving agency and cost.
+- S22 — Emotional payoff: A precise ticket leaves a whole afternoon outside the loan and answers the opening field.
+Contiguous highlight candidate: S09 through S14. A contiguous miniature dilemma: define the memory, expose the mismatch, compare offers and show Mara own costly choice.
+Excerpt length must be measured after audio alignment. Keep necessary rule, agency and outcome context; a highlighted passage is not automatically a finished standalone Short.
+
+EDITORIAL DECISIONS
+- Make the empty field the opening poster and save the pen set down for the misunderstanding reveal. The larger loan is never secretly signed.
+- Present both offers with equal visual status. Show the lower advance beside the sign savings so a narrower scope has a visible cost.
+- Return the experience only after day-28 repayment and consent; keep the intervening-weeks record visible so the positive outcome does not erase the tradeoff.
+
+IMAGE STYLE AND CONTINUITY
+Use this shared style block plus the relevant character/prop locks below and the individual scene IMAGE brief. The IMAGE field describes a still; EDIT describes later editorial work. OVERLAY text is added separately after generation.
+Create one finished 16:9 cinematic 3D documentary reconstruction still. People are pale off-white glossy faceless mannequins with natural proportions, elongated oval heads, subtle molded contours, no visible eyes, mouth or hair, plausible hands and no exposed toy joints. Use textured matte fabric, grounded real-scale sets and props, contact shadows, controlled plastic reflections, motivated window or practical light, deep readable shadows and intentional photographic depth. Use age-appropriate proportions when the scene explicitly includes a child. For object inserts and diagrams omit irrelevant people. Render one fixed visible moment, not a collage or a camera move. Keep the scene's specific outfit, object and geography. Leave document faces and screen areas clean for exact editable type in post; do not bake captions, logos, watermarks or guessed small print into the image.
+Visual references: ../../reference-assets/ImageGenerationStyle.md and ../../reference-assets/MANNEQUIN.md. These documents and their reference stills define the look; attach selected actual references when generating. No reference image inspection or generated-image approval is implied by this text plan.
+- Mara wears a brown coat over a flour-marked bakery apron. Iona wears charcoal knit. The viewer-clerk appears as neutral sleeves and hands, never an added speaking character.
+- Reuse the Vale Exchange counter, pen, first-love ticket, sign sketch and repair quote. The same empty EXACT SCOPE field drives the opening and receives the final precise bench-event boundary.
+- One bounded experience enters sealed custody with no staff preview or copy. Knowledge, affection, the walk, missed bus and awning remain with Mara.
+- Term is thirty days with a written time; episode props use 17:00. Remote payment is accepted before expiry, return is by appointment, repayment occurs on day 28. Keep exact monetary amounts absent unless approved arithmetic exists.
+- Keep framing consistent with the 16:9 delivery default. Use character/outfit references for related scenes; repeat the named character lock when sending each separate image request.
+- For any depicted past event, identify an illustrative reconstruction clearly. Do not turn a factual note, room audio trace, personal memory or dream into authenticated real-world footage.
+- One primary image per scene is listed below. Where EDIT calls for an internal close view, derive a clean crop from adequate source resolution or generate a matching insert from the same IMAGE brief and continuity locks.
+- Change crop or editable emphasis at the narrated discovery so a long passage need not remain visually static. Do not invent a camera orbit or a new viewpoint from a single flat image.
+- Keep the opening label A fictional case from The Else Archive readable. This plan adds no new spoken dialogue, music, sound effects or narration.
+
+BEGIN COPY-READY SCENE HANDOFF
+
+S01 — Your first item / part 1
+SOURCE: script.txt paragraph 1 | Story function: hook
+PURPOSE: A signature is ready but the item is undefined.
+NARRATION: Your first customer wants to pawn her first love. Before you sign, one empty box tells you what she could lose. Under item, she has written First Love. Under exact scope, nothing.
+IMAGE: Extreme close-up of an unsigned pawn ticket on a worn counter, Mara brown-coated cuff holding a pen above it. The item field is occupied while the scope box is empty. A warm desk lamp puts the blank field in sharp focus.
+EDIT: Cut on "Your first customer wants to pawn her..."; Open directly on the empty box; stop the crop before the pen touches paper.
+OVERLAY (editable, not generated into image): A fictional case from The Else Archive. ITEM: FIRST LOVE / EXACT SCOPE: [blank]. MEMORY.
+
+S02 — Your first item / part 2
+SOURCE: script.txt paragraph 1 | Story function: hook
+PURPOSE: Mara is informed and waiting.
+NARRATION: This world lets people move a lived memory into somebody else's custody. They lose access to the experience until it returns. Your customer is waiting with a pen. Her name is Mara. She has already read the terms.
+IMAGE: Medium counter view of Mara in brown coat and flour-marked apron seated opposite the viewer-clerk neutral sleeves, pen resting ready beside the ticket. Charcoal-knit Iona is softly visible nearby. Window daylight and a desk lamp keep her posture composed and the unsigned paper clear.
+EDIT: Cut on "This world lets people move a lived..."; Establish the waiting person after the field; no distressed-incapable visual shorthand.
+OVERLAY (editable, not generated into image): MARA.
+
+S03 — What the ticket does / part 1
+SOURCE: script.txt paragraph 2 | Story function: turn / mechanics
+PURPOSE: A pawn is a secured loan with custody.
+NARRATION: Your job is to decide whether this is an offer you can responsibly accept, then record exactly what the customer chooses. A pawn is a loan secured by an item. At Vale Exchange, the item stays in locked custody for thirty days.
+IMAGE: Overhead still of the first-love ticket, a sealed custody box and a thirty-day calendar strip on the counter. Neutral clerk sleeves sit at the lower edge. Task light makes the loan form and locked container concrete without a memory-preview screen.
+EDIT: Cut on "Your job is to decide whether this..."; Crop from loan ticket to sealed custody; keep only one event marker.
+OVERLAY (editable, not generated into image): 30-DAY CUSTODY TERM.
+
+S04 — What the ticket does / part 2
+SOURCE: script.txt paragraph 2 | Story function: turn / mechanics
+PURPOSE: The deadline changes availability, not retained facts.
+NARRATION: Repay by the expiry and the memory can move back. Miss it, and the shop may transfer it to a buyer. No copy remains for Mara. Facts and photographs remain hers. So do her other memories. Your supervisor, Iona, points to the expiry field. Write the date and the time, she says.
+IMAGE: Close counter still of Iona charcoal sleeve indicating the expiry-date-and-time field beside a simple custody-return/sale diagram. Mara brown cuff rests near a photograph retained on her side. Cool daylight keeps conditions legible without invented prices.
+EDIT: Cut on "Repay by the expiry and the memory..."; Reveal return and expiry branches with their corresponding sentences; finish on written time.
+OVERLAY (editable, not generated into image): EXPIRY DATE AND TIME; 17:00. NO COPY.
+
+S05 — The repair / part 1
+SOURCE: script.txt paragraph 3 | Story function: person / stakes
+PURPOSE: The repair has a real payment deadline.
+NARRATION: Mara runs a bakery. Its oven needs a replacement part before she can fill next week's orders. A catering invoice will probably cover the repair, but the customer paying it has not confirmed the date. She could wait and cancel the orders.
+IMAGE: Overhead still of an oven repair quotation and unpaid catering invoice beside a small bread bag, Mara brown and flour-marked sleeves at the edge. Window light reveals the practical bakery need through paper and props, without requiring a separate bakery set.
+EDIT: Cut on "Mara runs a bakery. Its oven needs..."; Move the crop from repair need to unpaid invoice; retain uncertain payment status.
+OVERLAY (editable, not generated into image): OVEN REPAIR; CATERING PAYMENT PENDING.
+
+S06 — The repair / part 2
+SOURCE: script.txt paragraph 3 | Story function: person / stakes
+PURPOSE: Alternatives exist but leave a gap.
+NARRATION: She could ask a friend for a loan; she has asked, and the friend offered part. She could spend the money saved for a new sign. That would still leave a gap. The first-love memory would secure a larger advance. She expects to redeem it. The ticket cannot promise that she will.
+IMAGE: Close view of Mara brown sleeve beside a partial friend-loan note, sign-saving sketch and first-love valuation slip. A bread bag anchors the bakery context. Warm desk light gives each option equal clarity while a blank sum field avoids invented amounts.
+EDIT: Cut on "She could ask a friend for a..."; Hold the three funding sources together before emphasizing the remaining gap.
+OVERLAY (editable, not generated into image): PARTIAL FRIEND LOAN / SIGN SAVINGS / MEMORY ADVANCE.
+
+S07 — She knows the terms / part 1
+SOURCE: script.txt paragraph 4 | Story function: first discovery
+PURPOSE: Understanding terms does not define the event.
+NARRATION: You ask Mara to explain what she thinks will happen. She describes it accurately. She will still know whom she loved. She will still care about the people in her life. She will lose the ability to relive the pledged experience.
+IMAGE: Medium counter two-shot from the clerk side, Mara brown coat and apron with one hand near her retained photograph, Iona charcoal sleeve beside a completed-understanding checklist. The exact-scope field remains blank. Soft window light keeps all evidence visible.
+EDIT: Cut on "You ask Mara to explain what she..."; Hold the accurate checklist, then end the crop on the still-empty scope field.
+OVERLAY (editable, not generated into image): UNDERSTANDING CONFIRMED; EXACT SCOPE: [blank].
+
+S08 — She knows the terms / part 2
+SOURCE: script.txt paragraph 4 | Story function: first discovery
+PURPOSE: An uncertain cost does not remove her agency.
+NARRATION: If the loan expires and a buyer takes it, getting it back will require that buyer's agreement. Being worried about an oven has not made her unable to choose. Your manual says informed agreement is required. It does not say that someone must feel cheerful before a signature counts. You are almost ready to proceed.
+IMAGE: Close overhead still of the unsigned ticket beside an ordinary consent manual, Mara brown cuff resting calmly near her own pen. The expiry condition lies visible across the top. Desk-lamp light emphasizes clear terms without portraying her as helpless.
+EDIT: Cut on "If the loan expires and a buyer..."; Keep pen and unsigned field still; do not mark distress as a failed-capacity test.
+OVERLAY (editable, not generated into image): RETURN AFTER SALE REQUIRES BUYER AGREEMENT.
+
+S09 — One ordinary question / part 1
+SOURCE: script.txt paragraph 5 | Story function: artifact discovery
+PURPOSE: First love contains several distinct events.
+NARRATION: Then you ask her what First Love means on this ticket. Mara describes the first afternoon she spent with Ana. A walk beside the river. An argument about the quickest route. A kiss on a bench. Later, missing the bus and laughing under a shop awning.
+IMAGE: Single overhead layout of four simple object cards: riverside walk, bench kiss, missed bus and rainy awning, arranged beside the broad first-love ticket. Mara brown cuff points beside the sequence. Neutral lamp light keeps these descriptions clearly diagrammatic, not experiential previews.
+EDIT: Cut on "Then you ask her what First Love..."; Expose the cards in narration order; no romantic montage or staff playback.
+OVERLAY (editable, not generated into image): WALK / BENCH KISS / MISSED BUS / AWNING.
+
+S10 — One ordinary question / part 2
+SOURCE: script.txt paragraph 5 | Story function: artifact discovery
+PURPOSE: Two reasonable meanings do not match.
+NARRATION: The shorthand fits in the item box. The afternoon contains several experiences. You ask which of them she intends to pledge. Mara puts down the pen. She thought the label meant the kiss. The draft valuation assumed the whole agreed afternoon. Both of you were using ordinary words.
+IMAGE: Macro counter still of Mara pen set flat beside the unsigned scope box, with one bench-event card and a larger afternoon boundary beside it. Brown and neutral sleeves stay clear of the page. Task light focuses on the halted signature and mismatched boundaries.
+EDIT: Cut on "The shorthand fits in the item box...."; Cut to the pen when she puts it down; hold before comparing the two scopes.
+OVERLAY (editable, not generated into image): MARA MEANT: KISS. DRAFT VALUED: AFTERNOON.
+
+S11 — A smaller offer / part 1
+SOURCE: script.txt paragraph 6 | Story function: consequence
+PURPOSE: Narrowing the event lowers the advance.
+NARRATION: Iona checks the proposed boundary. A bounded memory of the kiss can be pledged on its own. This is no new power; the shop already transfers agreed events rather than words printed in a catalog. But a shorter experience attracts a smaller advance here.
+IMAGE: Overhead close-up of Iona charcoal sleeve beside two offer sheets, one broad afternoon boundary and one narrow bench-event boundary. The original pen remains on the counter. Soft daylight and task light make both scopes readable with blank numeric areas.
+EDIT: Cut on "Iona checks the proposed boundary. A bounded..."; Crop from narrow boundary to its lower-advance marker; keep the broad offer available.
+OVERLAY (editable, not generated into image): FULL AFTERNOON / BOUNDED KISS; LOWER ADVANCE.
+
+S12 — A smaller offer / part 2
+SOURCE: script.txt paragraph 6 | Story function: consequence
+PURPOSE: Precision preserves events but leaves a cash gap.
+NARRATION: Mara would keep the walk, the argument, and the rain under the awning. She would need to find more money for the repair. You lay both offers side by side, including their repayment amounts. A smaller box on the ticket has produced a smaller number. Precision has made the decision clearer, not painless.
+IMAGE: Fixed overhead still of the two offers beside retained walk, bus and awning cards, a repair quote and sign sketch. Mara brown sleeve rests outside both documents. Warm task light shows preserved events and remaining repair need in one composition.
+EDIT: Cut on "Mara would keep the walk, the argument,..."; Move the crop from retained cards toward repair quote; stop between the two offers.
+OVERLAY (editable, not generated into image): SMALLER MEMORY / SMALLER ADVANCE.
+
+S13 — Whose choice / part 1
+SOURCE: script.txt paragraph 7 | Story function: decision
+PURPOSE: The clerk must leave the decision with her.
+NARRATION: You could recommend the larger loan because it solves the repair. You could refuse both because you cannot make Mara experience the future cost in advance. Neither response belongs on the ticket as her decision. You explain what each offer changes, then let her look at the papers without talking over her.
+IMAGE: Medium counter view from the clerk side, neutral hands withdrawn while Mara in brown and flour-marked apron studies both offer sheets. Iona charcoal figure stands back. Window daylight keeps the pen on Mara side and the exit visible beyond her.
+EDIT: Cut on "You could recommend the larger loan because..."; Hold the space around her papers; no pointing finger or forced approval graphic.
+OVERLAY (editable, not generated into image): MARA CHOOSES.
+
+S14 — Whose choice / part 2
+SOURCE: script.txt paragraph 7 | Story function: decision
+PURPOSE: She sacrifices the new sign instead.
+NARRATION: She chooses the smaller memory. She will use the sign savings and her friend's offer for the rest. The bakery will keep its faded lettering a little longer. She would rather postpone the sign than pledge the whole afternoon. You record that plan without calling it the correct answer.
+IMAGE: Close counter still of Mara brown sleeve selecting the narrower offer while the faded-sign sketch is moved to the side beside friend-loan and savings notes. A bread bag sits behind the repair quote. Warm lamp light focuses on her hand and selected boundary.
+EDIT: Cut on "She chooses the smaller memory. She will..."; Cut to her selection; crop afterward to the postponed sign sketch.
+OVERLAY (editable, not generated into image): BOUNDED KISS SELECTED; NEW SIGN POSTPONED.
+
+S15 — The signed boundary / part 1
+SOURCE: script.txt paragraph 8 | Story function: commitment
+PURPOSE: The signed item and deadline become precise.
+NARRATION: The final description begins at the bench, just before the kiss, and ends when they stand to leave it. Mara reads it back. You confirm the thirty-day date, the time, and the ordinary payment methods. She can pay remotely before expiry and arrange the return appointment afterward; a closed shop door will not secretly shorten her deadline.
+IMAGE: Overhead form insert with the bench-event start and end boundaries on a separate scope strip, thirty-day expiry-time field and remote-payment note. Mara brown cuff rests beside it. Desk-lamp light keeps every consequential term in a single readable plane.
+EDIT: Cut on "The final description begins at the bench,..."; Reveal scope before expiry and payment method; keep the signature area unfilled until next scene.
+OVERLAY (editable, not generated into image): BEFORE THE KISS → STANDING TO LEAVE; 30 DAYS; 17:00; REMOTE PAYMENT ACCEPTED.
+
+S16 — The signed boundary / part 2
+SOURCE: script.txt paragraph 8 | Story function: commitment
+PURPOSE: One agreed experience enters sealed custody.
+NARRATION: Iona signs off the revised offer. Mara signs the consent. One experience enters locked custody. Nobody behind the counter gets to try it. You give her a factual copy of the description and a ticket for something she can no longer relive.
+IMAGE: Close counter view of Mara's brown cuff beside her signed consent and Iona's charcoal cuff beside supervisor signoff. A sealed custody box stands behind the counter; only a factual description copy and ticket remain on Mara's side. Clear task light shows no memory contents or external event token.
+EDIT: Cut on "Iona signs off the revised offer. Mara..."; Show signatures before custody indicator; leave the factual copy with Mara.
+OVERLAY (editable, not generated into image): ONE EXPERIENCE IN CUSTODY; RETURN BY APPOINTMENT.
+
+S17 — Living in the interval / part 1
+SOURCE: script.txt paragraph 9 | Story function: consequence
+PURPOSE: A week without the event feels different.
+NARRATION: A week later, Mara stops by with a revised payment estimate. The oven works. The catering money is still pending. She has visited the river bench and found that knowing its importance feels different without the event behind it. The place does not play her memory back.
+IMAGE: Medium counter still of Mara brown coat and apron presenting an updated invoice beside her ticket, with a small empty-bench object tableau in foreground. Cool window light emphasizes an ordinary account of absence; no glow, replay or magically returning kiss appears.
+EDIT: Cut on "A week later, Mara stops by with..."; Cut to the revised estimate before showing the bench illustration.
+OVERLAY (editable, not generated into image): ONE WEEK LATER; CATERING PAYMENT PENDING.
+
+S18 — Living in the interval / part 2
+SOURCE: script.txt paragraph 9 | Story function: consequence
+PURPOSE: Retained and new experiences coexist with the gap.
+NARRATION: She can remember the walk and the missed bus because she did not pledge those experiences. She can also remember this new visit. She says the missing part is harder to describe than the form suggested. She does not ask you to pretend that means she never understood the form.
+IMAGE: Overhead diagram still of retained walk and missed-bus cards beside a new bench-visit card, with the pledged bench-kiss card represented only by a custody marker. Mara brown sleeve rests nearby. Task light distinguishes separate events without erasing the missing one.
+EDIT: Cut on "She can remember the walk and the..."; Keep the pledged event unavailable while adding the new-visit label.
+OVERLAY (editable, not generated into image): RETAINED EVENTS / NEW VISIT / PLEDGED EVENT IN CUSTODY.
+
+S19 — Day twenty-eight / part 1
+SOURCE: script.txt paragraph 10 | Story function: resolution
+PURPOSE: Repayment permits a consensual return.
+NARRATION: On day twenty-eight, Mara repays. The catering payment has arrived in time. You check the ticket against the custody record and arrange the return with her consent. The single experience moves back. The loan closes. Nothing erases the weeks when she knew the bench mattered but could not remember why it had felt that way.
+IMAGE: Close overhead counter still of the matching ticket and custody record beside a day-28 payment confirmation. Mara brown and Iona charcoal sleeves frame one returned event marker. Warm task light highlights the record match and early payment rather than an automatic timer.
+EDIT: Cut on "On day twenty-eight, Mara repays. The catering..."; Show payment confirmation and match before return arrow; finish on loan closure.
+OVERLAY (editable, not generated into image): DAY 28; PAYMENT CONFIRMED; REDEEMED.
+
+S20 — Day twenty-eight / part 2
+SOURCE: script.txt paragraph 10 | Story function: resolution
+PURPOSE: The loan closes without deleting the interval.
+NARRATION: Those weeks are part of her life now, too. She still has the old sign. She asks you to keep the precise description on the closed ticket. It records the choice she actually made, instead of the larger one you almost assumed.
+IMAGE: Medium counter still of Mara brown sleeve placing the redeemed ticket beside the old sign sketch and dated interim payment notes. The custody box is closed behind Iona charcoal figure. Daylight focuses on the precise description and unchanged worn-sign plan.
+EDIT: Cut on "Those weeks are part of her life..."; Widen from redeemed status to the dated interim notes; retain the exact scope.
+OVERLAY (editable, not generated into image): CLOSED TICKET; PRECISE DESCRIPTION RETAINED.
+
+S21 — The box that mattered / part 1
+SOURCE: script.txt paragraph 11 | Story function: payoff
+PURPOSE: Agreement required something definite to agree about.
+NARRATION: That empty box was the most important part of your first ticket. The signature could establish agreement only after there was something precise to agree about. You did not need to discover a hidden incapacity or rescue Mara from her own judgment.
+IMAGE: Matched macro view of the opening ticket, now showing the exact bench-event boundary where the empty box had been. The same pen lies beside Mara factual copy under the same desk lamp. Focus on description rather than decorative signature flourish.
+EDIT: Cut on "That empty box was the most important..."; Match the opening crop and reveal the completed field with its explanation.
+OVERLAY (editable, not generated into image): EXACT SCOPE: BENCH EVENT.
+
+S22 — The box that mattered / part 2
+SOURCE: script.txt paragraph 11 | Story function: payoff
+PURPOSE: The whole afternoon stays outside the narrow loan.
+NARRATION: You needed to notice that First Love meant different things on two sides of the counter. The form now records a bench, a boundary, a deadline, and a return. It leaves a whole afternoon outside the loan. Your first customer understood the terms. Your first useful act was helping make those terms describe her choice.
+IMAGE: Overhead still of the redeemed bench-event ticket centered inside a narrow bracket, with walk, missed-bus and awning cards outside it. Mara brown cuff is visible at one edge. Warm desk light makes the spared experiences and fulfilled deadline equally readable.
+EDIT: Cut on "You needed to notice that First Love..."; Widen from completed field to the retained-event cards; stop on the resolved boundary.
+OVERLAY (editable, not generated into image): A BENCH; A BOUNDARY; A DEADLINE; A RETURN.
+
+S23 — The next signature / part 1
+SOURCE: script.txt paragraph 12 | Story function: close
+PURPOSE: The useful question comes before the next signature.
+NARRATION: The next customer sits down. You turn the form so both of you can read it. Before the signature, there is room for a question. What would you need the ticket to say before you handed over a memory?
+IMAGE: Fixed counter-level close view of a fresh unsigned ticket turned toward a new customer, only neutral clerk sleeves and customer hands visible. The scope field is empty and the pen rests aside. Familiar desk-lamp light gives the next question room without beginning another plot.
+EDIT: Cut on "The next customer sits down. You turn..."; Hold the blank scope field under the final question; no new mystery hook after closure.
+OVERLAY (editable, not generated into image): What would the ticket need to say?
+
+END COPY-READY SCENE HANDOFF
+
+YT-VIRAL RESEARCH BASIS
+Public listing snapshot: December 7, 2026. Sample: 30 latest listed DUST videos and 30 latest listed What If videos. Approximate sampled medians: DUST 154,000 views; What If 380,000 views. Each multiple below is displayed views divided by that same channel's sample median; rounded public counts and unequal upload ages limit comparisons. These are adjacent formats, not tested matches for this channel.
+1. If All Humans Vanished, How Long Until Earth Erased Every Trace Of Us? — What If — about 7.11x; title formula: The Question. https://www.youtube.com/watch?v=Y7uddd-OtwU
+2. Planet | Sci-Fi Short Film | DUST — DUST — about 6.12x; title formula: Unclassified. https://www.youtube.com/watch?v=5ex-TziGcfA
+3. 096 | Sci-Fi Short Film | DUST — DUST — about 4.51x; title formula: Unclassified. https://www.youtube.com/watch?v=iQ5gf8iVsJ4
+4. Why it’s impossible to go above and below the Solar System — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=lEXocAzb4Ck
+5. What If Earth Became a Type III Civilization? — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=VGLSPU8lprc
+Ranks 4 and 5 tie at the precision of the displayed counts. Formula labels are title-pattern judgments, not explanations of why the videos performed. Unclassified means the tool found no matching formula; it does not mean the title lacks a creative structure.
+One shared observable structure: a single speculative subject or curiosity thread in the packaging. Listings do not establish common scene structure, editing rhythm, CTR or viewer retention. The feasible adaptation here is one ordinary artifact, one impossible rule and one human cost, followed to the existing character choice. Use the scene priorities above as tests of that creative approach.
+Full method, linked sample, saved-evidence paths and limitations: ../EDIT_RESEARCH.md.
+
+COPY-READY IMAGE REQUEST TEMPLATE
+```text
+Create one image for [SCENE ID]. Apply the IMAGE STYLE block, the named character/outfit/prop locks, and this scene's IMAGE brief. Produce one fixed 16:9 still. Leave exact document/screen text for editable overlays in post. Use the NARRATION for context only; do not put narration or EDIT camera instructions into the picture.
+```
+ship it, or change it?

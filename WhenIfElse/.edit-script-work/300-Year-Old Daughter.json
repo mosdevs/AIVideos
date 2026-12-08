@@ -1,0 +1,302 @@
+{
+  "folder": "300-Year-Old Daughter",
+  "title": "The Birthday Card From a 300-Year-Old Daughter",
+  "number": 13,
+  "world": "AGE",
+  "source_sha256": "fc6aff7b3a6029f52920a46a456a2190182e03f702d618abe43fd08594d79971",
+  "source_words": 968,
+  "premise": "A three-hundred-year-old daughter sends her mother a birthday card containing an invitation with a careful condition. Their long relationship must make room for a form of closeness the mother cannot organize for her.",
+  "continuity": [
+    "Mara and Nell both have adult mannequin bodies: chronological age 332 and 300 does not mean elderly appearance. Biological aging stops at 25; illness, injury, death and imperfect memory remain possible.",
+    "Mara wears the source-specified plum cardigan. Proposed Nell lock: navy woven shirt and brown work apron in the furniture workshop. Keep the same off-white lacquered head design, distinct clothing and natural hands.",
+    "Hero card: envelope MARA, signature YOUR DAUGHTER, AGE 300; lightly crossed-out I HOPE YOU WILL BE PROUD remains readable beneath I WOULD LIKE YOU TO SEE IT. Invitation asks Mara to come as a guest.",
+    "Keep the one preserve jar, crooked workshop sign, handmade guest chair, unfamiliar cabinet hinges, cupboard-door family tree and one-candle cake consistent. Historical objects are fictional reconstructions, not genuine archival evidence."
+  ],
+  "editorial_notes": [
+    "Pair the impossible age with an ordinary invitation immediately. Show both women as similarly aged adults, then let the guest arrangement supply the conflict.",
+    "Use unsolicited parcels, ticket and customer note as restrained object coverage. Land the card's crossed-out approval request as the central reveal, retaining its softer replacement.",
+    "The practical jar, the unsent sign suggestion and the requested bread-slicing make the change visible. Finish on the unchanged daughter signature and a new invitation rather than claiming centuries of habit are cured."
+  ],
+  "priorities": [
+    {
+      "scene": "S01",
+      "role": "Opening hook",
+      "reason": "The signature AGE 300 beside a birthday invitation puts scale into a familiar object."
+    },
+    {
+      "scene": "S08",
+      "role": "Shareable reveal",
+      "reason": "The crossed-out request for pride becomes a request simply to be seen."
+    },
+    {
+      "scene": "S15",
+      "role": "Emotional payoff",
+      "reason": "Mara listens to a hinge method she does not know, giving the daughter room to teach."
+    },
+    {
+      "scene": "S18",
+      "role": "Closing payoff",
+      "reason": "The same card now records care with a boundary rather than a request for approval."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "paragraph": 1,
+      "part": 1,
+      "beat": "An old signature",
+      "function": "hook",
+      "narration": "If your daughter were three hundred, when would you stop planning her life? One birthday card made that question difficult to avoid. People in this world stop aging at twenty-five. They do not stop having birthdays. The card is for Mara's three hundred and thirty-second. Her daughter, Nell, is three hundred.",
+      "purpose": "Make the impossible ages and ordinary family role legible.",
+      "image": "Macro of a birthday card and envelope addressed to Mara on a kitchen table. The signature area is clear beside a small birthday number tab; Mara's plum sleeve enters at the lower edge. Warm kettle-side lamplight reveals paper fibers, with room for a concise fictional-case label.",
+      "edit": "At \"If your daughter were three hundred, when...\", cut to the full still and hold the daughter signature clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "A fictional case from The Else Archive; MARA 332 / YOUR DAUGHTER, AGE 300"
+    },
+    {
+      "id": "S02",
+      "paragraph": 2,
+      "part": 1,
+      "beat": "Read the invitation",
+      "function": "turn",
+      "narration": "Read the invitation inside, and the age becomes less important than the seating arrangement. Nell has opened a small furniture workshop in another town. On Mara's birthday, she wants to cook dinner there after closing. The card asks her mother to come as her guest.",
+      "purpose": "Establish Nell as host rather than dependent.",
+      "image": "Overhead card insert beside a workshop invitation and an ordinary dinner place sketch. Mara's plum-cuffed hand holds the card open. Warm kitchen daylight keeps the guest wording sharp; a kettle and cup sit softly beyond, without extra birthday decorations.",
+      "edit": "At \"Read the invitation inside, and the age...\", cut to this still. Begin on the full composition, then make one restrained crop toward the guest invitation; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "PLEASE COME AS MY GUEST"
+    },
+    {
+      "id": "S03",
+      "paragraph": 2,
+      "part": 2,
+      "beat": "Read the invitation",
+      "function": "turn",
+      "narration": "Mara puts it beside the kettle and begins making a list: extra plates, a better tablecloth, something to cover the cost of the meal. She is delighted to be invited. She is also preparing to take over.",
+      "purpose": "Show affectionate help beginning to take over.",
+      "image": "Medium kitchen view of Mara in a plum cardigan writing a packing list beside a kettle, stacked plates and folded tablecloth. The open invitation lies near her hand. Warm side-window light creates depth; focus on the list growing beyond the requested guest role.",
+      "edit": "At \"Mara puts it beside the kettle and...\", cut to this still. Begin on the full composition, then make one restrained crop toward the plates beside packing list; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S04",
+      "paragraph": 3,
+      "part": 1,
+      "beat": "A tree with amendments",
+      "function": "explanation",
+      "narration": "Their family tree occupies the back of an old cupboard door. Births form the branches, but penciled notes record moves, marriages, and occupations that no longer fit in a single line. Some names end. Stopping age does not protect anyone from illness or an accident. Other names continue through more changes than the paper can comfortably hold.",
+      "purpose": "Set centuries inside a fallible family record.",
+      "image": "Medium-close view of an open wooden cupboard door carrying an annotated family tree. Mara's plum sleeve steadies its edge; penciled occupations and moves crowd the paper, with several branches ending naturally. Warm apartment light makes layered amendments readable without graphic mortality imagery.",
+      "edit": "At \"Their family tree occupies the back of...\", cut to this still. Begin on the full composition, then make one restrained crop toward the penciled family-tree amendments; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S05",
+      "paragraph": 3,
+      "part": 2,
+      "beat": "A tree with amendments",
+      "function": "explanation",
+      "narration": "Nell has been a surveyor, a teacher, and, for a period she does not discuss fondly, the owner of a shop selling decorative lamps. Mara still introduces her as the one who always liked building things. Mara once corrected a date on the tree after Nell found an old letter. They had remembered the same visit in different years. Long life had given them more experiences to compare, not perfect access to everything that had happened.",
+      "purpose": "Show memory being corrected rather than becoming perfect.",
+      "image": "Top-down close-up of an old family letter beside the cupboard-door tree's amended date and a small decorative lamp catalogue. Mara's plum cuff rests near the correction. Soft domestic light, worn paper and graphite; keep the corrected date as the sharpest detail.",
+      "edit": "At \"Nell has been a surveyor, a teacher...\", cut to this still. Begin on the full composition, then make one restrained crop toward the corrected date on the tree; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "LONG LIFE / IMPERFECT MEMORY"
+    },
+    {
+      "id": "S06",
+      "paragraph": 4,
+      "part": 1,
+      "beat": "How help became a habit",
+      "function": "discovery",
+      "narration": "That description was once useful. When Nell was a child, Mara found broken chairs for her to repair. Later, she found customers. Later still, she found customers Nell had not asked for. Their disagreements rarely concerned whether Mara cared.",
+      "purpose": "Tie helpful care to a history of practical objects.",
+      "image": "Spotlit object still on a dark textured workbench: a repaired childhood stool beside an old customer-introduction note. A present-day brown apron edge identifies Nell's workspace without showing a younger person. A warm workshop lamp reveals wood joints and folded paper; no real historical photographs.",
+      "edit": "At \"That description was once useful. When Nell...\", cut to this still. Begin on the full composition, then make one restrained crop toward the unsolicited customer note; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S07",
+      "paragraph": 4,
+      "part": 2,
+      "beat": "How help became a habit",
+      "function": "discovery",
+      "narration": "They concerned the parcel arriving before a request, the introduction already made, the train ticket bought for a visit whose date had not been agreed. Each act was small enough to thank her for. Together, they left Nell practicing gratitude whenever she wanted to make a decision.",
+      "purpose": "Make the cost of unasked help tangible.",
+      "image": "Overhead close view of a parcel, a customer-introduction card and a prebooked train ticket on Nell's workshop bench. Her navy cuff and brown apron edge frame the papers. Warm practical light falls across their sealed, already-arranged state; focus on the ticket, not a face.",
+      "edit": "At \"They concerned the parcel arriving before a...\", cut to this still. Begin on the full composition, then make one restrained crop toward the prebooked ticket; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S08",
+      "paragraph": 5,
+      "part": 1,
+      "beat": "A crossed-out line",
+      "function": "reveal",
+      "narration": "The card contains a small correction. Nell originally wrote that she hoped Mara would be proud of the workshop. She crossed it out lightly enough to read. Beneath it, she wrote that she would like Mara to see it.",
+      "purpose": "Reveal the shift from approval to being witnessed.",
+      "image": "Extreme close-up of Nell's birthday card on the workshop bench. One lightly struck sentence remains legible above a calmer replacement; a handmade guest chair is softly visible behind. Warm work lamp light grazes the paper texture, leaving the correction as the sole dominant detail.",
+      "edit": "At \"The card contains a small correction. Nell...\", cut to the full still and hold the corrected sentence clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "I HOPE YOU WILL BE PROUD [light strike-through] / I WOULD LIKE YOU TO SEE IT"
+    },
+    {
+      "id": "S09",
+      "paragraph": 5,
+      "part": 2,
+      "beat": "A crossed-out line",
+      "function": "reveal",
+      "narration": "Mara notices this only when she picks the card up again. She calls to ask what she should bring. Nell says the plates are arranged, the meal is planned, and there is a chair for her. She has made it herself. Mara offers to arrive early to help.",
+      "purpose": "Place a chair for Mara without giving her the host role.",
+      "image": "Eye-level medium still of Nell in a navy shirt and brown work apron beside a handmade chair at a laid workshop table. A phone rests near the place setting. Warm pendant light and a lamp on a shelf reveal timber and fabric; focus on the waiting guest chair.",
+      "edit": "At \"Mara notices this only when she picks...\", cut to this still. Begin on the full composition, then make one restrained crop toward the handmade chair; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S10",
+      "paragraph": 6,
+      "part": 1,
+      "beat": "The request under the request",
+      "function": "conflict",
+      "narration": "Nell asks her to arrive when the other guests do. It is a gentle instruction, but Mara hears the limit. For a moment, she thinks of the times Nell has needed her: a roof that leaked, a wrist in a sling, an unsuccessful shop full of lamps.",
+      "purpose": "Let the invitation carry a gentle limit.",
+      "image": "Medium still of Mara in her plum cardigan beside a half-packed bag, holding her phone over the guest invitation. Plates remain on the kitchen counter. Warm window light catches her paused hand and the open bag; her slightly held-back posture conveys listening.",
+      "edit": "At \"Nell asks her to arrive when the...\", cut to the full still and hold the paused packing hand clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "None."
+    },
+    {
+      "id": "S11",
+      "paragraph": 6,
+      "part": 2,
+      "beat": "The request under the request",
+      "function": "conflict",
+      "narration": "Nell remembers those visits too. She is not trying to remove her mother from her life. She wants to be the person who opens the door this time. She wants to offer something without finding that Mara has already paid for it.",
+      "purpose": "Give Nell the right to open her own door.",
+      "image": "Workshop medium-wide of Nell in navy and a brown apron standing inside her entrance beside the prepared dinner table. A useful old decorative lamp glows on a shelf. Warm practical light outlines the waiting chair; the doorway is clear, with no arriving helper yet.",
+      "edit": "At \"Nell remembers those visits too. She is...\", cut to this still. Begin on the full composition, then make one restrained crop toward the clear doorway and prepared table; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S12",
+      "paragraph": 7,
+      "part": 1,
+      "beat": "A shorter list",
+      "function": "decision",
+      "narration": "Mara looks at the packing list. Leaving everything behind would be a performance of its own, so she asks a smaller question: would Nell like the plum preserve they both enjoy? Nell would. Mara packs one jar and leaves the plates in the cupboard.",
+      "purpose": "Turn permission into one specific accepted gift.",
+      "image": "Overhead of Mara's open bag containing one jar of plum preserve beside a shortened packing list. Her plum cuff rests next to the jar; unused plates stay in the cupboard behind. Soft kitchen daylight makes glass, fabric and crossed-off list items distinct.",
+      "edit": "At \"Mara looks at the packing list. Leaving...\", cut to this still. Begin on the full composition, then make one restrained crop toward the single preserve jar; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S13",
+      "paragraph": 7,
+      "part": 2,
+      "beat": "A shorter list",
+      "function": "decision",
+      "narration": "This does not turn three centuries of habit into a solved problem. On the train, she drafts a suggestion about the workshop sign. She saves it rather than sending it. She can ask about the sign after she has seen what Nell chose.",
+      "purpose": "Show restraint continuing after the phone call.",
+      "image": "Train-window medium close-up of Mara in her plum cardigan holding a phone with an unsent workshop-sign suggestion. The jar rests safely in her bag. Diffuse daylight through glass shapes the glossy head; focus on the draft and the unpressed send control.",
+      "edit": "At \"This does not turn three centuries of...\", cut to this still. Begin on the full composition, then make one restrained crop toward the unsent suggestion; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "DRAFT / NOT SENT"
+    },
+    {
+      "id": "S14",
+      "paragraph": 8,
+      "part": 1,
+      "beat": "Arriving at the right time",
+      "function": "consequence",
+      "narration": "She reaches the workshop at the time printed on the card. The sign is a little crooked. The room is full of chairs that share no obvious style, because Nell's customers have wanted different things. Mara recognizes the shape of a childhood stool in one corner.",
+      "purpose": "Let Nell's chosen space stand as it is.",
+      "image": "Eye-level wide inside Nell's warm furniture workshop as Mara in plum arrives at the doorway. Nell in navy and brown apron stands beside varied chairs; a slightly crooked sign and childhood stool remain visible. Window and lamp light give the timber weight and distinct grain.",
+      "edit": "At \"She reaches the workshop at the time...\", cut to this still. Begin on the full composition, then make one restrained crop toward the crooked sign and varied chairs; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S15",
+      "paragraph": 8,
+      "part": 2,
+      "beat": "Arriving at the right time",
+      "function": "consequence",
+      "narration": "Then she finds a cabinet unlike anything Nell has made before. She asks about the hinges. Nell explains a method Mara has never seen. The conversation lasts longer than the explanation needs to. Mara is learning something from her daughter and has remembered to let her finish.",
+      "purpose": "Give Mara something new to learn from her daughter.",
+      "image": "Close over Mara's plum-clad shoulder toward Nell's navy sleeve and hand indicating an unusual cabinet hinge. The wooden cabinet is fully supported on the workshop floor. Warm bench-lamp light sharpens the hinge and natural hand contact; Mara's hands remain still and listening.",
+      "edit": "At \"Then she finds a cabinet unlike anything...\", cut to the full still and hold the cabinet hinge clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "None."
+    },
+    {
+      "id": "S16",
+      "paragraph": 9,
+      "part": 1,
+      "beat": "An ordinary imperfect dinner",
+      "function": "payoff",
+      "narration": "The dinner is good. One dish arrives late. Mara starts to stand, then asks whether Nell wants help. Nell gives her the bread to slice. The request matters more than the task. There is room for useful care here, without ownership of the evening.",
+      "purpose": "Show useful care following a request.",
+      "image": "Medium table view of Mara in plum slicing bread while Nell in navy and a brown apron remains the host beside the meal. Four place settings and restrained guest silhouettes supply scale. Warm pendant light emphasizes bread, knife and board; no reaching into another person's task.",
+      "edit": "At \"The dinner is good. One dish arrives...\", cut to this still. Begin on the full composition, then make one restrained crop toward the requested bread-slicing task; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S17",
+      "paragraph": 9,
+      "part": 2,
+      "beat": "An ordinary imperfect dinner",
+      "function": "payoff",
+      "narration": "When the birthday plates are cleared, Nell produces a candle and apologizes for having only one. Mara says it is enough. Nobody tries to fit three hundred and thirty-two candles on a cake. Certain customs improve when people are allowed to edit them.",
+      "purpose": "Release tension with the single-candle birthday ritual.",
+      "image": "Close tabletop still of a modest cake carrying one candle among cleared dinner plates. Mara's plum cuff and Nell's navy cuff rest at opposite edges. Warm candle and pendant light retain readable cake texture and hands; avoid hundreds of candles or spectacle.",
+      "edit": "At \"When the birthday plates are cleared, Nell...\", cut to the full still and hold the one candle clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "ONE IS ENOUGH"
+    },
+    {
+      "id": "S18",
+      "paragraph": 10,
+      "part": 1,
+      "beat": "The signature remains",
+      "function": "return",
+      "narration": "Here is the card again. The crossed-out sentence still shows. Nell has not stopped being Mara's daughter. Mara has not been asked to stop caring. The new arrangement is smaller and harder: ask what is wanted, then leave room for the answer.",
+      "purpose": "Return the central correction with its new meaning.",
+      "image": "Match the opening card's close angle, now with the lightly crossed-out approval line and replacement both unobstructed beside the preserve jar. Warm apartment lamplight gives soft paper shadows. Keep the signature and correction sharp together, with no added celebratory slogan.",
+      "edit": "At \"Here is the card again. The crossed-out...\", cut to the full still and hold the card correction and signature clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "I WOULD LIKE YOU TO SEE IT"
+    },
+    {
+      "id": "S19",
+      "paragraph": 10,
+      "part": 2,
+      "beat": "The signature remains",
+      "function": "return",
+      "narration": "Mara takes the card home and places it beside the family tree. She adds Nell's workshop to the pencil notes. This time, she uses the name written on the sign, even though she can still think of a better one.",
+      "purpose": "Record Nell's chosen name rather than improve it.",
+      "image": "Close view of Mara's plum-cuffed hand adding Nell's workshop name to the cupboard-door family tree using a photograph of the crooked sign as reference. Warm domestic light reveals graphite and aged timber; focus on the new entry without inventing a workshop name in the image.",
+      "edit": "At \"Mara takes the card home and places...\", cut to this still. Begin on the full composition, then make one restrained crop toward the new family-tree note; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "Typeset the workshop name only after the prop name is locked; use one identical name on sign, photograph and tree."
+    },
+    {
+      "id": "S20",
+      "paragraph": 11,
+      "part": 1,
+      "beat": "A reason to visit",
+      "function": "close",
+      "narration": "A longer life has given these two women many chances to make the same mistake. It has also given them another evening to try something else. Before Mara left the workshop, Nell invited her back when the next cabinet was finished.",
+      "purpose": "Offer a reason to visit beyond duty or emergencies.",
+      "image": "Warm workshop still of Nell in navy and brown apron beside an unfinished second cabinet and the guest chair. A small invitation note lies on the bench; the crooked sign remains in depth. Side-window light illuminates fresh timber, suggesting an ordinary future visit rather than a crisis.",
+      "edit": "At \"A longer life has given these two...\", cut to this still. Begin on the full composition, then make one restrained crop toward the next cabinet; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S21",
+      "paragraph": 11,
+      "part": 2,
+      "beat": "A reason to visit",
+      "function": "close",
+      "narration": "There is no birthday attached, no emergency to solve, and no job waiting for her. Now Mara writes the date down. Three hundred years into being a daughter, Nell has made an ordinary invitation feel new. What family habit would you hope to outgrow if you had that much time?",
+      "purpose": "Close on another agreed visit and the enduring relationship.",
+      "image": "Overhead of Mara's home calendar beside the birthday card signed by her three-hundred-year-old daughter. Her plum cuff holds a pen at an agreed visit date. Hopeful window light falls across both papers; keep the date ordinary and the signature clearly dominant.",
+      "edit": "At \"There is no birthday attached, no emergency...\", cut to the full still and hold the calendar beside daughter signature clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "What family habit would you hope to outgrow if you had that much time?"
+    }
+  ],
+  "hook_formula": "The Direct Address + The Impossible Claim; an editorial reading of the fictional age, not an explanation of performance.",
+  "best_excerpt": {
+    "start": "S08",
+    "end": "S13",
+    "reason": "The corrected card, the request to arrive as a guest, and one accepted jar form a contiguous conflict-and-response sequence. Preserve the adult mother/daughter identities in the excerpt context."
+  }
+}

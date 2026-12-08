@@ -1,0 +1,67 @@
+[
+  {
+    "hook": "If your daughter were three hundred, when would you stop planning her life? One birthday card made that question difficult to avoid.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 96,
+      "STAKES": 48,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 47,
+    "band": "WEAK",
+    "formula": "The Mistake"
+  },
+  {
+    "hook": "Before her mother's birthday, the daughter crossed out one familiar sentence. After three hundred years, she wanted to ask something different.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 48,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 41,
+    "band": "WEAK",
+    "formula": "Before and After"
+  },
+  {
+    "hook": "What does a three-hundred-year-old daughter ask her mother for? This birthday card makes a request that cannot be put in a box.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 41,
+      "BREVITY": 93
+    },
+    "verdict": 35,
+    "band": "WEAK",
+    "formula": "The Question"
+  },
+  {
+    "hook": "The birthday card was signed by a daughter aged three hundred. Her mother nearly missed the request written above the signature.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 34,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "This is the card a three-hundred-year-old daughter sent her mother. The difficult part was asking her to come as a guest.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 34,
+    "band": "WEAK",
+    "formula": "The Receipt"
+  }
+]

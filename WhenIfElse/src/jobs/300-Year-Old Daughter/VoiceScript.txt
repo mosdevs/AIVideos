@@ -1,0 +1,74 @@
+[FORMAT: Gemini TTS handoff. STYLE lines are non-spoken delivery metadata for the passage that follows; map them to speech_metadata.style. Send only narration and inline pause tags as text. Select the channel's warm Archivist voice in the voice settings. Do not submit this whole file as a verbatim transcript.]
+
+[STYLE: Warm, curious, lightly wry; make the impossible age sound ordinary enough for the family question to matter.]
+If your daughter were three hundred, when would you stop planning her life? One birthday card made that question difficult to avoid.
+
+[STYLE: Precise and composed; clearly separate aging from birthdays and give the two ages easy, distinct phrasing.]
+People in this world stop aging at twenty-five. They do not stop having birthdays. The card is for Mara's three hundred and thirty-second. Her daughter, Nell, is three hundred.
+
+[STYLE: Affectionate curiosity; move from the strange age to the ordinary invitation at a conversational pace.]
+Read the invitation inside, and the age becomes less important than the seating arrangement. Nell has opened a small furniture workshop in another town. On Mara's birthday, she wants to cook dinner there after closing. The card asks her mother to come as her guest. Mara puts it beside the kettle and begins making a list: extra plates, a better tablecloth, something to cover the cost of the meal. She is delighted to be invited.
+
+[STYLE: Gentle dry recognition; place a small emphasis on take over without making Mara a caricature.]
+She is also preparing to take over.
+
+[STYLE: Patient, observant explanation; let the long family history feel lived in, and treat losses without darkening the whole passage.]
+Their family tree occupies the back of an old cupboard door. Births form the branches, but penciled notes record moves, marriages, and occupations that no longer fit in a single line. Some names end. Stopping age does not protect anyone from illness or an accident. Other names continue through more changes than the paper can comfortably hold. Nell has been a surveyor, a teacher, and, for a period she does not discuss fondly, the owner of a shop selling decorative lamps. Mara still introduces her as the one who always liked building things.
+
+[STYLE: Clear and grounded; emphasize more experiences and not perfect access with restrained precision.]
+Mara once corrected a date on the tree after Nell found an old letter. They had remembered the same visit in different years. Long life had given them more experiences to compare, not perfect access to everything that had happened.
+
+[STYLE: Understanding and warm; let the repeated Later phrases accumulate the habit without sounding accusatory.]
+That description was once useful. When Nell was a child, Mara found broken chairs for her to repair. Later, she found customers. Later still, she found customers Nell had not asked for. Their disagreements rarely concerned whether Mara cared. They concerned the parcel arriving before a request, the introduction already made, the train ticket bought for a visit whose date had not been agreed. Each act was small enough to thank her for.
+
+[STYLE: A touch more emotional pressure; slow slightly on whenever she wanted to make a decision.]
+Together, they left Nell practicing gratitude whenever she wanted to make a decision.
+
+[STYLE: Attentive and gently curious; bring the listener close to the handwritten change.]
+The card contains a small correction. Nell originally wrote that she hoped Mara would be proud of the workshop. <short pause>
+
+[STYLE: Quiet discovery; carefully distinguish proud of the workshop from like Mara to see it, with no exaggerated reveal.]
+She crossed it out lightly enough to read. Beneath it, she wrote that she would like Mara to see it. Mara notices this only when she picks the card up again. She calls to ask what she should bring. Nell says the plates are arranged, the meal is planned, and there is a chair for her. She has made it herself. Mara offers to arrive early to help.
+
+ <short pause>
+
+[STYLE: Gentle firmness; let the limit be audible while preserving affection for both women.]
+Nell asks her to arrive when the other guests do. It is a gentle instruction, but Mara hears the limit. For a moment, she thinks of the times Nell has needed her: a roof that leaked, a wrist in a sling, an unsuccessful shop full of lamps. Nell remembers those visits too. She is not trying to remove her mother from her life.
+
+[STYLE: Sincere and slightly slower; stress this time as a request for room to give, rather than a rejection.]
+She wants to be the person who opens the door this time. She wants to offer something without finding that Mara has already paid for it.
+
+[STYLE: Thoughtful and tentative; ease into the smaller practical question with an emerging warmth.]
+Mara looks at the packing list. Leaving everything behind would be a performance of its own, so she asks a smaller question: would Nell like the plum preserve they both enjoy? Nell would. Mara packs one jar and leaves the plates in the cupboard. This does not turn three centuries of habit into a solved problem. On the train, she drafts a suggestion about the workshop sign. <short pause>
+
+[STYLE: Restrained resolve; give rather than sending it a gentle stress and leave the choice small.]
+She saves it rather than sending it. She can ask about the sign after she has seen what Nell chose.
+
+[STYLE: Open and observant; let curiosity replace the impulse to correct as the workshop details unfold.]
+She reaches the workshop at the time printed on the card. The sign is a little crooked. The room is full of chairs that share no obvious style, because Nell's customers have wanted different things. Mara recognizes the shape of a childhood stool in one corner. Then she finds a cabinet unlike anything Nell has made before. She asks about the hinges. Nell explains a method Mara has never seen. The conversation lasts longer than the explanation needs to. <short pause>
+
+[STYLE: Quietly pleased and tender; allow remembered to let her finish to land without a moralizing tone.]
+Mara is learning something from her daughter and has remembered to let her finish.
+
+[STYLE: Relaxed domestic warmth; keep the late dish and the bread request ordinary, with a little ease in the rhythm.]
+The dinner is good. One dish arrives late. Mara starts to stand, then asks whether Nell wants help. Nell gives her the bread to slice. The request matters more than the task. There is room for useful care here, without ownership of the evening. When the birthday plates are cleared, Nell produces a candle and apologizes for having only one. Mara says it is enough.
+
+[STYLE: Understated humor; a small smile in the delivery, then return to warm composure.]
+Nobody tries to fit three hundred and thirty-two candles on a cake. Certain customs improve when people are allowed to edit them.
+
+ <short pause>
+
+[STYLE: Reflective and warm; revisit the correction as a meaningful detail, with clear, settled phrasing.]
+Here is the card again. The crossed-out sentence still shows. Nell has not stopped being Mara's daughter. Mara has not been asked to stop caring.
+
+[STYLE: Gentle conviction; emphasize ask what is wanted, then soften and leave room for the answer.]
+The new arrangement is smaller and harder: ask what is wanted, then leave room for the answer. Mara takes the card home and places it beside the family tree. She adds Nell's workshop to the pencil notes. This time, she uses the name written on the sign, even though she can still think of a better one.
+
+[STYLE: Compassionate reflection; balance the familiar mistakes with the modest possibility of another evening.]
+A longer life has given these two women many chances to make the same mistake. It has also given them another evening to try something else. Before Mara left the workshop, Nell invited her back when the next cabinet was finished.
+
+[STYLE: Light, quietly hopeful; let the absence of duties make the invitation feel new without a triumphant rise.]
+There is no birthday attached, no emergency to solve, and no job waiting for her. Now Mara writes the date down. Three hundred years into being a daughter, Nell has made an ordinary invitation feel new. <short pause>
+
+[STYLE: Warm and inviting; ask with personal curiosity, unhurried and free of judgment.]
+What family habit would you hope to outgrow if you had that much time?

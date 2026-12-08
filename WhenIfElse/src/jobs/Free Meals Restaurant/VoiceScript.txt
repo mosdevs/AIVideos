@@ -1,0 +1,72 @@
+[FORMAT: Gemini TTS handoff. STYLE lines are non-spoken delivery metadata for the passage that follows; map them to speech_metadata.style. Send only narration and inline pause tags as text. Select the channel's warm Archivist voice in the voice settings. Do not submit this whole file as a verbatim transcript.]
+
+[STYLE: Warm and curious; ask with a light, genuine interest in the apparent contradiction.]
+If your dinner were already free, what would you pay a restaurant for? Davi's bill names the service he almost walked past. <short pause>
+
+[STYLE: Plain and precise; distinguish no counter charge from the work and resources behind the meal.]
+In this world, a public meal system feeds everyone without charging at the counter. Food still takes work and resources. The policy pays for the staples. This restaurant sells something alongside them.
+
+[STYLE: Observant and easygoing; make the public kitchen welcoming and useful through its everyday details.]
+To understand the bill, cross the street before entering the restaurant. The public kitchen has the same lentils, roast vegetables, bread, and fruit. A delivery label identifies the shared batch. There are tables inside. People talk, clear their places, and occasionally stay longer than the meal requires. Nobody must buy company elsewhere to sit here. Davi knows the kitchen well. For years, he has collected dinner on the way to dispatch buses. Tonight he has no shift to get to. <short pause>
+
+[STYLE: Gentle weight and a slightly slower pace; allow the ordinary fact to change the meaning of his free evening.]
+He retired that afternoon.
+
+[STYLE: Affectionate and slightly wistful; respect the kind plan while allowing the empty evening to be felt.]
+His colleagues have given him a timetable with his name on it. They have also offered dinner next week, when their shifts overlap. It is a kind plan. It leaves this evening open. At home, Davi has a table, a working lamp, and a meal container he could fill for nothing. What he lacks is a reason to put the container on a plate.
+
+[STYLE: Quiet curiosity returning; let the small notice suggest a possibility without promising an emotional cure.]
+Then he sees the restaurant's window. Under the price, a small notice offers a table for an occasion, including an occasion nobody else has remembered.
+
+[STYLE: Clear and fair; read the price, time, and choices at a measured pace, with an easy professional warmth.]
+Sana, the owner, explains the charge before offering him a chair. Twelve units reserve a table for two hours, cover service and clearing, and include help arranging a modest occasion. The meal comes from the same provision system across the street. There is no required extra purchase. Davi can leave, take the free meal home, or sit with the people at the public kitchen. Sana gives him time to choose. She is selling a service that needs his agreement.
+
+[STYLE: Gentle emphasis and clarity; settle on the freedom to decline before service begins.]
+Hunger has already been taken out of the negotiation. Davi reads the notice once more. He is relieved that the choice can be made before anyone has served him. Walking away would mean declining a reservation, not refusing to pay for food he had already needed to eat.
+
+[STYLE: Tender and direct; let the question be vulnerable without adding pity, then give Sana's practical answer a calm warmth.]
+Davi asks what happens if he has nobody to invite. Sana shows him a table beside the window. She will bring the dishes when he is ready. She will remember what he says the evening is for. If he wants conversation, she can make room for it between the work of serving other tables. She cannot supply a lost friendship, promise a new one, or abandon everyone else's dinner.
+
+[STYLE: Grounded reassurance; emphasize ordinary and limited, leaving the larger emotional promise unclaimed.]
+The service is ordinary and limited. That makes it easier to understand than the promise of feeling less alone.
+
+[STYLE: Thoughtful and slightly hesitant; let his sense of usefulness and the unfamiliar freedom unfold naturally.]
+The reservation slip asks what the occasion is. Davi starts to write last day at work. Then he looks at the farewell timetable. For most of his adult life, arriving on time has meant being useful to someone. Tomorrow, he can arrive late or nowhere at all. The freedom pleases him. It also leaves him unsure how to introduce himself. <short pause>
+
+[STYLE: A small, hopeful lift; give first evening retired the feeling of choosing a beginning.]
+He turns the slip over and tries a different description: first evening retired. Sana asks whether he would like the work jacket hung up. He says yes.
+
+[STYLE: Understated dry humor; smile lightly through the repeated lentils, then keep the service question ordinary.]
+Nothing happens to the lentils. They remain the same lentils. Sana brings them in a bowl and asks whether Davi would like the bread now or with the meal. The question is small, but he has spent years eating according to the next departure.
+
+[STYLE: Relaxed warmth; let the small preference carry significance, then describe both rooms with equal respect.]
+He chooses now. Across the street, a volunteer opens another table for a family. Both rooms are doing useful work. One guarantees the meal. This one has agreed to shape an evening around a particular person's preferences, within a price and a time they both know.
+
+[STYLE: Measured and explanatory; keep the funding and labor distinction concise in delivery rather than sounding like a lecture.]
+The arrangement does not make cooking, farming, or washing dishes cost nothing. The staple system is publicly funded. Sana still pays staff for work beyond that provision, maintains the room, and takes the risk of empty tables.
+
+[STYLE: Precise and conversational; give names those services a gentle stress, allowing room for other ways to build an evening.]
+Her price names those services instead of hiding them in the food. Another restaurant might sell a different experience. A community group might organize an evening for free. This particular business has found enough customers who want to decide the occasion and leave its practical care to someone else.
+
+[STYLE: Easy conversational interest; leave some space around his lack of an answer and his developing plan.]
+Near the end, Sana asks what Davi plans to do with his first free morning. He has no answer ready. She leaves the question there while she clears another table. When she returns, he says he may take a bus to the end of a route he has dispatched for years but never ridden. <short pause>
+
+[STYLE: A quiet, modest celebration; keep the toast small and sincere, with warmth on a beginning.]
+Sana brings water and raises her glass briefly. The toast is to the first passenger trip. It is not a performance of intimacy. Someone has heard his plan and marked it as a beginning.
+
+ <short pause>
+
+[STYLE: Composed and attentive; give Food, zero and Hosting, twelve clear, separate weight.]
+Here is the bill that brought us in. Food, zero. Hosting, twelve. Beside the reservation number, Sana has written first evening retired. Davi checks it, pays the agreed amount, and folds it into the farewell timetable.
+
+[STYLE: Reflective and exact; avoid overselling the change, then warm slightly as the honest transaction takes shape.]
+The bill cannot prove he has bought happiness. It shows a simpler transaction completed honestly: the meal was provided freely, and he paid people to help him give an ordinary evening a shape. He leaves with the jacket over his arm instead of putting it back on.
+
+[STYLE: Lighter and companionable; let the new morning and shared table feel ordinary and open.]
+The next day, Davi rides the route. On his way back, he eats at the public kitchen and tells someone at the shared table about the view from the final stop. He does not need another receipt to do that. The restaurant has a place in this world. So does the free table across the street.
+
+[STYLE: Warm reflection; hold the shared guarantee and the different ways of making an occasion in an even, thoughtful rhythm.]
+A dinner can be available to everyone while an occasion remains something people build in different ways. <short pause>
+
+[STYLE: Inviting curiosity; ask the final question plainly, with room for a personal answer.]
+If the food were already provided, what part of a restaurant evening would you choose to pay for?

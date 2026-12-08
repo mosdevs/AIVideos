@@ -1,0 +1,396 @@
+{
+  "scene": "S20",
+  "source_start_seconds": 350.38054166666666,
+  "source_end_seconds": 368.26054166666665,
+  "speech_start_seconds": 350.5505416666667,
+  "speech_end_seconds": 368.0405416666667,
+  "confidence": 0.9366369,
+  "text": "Later, her father appeared with the small cushion from his chair. The chair itself was still at the house. He held up a written question about where to put the cushion, and Nina pointed to the seat beside the table. She did not find a secret extra word.",
+  "matches_script": true,
+  "words": [
+    {
+      "text": "Later,",
+      "start_seconds": 350.5505416666667,
+      "end_seconds": 351.14054166666665,
+      "local_start_seconds": 0.17,
+      "duration_seconds": 0.59,
+      "confidence": 0.98003465
+    },
+    {
+      "text": "her",
+      "start_seconds": 351.2305416666667,
+      "end_seconds": 351.43054166666667,
+      "local_start_seconds": 0.8500000000000001,
+      "duration_seconds": 0.2,
+      "confidence": 0.96910834
+    },
+    {
+      "text": "father",
+      "start_seconds": 351.43054166666667,
+      "end_seconds": 351.94054166666666,
+      "local_start_seconds": 1.05,
+      "duration_seconds": 0.51,
+      "confidence": 0.9878076
+    },
+    {
+      "text": "appeared",
+      "start_seconds": 351.94054166666666,
+      "end_seconds": 352.46054166666664,
+      "local_start_seconds": 1.5599999999999998,
+      "duration_seconds": 0.52,
+      "confidence": 0.6989284
+    },
+    {
+      "text": "with",
+      "start_seconds": 352.4805416666667,
+      "end_seconds": 352.6705416666667,
+      "local_start_seconds": 2.1,
+      "duration_seconds": 0.19,
+      "confidence": 0.98826945
+    },
+    {
+      "text": "the",
+      "start_seconds": 352.6705416666667,
+      "end_seconds": 352.7705416666667,
+      "local_start_seconds": 2.29,
+      "duration_seconds": 0.1,
+      "confidence": 0.99240315
+    },
+    {
+      "text": "small",
+      "start_seconds": 352.7705416666667,
+      "end_seconds": 353.2305416666667,
+      "local_start_seconds": 2.39,
+      "duration_seconds": 0.46,
+      "confidence": 0.98910534
+    },
+    {
+      "text": "cushion",
+      "start_seconds": 353.2305416666667,
+      "end_seconds": 353.75054166666666,
+      "local_start_seconds": 2.85,
+      "duration_seconds": 0.52,
+      "confidence": 0.91152513
+    },
+    {
+      "text": "from",
+      "start_seconds": 353.75054166666666,
+      "end_seconds": 353.9205416666667,
+      "local_start_seconds": 3.37,
+      "duration_seconds": 0.17,
+      "confidence": 0.9902452
+    },
+    {
+      "text": "his",
+      "start_seconds": 353.9205416666667,
+      "end_seconds": 354.06054166666667,
+      "local_start_seconds": 3.54,
+      "duration_seconds": 0.14,
+      "confidence": 0.19875818
+    },
+    {
+      "text": "chair.",
+      "start_seconds": 354.06054166666667,
+      "end_seconds": 354.56054166666667,
+      "local_start_seconds": 3.6799999999999997,
+      "duration_seconds": 0.5,
+      "confidence": 0.9889496
+    },
+    {
+      "text": "The",
+      "start_seconds": 355.07054166666666,
+      "end_seconds": 355.2405416666667,
+      "local_start_seconds": 4.6899999999999995,
+      "duration_seconds": 0.17,
+      "confidence": 0.98955595
+    },
+    {
+      "text": "chair",
+      "start_seconds": 355.2405416666667,
+      "end_seconds": 355.5505416666667,
+      "local_start_seconds": 4.86,
+      "duration_seconds": 0.31,
+      "confidence": 0.991301
+    },
+    {
+      "text": "itself",
+      "start_seconds": 355.5505416666667,
+      "end_seconds": 356.0905416666667,
+      "local_start_seconds": 5.17,
+      "duration_seconds": 0.54,
+      "confidence": 0.9906776
+    },
+    {
+      "text": "was",
+      "start_seconds": 356.0905416666667,
+      "end_seconds": 356.2805416666667,
+      "local_start_seconds": 5.71,
+      "duration_seconds": 0.19,
+      "confidence": 0.9915774
+    },
+    {
+      "text": "still",
+      "start_seconds": 356.2805416666667,
+      "end_seconds": 356.5305416666667,
+      "local_start_seconds": 5.9,
+      "duration_seconds": 0.25,
+      "confidence": 0.9911038
+    },
+    {
+      "text": "at",
+      "start_seconds": 356.5305416666667,
+      "end_seconds": 356.6105416666667,
+      "local_start_seconds": 6.15,
+      "duration_seconds": 0.08,
+      "confidence": 0.001
+    },
+    {
+      "text": "the",
+      "start_seconds": 356.6105416666667,
+      "end_seconds": 356.69054166666666,
+      "local_start_seconds": 6.2299999999999995,
+      "duration_seconds": 0.08,
+      "confidence": 0.9904415
+    },
+    {
+      "text": "house.",
+      "start_seconds": 356.69054166666666,
+      "end_seconds": 357.18054166666667,
+      "local_start_seconds": 6.31,
+      "duration_seconds": 0.49,
+      "confidence": 0.99073404
+    },
+    {
+      "text": "He",
+      "start_seconds": 358.0405416666667,
+      "end_seconds": 358.19054166666666,
+      "local_start_seconds": 7.66,
+      "duration_seconds": 0.15,
+      "confidence": 0.9877359
+    },
+    {
+      "text": "held",
+      "start_seconds": 358.19054166666666,
+      "end_seconds": 358.51054166666665,
+      "local_start_seconds": 7.81,
+      "duration_seconds": 0.32,
+      "confidence": 0.9911634
+    },
+    {
+      "text": "up",
+      "start_seconds": 358.51054166666665,
+      "end_seconds": 358.65054166666664,
+      "local_start_seconds": 8.13,
+      "duration_seconds": 0.14,
+      "confidence": 0.95721585
+    },
+    {
+      "text": "a",
+      "start_seconds": 358.6505416666667,
+      "end_seconds": 358.7605416666667,
+      "local_start_seconds": 8.27,
+      "duration_seconds": 0.11,
+      "confidence": 0.108071335
+    },
+    {
+      "text": "written",
+      "start_seconds": 358.7805416666667,
+      "end_seconds": 359.1405416666667,
+      "local_start_seconds": 8.4,
+      "duration_seconds": 0.36,
+      "confidence": 0.986147
+    },
+    {
+      "text": "question",
+      "start_seconds": 359.14054166666665,
+      "end_seconds": 359.7905416666666,
+      "local_start_seconds": 8.76,
+      "duration_seconds": 0.65,
+      "confidence": 0.98242015
+    },
+    {
+      "text": "about",
+      "start_seconds": 359.83054166666665,
+      "end_seconds": 360.16054166666663,
+      "local_start_seconds": 9.45,
+      "duration_seconds": 0.33,
+      "confidence": 0.9901371
+    },
+    {
+      "text": "where",
+      "start_seconds": 360.1605416666667,
+      "end_seconds": 360.4805416666667,
+      "local_start_seconds": 9.78,
+      "duration_seconds": 0.32,
+      "confidence": 0.571131
+    },
+    {
+      "text": "to",
+      "start_seconds": 360.4805416666667,
+      "end_seconds": 360.57054166666666,
+      "local_start_seconds": 10.1,
+      "duration_seconds": 0.09,
+      "confidence": 0.9678604
+    },
+    {
+      "text": "put",
+      "start_seconds": 360.57054166666666,
+      "end_seconds": 360.84054166666664,
+      "local_start_seconds": 10.19,
+      "duration_seconds": 0.27,
+      "confidence": 0.48735914
+    },
+    {
+      "text": "the",
+      "start_seconds": 360.8405416666667,
+      "end_seconds": 360.9605416666667,
+      "local_start_seconds": 10.459999999999999,
+      "duration_seconds": 0.12,
+      "confidence": 0.9804974
+    },
+    {
+      "text": "cushion,",
+      "start_seconds": 360.9605416666667,
+      "end_seconds": 361.4005416666667,
+      "local_start_seconds": 10.58,
+      "duration_seconds": 0.44,
+      "confidence": 0.9857209
+    },
+    {
+      "text": "and",
+      "start_seconds": 361.95054166666665,
+      "end_seconds": 362.16054166666663,
+      "local_start_seconds": 11.57,
+      "duration_seconds": 0.21,
+      "confidence": 0.9918321
+    },
+    {
+      "text": "Nina",
+      "start_seconds": 362.1605416666667,
+      "end_seconds": 362.5705416666667,
+      "local_start_seconds": 11.78,
+      "duration_seconds": 0.41,
+      "confidence": 0.9877968
+    },
+    {
+      "text": "pointed",
+      "start_seconds": 362.5905416666667,
+      "end_seconds": 363.0305416666667,
+      "local_start_seconds": 12.209999999999999,
+      "duration_seconds": 0.44,
+      "confidence": 0.97850883
+    },
+    {
+      "text": "to",
+      "start_seconds": 363.0305416666667,
+      "end_seconds": 363.1305416666667,
+      "local_start_seconds": 12.65,
+      "duration_seconds": 0.1,
+      "confidence": 0.99030435
+    },
+    {
+      "text": "the",
+      "start_seconds": 363.13054166666666,
+      "end_seconds": 363.2305416666667,
+      "local_start_seconds": 12.75,
+      "duration_seconds": 0.1,
+      "confidence": 0.9907039
+    },
+    {
+      "text": "seat",
+      "start_seconds": 363.2305416666667,
+      "end_seconds": 363.63054166666666,
+      "local_start_seconds": 12.85,
+      "duration_seconds": 0.4,
+      "confidence": 0.9891823
+    },
+    {
+      "text": "beside",
+      "start_seconds": 363.63054166666666,
+      "end_seconds": 363.9805416666667,
+      "local_start_seconds": 13.25,
+      "duration_seconds": 0.35,
+      "confidence": 0.98890394
+    },
+    {
+      "text": "the",
+      "start_seconds": 363.9805416666667,
+      "end_seconds": 364.06054166666667,
+      "local_start_seconds": 13.6,
+      "duration_seconds": 0.08,
+      "confidence": 0.99242264
+    },
+    {
+      "text": "table.",
+      "start_seconds": 364.06054166666667,
+      "end_seconds": 365.2205416666667,
+      "local_start_seconds": 13.68,
+      "duration_seconds": 1.16,
+      "confidence": 0.98639905
+    },
+    {
+      "text": "She",
+      "start_seconds": 365.31054166666667,
+      "end_seconds": 365.52054166666665,
+      "local_start_seconds": 14.93,
+      "duration_seconds": 0.21,
+      "confidence": 0.9897179
+    },
+    {
+      "text": "did",
+      "start_seconds": 365.5205416666667,
+      "end_seconds": 365.7005416666667,
+      "local_start_seconds": 15.14,
+      "duration_seconds": 0.18,
+      "confidence": 0.989262
+    },
+    {
+      "text": "not",
+      "start_seconds": 365.70054166666665,
+      "end_seconds": 365.95054166666665,
+      "local_start_seconds": 15.32,
+      "duration_seconds": 0.25,
+      "confidence": 0.9811014
+    },
+    {
+      "text": "find",
+      "start_seconds": 365.95054166666665,
+      "end_seconds": 366.39054166666665,
+      "local_start_seconds": 15.57,
+      "duration_seconds": 0.44,
+      "confidence": 0.9678719
+    },
+    {
+      "text": "a",
+      "start_seconds": 366.39054166666665,
+      "end_seconds": 366.45054166666665,
+      "local_start_seconds": 16.01,
+      "duration_seconds": 0.06,
+      "confidence": 0.9900145
+    },
+    {
+      "text": "secret",
+      "start_seconds": 366.45054166666665,
+      "end_seconds": 367.07054166666666,
+      "local_start_seconds": 16.07,
+      "duration_seconds": 0.62,
+      "confidence": 0.99217534
+    },
+    {
+      "text": "extra",
+      "start_seconds": 367.0905416666667,
+      "end_seconds": 367.5405416666667,
+      "local_start_seconds": 16.71,
+      "duration_seconds": 0.45,
+      "confidence": 0.9787475
+    },
+    {
+      "text": "word.",
+      "start_seconds": 367.5405416666667,
+      "end_seconds": 367.94054166666666,
+      "local_start_seconds": 17.16,
+      "duration_seconds": 0.4,
+      "confidence": 0.96918803
+    }
+  ]
+}

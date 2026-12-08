@@ -1,0 +1,67 @@
+[
+  {
+    "hook": "You have 3 words left today. Your father already has the message in writing. What do you say aloud?",
+    "properties": {
+      "SPECIFICITY": 68,
+      "ADDRESS": 100,
+      "STAKES": 36,
+      "CURIOSITY": 59,
+      "BREVITY": 100
+    },
+    "verdict": 58,
+    "band": "WORKABLE",
+    "formula": "The Question"
+  },
+  {
+    "hook": "Here is Nina's speech ledger: 97 words used. The unfinished message needs the three she has left.",
+    "properties": {
+      "SPECIFICITY": 68,
+      "ADDRESS": 26,
+      "STAKES": 36,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 40,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "This was a day with 100 spoken words. This is the message Nina saved room to finish.",
+    "properties": {
+      "SPECIFICITY": 68,
+      "ADDRESS": 26,
+      "STAKES": 36,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 40,
+    "band": "WEAK",
+    "formula": "Before and After"
+  },
+  {
+    "hook": "She could write him a book without spending a word. Why did her final three spoken words still matter?",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 59,
+      "BREVITY": 100
+    },
+    "verdict": 38,
+    "band": "WEAK",
+    "formula": "The Question"
+  },
+  {
+    "hook": "Nina's last three words did not carry news. Her father knew everything on the moving list except how to answer them.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 58,
+      "BREVITY": 100
+    },
+    "verdict": 38,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  }
+]

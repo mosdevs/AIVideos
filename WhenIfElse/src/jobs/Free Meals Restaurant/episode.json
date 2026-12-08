@@ -1,0 +1,196 @@
+{
+  "number": 15,
+  "title": "The Restaurant That Charged for Free Meals",
+  "keyword": "Free Meals Restaurant",
+  "world": "FOOD",
+  "premise": "On his first evening after retirement, Davi considers paying a restaurant to serve the same meal available free across the street. Its advance price notice and a reservation slip reveal exactly what a voluntary hospitality charge can buy.",
+  "audience_promise": "Explain the zero-food bill, show the genuine free alternative, and follow Davi's choice of an occasion worth paying staff to host.",
+  "world_card": {
+    "baseline": "Food still requires ingredients, labor, transport, money and finite resources. People differ in income and preferences.",
+    "altered_rule": "A publicly funded system makes nutritious staple meals universally available free at the point of use.",
+    "scope": "Everyone in the fictional society, with accessible public kitchens and distribution; optional commercial hospitality remains possible.",
+    "timing": "The policy is established, and restaurants have adapted their business models.",
+    "mechanics": "Public kitchens and this restaurant obtain the same standard meal batches. The restaurant assigns food a zero price and charges a posted twelve-unit hosting fee only after a customer agrees. No debt, surprise tipping demand, admission charge to the public kitchen or compulsory upgrade.",
+    "alternatives": "Eat identical meals at the public kitchen's ordinary shared tables, take them home, organize a private gathering or choose a hosted reservation. Friendly public space remains real.",
+    "adaptations": "This small restaurant sells reserved table time, serving, coordination and agreed attention around an occasion; its public menu separates these services from food.",
+    "tradeoff": "Voluntary hospitality can make an occasion special, while a fair account must keep food access and ordinary belonging from depending on purchase.",
+    "status": "Proposed policy fiction and one selected business response; no claim all restaurants or societies would adapt this way."
+  },
+  "packaging": [
+    {
+      "title": "The Restaurant That Charged for Free Meals",
+      "thumbnail": "A restaurant bill: FOOD 0 / HOSTING 12, with a full table in soft background."
+    },
+    {
+      "title": "Why He Paid for Dinner Available Free Across the Street",
+      "thumbnail": "Two identical plates, one reservation card reading FIRST EVENING RETIRED."
+    }
+  ],
+  "hooks": [
+    {
+      "text": "The food on this restaurant bill cost zero. Across the street, you could eat the same meal without paying the twelve-unit charge.",
+      "formula": "The Receipt",
+      "reason": "Shows the exact contradiction and a valid alternative immediately."
+    },
+    {
+      "text": "If your dinner were already free, what would you pay a restaurant for? Davi's bill names the service he almost walked past.",
+      "formula": "The Direct Address",
+      "reason": "Invites the viewer to assess an itemized purchase rather than presuming paid food is better."
+    },
+    {
+      "text": "Here is the bill for a free meal. The restaurant charged twelve units, and the customer knew the price before sitting down.",
+      "formula": "The Reveal",
+      "reason": "Promises a transparent answer while ruling out a surprise-charge trick."
+    },
+    {
+      "text": "Before he retired, Davi knew where to eat dinner. Afterward, the meal was still free, but he wanted somewhere to arrive.",
+      "formula": "Before and After",
+      "reason": "Connects a familiar transition to the institution's chosen service."
+    },
+    {
+      "text": "This restaurant survived without selling its food. Its most important menu item was printed on a small reservation card.",
+      "formula": "The Impossible Claim",
+      "reason": "Focuses curiosity on the artifact that turns dinner into an occasion."
+    }
+  ],
+  "causal_outline": [
+    "Food is listed at zero -> same-batch free kitchen across street verifies the alternative.",
+    "Davi's retirement removes his familiar shift dinner -> he wants an intentional occasion rather than merely nutrition.",
+    "Posted hosting terms specify what is paid -> he can compare them with free communal space.",
+    "A reservation card asks what the evening marks -> Davi names a beginning instead of requesting a counterfeit family.",
+    "Staff host the agreed evening with boundaries -> the bill records labor and attention while food remains free.",
+    "Davi returns to public space next day -> paid hospitality is one choice, not the price of belonging."
+  ],
+  "beats": [
+    {
+      "name": "Zero plus twelve",
+      "function": "hook",
+      "narration": "[HOOK] In this world, a public meal system feeds everyone without charging at the counter. Food still takes work and resources. The policy pays for the staples. This restaurant sells something alongside them.",
+      "on_screen": "Immediate invented bill FOOD 0 / HOSTING 12 / TOTAL 12; fiction label: A fictional case from The Else Archive. Show FOOD world ID.",
+      "sound": "Narration only.",
+      "continuity": "Fictional currency called units; hosting always 12, food always 0.",
+      "production": "Typeset bill; match restaurant and public-kitchen meal plates.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "Cross the street first",
+      "function": "turn",
+      "narration": "To understand the bill, cross the street before entering the restaurant. The public kitchen has the same lentils, roast vegetables, bread, and fruit. A delivery label identifies the shared batch. There are tables inside. People talk, clear their places, and occasionally stay longer than the meal requires. Nobody must buy company elsewhere to sit here. Davi knows the kitchen well. For years, he has collected dinner on the way to dispatch buses. Tonight he has no shift to get to. He retired that afternoon.",
+      "on_screen": "Two storefronts across a narrow fictional street; identical batch label L-24 appears at both. Public kitchen has clean shared tables and relaxed figures.",
+      "sound": "Narration only.",
+      "continuity": "Both sites serve batch L-24 with same components; no luxury garnish distinguishes restaurant food.",
+      "production": "Two compact dining interiors and simple exterior diagram; no crowded street asset required.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "A gap after the last shift",
+      "function": "person",
+      "narration": "His colleagues have given him a timetable with his name on it. They have also offered dinner next week, when their shifts overlap. It is a kind plan. It leaves this evening open. At home, Davi has a table, a working lamp, and a meal container he could fill for nothing. What he lacks is a reason to put the container on a plate. Then he sees the restaurant's window. Under the price, a small notice offers a table for an occasion, including an occasion nobody else has remembered.",
+      "on_screen": "Davi in navy work jacket carries a farewell timetable; window notice reads RESERVED TABLE / HOSTING 12 / FOOD 0 / ASK US ABOUT AN OCCASION.",
+      "sound": "Narration only.",
+      "continuity": "Colleagues are caring, absent for practical reasons; no invented abandonment.",
+      "production": "Farewell artifact supporting the main bill; home conveyed with one table insert if needed.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The price before the chair",
+      "function": "discovery",
+      "narration": "Sana, the owner, explains the charge before offering him a chair. Twelve units reserve a table for two hours, cover service and clearing, and include help arranging a modest occasion. The meal comes from the same provision system across the street. There is no required extra purchase. Davi can leave, take the free meal home, or sit with the people at the public kitchen. Sana gives him time to choose. She is selling a service that needs his agreement. Hunger has already been taken out of the negotiation. Davi reads the notice once more. He is relieved that the choice can be made before anyone has served him. Walking away would mean declining a reservation, not refusing to pay for food he had already needed to eat.",
+      "on_screen": "Readable advance-price card; Sana in cream apron points to the terms, then steps back. Davi remains standing with exit in frame.",
+      "sound": "Narration only.",
+      "continuity": "No surprise fee or tip; two-hour reservation begins only after agreement.",
+      "production": "Counter close-ups and exact price notice; public system depicted as functional.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "What hosting means",
+      "function": "explanation",
+      "narration": "Davi asks what happens if he has nobody to invite. Sana shows him a table beside the window. She will bring the dishes when he is ready. She will remember what he says the evening is for. If he wants conversation, she can make room for it between the work of serving other tables. She cannot supply a lost friendship, promise a new one, or abandon everyone else's dinner. The service is ordinary and limited. That makes it easier to understand than the promise of feeling less alone.",
+      "on_screen": "Window table, visible other service tasks, optional CONVERSATION WELCOME card kept small and discreet.",
+      "sound": "Narration only.",
+      "continuity": "Sana has other duties; paid attention is not represented as therapy or unlimited companionship.",
+      "production": "Small background silhouettes and service props; no separate dialogue cast.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The reservation question",
+      "function": "choice_setup",
+      "narration": "The reservation slip asks what the occasion is. Davi starts to write last day at work. Then he looks at the farewell timetable. For most of his adult life, arriving on time has meant being useful to someone. Tomorrow, he can arrive late or nowhere at all. The freedom pleases him. It also leaves him unsure how to introduce himself. He turns the slip over and tries a different description: first evening retired. Sana asks whether he would like the work jacket hung up. He says yes.",
+      "on_screen": "Pen changes LAST DAY AT WORK to FIRST EVENING RETIRED. Sana holds a hanger while Davi removes his navy jacket.",
+      "sound": "Narration only; one second pause on new wording.",
+      "continuity": "Navy jacket on hook remains visible for rest of meal; Davi's plain grey shirt unchanged.",
+      "production": "Readable reservation slip; restrained hand action.",
+      "pause_seconds": 1
+    },
+    {
+      "name": "The same dinner, served differently",
+      "function": "consequence",
+      "narration": "Nothing happens to the lentils. They remain the same lentils. Sana brings them in a bowl and asks whether Davi would like the bread now or with the meal. The question is small, but he has spent years eating according to the next departure. He chooses now. Across the street, a volunteer opens another table for a family. Both rooms are doing useful work. One guarantees the meal. This one has agreed to shape an evening around a particular person's preferences, within a price and a time they both know.",
+      "on_screen": "Matched overhead plates prove the meal is identical; restaurant service sequence contrasts with equally dignified public table setup.",
+      "sound": "Narration only.",
+      "continuity": "No premium food appears; public kitchen remains welcoming and free.",
+      "production": "Repeat same food models at both locations; avoid visual coding of public service as bleak.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "What the money supports",
+      "function": "widening",
+      "narration": "The arrangement does not make cooking, farming, or washing dishes cost nothing. The staple system is publicly funded. Sana still pays staff for work beyond that provision, maintains the room, and takes the risk of empty tables. Her price names those services instead of hiding them in the food. Another restaurant might sell a different experience. A community group might organize an evening for free. This particular business has found enough customers who want to decide the occasion and leave its practical care to someone else.",
+      "on_screen": "Simple funding diagram separates public staple provision from restaurant room/service costs; no invented percentages or profit claims.",
+      "sound": "Narration only.",
+      "continuity": "One business example, no implication universal commercial model or costless production.",
+      "production": "White labels on red-grid diagram; keep accounting broad without fake numbers.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "A small toast",
+      "function": "payoff",
+      "narration": "Near the end, Sana asks what Davi plans to do with his first free morning. He has no answer ready. She leaves the question there while she clears another table. When she returns, he says he may take a bus to the end of a route he has dispatched for years but never ridden. Sana brings water and raises her glass briefly. The toast is to the first passenger trip. It is not a performance of intimacy. Someone has heard his plan and marked it as a beginning.",
+      "on_screen": "Davi traces route end on farewell timetable; Sana lifts water glass from opposite side of counter, then returns to serving.",
+      "sound": "Narration only; two seconds quiet on the route endpoint.",
+      "continuity": "No alcohol purchase or extra charge; water included in publicly supplied meal.",
+      "production": "Glass lift and route insert; no mouth animation or newly generated toasting dialogue.",
+      "pause_seconds": 2
+    },
+    {
+      "name": "The itemized answer",
+      "function": "return",
+      "narration": "Here is the bill that brought us in. Food, zero. Hosting, twelve. Beside the reservation number, Sana has written first evening retired. Davi checks it, pays the agreed amount, and folds it into the farewell timetable. The bill cannot prove he has bought happiness. It shows a simpler transaction completed honestly: the meal was provided freely, and he paid people to help him give an ordinary evening a shape. He leaves with the jacket over his arm instead of putting it back on.",
+      "on_screen": "Opening bill now includes the handwritten occasion. Davi checks and pays; jacket rests over forearm.",
+      "sound": "Narration only; one second pause on FOOD 0.",
+      "continuity": "Total remains 12; no gratuity, surprise dessert fee or hidden upgrade.",
+      "production": "Readable bill and payment insert; no real payment interface needed.",
+      "pause_seconds": 1
+    },
+    {
+      "name": "Another room tomorrow",
+      "function": "close",
+      "narration": "The next day, Davi rides the route. On his way back, he eats at the public kitchen and tells someone at the shared table about the view from the final stop. He does not need another receipt to do that. The restaurant has a place in this world. So does the free table across the street. A dinner can be available to everyone while an occasion remains something people build in different ways. If the food were already provided, what part of a restaurant evening would you choose to pay for?",
+      "on_screen": "Simple bus-window landscape graphic, then public table; final split shows both dining rooms warmly lit.",
+      "sound": "Narration only; two seconds final hold.",
+      "continuity": "Return to genuine free alternative; no paid purchase required for Davi's social contact.",
+      "production": "Reuse existing public dining set; one final viewer ask only.",
+      "pause_seconds": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "World Food Programme — School meals",
+      "url": "https://www.wfp.org/school-meals",
+      "supports": "Background only: real meal provision involves nutritious food, government-owned programmes, financing and delivery systems. Read directly by HTTP on 7 December 2026 after web tool failure. School meals do not establish the fictional universal adult system, its price, coverage or business effects."
+    }
+  ],
+  "fact_fiction_note": "The universal public policy, both dining rooms, twelve-unit fee, batch identifier, characters and transaction are fictional. No real programme is claimed to provide universal free adult meals, and no fictional business outcome is presented as an economic inevitability. USDA access was denied and that page was not used.",
+  "canon_update": [
+    "FOOD is an established universally accessible free-at-use staple meal policy, not unlimited resources or free production.",
+    "This restaurant uses the same batch as the public kitchen and posts a voluntary 12-unit hosting charge in advance.",
+    "Davi celebrates his first retired evening, then uses the free communal kitchen the next day."
+  ],
+  "production_requirements": [
+    "Sana and Davi, restaurant and public-kitchen sets, reused identical food props.",
+    "Exact advance-price notice, reservation slip, farewell timetable and itemized bill.",
+    "Narration-only sound plan; any ambience/music later requires approval."
+  ],
+  "ending_audit": "The opening apparent contradiction is itemized explicitly. The planted reservation field names what Davi chose to buy, while the final free-table scene preserves belonging beyond the commercial service.",
+  "continuity_review": "Meal equality, free accessible seating, resource costs, advance agreement, 12-unit total, two-hour service terms, four meal components and jacket position remain consistent. Paid care has stated limits; ordinary public kindness is not removed to manufacture demand."
+}

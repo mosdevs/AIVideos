@@ -1,0 +1,195 @@
+{
+  "number": 5,
+  "title": "The First Job Interview After Thoughts Became Public",
+  "keyword": "Public Thoughts",
+  "world": "THOUGHT",
+  "premise": "A candidate and interviewer learn how to conduct an assessment when inner speech becomes audible, using a marked transcript to distinguish passing thoughts from chosen answers.",
+  "audience_promise": "Find which line on an impossible interview transcript deserves to count as the candidate's answer, and whether a useful interview can continue.",
+  "world_card": {
+    "baseline": "People retain agency, private nonverbal thinking, normal errors, work skills and ordinary communication tools.",
+    "altered_rule": "A person's conscious inner speech becomes audible within three meters of that person.",
+    "scope": "All people; only current verbal inner speech, not memories, images, unconscious processes or every mental event.",
+    "timing": "The change begins that morning; this is the firm's first interview after it, with improvised responses rather than established universal regulations.",
+    "mechanics": "Inner speech is a second audible stream, recognized as such; ordinary microphones nearby can record it. It is not intention, knowledge of others' minds or guaranteed truth. Range is three meters; distance and remote communication remain useful.",
+    "alternatives": "Distance beyond three meters, microphones muted while thinking, written answers, explicit pauses, remote work samples; no need to force mental blankness.",
+    "adaptations": "The firm chooses structured work-related scoring and consent about the record. These are local procedural decisions, not automatic law.",
+    "tradeoff": "Involuntary exposure increases information but can undermine fair assessment if thought and decision are confused.",
+    "status": "Proposed impossible fiction, not a real neurological or workplace claim."
+  },
+  "packaging": [
+    {
+      "title": "The First Job Interview After Thoughts Became Public",
+      "thumbnail": "Transcript has SPOKEN and INNER columns; applicant's hand rests beside an unmarked answer box."
+    },
+    {
+      "title": "Her Interviewer Heard the Answer She Didn't Give",
+      "thumbnail": "A crossed-out involuntary line next to a completed work sample. Text: DOES THIS COUNT?"
+    }
+  ],
+  "hooks": [
+    {
+      "text": "The interview transcript recorded Laila's thoughts before her answers. One line almost cost her the job she had come to discuss.",
+      "formula": "The Reveal",
+      "reason": "Promises one consequential line, shown immediately, with a clear assessment dispute."
+    },
+    {
+      "text": "If your thoughts became public during a job interview, which sentence should count as your answer? Laila's transcript kept both.",
+      "formula": "The Direct Address",
+      "reason": "Turns the familiar interview fear into the story's precise practical question."
+    },
+    {
+      "text": "This is the first interview transcript with two answers to one question. Laila had only chosen to say one.",
+      "formula": "The Receipt",
+      "reason": "Fiction-labeled document makes voluntary versus involuntary speech tangible."
+    },
+    {
+      "text": "Laila entered an interview without meaning to discuss her interviewer's salary. Then his own thoughts brought it up.",
+      "formula": "The Impossible Claim",
+      "reason": "Mutual exposure provides a humane reversal without making mind reading unlimited."
+    },
+    {
+      "text": "Here is the line the interviewer wanted to score. It was audible, but Laila had never offered it as an answer.",
+      "formula": "The Reveal",
+      "reason": "Delivers the disputed artifact immediately and opens a consequential distinction."
+    }
+  ],
+  "causal_outline": [
+    "Two transcript streams reveal involuntary exposure during the firm's first interview after the change.",
+    "A passing thought is mistaken for an answer; interviewer exposure makes the asymmetry visible.",
+    "Candidate proposes distance and muted-microphone reflection rather than impossible thought suppression.",
+    "A practical work sample produces assessable behavior; record labeling separates heard material from offered answers.",
+    "A revised interview result and concrete workspace conditions permit an informed employment choice."
+  ],
+  "beats": [
+    {
+      "name": "Two lines",
+      "function": "hook",
+      "narration": "[HOOK] Conscious inner speech has become audible within three meters. Mental images stay private. This firm must decide whether hearing a sentence makes it an answer.",
+      "on_screen": "Immediate two-column transcript, SPOKEN / INNER. Label: A fictional case from The Else Archive. Three-meter radius diagram; no all-seeing brain graphic.",
+      "sound": "One narrator reads transcript lines with clear verbal attribution; no separate generated voices.",
+      "continuity": "Inner speech marked by type and label, not moral color.",
+      "production": "Typeset transcript and one interview room.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The appointment remains",
+      "function": "turn",
+      "narration": "Laila arrives for a scheduling job at a delivery cooperative. She has prepared examples of routes she has organized and a question about the hours. The interview was arranged before the change. Nobody cancels it. Martin, the manager, says the new situation may at least make everyone honest. His inner voice adds that he hopes nobody asks him about the salary range. Laila looks down at the printed questions. The range is the first thing she has underlined.",
+      "on_screen": "Interview agenda, Laila's underlined SALARY RANGE, Martin's voluntary sentence and involuntary follow-up on separate cards.",
+      "sound": "Narration only; no telepathic sound filter required.",
+      "continuity": "Both sit within three meters; both have audible inner speech.",
+      "production": "Laila in blue knit, Martin in grey waistcoat; posture and documents carry discomfort.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The candidate attempts silence",
+      "function": "consequence",
+      "narration": "Laila tries to think about nothing. The attempt gives her a remarkably clear sentence about how badly she is doing at thinking about nothing. Martin hears that too. He suggests she relax. His thoughts are rehearsing the same instruction to himself. Neither person has acquired access to the other's whole mind. They cannot see remembered images or inspect motives. They hear the words that happen to be forming now, without the pauses and revisions that normally keep a conversation manageable.",
+      "on_screen": "Simple text fragments appear under INNER while spoken stream remains blank; no thought images are revealed.",
+      "sound": "Single narrator; pause between streams to preserve comprehension.",
+      "continuity": "Mechanic exposes present verbal thoughts only, not involuntary global brain reading.",
+      "production": "Avoid visual clutter; one sentence visible at a time.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The disputed line",
+      "function": "discovery",
+      "narration": "Martin asks what she would do if a delivery target could not be met. Laila is considering several approaches when a sentence surfaces: I could move the figures. She means changing the promised time on the schedule, but has not yet decided how to explain it. Martin hears falsifying the results. He puts his pen beside a scoring box headed integrity. Laila's answer has not started. The transcript already contains something that looks enough like one to become a problem.",
+      "on_screen": "INNER: I COULD MOVE THE FIGURES. OFFERED ANSWER: blank. Martin's pen hovers at an unmarked integrity box.",
+      "sound": "Narration only; one short pause before blank answer box.",
+      "continuity": "The passing phrase is ambiguous; no committed fraud or secret criminal intention is implied.",
+      "production": "Pen hold and document macro; avoid villain-coded red illumination on candidate.",
+      "pause_seconds": 1
+    },
+    {
+      "name": "What she chooses to say",
+      "function": "reveal",
+      "narration": "Laila asks for the target to be defined. Is the problem an unrealistic promise, or an actual delay? Given an unrealistic promise, she would inform the customer and record a revised time. Given a delay, she would record the delay. She would not change the record to make a failed delivery look successful. Those are the distinctions she offers as her answer. Martin now has more information than the fragment supplied. He also has a choice about whether to use it. Martin asks whether he may put one follow-up to her about record accuracy. Laila agrees. She gives a specific example from earlier work and identifies what another employee could check. A worrying fragment can start a fair question. It does not have to become a verdict before the person is allowed to respond.",
+      "on_screen": "OFFERED ANSWER fills with customer notification, revised estimate, unchanged actual results. Ambiguous fragment stays separate above.",
+      "sound": "Narration only.",
+      "continuity": "Candidate does not claim thoughts cannot matter; she provides observable reasoning and a clear proposed action.",
+      "production": "A three-row schedule makes the difference between promised and actual time visible.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The other exposed mind",
+      "function": "turning_point",
+      "narration": "Martin's inner voice says he has used that phrase himself. Then another thought arrives about whether an unfilled vacancy will damage his own appraisal. Laila hears it. She could treat that as proof he only cares about his score. She could also recognize a worried sentence from a person with several obligations. She asks whether they can agree what the interview is assessing. Martin reads the question sheet. It contains no category for every thought that crosses a person's mind.",
+      "on_screen": "Martin's INNER stream, then existing rubric: scheduling, communication, record accuracy. Neither character receives a moral badge.",
+      "sound": "Narration only; no comic sting.",
+      "continuity": "Mutual exposure is symmetrical; thought does not automatically reveal a whole character.",
+      "production": "Return camera direction across the same table to reverse perspective.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "A practical boundary",
+      "function": "alternatives",
+      "narration": "The meeting room is not large enough to put three meters between them and still read the same papers. They could move to either end of the hall, but everyone passing would hear part of the conversation. Laila suggests using separate rooms and the firm's ordinary call system. The microphone can be muted while she thinks. She can type a response, read it, and choose when to send it. The new rule has not removed doors, distance, or the difference between drafting a sentence and delivering one. Martin initially offers this arrangement as a favor. Laila asks whether every candidate will be given the same choice. Otherwise someone less comfortable asking could be assessed under different conditions. He adds the option to the remaining appointments. They have changed a small procedure they control, rather than pretending they can reverse what happened that morning.",
+      "on_screen": "Floorplan measures room as too small for private distance; split view of separate rooms, microphone muted, written draft not yet sent.",
+      "sound": "Narration only.",
+      "continuity": "Microphones would transmit inner speech when live and nearby; mute is necessary, not a magical filter.",
+      "production": "Reuse same set with reversed dressing for separate-room call; legible mute state.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "An answer with consequences",
+      "function": "test",
+      "narration": "They continue with a work sample. Two routes require the same vehicle at the same time. Laila marks the conflict, asks which delivery has an agreed deadline, and proposes a revised plan. Martin asks how she would tell the affected customer. She writes the message. It includes the delay. The sample cannot prove she will always make good decisions. It can show what she does with this problem, given time to think and enough information to understand it. That is closer to the job she applied for.",
+      "on_screen": "Two route cards share one vehicle; Laila highlights conflict and submits a revised schedule and truthful customer message.",
+      "sound": "Narration only; allow brief document reading pause.",
+      "continuity": "Thought transfer is not skill transfer; ordinary experience and task reasoning produce answer.",
+      "production": "No real logistics company data; simple invented route labels A and B.",
+      "pause_seconds": 1
+    },
+    {
+      "name": "The record she can read",
+      "function": "decision",
+      "narration": "They return to the transcript. Laila asks that involuntarily audible material not be scored as if she had submitted it. Martin agrees to a marked assessment copy, with the original recording access restricted while they settle its retention together. He cannot make the morning unhappen. He can distinguish what he heard from what she offered. Across the disputed line, he writes: heard during preparation; not the candidate's answer. Her chosen answer and work sample remain below it. She reads the correction before agreeing to continue.",
+      "on_screen": "Marked assessment copy: HEARD DURING PREPARATION; NOT THE CANDIDATE'S ANSWER. Access note on original record; no unexplained deletion claim.",
+      "sound": "Narration only.",
+      "continuity": "Record handling is an explicit agreement for this firm, not asserted law or perfect erasure from memory.",
+      "production": "Typeset complete annotation, no automatic privacy technology.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "A job she may decline",
+      "function": "payoff",
+      "narration": "The corrected assessment supports an offer, subject to an ordinary paid trial. Laila asks her original question about pay. Martin answers it aloud. Then they discuss where she would work. A quiet room for concentrated tasks, shared meetings by agreement, and muted calls for preparation are feasible. A promise that nobody will ever overhear her is not. Laila accepts the trial with those limits written down. The useful outcome is neither perfect honesty nor perfect privacy. It is an assessment she can recognize as her own work.",
+      "on_screen": "Offer and paid-trial conditions; quiet room, agreed meeting layout, honest limitations. Salary question receives a filled answer box.",
+      "sound": "Narration only; pause after written conditions.",
+      "continuity": "No universally safe workplace invented overnight; candidate can decline the trial.",
+      "production": "Offer document makes local commitments concrete without real financial claims.",
+      "pause_seconds": 2
+    },
+    {
+      "name": "The important column",
+      "function": "close",
+      "narration": "The first transcript has more words than any interview Martin has conducted. The corrected copy has more spaces. One for thinking. One for asking what a sentence meant. One for an answer that a person has actually chosen. The Archive keeps both versions beside the same work sample. Knowing more about someone's mind had not spared either of them the work of listening. What boundary would you ask for before entering that interview room?",
+      "on_screen": "Opening transcript returns beside corrected assessment and work sample; hold on OFFERED ANSWER, not the intrusive fragment.",
+      "sound": "Narration only; hold final artifact.",
+      "continuity": "One final ask; hiring question resolved.",
+      "production": "No extra call to subscribe or new speculative power tease.",
+      "pause_seconds": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. Office of Personnel Management — Structured Interviews",
+      "url": "https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/",
+      "supports": "Background only: structured interviews assess job-related competencies with predetermined questions and consistent rating standards. Page read through ordinary HTTP on 7 December 2026 after web-tool rejection. It does not establish policy for fictional audible thoughts."
+    }
+  ],
+  "fact_fiction_note": "All events, employer rules and people are invented. Audible inner speech is fictional, not a real diagnosis or capability. No claim is made that every person has constant verbal thought, that unwanted thoughts equal intention, or that the firm's agreement describes actual privacy law.",
+  "canon_update": [
+    "THOUGHT: present conscious inner speech audible within three meters; nonverbal mental contents remain private.",
+    "Ordinary live microphones can carry the audible stream; muting and separation remain workarounds.",
+    "Laila's first interview after the change is assessed on chosen answers and a work sample, with locally negotiated record and workspace terms."
+  ],
+  "production_requirements": [
+    "Two adult mannequins and interview room, redressed as two private call spaces.",
+    "Two distinct transcript streams, rubric, route cards, mute icon and trial offer.",
+    "All quoted lines spoken by the single narrator; no new dialogue-voice requirement."
+  ],
+  "ending_audit": "The disputed line is shown before interpretation. Candidate's selected answer, work sample and annotation resolve whether it counts. The artifact changes from apparent mental transparency to a record of chosen communication and meaningful gaps.",
+  "continuity_review": "Range and microphones are defined early and respected. No mind control, private memory access, perfect lie detection or instant global regulation. Privacy workarounds remain available. One final ask."
+}

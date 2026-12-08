@@ -1,0 +1,10 @@
+# This is a placeholder file. The actual mannequin.glb should be a GLTF/GLB binary file.
+# Since we cannot generate binary GLB files directly, we provide a procedural generator script
+# that creates the mannequin at runtime using Three.js primitives.
+#
+# To create a proper GLB file, you would:
+# 1. Run the generator script in a browser/Node environment with Three.js
+# 2. Use THREE.GLTFExporter to export the generated mesh as .glb
+# 3. Place the exported file here
+#
+# See: template/assets/models/generate-mannequin.js for the procedural generator

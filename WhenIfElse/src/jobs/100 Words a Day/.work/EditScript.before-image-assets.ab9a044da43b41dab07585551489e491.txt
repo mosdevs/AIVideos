@@ -1,0 +1,237 @@
+You Get 100 Words a Day. Choose Your Last Three.
+EDIT SCRIPT / IMAGE SCENE PLAN
+Episode 09 | World: WORDS | Source: script.txt | Prepared: December 7, 2026
+
+SCOPE AND TIMING
+22 visual scenes. The complete 1015-word source narration is retained in its original order.
+This is a text-anchored visual edit plan. No voiceover, footage, SRT, VTT or aligned transcript was supplied in these folders. Scene numbers and paragraph references are editorial anchors, not audio timecodes. Align each exact narration passage to the final voiceover before cutting or exporting.
+yt-edit: timed DEAD / FILLER / REPEAT detection was not run because these are untimed authored scripts. No dead-air duration, speech-cut percentage, retake finding or measured final runtime is claimed. Retain natural breaths and deliberate reveal pauses when aligning real audio; do not cut a visual hold merely because no words are spoken.
+
+STORY
+On moving day, Nina spends ninety-seven spoken words on ordinary, deliberate needs. Her unfinished voice message has room for an invitation her father already understands in writing.
+
+SCENES TO PRIORITIZE FOR CURIOSITY AND SHARING
+These selections are editorial hypotheses, not measured retention results or guaranteed viral scenes.
+Hook reading: The Direct Address + The Clock, used as editorial descriptions of the premise; no measured retention claim.
+- S01 — Opening hook: A near-full ledger and an unsent recording make the impossible rule immediately legible.
+- S18 — Shareable reveal: Come for tea resolves the saved three words with a small, recognizable emotional choice.
+- S20 — Emotional payoff: The cushion arrives without the chair: a visit does not become a forced decision about moving.
+- S22 — Closing question: The arithmetic and the longer written exchange invite viewers to choose their own final three words.
+Contiguous highlight candidate: S16 through S21. A contiguous mini-story: the waiting recorder, the exact invitation, the unanswered interval and the father's voluntary visit. Include the established 100-word rule in accompanying context.
+Excerpt length must be measured after audio alignment. Keep necessary rule, agency and outcome context; a highlighted passage is not automatically a finished standalone Short.
+
+EDITORIAL DECISIONS
+- Open on the 97/100 ledger and an empty voice message, then follow the existing chronological narration. The visual question is what Nina chooses to say, rather than whether she can communicate.
+- Use the chair and table as recurring visual anchors while the ledger supplies the arithmetic. Retain the free written alternatives wherever the narration names them, so the emotional stakes stay honest.
+- Give Come for tea a static, clean reveal; continue into the unanswered invitation and the cushion at the door so the father retains his agency. Close on the ledger and two cups rather than an extra explanatory title.
+
+IMAGE STYLE AND CONTINUITY
+Use this shared style block plus the relevant character/prop locks below and the individual scene IMAGE brief. The IMAGE field describes a still; EDIT describes later editorial work. OVERLAY text is added separately after generation.
+Create one finished 16:9 cinematic 3D documentary reconstruction still. People are pale off-white glossy faceless mannequins with natural proportions, elongated oval heads, subtle molded contours, no visible eyes, mouth or hair, plausible hands and no exposed toy joints. Use textured matte fabric, grounded real-scale sets and props, contact shadows, controlled plastic reflections, motivated window or practical light, deep readable shadows and intentional photographic depth. Use age-appropriate proportions when the scene explicitly includes a child. For object inserts and diagrams omit irrelevant people. Render one fixed visible moment, not a collage or a camera move. Keep the scene's specific outfit, object and geography. Leave document faces and screen areas clean for exact editable type in post; do not bake captions, logos, watermarks or guessed small print into the image.
+Visual references: ../../reference-assets/ImageGenerationStyle.md and ../../reference-assets/MANNEQUIN.md. These documents and their reference stills define the look; attach selected actual references when generating. No reference image inspection or generated-image approval is implied by this text plan.
+- Proposed visual lock: Nina wears a slate-blue cotton shirt and tan trousers; her father a charcoal wool cardigan. Keep the same faceless pale lacquered mannequins, outfits, phone, narrow wooden table and worn upholstered chair throughout the moving day.
+- The handwritten ledger is Nina's ordinary record, never a magical live counter. Exact cumulative totals: 12, 20, 51, 77, 97, 100. Word quota resets at a shared reference midnight; travel does not replenish it.
+- Writing, sign, text chat and synthetic speech remain available. Show communication alternatives in the images; do not create a rescue deadline or make Nina unable to communicate after her hundredth word.
+- Father brings only the small chair cushion to the flat. The chair stays at the house. The new flat contains two cups and the narrow table. Quote the six live utterances exactly in editable graphics; do not add spoken greetings.
+- Keep framing consistent with the 16:9 delivery default. Use character/outfit references for related scenes; repeat the named character lock when sending each separate image request.
+- For any depicted past event, identify an illustrative reconstruction clearly. Do not turn a factual note, room audio trace, personal memory or dream into authenticated real-world footage.
+- One primary image per scene is listed below. Where EDIT calls for an internal close view, derive a clean crop from adequate source resolution or generate a matching insert from the same IMAGE brief and continuity locks.
+- Change crop or editable emphasis at the narrated discovery so a long passage need not remain visually static. Do not invent a camera orbit or a new viewpoint from a single flat image.
+- Keep the opening label A fictional case from The Else Archive readable. This plan adds no new spoken dialogue, music, sound effects or narration.
+
+BEGIN COPY-READY SCENE HANDOFF
+
+S01 — Three remaining / part 1
+SOURCE: script.txt paragraph 1 | Story function: hook
+PURPOSE: Establish the scarce live voice and the unanswered choice.
+NARRATION: You have 3 words left today. Your father already has the message in writing. What do you say aloud? Here, each person can speak one hundred words per day. Writing remains unlimited. Nina's ledger records what she said, not everything she communicated.
+IMAGE: Top-down macro of a worn speech ledger at 97/100 beside Nina's phone with a blank recorder waveform. Her blue cotton cuff rests near the phone. A desk lamp lights paper grain and glass; leave clean space above the ledger for the fictional-case label.
+EDIT: At "You have 3 words left today. Your...", cut to the full still and hold the 97/100 ledger clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): A fictional case from The Else Archive; 97/100; 3 WORDS LEFT
+
+S02 — One moving day / part 1
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Ground the quota in an ordinary moving day.
+NARRATION: Follow the ledger from breakfast, and those last three words acquire a place to go. Nina was moving from her father's house into a flat near the river. He had helped measure the furniture and then stopped answering questions about lunch. They were not prevented from talking by the rule.
+IMAGE: Eye-level medium-wide of Nina in a slate-blue shirt holding a moving box in her father's warm house. Her father in a charcoal cardigan stands beside a narrow table and measuring tape. Window light defines wood grain; focus on the table between them.
+EDIT: At "Follow the ledger from breakfast, and those...", cut to this still. Begin on the full composition, then make one restrained crop toward the narrow table; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S03 — One moving day / part 2
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Show that the practical information can travel silently.
+NARRATION: They could write, sign, use a screen, or play a prepared message. They did all of those things. The difficulty was deciding which words Nina wanted her father to hear from her live voice on a day neither of them wanted to call an ending.
+IMAGE: Over-shoulder view of Nina's phone displaying a long moving-day text thread, with a handwritten checklist beside it. Her father's cardigan and the table sit softly beyond. Warm window light keeps the phone and pencil marks sharp; no speaking pose.
+EDIT: At "They could write, sign, use a screen...", cut to this still. Begin on the full composition, then make one restrained crop toward the long text exchange; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): WRITING REMAINS UNLIMITED
+
+S04 — Twelve at breakfast / part 1
+SOURCE: script.txt paragraph 3 | Story function: body
+PURPOSE: Make the first chosen live utterance concrete.
+NARRATION: At breakfast she used twelve. The van arrives after lunch. Please leave the little table for me. She could have written it. She chose speech because he was washing a cup and she was carrying a box.
+IMAGE: Kitchen medium view: Nina in her blue shirt supports a packed box while her father washes a ceramic cup at the sink. The narrow table is visible through the doorway. Morning window light catches glossy hands; keep negative space beside the box for twelve editable word tokens.
+EDIT: At "At breakfast she used twelve. The van...", cut to this still. Begin on the full composition, then make one restrained crop toward the box and occupied hands; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): The van arrives after lunch. Please leave the little table for me.
+
+S05 — Twelve at breakfast / part 2
+SOURCE: script.txt paragraph 3 | Story function: body
+PURPOSE: Register twelve used words without making the ledger supernatural.
+NARRATION: Her father nodded and placed a paper label on the table. Twelve used, eighty-eight remaining. The world did not require this particular ledger; Nina liked to keep one on days with many people in them. It made choices visible before the limit made them final for the evening.
+IMAGE: Close overhead of the table's paper label beside Nina's open ledger, manually marked 12/100. A pencil lies across the ruled page; her blue cuff is visible. Soft kitchen daylight keeps the written total and fibrous label in the same sharp plane.
+EDIT: At "Her father nodded and placed a paper...", cut to the full still and hold the handwritten total clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): 12 USED / 88 REMAINING
+
+S06 — Eight on the tram / part 1
+SOURCE: script.txt paragraph 4 | Story function: body
+PURPOSE: Give a routine spoken question a visible cost.
+NARRATION: She took the tram to collect a key. A route sign had been moved during repairs. She could have checked the map on her phone, but a conductor was already beside her. Does this tram stop near the river market? Eight words. Twenty used altogether.
+IMAGE: Tram-seat medium detail of Nina in her slate-blue shirt beside a conductor's neutral sleeve and a temporarily moved route sign. Her phone map rests unused in her lap. Cool daylight through the tram window illuminates the sign and their held posture; avoid a crowd.
+EDIT: At "She took the tram to collect a...", cut to this still. Begin on the full composition, then make one restrained crop toward the route sign; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): Does this tram stop near the river market? / 20 USED
+
+S07 — Eight on the tram / part 2
+SOURCE: script.txt paragraph 4 | Story function: body
+PURPOSE: Contrast a short spoken question with abundant free writing.
+NARRATION: After that, she sent her father a photograph of the key and a long written note about which boxes could wait. The photograph and the note spent nothing. Nobody had lost the ability to explain a complicated plan simply because their voice had a daily boundary.
+IMAGE: Close over Nina's shoulder onto a phone showing a key photograph above a long written moving note. A brass key lies on her tan-trousered knee; tram upholstery supplies texture. Diffuse daylight makes the glass and key readable without adding an outgoing audio waveform.
+EDIT: At "After that, she sent her father a...", cut to this still. Begin on the full composition, then make one restrained crop toward the key photograph and note; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): PHOTO + TEXT: NO SPOKEN WORDS
+
+S08 — Thirty-one at the workshop / part 1
+SOURCE: script.txt paragraph 5 | Story function: body
+PURPOSE: Make the workshop farewell personal rather than logistical.
+NARRATION: At the small workshop where she shared a bench, she left a message for her colleagues. Thank you for keeping my place while I packed. I will still be here on Mondays, and the spare drawer can hold somebody else's tools from the start of next week.
+IMAGE: Medium-wide of Nina in her blue work shirt standing by a shared wooden workshop bench, packed tools and a spare drawer. Colleagues appear only as quiet background shoulders. Broad workroom daylight reveals timber and fabric; focus on Nina's hand resting beside the empty drawer.
+EDIT: At "At the small workshop where she shared...", cut to this still. Begin on the full composition, then make one restrained crop toward the spare drawer; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): Thank you for keeping my place while I packed. I will still be here on Mondays, and the spare drawer can hold somebody else's tools from the start of next week.
+
+S09 — Thirty-one at the workshop / part 2
+SOURCE: script.txt paragraph 5 | Story function: body
+PURPOSE: Separate the spoken thank-you from the written storage plan.
+NARRATION: Thirty-one words, bringing the total to fifty-one. She wrote the detailed storage plan afterward. The spoken part was a thank-you she wanted to make while everyone was there. The practical instructions would remain on the drawer when everyone had forgotten which shelf she meant.
+IMAGE: Top-down close view of a detailed handwritten tool-storage plan resting inside the open workshop drawer. Nina's ledger reads 51/100 beside it; her blue sleeve holds the page flat. Neutral bench lighting keeps labels and pencil strokes distinct from the worn wood.
+EDIT: At "Thirty-one words, bringing the total to fifty-one...", cut to this still. Begin on the full composition, then make one restrained crop toward the storage plan beside ledger; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): 31 WORDS / 51 USED
+
+S10 — Twenty-six at the house / part 1
+SOURCE: script.txt paragraph 6 | Story function: body
+PURPOSE: Offer a visit without requiring a move.
+NARRATION: Back at the house, she found her father had labeled the table but not his own chair. She used twenty-six words. The new place has room for your chair. I know you do not want to move. You can visit without deciding anything about the house today.
+IMAGE: House medium two-shot across the narrow table: Nina in blue gestures toward a spare space on her floor plan while her father in charcoal rests one hand on his familiar chair. Soft side-window light makes the chair and plan equally readable.
+EDIT: At "Back at the house, she found her...", cut to this still. Begin on the full composition, then make one restrained crop toward the chair beside the floor plan; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): The new place has room for your chair. I know you do not want to move. You can visit without deciding anything about the house today.
+
+S11 — Twenty-six at the house / part 2
+SOURCE: script.txt paragraph 6 | Story function: body
+PURPOSE: Leave the father's answer visibly open.
+NARRATION: Seventy-seven used. He wrote that he understood, and then that the chair was comfortable where it was. Both statements could be true. Nina did not spend more words trying to make them mean he had agreed to visit. She left the invitation open.
+IMAGE: Close tabletop view of the father's written replies beside the chair label and Nina's ledger at 77/100. A charcoal cuff and blue cuff rest apart on the wood. Warm daylight creates a quiet gap between the notes; focus on the replies rather than either head.
+EDIT: At "Seventy-seven used. He wrote that he understood...", cut to the full still and hold the father's two notes clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): 77 USED / 23 REMAINING
+
+S12 — Twenty for the movers / part 1
+SOURCE: script.txt paragraph 7 | Story function: body
+PURPOSE: Reach the last three words while preserving written logistics.
+NARRATION: When the van arrived, Nina gave one instruction aloud. Please take the narrow table upstairs first. The chair can stay downstairs until my father decides where he wants it. Twenty words. Ninety-seven used, three remaining. She showed the movers the address and access instructions in writing.
+IMAGE: Eye-level moving-day view of a mover holding the narrow table at the house doorway; the father's chair remains downstairs in frame. Nina in blue holds a written address sheet. Daylight from the open door lights the table's worn edge and her 97/100 ledger on a box.
+EDIT: At "When the van arrived, Nina gave one...", cut to this still. Begin on the full composition, then make one restrained crop toward the table crossing doorway; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): Please take the narrow table upstairs first. The chair can stay downstairs until my father decides where he wants it. / 97 USED
+
+S13 — Twenty for the movers / part 2
+SOURCE: script.txt paragraph 7 | Story function: body
+PURPOSE: Show that staying is a choice, not confinement.
+NARRATION: The narrow table left. The chair stayed. Nothing about the limit trapped her father in that room. He had keys, transport, a working phone and an invitation. A chair could remain downstairs because the person who used it had not yet chosen to go upstairs somewhere else.
+IMAGE: Static medium-wide of the father's chair left in the house beside a working phone, keys and a written invitation on a small side table. The father in his charcoal cardigan stands nearby. Readable afternoon window light, empty floor where the narrow table stood.
+EDIT: At "The narrow table left. The chair stayed...", cut to the full still and hold the chair with available keys and phone clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): None.
+
+S14 — What could wait / part 1
+SOURCE: script.txt paragraph 8 | Story function: body
+PURPOSE: Put the complete practical invitation on screen first.
+NARRATION: At the flat, Nina typed everything her father might need: the route, the door number, the spare key arrangement, and where she had put the kettle. She offered to meet him at the tram stop. She could send a synthetic voice reading the whole note.
+IMAGE: Overhead still of Nina's phone on the new flat's narrow table, showing a long typed message with route, door, spare-key and kettle details. A key and two unpacked cups sit nearby. Late daylight picks out timber and paper; the text-to-speech control remains available.
+EDIT: At "At the flat, Nina typed everything her...", cut to this still. Begin on the full composition, then make one restrained crop toward the complete written invitation; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): TEXT INVITATION SENT
+
+S15 — What could wait / part 2
+SOURCE: script.txt paragraph 8 | Story function: body
+PURPOSE: Reject an artificial midnight emergency.
+NARRATION: She could wait until midnight on the city's common clock, when everyone's allowance would reset. That was hours away, and nothing disastrous would happen if she waited. This was not a rescue with an artificial shortage of ways to ask for help. It was a quiet evening she wanted to share with someone who was still deciding.
+IMAGE: Medium-wide of Nina in her blue shirt at the new flat's table, with phone, moving boxes and an ordinary wall clock. Gentle early-evening window light leaves the room usable and welcoming. The recorder is not running; the two cups remain unpacked beside a box.
+EDIT: At "She could wait until midnight on the...", cut to the full still and hold the calm flat and ordinary clock clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): None.
+
+S16 — The unfinished recording / part 1
+SOURCE: script.txt paragraph 9 | Story function: decision
+PURPOSE: Distinguish silent rehearsal from actual speech.
+NARRATION: Her first impulse was to record that she was fine. She did not say it. Thinking and rehearsing silently spent no words. Her father already knew the flat was ready. He had replied to the note with the practical question of whether the spare key worked.
+IMAGE: Close over Nina's shoulder onto a typed answer about the spare key, already sent on her phone. The recorder application is available but has no waveform. Her blue cuff and key lie in focus under a practical table lamp; boxes remain softly behind.
+EDIT: At "Her first impulse was to record that...", cut to this still. Begin on the full composition, then make one restrained crop toward the written key answer; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): SILENT REHEARSAL: NO WORDS SPENT
+
+S17 — The unfinished recording / part 2
+SOURCE: script.txt paragraph 9 | Story function: decision
+PURPOSE: Hold the open invitation before its exact wording.
+NARRATION: She answered in writing. Then she opened the voice-message recorder and left it waiting. Three words could not explain their whole afternoon, and did not need to. The unfinished message would ask for a small action now, without asking him to decide what to do with the house.
+IMAGE: Macro still of the phone's voice-message recorder waiting at zero on the narrow table. Nina's glossy fingertip hovers beside record without touching it; the written invitation is visible above. A warm lamp reflects on glass, with blank message space sharp and two cups blurred beyond.
+EDIT: At "She answered in writing. Then she opened...", cut to the full still and hold the empty recording field clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): 3 WORDS REMAIN
+
+S18 — The last three / part 1
+SOURCE: script.txt paragraph 10 | Story function: payoff
+PURPOSE: Pay off the saved words in one clean message.
+NARRATION: She pressed record. Come for tea. Three words. One hundred used. That is the message the empty recording was waiting for. She sent it with the written invitation already above it. Her father could read everything he needed to know, and now could hear the part she had chosen to say.
+IMAGE: Close phone insert on the narrow table: a short recorded waveform sits below Nina's already-sent written invitation, with her blue sleeve at the edge. Warm lamp light reveals the glass and wood. Reserve clear space for three large, separately numbered words added in editing.
+EDIT: At "She pressed record. Come for tea. Three...", cut to the full still and hold the three-word message clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): 98 COME / 99 FOR / 100 TEA
+
+S19 — The last three / part 2
+SOURCE: script.txt paragraph 10 | Story function: payoff
+PURPOSE: Leave room for the father to decide.
+NARRATION: The file did not magically make him agree. For a while, no reply arrived. Nina unpacked two cups instead of staring at the screen. She had made an invitation, not placed a claim on what he had to do next.
+IMAGE: Eye-level medium view of Nina in blue unpacking two ceramic cups at the flat's table while her phone lies face-up, unanswered, to one side. Warm domestic light, cardboard boxes in depth; focus on her hands setting down the second cup rather than a notification.
+EDIT: At "The file did not magically make him...", cut to the full still and hold the second cup clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): None.
+
+S20 — The answer at the door / part 1
+SOURCE: script.txt paragraph 11 | Story function: return
+PURPOSE: Answer the invitation without changing the father's home.
+NARRATION: Later, her father appeared with the small cushion from his chair. The chair itself was still at the house. He held up a written question about where to put the cushion, and Nina pointed to the seat beside the table. She did not find a secret extra word.
+IMAGE: Doorway medium two-shot: the father in his charcoal cardigan holds a small worn chair cushion; Nina in blue points toward a seat inside the new flat. The narrow table is visible behind her. Hall light meets warm interior light; focus on the cushion, with no chair in transit.
+EDIT: At "Later, her father appeared with the small...", cut to this still. Begin on the full composition, then make one restrained crop toward the cushion at the doorway; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S21 — The answer at the door / part 2
+SOURCE: script.txt paragraph 11 | Story function: return
+PURPOSE: Show the evening continuing after speech reaches its limit.
+NARRATION: They made tea, moved the table a little, and used their phones when pointing was insufficient. The ledger stayed at one hundred. The evening continued anyway. His visit was not a decision about forever. It was the answer to the invitation she had actually made.
+IMAGE: Warm eye-level two-shot at the narrow table: Nina and her father sit with tea, phones and the cushion on his seat. Her ledger remains 100/100 beside the cups. Lamp and window fill preserve glossy silhouettes; relaxed hands point to a phone without implied extra dialogue.
+EDIT: At "They made tea, moved the table a...", cut to the full still and hold the two cups and unchanged total clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): 100/100
+
+S22 — The record of choices / part 1
+SOURCE: script.txt paragraph 12 | Story function: close
+PURPOSE: Return the quota to its meaning as chosen communication.
+NARRATION: The ledger begins as an account of a scarce voice. It ends as a record of five ordinary exchanges and one invitation. The writing around it is much longer. If your last three spoken words were a choice rather than a necessity, what would you save them for?
+IMAGE: Overhead closing still of the worn ledger beside two used teacups and a long written exchange on a phone. Blue and charcoal cuffs frame the narrow wooden table. Soft lamp light makes the six handwritten totals readable; reserve a clean margin for the final viewer question.
+EDIT: At "The ledger begins as an account of...", cut to the full still and hold the ledger with six totals clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): 12 + 8 + 31 + 26 + 20 + 3 = 100
+
+END COPY-READY SCENE HANDOFF
+
+YT-VIRAL RESEARCH BASIS
+Public listing snapshot: December 7, 2026. Sample: 30 latest listed DUST videos and 30 latest listed What If videos. Approximate sampled medians: DUST 154,000 views; What If 380,000 views. Each multiple below is displayed views divided by that same channel's sample median; rounded public counts and unequal upload ages limit comparisons. These are adjacent formats, not tested matches for this channel.
+1. If All Humans Vanished, How Long Until Earth Erased Every Trace Of Us? — What If — about 7.11x; title formula: The Question. https://www.youtube.com/watch?v=Y7uddd-OtwU
+2. Planet | Sci-Fi Short Film | DUST — DUST — about 6.12x; title formula: Unclassified. https://www.youtube.com/watch?v=5ex-TziGcfA
+3. 096 | Sci-Fi Short Film | DUST — DUST — about 4.51x; title formula: Unclassified. https://www.youtube.com/watch?v=iQ5gf8iVsJ4
+4. Why it’s impossible to go above and below the Solar System — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=lEXocAzb4Ck
+5. What If Earth Became a Type III Civilization? — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=VGLSPU8lprc
+Ranks 4 and 5 tie at the precision of the displayed counts. Formula labels are title-pattern judgments, not explanations of why the videos performed. Unclassified means the tool found no matching formula; it does not mean the title lacks a creative structure.
+One shared observable structure: a single speculative subject or curiosity thread in the packaging. Listings do not establish common scene structure, editing rhythm, CTR or viewer retention. The feasible adaptation here is one ordinary artifact, one impossible rule and one human cost, followed to the existing character choice. Use the scene priorities above as tests of that creative approach.
+Full method, linked sample, saved-evidence paths and limitations: ../EDIT_RESEARCH.md.
+
+COPY-READY IMAGE REQUEST TEMPLATE
+```text
+Create one image for [SCENE ID]. Apply the IMAGE STYLE block, the named character/outfit/prop locks, and this scene's IMAGE brief. Produce one fixed 16:9 still. Leave exact document/screen text for editable overlays in post. Use the NARRATION for context only; do not put narration or EDIT camera instructions into the picture.
+```
+ship it, or change it?

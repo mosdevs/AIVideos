@@ -1,0 +1,1626 @@
+{
+  "status": "inspected",
+  "scope": "100 Words a Day only",
+  "method": "All 20 supplied images opened individually at 1376x768 review size with view_image; both existing contact sheets reviewed. All 61 shared refs reviewed on three labeled 600px-wide-thumb contact sheets. No reference imagery is authorized as deliverable media.",
+  "image_size": [
+    2752,
+    1536
+  ],
+  "review_size": [
+    1376,
+    768
+  ],
+  "plane_note": "Manually estimated conservative inset corners from opened images; verify registered overlays on final render snapshots. Original images are twice preview dimensions. Points are TL,TR,BR,BL following the orientation of the document or portrait phone, not necessarily frame-coordinate ordering. Do not overwrite stills.",
+  "planes": {
+    "1": {
+      "ledger_right": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            378,
+            249
+          ],
+          [
+            626,
+            178
+          ],
+          [
+            731,
+            510
+          ],
+          [
+            480,
+            586
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.274709,
+            0.324219
+          ],
+          [
+            0.454942,
+            0.231771
+          ],
+          [
+            0.53125,
+            0.664062
+          ],
+          [
+            0.348837,
+            0.763021
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            756,
+            498
+          ],
+          [
+            1252,
+            356
+          ],
+          [
+            1462,
+            1020
+          ],
+          [
+            960,
+            1172
+          ]
+        ]
+      },
+      "phone": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            922,
+            222
+          ],
+          [
+            1060,
+            259
+          ],
+          [
+            990,
+            552
+          ],
+          [
+            847,
+            515
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.670058,
+            0.289062
+          ],
+          [
+            0.770349,
+            0.33724
+          ],
+          [
+            0.719477,
+            0.71875
+          ],
+          [
+            0.615552,
+            0.670573
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            1844,
+            444
+          ],
+          [
+            2120,
+            518
+          ],
+          [
+            1980,
+            1104
+          ],
+          [
+            1694,
+            1030
+          ]
+        ]
+      }
+    },
+    "3": {
+      "phone": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            676,
+            257
+          ],
+          [
+            779,
+            274
+          ],
+          [
+            686,
+            491
+          ],
+          [
+            587,
+            467
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.491279,
+            0.334635
+          ],
+          [
+            0.566134,
+            0.356771
+          ],
+          [
+            0.498547,
+            0.639323
+          ],
+          [
+            0.426599,
+            0.608073
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            1352,
+            514
+          ],
+          [
+            1558,
+            548
+          ],
+          [
+            1372,
+            982
+          ],
+          [
+            1174,
+            934
+          ]
+        ]
+      },
+      "notepad": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            815,
+            524
+          ],
+          [
+            986,
+            552
+          ],
+          [
+            936,
+            680
+          ],
+          [
+            728,
+            648
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.592297,
+            0.682292
+          ],
+          [
+            0.71657,
+            0.71875
+          ],
+          [
+            0.680233,
+            0.885417
+          ],
+          [
+            0.52907,
+            0.84375
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            1630,
+            1048
+          ],
+          [
+            1972,
+            1104
+          ],
+          [
+            1872,
+            1360
+          ],
+          [
+            1456,
+            1296
+          ]
+        ]
+      }
+    },
+    "5": {
+      "ledger_left": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            469,
+            139
+          ],
+          [
+            744,
+            139
+          ],
+          [
+            744,
+            546
+          ],
+          [
+            469,
+            546
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.340843,
+            0.18099
+          ],
+          [
+            0.540698,
+            0.18099
+          ],
+          [
+            0.540698,
+            0.710938
+          ],
+          [
+            0.340843,
+            0.710938
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            938,
+            278
+          ],
+          [
+            1488,
+            278
+          ],
+          [
+            1488,
+            1092
+          ],
+          [
+            938,
+            1092
+          ]
+        ]
+      },
+      "label": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            139,
+            405
+          ],
+          [
+            343,
+            250
+          ],
+          [
+            393,
+            309
+          ],
+          [
+            204,
+            479
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.101017,
+            0.527344
+          ],
+          [
+            0.249273,
+            0.325521
+          ],
+          [
+            0.28561,
+            0.402344
+          ],
+          [
+            0.148256,
+            0.623698
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            278,
+            810
+          ],
+          [
+            686,
+            500
+          ],
+          [
+            786,
+            618
+          ],
+          [
+            408,
+            958
+          ]
+        ]
+      }
+    },
+    "6": {
+      "route_sign": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            678,
+            143
+          ],
+          [
+            820,
+            132
+          ],
+          [
+            818,
+            377
+          ],
+          [
+            678,
+            381
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.492733,
+            0.186198
+          ],
+          [
+            0.59593,
+            0.171875
+          ],
+          [
+            0.594477,
+            0.490885
+          ],
+          [
+            0.492733,
+            0.496094
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            1356,
+            286
+          ],
+          [
+            1640,
+            264
+          ],
+          [
+            1636,
+            754
+          ],
+          [
+            1356,
+            762
+          ]
+        ]
+      }
+    },
+    "7": {
+      "phone": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            757,
+            260
+          ],
+          [
+            868,
+            290
+          ],
+          [
+            687,
+            510
+          ],
+          [
+            580,
+            476
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.550145,
+            0.338542
+          ],
+          [
+            0.630814,
+            0.377604
+          ],
+          [
+            0.499273,
+            0.664062
+          ],
+          [
+            0.421512,
+            0.619792
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            1514,
+            520
+          ],
+          [
+            1736,
+            580
+          ],
+          [
+            1374,
+            1020
+          ],
+          [
+            1160,
+            952
+          ]
+        ]
+      }
+    },
+    "9": {
+      "ledger_right": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            294,
+            284
+          ],
+          [
+            450,
+            222
+          ],
+          [
+            576,
+            477
+          ],
+          [
+            416,
+            542
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.213663,
+            0.369792
+          ],
+          [
+            0.327035,
+            0.289062
+          ],
+          [
+            0.418605,
+            0.621094
+          ],
+          [
+            0.302326,
+            0.705729
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            588,
+            568
+          ],
+          [
+            900,
+            444
+          ],
+          [
+            1152,
+            954
+          ],
+          [
+            832,
+            1084
+          ]
+        ]
+      },
+      "storage_plan": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            723,
+            254
+          ],
+          [
+            1046,
+            200
+          ],
+          [
+            1164,
+            511
+          ],
+          [
+            762,
+            571
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.525436,
+            0.330729
+          ],
+          [
+            0.760174,
+            0.260417
+          ],
+          [
+            0.84593,
+            0.665365
+          ],
+          [
+            0.553779,
+            0.74349
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            1446,
+            508
+          ],
+          [
+            2092,
+            400
+          ],
+          [
+            2328,
+            1022
+          ],
+          [
+            1524,
+            1142
+          ]
+        ]
+      }
+    },
+    "11": {
+      "ledger_right": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            538,
+            202
+          ],
+          [
+            715,
+            275
+          ],
+          [
+            490,
+            492
+          ],
+          [
+            342,
+            393
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.390988,
+            0.263021
+          ],
+          [
+            0.519622,
+            0.358073
+          ],
+          [
+            0.356105,
+            0.640625
+          ],
+          [
+            0.248547,
+            0.511719
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            1076,
+            404
+          ],
+          [
+            1430,
+            550
+          ],
+          [
+            980,
+            984
+          ],
+          [
+            684,
+            786
+          ]
+        ]
+      },
+      "reply_one": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            855,
+            300
+          ],
+          [
+            965,
+            360
+          ],
+          [
+            807,
+            505
+          ],
+          [
+            703,
+            438
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.621366,
+            0.390625
+          ],
+          [
+            0.701308,
+            0.46875
+          ],
+          [
+            0.586483,
+            0.657552
+          ],
+          [
+            0.510901,
+            0.570312
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            1710,
+            600
+          ],
+          [
+            1930,
+            720
+          ],
+          [
+            1614,
+            1010
+          ],
+          [
+            1406,
+            876
+          ]
+        ]
+      },
+      "reply_two": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            996,
+            384
+          ],
+          [
+            1113,
+            454
+          ],
+          [
+            948,
+            601
+          ],
+          [
+            835,
+            522
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.723837,
+            0.5
+          ],
+          [
+            0.808866,
+            0.591146
+          ],
+          [
+            0.688953,
+            0.782552
+          ],
+          [
+            0.606831,
+            0.679688
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            1992,
+            768
+          ],
+          [
+            2226,
+            908
+          ],
+          [
+            1896,
+            1202
+          ],
+          [
+            1670,
+            1044
+          ]
+        ]
+      }
+    },
+    "12": {
+      "address_sheet": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            408,
+            281
+          ],
+          [
+            481,
+            280
+          ],
+          [
+            451,
+            337
+          ],
+          [
+            389,
+            337
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.296512,
+            0.365885
+          ],
+          [
+            0.349564,
+            0.364583
+          ],
+          [
+            0.327762,
+            0.438802
+          ],
+          [
+            0.282703,
+            0.438802
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            816,
+            562
+          ],
+          [
+            962,
+            560
+          ],
+          [
+            902,
+            674
+          ],
+          [
+            778,
+            674
+          ]
+        ]
+      },
+      "ledger": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            424,
+            454
+          ],
+          [
+            487,
+            455
+          ],
+          [
+            488,
+            464
+          ],
+          [
+            426,
+            463
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.30814,
+            0.591146
+          ],
+          [
+            0.353924,
+            0.592448
+          ],
+          [
+            0.354651,
+            0.604167
+          ],
+          [
+            0.309593,
+            0.602865
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            848,
+            908
+          ],
+          [
+            974,
+            910
+          ],
+          [
+            976,
+            928
+          ],
+          [
+            852,
+            926
+          ]
+        ]
+      }
+    },
+    "14": {
+      "phone": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            617,
+            229
+          ],
+          [
+            756,
+            229
+          ],
+          [
+            757,
+            542
+          ],
+          [
+            616,
+            542
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.448401,
+            0.298177
+          ],
+          [
+            0.549419,
+            0.298177
+          ],
+          [
+            0.550145,
+            0.705729
+          ],
+          [
+            0.447674,
+            0.705729
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            1234,
+            458
+          ],
+          [
+            1512,
+            458
+          ],
+          [
+            1514,
+            1084
+          ],
+          [
+            1232,
+            1084
+          ]
+        ]
+      }
+    },
+    "16": {
+      "phone": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            449,
+            309
+          ],
+          [
+            635,
+            232
+          ],
+          [
+            1044,
+            421
+          ],
+          [
+            829,
+            543
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.326308,
+            0.402344
+          ],
+          [
+            0.461483,
+            0.302083
+          ],
+          [
+            0.758721,
+            0.548177
+          ],
+          [
+            0.602471,
+            0.707031
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            898,
+            618
+          ],
+          [
+            1270,
+            464
+          ],
+          [
+            2088,
+            842
+          ],
+          [
+            1658,
+            1086
+          ]
+        ]
+      }
+    },
+    "18": {
+      "question_slip": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            454,
+            410
+          ],
+          [
+            515,
+            417
+          ],
+          [
+            513,
+            458
+          ],
+          [
+            453,
+            451
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.329942,
+            0.533854
+          ],
+          [
+            0.374273,
+            0.542969
+          ],
+          [
+            0.37282,
+            0.596354
+          ],
+          [
+            0.329215,
+            0.58724
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            908,
+            820
+          ],
+          [
+            1030,
+            834
+          ],
+          [
+            1026,
+            916
+          ],
+          [
+            906,
+            902
+          ]
+        ]
+      }
+    },
+    "19": {
+      "ledger_left": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            468,
+            450
+          ],
+          [
+            536,
+            453
+          ],
+          [
+            524,
+            476
+          ],
+          [
+            457,
+            473
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.340116,
+            0.585938
+          ],
+          [
+            0.389535,
+            0.589844
+          ],
+          [
+            0.380814,
+            0.619792
+          ],
+          [
+            0.332122,
+            0.615885
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            936,
+            900
+          ],
+          [
+            1072,
+            906
+          ],
+          [
+            1048,
+            952
+          ],
+          [
+            914,
+            946
+          ]
+        ]
+      },
+      "ledger_right": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            541,
+            448
+          ],
+          [
+            596,
+            450
+          ],
+          [
+            581,
+            470
+          ],
+          [
+            529,
+            476
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.393169,
+            0.583333
+          ],
+          [
+            0.43314,
+            0.585938
+          ],
+          [
+            0.422238,
+            0.611979
+          ],
+          [
+            0.384448,
+            0.619792
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            1082,
+            896
+          ],
+          [
+            1192,
+            900
+          ],
+          [
+            1162,
+            940
+          ],
+          [
+            1058,
+            952
+          ]
+        ]
+      }
+    },
+    "20": {
+      "ledger_left": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            400,
+            260
+          ],
+          [
+            622,
+            205
+          ],
+          [
+            705,
+            549
+          ],
+          [
+            473,
+            598
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.290698,
+            0.338542
+          ],
+          [
+            0.452035,
+            0.266927
+          ],
+          [
+            0.512355,
+            0.714844
+          ],
+          [
+            0.34375,
+            0.778646
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            800,
+            520
+          ],
+          [
+            1244,
+            410
+          ],
+          [
+            1410,
+            1098
+          ],
+          [
+            946,
+            1196
+          ]
+        ]
+      },
+      "ledger_right": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            652,
+            190
+          ],
+          [
+            881,
+            146
+          ],
+          [
+            967,
+            472
+          ],
+          [
+            726,
+            538
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.473837,
+            0.247396
+          ],
+          [
+            0.640262,
+            0.190104
+          ],
+          [
+            0.702762,
+            0.614583
+          ],
+          [
+            0.527616,
+            0.700521
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            1304,
+            380
+          ],
+          [
+            1762,
+            292
+          ],
+          [
+            1934,
+            944
+          ],
+          [
+            1452,
+            1076
+          ]
+        ]
+      },
+      "phone": {
+        "preview_pixels_tl_tr_br_bl": [
+          [
+            1100,
+            349
+          ],
+          [
+            1209,
+            385
+          ],
+          [
+            1130,
+            629
+          ],
+          [
+            1022,
+            591
+          ]
+        ],
+        "normalized_tl_tr_br_bl": [
+          [
+            0.799419,
+            0.454427
+          ],
+          [
+            0.878634,
+            0.501302
+          ],
+          [
+            0.821221,
+            0.81901
+          ],
+          [
+            0.742733,
+            0.769531
+          ]
+        ],
+        "original_pixels_tl_tr_br_bl": [
+          [
+            2200,
+            698
+          ],
+          [
+            2418,
+            770
+          ],
+          [
+            2260,
+            1258
+          ],
+          [
+            2044,
+            1182
+          ]
+        ]
+      }
+    }
+  },
+  "scenes": [
+    {
+      "scene": "S01",
+      "plate": 1,
+      "title": "Three remaining / part 1",
+      "focus": "97/100 ledger and waiting phone",
+      "motion": "locked hold",
+      "max_scale_recommendation": 1.0,
+      "overlay": "A fictional case from The Else Archive; 97/100; 3 WORDS LEFT",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": [
+        "ledger_right",
+        "phone"
+      ]
+    },
+    {
+      "scene": "S02",
+      "plate": 2,
+      "title": "One moving day / part 1",
+      "focus": "narrow table between Nina and father",
+      "motion": "single restrained creep/crop; settle before cut",
+      "max_scale_recommendation": 1.08,
+      "overlay": "None.",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": []
+    },
+    {
+      "scene": "S03",
+      "plate": 3,
+      "title": "One moving day / part 2",
+      "focus": "phone and blank notepad",
+      "motion": "single restrained creep/crop; settle before cut",
+      "max_scale_recommendation": 1.08,
+      "overlay": "WRITING REMAINS UNLIMITED",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": [
+        "phone",
+        "notepad"
+      ]
+    },
+    {
+      "scene": "S04",
+      "plate": 4,
+      "title": "Twelve at breakfast / part 1",
+      "focus": "box and occupied hands",
+      "motion": "single restrained creep/crop; settle before cut",
+      "max_scale_recommendation": 1.08,
+      "overlay": "The van arrives after lunch. Please leave the little table for me.",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": []
+    },
+    {
+      "scene": "S05",
+      "plate": 5,
+      "title": "Twelve at breakfast / part 2",
+      "focus": "12/100 ledger and table label",
+      "motion": "locked hold",
+      "max_scale_recommendation": 1.0,
+      "overlay": "12 USED / 88 REMAINING",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": [
+        "ledger_left",
+        "label"
+      ]
+    },
+    {
+      "scene": "S06",
+      "plate": 6,
+      "title": "Eight on the tram / part 1",
+      "focus": "temporary route sign",
+      "motion": "single restrained creep/crop; settle before cut",
+      "max_scale_recommendation": 1.08,
+      "overlay": "Does this tram stop near the river market? / 20 USED",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": [
+        "route_sign"
+      ]
+    },
+    {
+      "scene": "S07",
+      "plate": 7,
+      "title": "Eight on the tram / part 2",
+      "focus": "phone note and key photograph",
+      "motion": "single restrained creep/crop; settle before cut",
+      "max_scale_recommendation": 1.08,
+      "overlay": "PHOTO + TEXT: NO SPOKEN WORDS",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": [
+        "phone"
+      ]
+    },
+    {
+      "scene": "S08",
+      "plate": 8,
+      "title": "Thirty-one at the workshop / part 1",
+      "focus": "empty spare drawer",
+      "motion": "single restrained creep/crop; settle before cut",
+      "max_scale_recommendation": 1.08,
+      "overlay": "Thank you for keeping my place while I packed. I will still be here on Mondays, and the spare drawer can hold somebody else's tools from the start of next week.",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": []
+    },
+    {
+      "scene": "S09",
+      "plate": 9,
+      "title": "Thirty-one at the workshop / part 2",
+      "focus": "storage plan and 51/100 ledger",
+      "motion": "single restrained creep/crop; settle before cut",
+      "max_scale_recommendation": 1.08,
+      "overlay": "31 WORDS / 51 USED",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": [
+        "ledger_right",
+        "storage_plan"
+      ]
+    },
+    {
+      "scene": "S10",
+      "plate": 10,
+      "title": "Twenty-six at the house / part 1",
+      "focus": "chair beside floor plan",
+      "motion": "single restrained creep/crop; settle before cut",
+      "max_scale_recommendation": 1.08,
+      "overlay": "The new place has room for your chair. I know you do not want to move. You can visit without deciding anything about the house today.",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": []
+    },
+    {
+      "scene": "S11",
+      "plate": 11,
+      "title": "Twenty-six at the house / part 2",
+      "focus": "two father reply notes and 77/100 ledger",
+      "motion": "locked hold",
+      "max_scale_recommendation": 1.0,
+      "overlay": "77 USED / 23 REMAINING",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": [
+        "ledger_right",
+        "reply_one",
+        "reply_two"
+      ]
+    },
+    {
+      "scene": "S12",
+      "plate": 12,
+      "title": "Twenty for the movers / part 1",
+      "focus": "narrow table at doorway; chair stays",
+      "motion": "single restrained creep/crop; settle before cut",
+      "max_scale_recommendation": 1.08,
+      "overlay": "Please take the narrow table upstairs first. The chair can stay downstairs until my father decides where he wants it. / 97 USED",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": [
+        "address_sheet",
+        "ledger"
+      ]
+    },
+    {
+      "scene": "S13",
+      "plate": 13,
+      "title": "Twenty for the movers / part 2",
+      "focus": "chair, available keys and phone",
+      "motion": "locked hold",
+      "max_scale_recommendation": 1.0,
+      "overlay": "None.",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": []
+    },
+    {
+      "scene": "S14",
+      "plate": 14,
+      "title": "What could wait / part 1",
+      "focus": "complete written invitation on phone",
+      "motion": "single restrained creep/crop; settle before cut",
+      "max_scale_recommendation": 1.08,
+      "overlay": "TEXT INVITATION SENT",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": [
+        "phone"
+      ]
+    },
+    {
+      "scene": "S15",
+      "plate": 15,
+      "title": "What could wait / part 2",
+      "focus": "ordinary wall clock and calm room",
+      "motion": "locked hold",
+      "max_scale_recommendation": 1.0,
+      "overlay": "None.",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": []
+    },
+    {
+      "scene": "S16",
+      "plate": 14,
+      "title": "The unfinished recording / part 1",
+      "focus": "key-answer screen on reused overhead phone",
+      "motion": "locked hold",
+      "max_scale_recommendation": 1.0,
+      "overlay": "SILENT REHEARSAL: NO WORDS SPENT",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": [
+        "phone"
+      ]
+    },
+    {
+      "scene": "S17",
+      "plate": 16,
+      "title": "The unfinished recording / part 2",
+      "focus": "waiting recorder, zero waveform",
+      "motion": "locked hold",
+      "max_scale_recommendation": 1.0,
+      "overlay": "3 WORDS REMAIN",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": [
+        "phone"
+      ]
+    },
+    {
+      "scene": "S18",
+      "plate": 16,
+      "title": "The last three / part 1",
+      "focus": "same exact plate; sent waveform plus 98 COME / 99 FOR / 100 TEA",
+      "motion": "locked hold",
+      "max_scale_recommendation": 1.0,
+      "overlay": "98 COME / 99 FOR / 100 TEA",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": [
+        "phone"
+      ]
+    },
+    {
+      "scene": "S19",
+      "plate": 17,
+      "title": "The last three / part 2",
+      "focus": "second unpacked cup and hand",
+      "motion": "locked hold",
+      "max_scale_recommendation": 1.0,
+      "overlay": "None.",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": []
+    },
+    {
+      "scene": "S20",
+      "plate": 18,
+      "title": "The answer at the door / part 1",
+      "focus": "cushion and written question",
+      "motion": "single restrained creep/crop; settle before cut",
+      "max_scale_recommendation": 1.08,
+      "overlay": "None.",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": [
+        "question_slip"
+      ]
+    },
+    {
+      "scene": "S21",
+      "plate": 19,
+      "title": "The answer at the door / part 2",
+      "focus": "two cups and unchanged 100/100 total",
+      "motion": "locked hold",
+      "max_scale_recommendation": 1.0,
+      "overlay": "100/100",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": [
+        "ledger_left",
+        "ledger_right"
+      ]
+    },
+    {
+      "scene": "S22",
+      "plate": 20,
+      "title": "The record of choices / part 1",
+      "focus": "six ledger totals and longer written exchange",
+      "motion": "locked hold",
+      "max_scale_recommendation": 1.0,
+      "overlay": "12 + 8 + 31 + 26 + 20 + 3 = 100",
+      "source_viewpoint": "preserve supplied flat plate; no 3D orbit, parallax split or character animation",
+      "source_plane_refs": [
+        "ledger_left",
+        "ledger_right",
+        "phone"
+      ]
+    }
+  ],
+  "continuity": {
+    "nina": "glossy pale faceless mannequin; slate blue woven shirt; tan trousers; white shoes",
+    "father": "glossy pale faceless mannequin; charcoal cardigan; pale collared shirt; black trousers",
+    "chairs": "Original upholstered green armchair visible at house in 2/3/10/12/13. In 18 father carries only its small green cushion; in 19 father sits on a wooden chair with green cushion, preserving chair-stays distinction.",
+    "cups": "Packing paper stays until 17/S19; later tea cups differ in proportions from earlier mugs, an existing supplied-plate limitation. Avoid match dissolves that draw attention to prop variance.",
+    "set": "18/19 supplied backgrounds resemble original house more than 15 new flat. Preserve supplied images; focus on cushion, people, table and tea rather than architecture.",
+    "phones": "Phone models/reflection subtly vary; edit screens in place without expanding physical device or adding unsupported view."
+  },
+  "garble": "No generated exact text or garbled interface text observed on supplied plates. Ledger pages, screen areas, reply cards and labels are intentionally blank. Storage drawing in 9 is schematic, not text. Clock in 15 has readable conventional numbers; do not replace.",
+  "required_readability": "Six live utterances must be exact editable graphics. Put document text into registered page planes; if essential small print is too small at full 16:9, use one approved restrained crop and/or an adjacent editable transcription with enough hold time. Do not pretend tiny source text is readable.",
+  "reuse": "S16 reuses 14.jpg from S14; S18 reuses 16.jpg from S17 and must match exact static framing across the change.",
+  "framing": "Original ratio 2752/1536=1.791667 is slightly wider than 16:9. Cover fit to 1080 has width1935, trimming only7.5px on each side at scale0.703125. Keep all important type within title-safe 192..1728 x108..972 at delivery resolution."
+}

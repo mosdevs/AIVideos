@@ -1,0 +1,14 @@
+[
+  {
+    "a": "representative-30s-last.png",
+    "b": "join-before.png",
+    "mae": 1.1417716370884774,
+    "max": 20.0
+  },
+  {
+    "a": "range-30-31-first.png",
+    "b": "join-after.png",
+    "mae": 1.0390523726851852,
+    "max": 59.0
+  }
+]

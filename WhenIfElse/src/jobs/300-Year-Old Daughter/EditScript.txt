@@ -1,0 +1,229 @@
+The Birthday Card From a 300-Year-Old Daughter
+EDIT SCRIPT / IMAGE SCENE PLAN
+Episode 13 | World: AGE | Source: script.txt | Prepared: December 7, 2026
+
+SCOPE AND TIMING
+21 visual scenes. The complete 968-word source narration is retained in its original order.
+This is a text-anchored visual edit plan. No voiceover, footage, SRT, VTT or aligned transcript was supplied in these folders. Scene numbers and paragraph references are editorial anchors, not audio timecodes. Align each exact narration passage to the final voiceover before cutting or exporting.
+yt-edit: timed DEAD / FILLER / REPEAT detection was not run because these are untimed authored scripts. No dead-air duration, speech-cut percentage, retake finding or measured final runtime is claimed. Retain natural breaths and deliberate reveal pauses when aligning real audio; do not cut a visual hold merely because no words are spoken.
+
+STORY
+A three-hundred-year-old daughter sends her mother a birthday card containing an invitation with a careful condition. Their long relationship must make room for a form of closeness the mother cannot organize for her.
+
+SCENES TO PRIORITIZE FOR CURIOSITY AND SHARING
+These selections are editorial hypotheses, not measured retention results or guaranteed viral scenes.
+Hook reading: The Direct Address + The Impossible Claim; an editorial reading of the fictional age, not an explanation of performance.
+- S01 — Opening hook: The signature AGE 300 beside a birthday invitation puts scale into a familiar object.
+- S08 — Shareable reveal: The crossed-out request for pride becomes a request simply to be seen.
+- S15 — Emotional payoff: Mara listens to a hinge method she does not know, giving the daughter room to teach.
+- S18 — Closing payoff: The same card now records care with a boundary rather than a request for approval.
+Contiguous highlight candidate: S08 through S13. The corrected card, the request to arrive as a guest, and one accepted jar form a contiguous conflict-and-response sequence. Preserve the adult mother/daughter identities in the excerpt context.
+Excerpt length must be measured after audio alignment. Keep necessary rule, agency and outcome context; a highlighted passage is not automatically a finished standalone Short.
+
+EDITORIAL DECISIONS
+- Pair the impossible age with an ordinary invitation immediately. Show both women as similarly aged adults, then let the guest arrangement supply the conflict.
+- Use unsolicited parcels, ticket and customer note as restrained object coverage. Land the card's crossed-out approval request as the central reveal, retaining its softer replacement.
+- The practical jar, the unsent sign suggestion and the requested bread-slicing make the change visible. Finish on the unchanged daughter signature and a new invitation rather than claiming centuries of habit are cured.
+
+IMAGE STYLE AND CONTINUITY
+Use this shared style block plus the relevant character/prop locks below and the individual scene IMAGE brief. The IMAGE field describes a still; EDIT describes later editorial work. OVERLAY text is added separately after generation.
+Create one finished 16:9 cinematic 3D documentary reconstruction still. People are pale off-white glossy faceless mannequins with natural proportions, elongated oval heads, subtle molded contours, no visible eyes, mouth or hair, plausible hands and no exposed toy joints. Use textured matte fabric, grounded real-scale sets and props, contact shadows, controlled plastic reflections, motivated window or practical light, deep readable shadows and intentional photographic depth. Use age-appropriate proportions when the scene explicitly includes a child. For object inserts and diagrams omit irrelevant people. Render one fixed visible moment, not a collage or a camera move. Keep the scene's specific outfit, object and geography. Leave document faces and screen areas clean for exact editable type in post; do not bake captions, logos, watermarks or guessed small print into the image.
+Visual references: ../../reference-assets/ImageGenerationStyle.md and ../../reference-assets/MANNEQUIN.md. These documents and their reference stills define the look; attach selected actual references when generating. No reference image inspection or generated-image approval is implied by this text plan.
+- Mara and Nell both have adult mannequin bodies: chronological age 332 and 300 does not mean elderly appearance. Biological aging stops at 25; illness, injury, death and imperfect memory remain possible.
+- Mara wears the source-specified plum cardigan. Proposed Nell lock: navy woven shirt and brown work apron in the furniture workshop. Keep the same off-white lacquered head design, distinct clothing and natural hands.
+- Hero card: envelope MARA, signature YOUR DAUGHTER, AGE 300; lightly crossed-out I HOPE YOU WILL BE PROUD remains readable beneath I WOULD LIKE YOU TO SEE IT. Invitation asks Mara to come as a guest.
+- Keep the one preserve jar, crooked workshop sign, handmade guest chair, unfamiliar cabinet hinges, cupboard-door family tree and one-candle cake consistent. Historical objects are fictional reconstructions, not genuine archival evidence.
+- Keep framing consistent with the 16:9 delivery default. Use character/outfit references for related scenes; repeat the named character lock when sending each separate image request.
+- For any depicted past event, identify an illustrative reconstruction clearly. Do not turn a factual note, room audio trace, personal memory or dream into authenticated real-world footage.
+- One primary image per scene is listed below. Where EDIT calls for an internal close view, derive a clean crop from adequate source resolution or generate a matching insert from the same IMAGE brief and continuity locks.
+- Change crop or editable emphasis at the narrated discovery so a long passage need not remain visually static. Do not invent a camera orbit or a new viewpoint from a single flat image.
+- Keep the opening label A fictional case from The Else Archive readable. This plan adds no new spoken dialogue, music, sound effects or narration.
+
+BEGIN COPY-READY SCENE HANDOFF
+
+S01 — An old signature / part 1
+SOURCE: script.txt paragraph 1 | Story function: hook
+PURPOSE: Make the impossible ages and ordinary family role legible.
+NARRATION: If your daughter were three hundred, when would you stop planning her life? One birthday card made that question difficult to avoid. People in this world stop aging at twenty-five. They do not stop having birthdays. The card is for Mara's three hundred and thirty-second. Her daughter, Nell, is three hundred.
+IMAGE: Macro of a birthday card and envelope addressed to Mara on a kitchen table. The signature area is clear beside a small birthday number tab; Mara's plum sleeve enters at the lower edge. Warm kettle-side lamplight reveals paper fibers, with room for a concise fictional-case label.
+EDIT: At "If your daughter were three hundred, when...", cut to the full still and hold the daughter signature clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): A fictional case from The Else Archive; MARA 332 / YOUR DAUGHTER, AGE 300
+
+S02 — Read the invitation / part 1
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Establish Nell as host rather than dependent.
+NARRATION: Read the invitation inside, and the age becomes less important than the seating arrangement. Nell has opened a small furniture workshop in another town. On Mara's birthday, she wants to cook dinner there after closing. The card asks her mother to come as her guest.
+IMAGE: Overhead card insert beside a workshop invitation and an ordinary dinner place sketch. Mara's plum-cuffed hand holds the card open. Warm kitchen daylight keeps the guest wording sharp; a kettle and cup sit softly beyond, without extra birthday decorations.
+EDIT: At "Read the invitation inside, and the age...", cut to this still. Begin on the full composition, then make one restrained crop toward the guest invitation; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): PLEASE COME AS MY GUEST
+
+S03 — Read the invitation / part 2
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Show affectionate help beginning to take over.
+NARRATION: Mara puts it beside the kettle and begins making a list: extra plates, a better tablecloth, something to cover the cost of the meal. She is delighted to be invited. She is also preparing to take over.
+IMAGE: Medium kitchen view of Mara in a plum cardigan writing a packing list beside a kettle, stacked plates and folded tablecloth. The open invitation lies near her hand. Warm side-window light creates depth; focus on the list growing beyond the requested guest role.
+EDIT: At "Mara puts it beside the kettle and...", cut to this still. Begin on the full composition, then make one restrained crop toward the plates beside packing list; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S04 — A tree with amendments / part 1
+SOURCE: script.txt paragraph 3 | Story function: explanation
+PURPOSE: Set centuries inside a fallible family record.
+NARRATION: Their family tree occupies the back of an old cupboard door. Births form the branches, but penciled notes record moves, marriages, and occupations that no longer fit in a single line. Some names end. Stopping age does not protect anyone from illness or an accident. Other names continue through more changes than the paper can comfortably hold.
+IMAGE: Medium-close view of an open wooden cupboard door carrying an annotated family tree. Mara's plum sleeve steadies its edge; penciled occupations and moves crowd the paper, with several branches ending naturally. Warm apartment light makes layered amendments readable without graphic mortality imagery.
+EDIT: At "Their family tree occupies the back of...", cut to this still. Begin on the full composition, then make one restrained crop toward the penciled family-tree amendments; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S05 — A tree with amendments / part 2
+SOURCE: script.txt paragraph 3 | Story function: explanation
+PURPOSE: Show memory being corrected rather than becoming perfect.
+NARRATION: Nell has been a surveyor, a teacher, and, for a period she does not discuss fondly, the owner of a shop selling decorative lamps. Mara still introduces her as the one who always liked building things. Mara once corrected a date on the tree after Nell found an old letter. They had remembered the same visit in different years. Long life had given them more experiences to compare, not perfect access to everything that had happened.
+IMAGE: Top-down close-up of an old family letter beside the cupboard-door tree's amended date and a small decorative lamp catalogue. Mara's plum cuff rests near the correction. Soft domestic light, worn paper and graphite; keep the corrected date as the sharpest detail.
+EDIT: At "Nell has been a surveyor, a teacher...", cut to this still. Begin on the full composition, then make one restrained crop toward the corrected date on the tree; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): LONG LIFE / IMPERFECT MEMORY
+
+S06 — How help became a habit / part 1
+SOURCE: script.txt paragraph 4 | Story function: discovery
+PURPOSE: Tie helpful care to a history of practical objects.
+NARRATION: That description was once useful. When Nell was a child, Mara found broken chairs for her to repair. Later, she found customers. Later still, she found customers Nell had not asked for. Their disagreements rarely concerned whether Mara cared.
+IMAGE: Spotlit object still on a dark textured workbench: a repaired childhood stool beside an old customer-introduction note. A present-day brown apron edge identifies Nell's workspace without showing a younger person. A warm workshop lamp reveals wood joints and folded paper; no real historical photographs.
+EDIT: At "That description was once useful. When Nell...", cut to this still. Begin on the full composition, then make one restrained crop toward the unsolicited customer note; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S07 — How help became a habit / part 2
+SOURCE: script.txt paragraph 4 | Story function: discovery
+PURPOSE: Make the cost of unasked help tangible.
+NARRATION: They concerned the parcel arriving before a request, the introduction already made, the train ticket bought for a visit whose date had not been agreed. Each act was small enough to thank her for. Together, they left Nell practicing gratitude whenever she wanted to make a decision.
+IMAGE: Overhead close view of a parcel, a customer-introduction card and a prebooked train ticket on Nell's workshop bench. Her navy cuff and brown apron edge frame the papers. Warm practical light falls across their sealed, already-arranged state; focus on the ticket, not a face.
+EDIT: At "They concerned the parcel arriving before a...", cut to this still. Begin on the full composition, then make one restrained crop toward the prebooked ticket; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S08 — A crossed-out line / part 1
+SOURCE: script.txt paragraph 5 | Story function: reveal
+PURPOSE: Reveal the shift from approval to being witnessed.
+NARRATION: The card contains a small correction. Nell originally wrote that she hoped Mara would be proud of the workshop. She crossed it out lightly enough to read. Beneath it, she wrote that she would like Mara to see it.
+IMAGE: Extreme close-up of Nell's birthday card on the workshop bench. One lightly struck sentence remains legible above a calmer replacement; a handmade guest chair is softly visible behind. Warm work lamp light grazes the paper texture, leaving the correction as the sole dominant detail.
+EDIT: At "The card contains a small correction. Nell...", cut to the full still and hold the corrected sentence clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): I HOPE YOU WILL BE PROUD [light strike-through] / I WOULD LIKE YOU TO SEE IT
+
+S09 — A crossed-out line / part 2
+SOURCE: script.txt paragraph 5 | Story function: reveal
+PURPOSE: Place a chair for Mara without giving her the host role.
+NARRATION: Mara notices this only when she picks the card up again. She calls to ask what she should bring. Nell says the plates are arranged, the meal is planned, and there is a chair for her. She has made it herself. Mara offers to arrive early to help.
+IMAGE: Eye-level medium still of Nell in a navy shirt and brown work apron beside a handmade chair at a laid workshop table. A phone rests near the place setting. Warm pendant light and a lamp on a shelf reveal timber and fabric; focus on the waiting guest chair.
+EDIT: At "Mara notices this only when she picks...", cut to this still. Begin on the full composition, then make one restrained crop toward the handmade chair; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S10 — The request under the request / part 1
+SOURCE: script.txt paragraph 6 | Story function: conflict
+PURPOSE: Let the invitation carry a gentle limit.
+NARRATION: Nell asks her to arrive when the other guests do. It is a gentle instruction, but Mara hears the limit. For a moment, she thinks of the times Nell has needed her: a roof that leaked, a wrist in a sling, an unsuccessful shop full of lamps.
+IMAGE: Medium still of Mara in her plum cardigan beside a half-packed bag, holding her phone over the guest invitation. Plates remain on the kitchen counter. Warm window light catches her paused hand and the open bag; her slightly held-back posture conveys listening.
+EDIT: At "Nell asks her to arrive when the...", cut to the full still and hold the paused packing hand clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): None.
+
+S11 — The request under the request / part 2
+SOURCE: script.txt paragraph 6 | Story function: conflict
+PURPOSE: Give Nell the right to open her own door.
+NARRATION: Nell remembers those visits too. She is not trying to remove her mother from her life. She wants to be the person who opens the door this time. She wants to offer something without finding that Mara has already paid for it.
+IMAGE: Workshop medium-wide of Nell in navy and a brown apron standing inside her entrance beside the prepared dinner table. A useful old decorative lamp glows on a shelf. Warm practical light outlines the waiting chair; the doorway is clear, with no arriving helper yet.
+EDIT: At "Nell remembers those visits too. She is...", cut to this still. Begin on the full composition, then make one restrained crop toward the clear doorway and prepared table; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S12 — A shorter list / part 1
+SOURCE: script.txt paragraph 7 | Story function: decision
+PURPOSE: Turn permission into one specific accepted gift.
+NARRATION: Mara looks at the packing list. Leaving everything behind would be a performance of its own, so she asks a smaller question: would Nell like the plum preserve they both enjoy? Nell would. Mara packs one jar and leaves the plates in the cupboard.
+IMAGE: Overhead of Mara's open bag containing one jar of plum preserve beside a shortened packing list. Her plum cuff rests next to the jar; unused plates stay in the cupboard behind. Soft kitchen daylight makes glass, fabric and crossed-off list items distinct.
+EDIT: At "Mara looks at the packing list. Leaving...", cut to this still. Begin on the full composition, then make one restrained crop toward the single preserve jar; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S13 — A shorter list / part 2
+SOURCE: script.txt paragraph 7 | Story function: decision
+PURPOSE: Show restraint continuing after the phone call.
+NARRATION: This does not turn three centuries of habit into a solved problem. On the train, she drafts a suggestion about the workshop sign. She saves it rather than sending it. She can ask about the sign after she has seen what Nell chose.
+IMAGE: Train-window medium close-up of Mara in her plum cardigan holding a phone with an unsent workshop-sign suggestion. The jar rests safely in her bag. Diffuse daylight through glass shapes the glossy head; focus on the draft and the unpressed send control.
+EDIT: At "This does not turn three centuries of...", cut to this still. Begin on the full composition, then make one restrained crop toward the unsent suggestion; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): DRAFT / NOT SENT
+
+S14 — Arriving at the right time / part 1
+SOURCE: script.txt paragraph 8 | Story function: consequence
+PURPOSE: Let Nell's chosen space stand as it is.
+NARRATION: She reaches the workshop at the time printed on the card. The sign is a little crooked. The room is full of chairs that share no obvious style, because Nell's customers have wanted different things. Mara recognizes the shape of a childhood stool in one corner.
+IMAGE: Eye-level wide inside Nell's warm furniture workshop as Mara in plum arrives at the doorway. Nell in navy and brown apron stands beside varied chairs; a slightly crooked sign and childhood stool remain visible. Window and lamp light give the timber weight and distinct grain.
+EDIT: At "She reaches the workshop at the time...", cut to this still. Begin on the full composition, then make one restrained crop toward the crooked sign and varied chairs; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S15 — Arriving at the right time / part 2
+SOURCE: script.txt paragraph 8 | Story function: consequence
+PURPOSE: Give Mara something new to learn from her daughter.
+NARRATION: Then she finds a cabinet unlike anything Nell has made before. She asks about the hinges. Nell explains a method Mara has never seen. The conversation lasts longer than the explanation needs to. Mara is learning something from her daughter and has remembered to let her finish.
+IMAGE: Close over Mara's plum-clad shoulder toward Nell's navy sleeve and hand indicating an unusual cabinet hinge. The wooden cabinet is fully supported on the workshop floor. Warm bench-lamp light sharpens the hinge and natural hand contact; Mara's hands remain still and listening.
+EDIT: At "Then she finds a cabinet unlike anything...", cut to the full still and hold the cabinet hinge clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): None.
+
+S16 — An ordinary imperfect dinner / part 1
+SOURCE: script.txt paragraph 9 | Story function: payoff
+PURPOSE: Show useful care following a request.
+NARRATION: The dinner is good. One dish arrives late. Mara starts to stand, then asks whether Nell wants help. Nell gives her the bread to slice. The request matters more than the task. There is room for useful care here, without ownership of the evening.
+IMAGE: Medium table view of Mara in plum slicing bread while Nell in navy and a brown apron remains the host beside the meal. Four place settings and restrained guest silhouettes supply scale. Warm pendant light emphasizes bread, knife and board; no reaching into another person's task.
+EDIT: At "The dinner is good. One dish arrives...", cut to this still. Begin on the full composition, then make one restrained crop toward the requested bread-slicing task; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S17 — An ordinary imperfect dinner / part 2
+SOURCE: script.txt paragraph 9 | Story function: payoff
+PURPOSE: Release tension with the single-candle birthday ritual.
+NARRATION: When the birthday plates are cleared, Nell produces a candle and apologizes for having only one. Mara says it is enough. Nobody tries to fit three hundred and thirty-two candles on a cake. Certain customs improve when people are allowed to edit them.
+IMAGE: Close tabletop still of a modest cake carrying one candle among cleared dinner plates. Mara's plum cuff and Nell's navy cuff rest at opposite edges. Warm candle and pendant light retain readable cake texture and hands; avoid hundreds of candles or spectacle.
+EDIT: At "When the birthday plates are cleared, Nell...", cut to the full still and hold the one candle clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): ONE IS ENOUGH
+
+S18 — The signature remains / part 1
+SOURCE: script.txt paragraph 10 | Story function: return
+PURPOSE: Return the central correction with its new meaning.
+NARRATION: Here is the card again. The crossed-out sentence still shows. Nell has not stopped being Mara's daughter. Mara has not been asked to stop caring. The new arrangement is smaller and harder: ask what is wanted, then leave room for the answer.
+IMAGE: Match the opening card's close angle, now with the lightly crossed-out approval line and replacement both unobstructed beside the preserve jar. Warm apartment lamplight gives soft paper shadows. Keep the signature and correction sharp together, with no added celebratory slogan.
+EDIT: At "Here is the card again. The crossed-out...", cut to the full still and hold the card correction and signature clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): I WOULD LIKE YOU TO SEE IT
+
+S19 — The signature remains / part 2
+SOURCE: script.txt paragraph 10 | Story function: return
+PURPOSE: Record Nell's chosen name rather than improve it.
+NARRATION: Mara takes the card home and places it beside the family tree. She adds Nell's workshop to the pencil notes. This time, she uses the name written on the sign, even though she can still think of a better one.
+IMAGE: Close view of Mara's plum-cuffed hand adding Nell's workshop name to the cupboard-door family tree using a photograph of the crooked sign as reference. Warm domestic light reveals graphite and aged timber; focus on the new entry without inventing a workshop name in the image.
+EDIT: At "Mara takes the card home and places...", cut to this still. Begin on the full composition, then make one restrained crop toward the new family-tree note; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): Typeset the workshop name only after the prop name is locked; use one identical name on sign, photograph and tree.
+
+S20 — A reason to visit / part 1
+SOURCE: script.txt paragraph 11 | Story function: close
+PURPOSE: Offer a reason to visit beyond duty or emergencies.
+NARRATION: A longer life has given these two women many chances to make the same mistake. It has also given them another evening to try something else. Before Mara left the workshop, Nell invited her back when the next cabinet was finished.
+IMAGE: Warm workshop still of Nell in navy and brown apron beside an unfinished second cabinet and the guest chair. A small invitation note lies on the bench; the crooked sign remains in depth. Side-window light illuminates fresh timber, suggesting an ordinary future visit rather than a crisis.
+EDIT: At "A longer life has given these two...", cut to this still. Begin on the full composition, then make one restrained crop toward the next cabinet; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S21 — A reason to visit / part 2
+SOURCE: script.txt paragraph 11 | Story function: close
+PURPOSE: Close on another agreed visit and the enduring relationship.
+NARRATION: There is no birthday attached, no emergency to solve, and no job waiting for her. Now Mara writes the date down. Three hundred years into being a daughter, Nell has made an ordinary invitation feel new. What family habit would you hope to outgrow if you had that much time?
+IMAGE: Overhead of Mara's home calendar beside the birthday card signed by her three-hundred-year-old daughter. Her plum cuff holds a pen at an agreed visit date. Hopeful window light falls across both papers; keep the date ordinary and the signature clearly dominant.
+EDIT: At "There is no birthday attached, no emergency...", cut to the full still and hold the calendar beside daughter signature clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): What family habit would you hope to outgrow if you had that much time?
+
+END COPY-READY SCENE HANDOFF
+
+YT-VIRAL RESEARCH BASIS
+Public listing snapshot: December 7, 2026. Sample: 30 latest listed DUST videos and 30 latest listed What If videos. Approximate sampled medians: DUST 154,000 views; What If 380,000 views. Each multiple below is displayed views divided by that same channel's sample median; rounded public counts and unequal upload ages limit comparisons. These are adjacent formats, not tested matches for this channel.
+1. If All Humans Vanished, How Long Until Earth Erased Every Trace Of Us? — What If — about 7.11x; title formula: The Question. https://www.youtube.com/watch?v=Y7uddd-OtwU
+2. Planet | Sci-Fi Short Film | DUST — DUST — about 6.12x; title formula: Unclassified. https://www.youtube.com/watch?v=5ex-TziGcfA
+3. 096 | Sci-Fi Short Film | DUST — DUST — about 4.51x; title formula: Unclassified. https://www.youtube.com/watch?v=iQ5gf8iVsJ4
+4. Why it’s impossible to go above and below the Solar System — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=lEXocAzb4Ck
+5. What If Earth Became a Type III Civilization? — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=VGLSPU8lprc
+Ranks 4 and 5 tie at the precision of the displayed counts. Formula labels are title-pattern judgments, not explanations of why the videos performed. Unclassified means the tool found no matching formula; it does not mean the title lacks a creative structure.
+One shared observable structure: a single speculative subject or curiosity thread in the packaging. Listings do not establish common scene structure, editing rhythm, CTR or viewer retention. The feasible adaptation here is one ordinary artifact, one impossible rule and one human cost, followed to the existing character choice. Use the scene priorities above as tests of that creative approach.
+Full method, linked sample, saved-evidence paths and limitations: ../EDIT_RESEARCH.md.
+
+COPY-READY IMAGE REQUEST TEMPLATE
+```text
+Create one image for [SCENE ID]. Apply the IMAGE STYLE block, the named character/outfit/prop locks, and this scene's IMAGE brief. Produce one fixed 16:9 still. Leave exact document/screen text for editable overlays in post. Use the NARRATION for context only; do not put narration or EDIT camera instructions into the picture.
+```
+ship it, or change it?

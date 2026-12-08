@@ -1,0 +1,246 @@
+The Apartment Came With Every Conversation Ever Spoken Inside
+EDIT SCRIPT / IMAGE SCENE PLAN
+Episode 12 | World: ROOM | Source: script.txt | Prepared: December 7, 2026
+
+SCOPE AND TIMING
+23 visual scenes. The complete 969-word source narration is retained in its original order.
+This is a text-anchored visual edit plan. No voiceover, footage, SRT, VTT or aligned transcript was supplied in these folders. Scene numbers and paragraph references are editorial anchors, not audio timecodes. Align each exact narration passage to the final voiceover before cutting or exporting.
+yt-edit: timed DEAD / FILLER / REPEAT detection was not run because these are untimed authored scripts. No dead-air duration, speech-cut percentage, retake finding or measured final runtime is claimed. Retain natural breaths and deliberate reveal pauses when aligning real audio; do not cut a visual hold merely because no words are spoken.
+
+STORY
+A lease gives June access to an apartment's entire spoken history. A useful repair recording leads into her new neighbor's private argument, forcing June to decide what an included feature entitles her to hear.
+
+SCENES TO PRIORITIZE FOR CURIOSITY AND SHARING
+These selections are editorial hypotheses, not measured retention results or guaranteed viral scenes.
+Hook reading: The Direct Address + The Question; the public-research application is a story hypothesis, not a promise of virality.
+- S01 — Opening hook: An ordinary lease includes an impossible household history feature.
+- S04 — Shareable reveal: The useful repair ends, but a private sentence continues; one extra moment changes the feature's meaning.
+- S17 — Emotional payoff: June leaves Ada's silence with Ada instead of filling it through surveillance.
+- S21 — Closing payoff: A revised checkbox makes the chosen boundary visible while the history still exists.
+Contiguous highlight candidate: S02 through S05. A complete early turn from useful repair instructions to an accidentally heard private sentence and recognition of the neighbor. It opens the story's question without fabricating its answer.
+Excerpt length must be measured after audio alignment. Keep necessary rule, agency and outcome context; a highlighted passage is not automatically a finished standalone Short.
+
+EDITORIAL DECISIONS
+- Start with the lease checkbox and a practical repair; the cupboard opening is an early payoff that makes access useful before it becomes intrusive.
+- Let the terminal advancing past the repair bookmark supply the tension. Cut from the paused STOP hand to the recognizable threshold and shelf pin without revealing a manufactured flashback.
+- Keep the rewind option available during June's choice, then move the visual center from screen to neighbors. Match the opening lease at the narrower checkbox and end with the terminal dark, not erased.
+
+IMAGE STYLE AND CONTINUITY
+Use this shared style block plus the relevant character/prop locks below and the individual scene IMAGE brief. The IMAGE field describes a still; EDIT describes later editorial work. OVERLAY text is added separately after generation.
+Create one finished 16:9 cinematic 3D documentary reconstruction still. People are pale off-white glossy faceless mannequins with natural proportions, elongated oval heads, subtle molded contours, no visible eyes, mouth or hair, plausible hands and no exposed toy joints. Use textured matte fabric, grounded real-scale sets and props, contact shadows, controlled plastic reflections, motivated window or practical light, deep readable shadows and intentional photographic depth. Use age-appropriate proportions when the scene explicitly includes a child. For object inserts and diagrams omit irrelevant people. Render one fixed visible moment, not a collage or a camera move. Keep the scene's specific outfit, object and geography. Leave document faces and screen areas clean for exact editable type in post; do not bake captions, logos, watermarks or guessed small print into the image.
+Visual references: ../../reference-assets/ImageGenerationStyle.md and ../../reference-assets/MANNEQUIN.md. These documents and their reference stills define the look; attach selected actual references when generating. No reference image inspection or generated-image approval is implied by this text plan.
+- June wears the source-specified olive overshirt; Ada wears rust clothing. Keep the same small kitchen, stuck cupboard beside the sink, terminal, landing and shelf pin. June has moved in alone; Ada lives upstairs and previously occupied this apartment.
+- Rooms preserve speech audio only, organized by room/date/time. No images, mind-reading, emotion labels, voice isolation or semantic search. The original room boundaries govern historical recordings; do not show haunting figures or a visual recording of Ada's argument.
+- The maintenance bookmark has an original start and a newly penciled end. Exact clock values are not supplied in narration: select and lock consistent prop timestamps during production rather than inventing audio alignment here.
+- General history can be switched off as an interface service, not erased from the room. Keep maintenance bookmarks available. The amended lease narrows default access; it does not physically delete forty years of speech.
+- Show only approved short transcribed fragments of the private sentence, typeset separately. Do not add an actual recorded Ada voice, invented full argument or historical images.
+- Keep framing consistent with the 16:9 delivery default. Use character/outfit references for related scenes; repeat the named character lock when sending each separate image request.
+- For any depicted past event, identify an illustrative reconstruction clearly. Do not turn a factual note, room audio trace, personal memory or dream into authenticated real-world footage.
+- One primary image per scene is listed below. Where EDIT calls for an internal close view, derive a clean crop from adequate source resolution or generate a matching insert from the same IMAGE brief and continuity locks.
+- Change crop or editable emphasis at the narrated discovery so a long passage need not remain visually static. Do not invent a camera orbit or a new viewpoint from a single flat image.
+- Keep the opening label A fictional case from The Else Archive readable. This plan adds no new spoken dialogue, music, sound effects or narration.
+
+BEGIN COPY-READY SCENE HANDOFF
+
+S01 — History included / part 1
+SOURCE: script.txt paragraph 1 | Story function: hook
+PURPOSE: Show the impossible household feature as a lease term.
+NARRATION: If your apartment remembered every conversation, where would you stop listening? June found that point while trying to fix a cupboard. In this world, rooms keep the speech spoken inside them. The past can be replayed. It cannot be rubbed out. June's lease called this a household feature.
+IMAGE: Macro of June's fictional lease beside a key on a textured kitchen counter. One checkbox promises included history audio; a small terminal is out of focus near the cupboard. A practical desk lamp lights the paper; leave clear margin for the fictional-case label and ROOM identifier.
+EDIT: At "If your apartment remembered every conversation, where...", cut to the full still and hold the history-audio checkbox clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): A fictional case from The Else Archive; HISTORY AUDIO: INCLUDED
+
+S02 — A useful reason to listen / part 1
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Give June an ordinary reason to use the system.
+NARRATION: Follow the bookmark marked kitchen cupboard, and the problem begins with something genuinely useful. June has moved in alone. The cupboard beside the sink will not open, and her pans are waiting on the floor. The landlord has left a date and time for an old repair explanation.
+IMAGE: Kitchen medium-wide of June in an olive overshirt kneeling at the stuck cupboard beside the sink, pans on the floor. A handwritten maintenance bookmark lies near the terminal. Window daylight reveals worn timber and steel; frame the hand, cupboard and useful card in one readable composition.
+EDIT: At "Follow the bookmark marked kitchen cupboard, and...", cut to this still. Begin on the full composition, then make one restrained crop toward the cupboard latch and bookmark; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S03 — A useful reason to listen / part 2
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Deliver an early practical benefit.
+NARRATION: This is how the previous tenant learned to lift the latch before pulling. June selects the kitchen, enters the timestamp, and hears a patient voice describe the trick. The cupboard opens. For a moment, the impossible feature has justified itself.
+IMAGE: Close view of June's olive-cuffed hand lifting the cupboard latch while the terminal beside it shows the kitchen maintenance bookmark. Stacked pans are visible below. Soft kitchen daylight keeps hand contact and the latch mechanism sharp, without displaying any historical video.
+EDIT: At "This is how the previous tenant learned...", cut to this still. Begin on the full composition, then make one restrained crop toward the latch lifted correctly; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): KITCHEN / MAINTENANCE BOOKMARK
+
+S04 — The next sentence / part 1
+SOURCE: script.txt paragraph 3 | Story function: discovery
+PURPOSE: Cross from useful instructions into private speech.
+NARRATION: She leaves the playback running while she stacks the pans. The repair voice stops. Another voice begins, thinner and closer to the wall. Someone says she cannot keep doing this. Then comes a pause, followed by a sentence about wishing a person had never moved in.
+IMAGE: Terminal close-up with playback advanced past the maintenance mark; June's glossy hand pauses above STOP. The kitchen cupboard stands open in the background. Cool screen light and warm kitchen fill separate interface and hand; use abstract audio bands rather than a visualized historical scene.
+EDIT: At "She leaves the playback running while she...", cut to the full still and hold the hand above STOP clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): Short transcript fragment only: cannot keep doing this
+
+S05 — The next sentence / part 2
+SOURCE: script.txt paragraph 3 | Story function: discovery
+PURPOSE: Make recognition personal without replaying the past as video.
+NARRATION: June reaches for the terminal. Before she touches it, she recognizes the speaker. Ada, the woman upstairs, had carried a box up these stairs that morning. She had lived in this apartment before June. She had even recommended it.
+IMAGE: Present-day doorway medium still of Ada in rust clothing beside a carried moving box, with June's olive sleeve at the edge. Use a small editorial label for the same-morning recollection. Soft stairwell daylight shapes both figures; keep the box and doorway sharp, no ghost effect.
+EDIT: At "June reaches for the terminal. Before she...", cut to this still. Begin on the full composition, then make one restrained crop toward the Ada's carried box; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): EARLIER THAT MORNING
+
+S06 — What the index can tell / part 1
+SOURCE: script.txt paragraph 4 | Story function: explanation
+PURPOSE: Define exactly what the index can and cannot reveal.
+NARRATION: The terminal offers no explanation. It sorts by room and time, not by secret. Choose a minute, and every voice within that room plays together, including interruptions. The kitchen cannot supply a picture of who stood there. It cannot repeat a thought nobody spoke.
+IMAGE: Clean dark documentary diagram: one room outline beside a dated audio timeline with overlapping white voice bands. Small images and thoughts icons are crossed out in restrained red. No mannequin is needed. Flat readable graphic lighting and generous spacing keep room, time and overlapping speech distinct.
+EDIT: At "The terminal offers no explanation. It sorts...", cut to the full still and hold the overlapping audio bands clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): ROOM + DATE + TIME / AUDIO ONLY
+
+S07 — What the index can tell / part 2
+SOURCE: script.txt paragraph 4 | Story function: explanation
+PURPOSE: Make forty years searchable only by date, not certainty.
+NARRATION: It cannot tell June whether the sentence was fair. There are forty years in the index because the building is forty years old. Every conversation survives somewhere in those dates. Knowing which one to play remains the listener's work.
+IMAGE: Close oblique view of the terminal's forty-year date index beside the building's original room-boundary plan. June's olive cuff rests below the controls. Monitor light keeps dates and the current room selection readable; no secret-search box, guilt meter or single-speaker filter.
+EDIT: At "It cannot tell June whether the sentence...", cut to this still. Begin on the full composition, then make one restrained crop toward the forty-year date index; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): THE INDEX CANNOT TELL WHETHER A SENTENCE WAS FAIR
+
+S08 — The paper that helped her find it / part 1
+SOURCE: script.txt paragraph 5 | Story function: discovery
+PURPOSE: Fix the small omission that enabled accidental listening.
+NARRATION: The bookmark itself is a handwritten card, copied by the landlord from an earlier tenant's repair notes. It identifies the start of the explanation and says nothing about when to stop. June adds that missing end time in pencil.
+IMAGE: Overhead macro of June's olive-cuffed hand penciling an instruction end mark onto the existing maintenance bookmark. The shelf cupboard and terminal remain softly beyond. Warm counter light reveals paper wear; keep the original start and new end beside one another as editable, consistent prop fields.
+EDIT: At "The bookmark itself is a handwritten card...", cut to this still. Begin on the full composition, then make one restrained crop toward the new end mark; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): END OF INSTRUCTIONS
+
+S09 — The paper that helped her find it / part 2
+SOURCE: script.txt paragraph 5 | Story function: discovery
+PURPOSE: Preserve practical knowledge without selling the private continuation.
+NARRATION: Someone using the cupboard after her could now hear only what they came for. It is a modest repair to the instructions, not a solution to the whole room. She can preserve a useful piece of knowledge without packaging the voice after it as another household amenity.
+IMAGE: Close still of the revised maintenance card tucked beside the cupboard's working latch. The terminal's general date index is closed. Window light gives warm wood and matte paper clear texture; focus on the small penciled boundary rather than implying the room itself has been repaired.
+EDIT: At "Someone using the cupboard after her could...", cut to the full still and hold the bounded repair bookmark clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): None.
+
+S10 — A new distance / part 1
+SOURCE: script.txt paragraph 6 | Story function: consequence
+PURPOSE: Show a new distance at the threshold.
+NARRATION: That evening, Ada knocks with a missing shelf pin. June thanks her without asking her in. Ada notices the terminal glowing behind her. She leaves the pin on the threshold. Neither woman has accused the other of anything, but an awkward space has appeared between them.
+IMAGE: Eye-level doorway two-shot: Ada in rust places a small metal shelf pin on the threshold while June in olive holds the door partly open. The glowing terminal is visible behind June. A practical landing light leaves the gap between them clear; keep the pin sharp.
+EDIT: At "That evening, Ada knocks with a missing...", cut to the full still and hold the shelf pin on the threshold clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): None.
+
+S11 — A new distance / part 2
+SOURCE: script.txt paragraph 6 | Story function: consequence
+PURPOSE: Separate knowing a sentence from knowing its context.
+NARRATION: June now knows a private sentence and does not know its subject. Ada knows only that the new tenant has inherited the room. The lease has transferred access cleanly. The people are having more difficulty.
+IMAGE: Medium view from the landing toward June's partly open kitchen door after Ada has stepped away. June in olive stands beside the shelf pin and lease, with the terminal in depth. Subdued hall light emphasizes the threshold gap; no image reveals the private sentence's subject.
+EDIT: At "June now knows a private sentence and...", cut to this still. Begin on the full composition, then make one restrained crop toward the gap in the doorway; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S12 — The easy investigation / part 1
+SOURCE: script.txt paragraph 7 | Story function: choice_setup
+PURPOSE: Keep the easy investigation available as a real choice.
+NARRATION: June can settle the mystery by going backward. The terminal is already at the right date. A few earlier minutes might identify the person Ada meant. A few later minutes might explain everything. There is no lock on this part of the history.
+IMAGE: Extreme close-up of June's hand hovering over the terminal's rewind control at the private date. The metal shelf pin lies beside the keyboard. Screen light outlines her olive cuff; focus on the unpressed control, with no lock, warning or external rule preventing use.
+EDIT: At "June can settle the mystery by going...", cut to the full still and hold the unpressed rewind control clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): None.
+
+S13 — The easy investigation / part 2
+SOURCE: script.txt paragraph 7 | Story function: choice_setup
+PURPOSE: Distinguish permitted access from a relationship decision.
+NARRATION: The access clause is broad, and June has signed it. She reads the clause again. It describes what the equipment will let her do. It says nothing about how she will stand beside Ada in the stairwell afterward.
+IMAGE: Overhead lease insert showing the broad historical-access clause beside the shelf pin and terminal edge. June's olive-cuffed hand rests on the paper rather than the controls. A warm counter lamp keeps the clause readable; no legal citation or invented prohibition decides for her.
+EDIT: At "The access clause is broad, and June...", cut to this still. Begin on the full composition, then make one restrained crop toward the historical-access clause; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): ACCESS IS AVAILABLE
+
+S14 — Useful voices, exposed lives / part 1
+SOURCE: script.txt paragraph 8 | Story function: widening
+PURPOSE: Acknowledge why the system remains attractive.
+NARRATION: The maintenance bookmarks explain why people want the system. Someone once spoke the paint mixture aloud. Someone taught a child how to turn off the water. Instructions outlive the person who remembers where the stopcock is.
+IMAGE: Still of three practical maintenance cards for paint mixture, water shutoff and cupboard repair arranged on the kitchen counter. The sink and cupboard give context behind. Neutral window light exposes paper and metal textures; focus on useful instructions without replaying private speakers.
+EDIT: At "The maintenance bookmarks explain why people want...", cut to this still. Begin on the full composition, then make one restrained crop toward the maintenance bookmark cards; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): MAINTENANCE KNOWLEDGE
+
+S15 — Useful voices, exposed lives / part 2
+SOURCE: script.txt paragraph 8 | Story function: widening
+PURPOSE: Show useful and private speech sharing the same index.
+NARRATION: But the same dates contain arguments, apologies, and a visitor asking for help. There is no special drawer for the parts future tenants deserve. Residents can write private messages or step outside to talk. They cannot arrange an entire life around leaving no spoken trace at home.
+IMAGE: Dark graphic still of one date timeline containing ordinary maintenance markers among unplayed audio intervals, beside simple writing and outdoor-conversation icons. Restrained white and red on charcoal, no reenacted argument. Keep the unplayed intervals plain rather than labeling them as classified secrets.
+EDIT: At "But the same dates contain arguments, apologies...", cut to the full still and hold the shared timeline clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): USEFUL INSTRUCTIONS / PRIVATE LIVES
+
+S16 — An honest disclosure / part 1
+SOURCE: script.txt paragraph 9 | Story function: decision
+PURPOSE: Move the choice from recording controls to honest disclosure.
+NARRATION: The next morning, June takes the shelf pin upstairs. She tells Ada about the cupboard recording and the sentence after it. She tells her exactly where she stopped. She does not ask for the rest of the argument.
+IMAGE: Landing medium two-shot: June in olive offers the shelf pin and a handwritten timestamp to Ada in rust. There is no playback device between them. Soft stairwell light falls on their hands and the paper; maintain a respectful gap and the same apartment doorway in depth.
+EDIT: At "The next morning, June takes the shelf...", cut to this still. Begin on the full composition, then make one restrained crop toward the timestamp offered beside shelf pin; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S17 — An honest disclosure / part 2
+SOURCE: script.txt paragraph 9 | Story function: decision
+PURPOSE: Let Ada retain the silence and the context.
+NARRATION: Ada sits down on the stair and checks the date June has written. She recognizes it. For a while she says nothing. June can fill that silence with an investigation downstairs, or she can leave it with the person whose silence it is. She waits.
+IMAGE: Static medium still of Ada in rust seated on a stair with the written date in her hands; June in olive waits nearby without reaching toward her. A practical landing light leaves both figures readable. Focus on the paper and open space between them, with no terminal visible.
+EDIT: At "Ada sits down on the stair and...", cut to the full still and hold the Ada's held timestamp clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): None.
+
+S18 — Ada chooses the context / part 1
+SOURCE: script.txt paragraph 10 | Story function: answer
+PURPOSE: Allow context to arrive through Ada's chosen telling.
+NARRATION: Ada explains that her younger sister had stayed in the apartment during a separation. Ada had needed her own space and had been ashamed of needing it. The sentence was hers. So was the care that came before and after it.
+IMAGE: Eye-level landing two-shot of Ada in rust holding the folded timestamp while June in olive listens with her hands still. The shelf pin lies on a small board beside them. Gentle daylight from a stairwell window gives natural fabric texture; no historical flashback intrudes.
+EDIT: At "Ada explains that her younger sister had...", cut to the full still and hold the Ada holding the folded note clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): None.
+
+S19 — Ada chooses the context / part 2
+SOURCE: script.txt paragraph 10 | Story function: answer
+PURPOSE: Restore a useful exchange between neighbors.
+NARRATION: She does not invite June to replay those months. Instead, she asks if the cupboard is working. June says it is. Ada shows her how the spare pin fits the shelf. The explanation arrives in a conversation between neighbors, with room for Ada to stop.
+IMAGE: Close view of Ada's rust-cuffed hand demonstrating how the metal pin fits a spare shelf board, with June's olive-cuffed hand holding the board steady. Soft landing daylight defines the wood and metal contact; keep the timestamp folded and secondary in June's other hand.
+EDIT: At "She does not invite June to replay...", cut to this still. Begin on the full composition, then make one restrained crop toward the pin fitting the board; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S20 — A different checkbox / part 1
+SOURCE: script.txt paragraph 11 | Story function: payoff
+PURPOSE: Keep maintenance available while narrowing the default service.
+NARRATION: June asks the landlord for a narrower service setting. Maintenance bookmarks stay available. General history playback will require a separate request. It is an inconvenience she can reverse, not a machine that makes her virtuous. All forty years remain in the rooms.
+IMAGE: Countertop still of June's lease amendment beside the revised maintenance card and a dark terminal. Olive-cuffed hands hold the page flat. A desk lamp makes the two service options readable together; show no deleted archive icon or physically erased timeline.
+EDIT: At "June asks the landlord for a narrower...", cut to this still. Begin on the full composition, then make one restrained crop toward the two service settings; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): MAINTENANCE BOOKMARKS: AVAILABLE / GENERAL HISTORY PLAYBACK: OFF BY REQUEST
+
+S21 — A different checkbox / part 2
+SOURCE: script.txt paragraph 11 | Story function: payoff
+PURPOSE: Pay off the opening checkbox with a chosen boundary.
+NARRATION: Ada knows that. June knows it too. Here is the changed lease: history playback is no longer included by default. The box that once promised everything now records a boundary June has chosen, with no guarantee anyone else will choose it after her.
+IMAGE: Match the opening lease macro: the key and paper remain in the same composition, now with the history-playback amendment clearly attached. June's olive cuff is at the bottom edge. Warm light sharpens the changed checkbox; the terminal and cupboard stay softly recognizable behind.
+EDIT: At "Ada knows that. June knows it too...", cut to the full still and hold the amended checkbox clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): GENERAL HISTORY PLAYBACK: OFF BY REQUEST
+
+S22 — The room is still listening / part 1
+SOURCE: script.txt paragraph 12 | Story function: close
+PURPOSE: Let a new ordinary conversation enter the same imperfect world.
+NARRATION: When Ada next brings something downstairs, June opens the door wider. They talk about a shelf, then about where to buy bread. Their voices join the history of apartment 4B. Somewhere in its future, another tenant may be able to listen.
+IMAGE: Warm kitchen medium-wide of June in olive and Ada in rust sitting near the repaired cupboard with bread and the fitted shelf. The terminal is dark beside them. Window light softens the room; open doorway and relaxed hand positions replace the earlier guarded threshold.
+EDIT: At "When Ada next brings something downstairs, June...", cut to this still. Begin on the full composition, then make one restrained crop toward the welcoming kitchen table; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S23 — The room is still listening / part 2
+SOURCE: script.txt paragraph 12 | Story function: close
+PURPOSE: Close with neighborly care rather than an erased past.
+NARRATION: The terminal stays dark beside the cupboard. June cannot give the room a better memory. She can give her neighbor a better afternoon. If you inherited this apartment, which part of its history would you choose to leave unheard?
+IMAGE: Close still of the dark terminal beside the working cupboard and securely fitted shelf pin. Two cups and a bread bag sit softly in the kitchen background. Warm daylight makes the pin and latch readable; reserve a quiet margin for the final question without adding a final playback.
+EDIT: At "The terminal stays dark beside the cupboard...", cut to the full still and hold the fitted shelf pin clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): Which part of its history would you choose to leave unheard?
+
+END COPY-READY SCENE HANDOFF
+
+YT-VIRAL RESEARCH BASIS
+Public listing snapshot: December 7, 2026. Sample: 30 latest listed DUST videos and 30 latest listed What If videos. Approximate sampled medians: DUST 154,000 views; What If 380,000 views. Each multiple below is displayed views divided by that same channel's sample median; rounded public counts and unequal upload ages limit comparisons. These are adjacent formats, not tested matches for this channel.
+1. If All Humans Vanished, How Long Until Earth Erased Every Trace Of Us? — What If — about 7.11x; title formula: The Question. https://www.youtube.com/watch?v=Y7uddd-OtwU
+2. Planet | Sci-Fi Short Film | DUST — DUST — about 6.12x; title formula: Unclassified. https://www.youtube.com/watch?v=5ex-TziGcfA
+3. 096 | Sci-Fi Short Film | DUST — DUST — about 4.51x; title formula: Unclassified. https://www.youtube.com/watch?v=iQ5gf8iVsJ4
+4. Why it’s impossible to go above and below the Solar System — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=lEXocAzb4Ck
+5. What If Earth Became a Type III Civilization? — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=VGLSPU8lprc
+Ranks 4 and 5 tie at the precision of the displayed counts. Formula labels are title-pattern judgments, not explanations of why the videos performed. Unclassified means the tool found no matching formula; it does not mean the title lacks a creative structure.
+One shared observable structure: a single speculative subject or curiosity thread in the packaging. Listings do not establish common scene structure, editing rhythm, CTR or viewer retention. The feasible adaptation here is one ordinary artifact, one impossible rule and one human cost, followed to the existing character choice. Use the scene priorities above as tests of that creative approach.
+Full method, linked sample, saved-evidence paths and limitations: ../EDIT_RESEARCH.md.
+
+COPY-READY IMAGE REQUEST TEMPLATE
+```text
+Create one image for [SCENE ID]. Apply the IMAGE STYLE block, the named character/outfit/prop locks, and this scene's IMAGE brief. Produce one fixed 16:9 still. Leave exact document/screen text for editable overlays in post. Use the NARRATION for context only; do not put narration or EDIT camera instructions into the picture.
+```
+ship it, or change it?

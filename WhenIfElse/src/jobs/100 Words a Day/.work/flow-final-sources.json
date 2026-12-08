@@ -1,0 +1,131 @@
+{
+  "project_url": "https://flow.google.com/project/f9ca6bcf-111c-4235-95c5-469088b473a6",
+  "sources": [
+    {
+      "file": "1.jpg",
+      "source": "C:\\Users\\Administrator\\AppData\\Local\\flow-mcp\\output\\100WordsADay-MissingOpening\\scene-01.jpeg",
+      "download_quality": "upscaled"
+    },
+    {
+      "file": "2.jpg",
+      "source": "C:\\Users\\Administrator\\AppData\\Local\\flow-mcp\\output\\100WordsADay-SceneAnchor\\scene-01.jpeg",
+      "download_quality": "upscaled"
+    },
+    {
+      "file": "3.jpg",
+      "source": "C:\\Users\\Administrator\\AppData\\Local\\flow-mcp\\output\\100WordsADay-UpscaledRecovery\\clip-02.jpeg",
+      "download_quality": "upscaled"
+    },
+    {
+      "file": "4.jpg",
+      "source": "C:\\Users\\Administrator\\AppData\\Local\\flow-mcp\\output\\100WordsADay-UpscaledRecovery\\clip-03.jpeg",
+      "download_quality": "upscaled"
+    },
+    {
+      "file": "5.jpg",
+      "source": "C:\\Users\\Administrator\\AppData\\Local\\flow-mcp\\output\\100WordsADay-UpscaledRecovery\\clip-04.jpeg",
+      "download_quality": "upscaled"
+    },
+    {
+      "file": "6.jpg",
+      "source": "C:\\Users\\Administrator\\AppData\\Local\\flow-mcp\\output\\100WordsADay-UpscaledRecovery\\clip-05.jpeg",
+      "download_quality": "upscaled"
+    },
+    {
+      "file": "7.jpg",
+      "source": "C:\\Users\\Administrator\\AppData\\Local\\flow-mcp\\output\\100WordsADay-UpscaledRecovery\\clip-06.jpeg",
+      "download_quality": "upscaled"
+    },
+    {
+      "file": "8.jpg",
+      "source": "C:\\Users\\Administrator\\AppData\\Local\\flow-mcp\\output\\100WordsADay-UpscaledRecovery\\clip-07.jpeg",
+      "download_quality": "upscaled"
+    },
+    {
+      "file": "9.jpg",
+      "source": "C:\\Users\\Administrator\\AppData\\Local\\flow-mcp\\output\\100WordsADay-UpscaledRecovery\\clip-08.jpeg",
+      "download_quality": "upscaled"
+    },
+    {
+      "file": "10.jpg",
+      "source": "C:\\Users\\Administrator\\AppData\\Local\\flow-mcp\\output\\100WordsADay-UpscaledRecovery\\clip-09.jpeg",
+      "download_quality": "upscaled"
+    },
+    {
+      "file": "11.jpg",
+      "source": "C:\\Users\\Administrator\\AppData\\Local\\flow-mcp\\output\\100WordsADay-UpscaledRecovery\\clip-10.jpeg",
+      "download_quality": "upscaled"
+    },
+    {
+      "file": "12.jpg",
+      "source": "C:\\Users\\Administrator\\AppData\\Local\\flow-mcp\\output\\100WordsADay-UpscaledRecovery\\clip-11.jpeg",
+      "download_quality": "upscaled"
+    },
+    {
+      "file": "13.jpg",
+      "source": "C:\\Users\\Administrator\\AppData\\Local\\flow-mcp\\output\\100WordsADay-UpscaledRecovery\\clip-12.jpeg",
+      "download_quality": "upscaled"
+    },
+    {
+      "file": "14.jpg",
+      "source": "C:\\Users\\Administrator\\AppData\\Local\\flow-mcp\\output\\100WordsADay-UpscaledRecovery\\clip-13.jpeg",
+      "download_quality": "upscaled"
+    },
+    {
+      "file": "15.jpg",
+      "source": "C:\\Users\\Administrator\\AppData\\Local\\flow-mcp\\output\\100WordsADay-S15-CorrectUpscale\\clip-01.jpeg",
+      "download_quality": "upscaled"
+    },
+    {
+      "file": "16.jpg",
+      "source": "C:\\Users\\Administrator\\AppData\\Local\\flow-mcp\\output\\100WordsADay-UpscaledRecovery\\clip-15.jpeg",
+      "download_quality": "upscaled"
+    },
+    {
+      "file": "17.jpg",
+      "source": "C:\\Users\\Administrator\\AppData\\Local\\flow-mcp\\output\\100WordsADay-CupInsert\\scene-01.jpeg",
+      "download_quality": "upscaled"
+    },
+    {
+      "file": "18.jpg",
+      "source": "C:\\Users\\Administrator\\AppData\\Local\\flow-mcp\\output\\100WordsADay-UpscaledRecovery\\clip-17.jpeg",
+      "download_quality": "upscaled"
+    },
+    {
+      "file": "19.jpg",
+      "source": "C:\\Users\\Administrator\\AppData\\Local\\flow-mcp\\output\\100WordsADay-UpscaledRecovery\\clip-18.jpeg",
+      "download_quality": "upscaled"
+    },
+    {
+      "file": "20.jpg",
+      "source": "C:\\Users\\Administrator\\AppData\\Local\\flow-mcp\\output\\100WordsADay-ContinuityRepairs\\scene-02.jpeg",
+      "download_quality": "upscaled"
+    }
+  ],
+  "final_repair_prompts": [
+    {
+      "scene": "S19",
+      "file": "17.jpg",
+      "prompt": "At the new modest riverside flat shown in reference one, a tighter waist-up medium view of Nina standing left of the narrow honey-brown wooden table while finishing unpacking two plain cream ceramic mugs. Her glossy right hand gently holds the handle of the second mug at tabletop height beside its identical first mug; loose brown packing paper and a partly open small cardboard box are at the table's left. The black phone lies face-up at the right, clean blank screen. Keep both mugs the same tall cream design as the packing scene in reference one, and Nina exactly as there. Background is cream plaster wall, a simple straight-backed UNUPHOLSTERED wooden dining chair and moving boxes; table shape, legs and warm worn timber match reference one. Soft early-evening window fill from left and warm practical light from right, hands and mugs in focus, tactile blue fabric, calm ordinary waiting. Use reference one to preserve THIS new flat set and reference two for character appearance only. Create ONE finished 16:9 cinematic 3D documentary reconstruction still using only the image style in the attached examples: off-white lacquered-plastic faceless mannequin hands and elongated blank oval heads, natural adult proportions, subtle molded contours, absent eyes/mouth/hair, controlled glossy reflections against realistic textured matte fabrics, grounded wood and paper, soft bounce, readable deep shadows, restrained warm domestic palette, photographic depth. Nina wears the same slate-blue woven cotton shirt with rolled cuffs, tan cotton trousers, cream shoes. Father wears charcoal wool cardigan over pale-grey cotton shirt. One fixed held moment filling canvas, clean blank phone displays and ledger writing areas for exact editable content, no lettering, captions, logos, watermarks, panels or letterbox bars.",
+      "reference_images": [
+        "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\assets\\pics\\15.jpg",
+        "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\assets\\pics\\19.jpg"
+      ]
+    },
+    {
+      "scene": "S22",
+      "file": "20.jpg",
+      "prompt": "Directly overhead TIGHT closing insert of the narrow honey-brown wooden table after tea at the new flat, matching the table, two cream teacups and brown-cover ruled notebook in the reference image. The composition includes ONLY the tabletop and small portions of Nina's blue cotton cuff at bottom left and father's charcoal wool cuff at top right with relaxed plausible glossy off-white hands. All four edges crop INSIDE the tabletop, so the whole frame is filled by wood, notebook, cups and phone. Center the open worn brown-cover ruled ledger with broad clean cream writing areas for six exact handwritten totals added later. Two used cream ceramic teacups each on a plain cream saucer hold a little remaining tea, arranged one each side of notebook. Black phone lies flat right of ledger with clean blank dark screen for long written exchange. Sharp paper grain, ruled notebook lines and warm wood, soft controlled lamplight, readable contact shadows and a quiet final composition with a clean band of wood at top for viewer question. Match cups, fabric and material finish to reference, retaining tight tabletop-only framing. Create ONE finished 16:9 cinematic 3D documentary reconstruction still using only the image style in the attached examples: off-white lacquered-plastic faceless mannequin hands and elongated blank oval heads, natural adult proportions, subtle molded contours, absent eyes/mouth/hair, controlled glossy reflections against realistic textured matte fabrics, grounded wood and paper, soft bounce, readable deep shadows, restrained warm domestic palette, photographic depth. Nina wears the same slate-blue woven cotton shirt with rolled cuffs, tan cotton trousers, cream shoes. Father wears charcoal wool cardigan over pale-grey cotton shirt. One fixed held moment filling canvas, clean blank phone displays and ledger writing areas for exact editable content, no lettering, captions, logos, watermarks, panels or letterbox bars.",
+      "reference_images": [
+        "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\assets\\pics\\19.jpg",
+        "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\assets\\pics\\1.jpg"
+      ]
+    },
+    {
+      "scene": "S19",
+      "file": "17.jpg",
+      "prompt": "Create one finished 16:9 cinematic 3D documentary OBJECT INSERT still at the new flat in the supplied reference. Frame a tight table-height close-up of exactly two plain tall cream ceramic mugs standing on the small narrow honey-brown wooden tabletop. One glossy off-white mannequin right hand with a slate-blue woven cotton cuff gently touches the nearer mug's handle, the second mug stands beside it. Only the blue sleeve, wrist and five-finger hand enter from the left; crop all bodies and heads completely out of frame. A black thin-bezel phone lies face-up right of the mugs with a clean blank dark screen. Loose brown packing paper and the edge of a small open cardboard box sit at the left. Fill foreground and middle ground with table, hands and mugs; background is a softly defocused cream plaster wall and small patches of neutral moving boxes. Use reference only for THIS flat's honey-brown worn timber, same two cream mugs, blue cotton fabric, lacquered off-white plastic hand and warm window light. Polished artificial plastic with controlled broad highlights, matte cotton weave and seams, tactile paper and glazed ceramics, realistic object scale and grounded contact shadows. Side window light from left and soft warm practical fill, sharp cups and hand contact, gentle falloff beyond. One calm held moment of finishing unpacking, one fixed viewpoint, one composition filling canvas, blank graphic surfaces for editing. No text, labels, logos, watermarks, panels or black bars."
+    }
+  ],
+  "status": "complete"
+}

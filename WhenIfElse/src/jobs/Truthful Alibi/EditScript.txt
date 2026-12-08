@@ -1,0 +1,230 @@
+He Couldn't Lie. His Alibi Still Fooled Everyone.
+EDIT SCRIPT / IMAGE SCENE PLAN
+Episode 04 | World: TRUTH | Source: script.txt | Prepared: December 7, 2026
+
+SCOPE AND TIMING
+21 visual scenes. The complete 984-word source narration is retained in its original order.
+This is a text-anchored visual edit plan. No voiceover, footage, SRT, VTT or aligned transcript was supplied in these folders. Scene numbers and paragraph references are editorial anchors, not audio timecodes. Align each exact narration passage to the final voiceover before cutting or exporting.
+yt-edit: timed DEAD / FILLER / REPEAT detection was not run because these are untimed authored scripts. No dead-air duration, speech-cut percentage, retake finding or measured final runtime is claimed. Retain natural breaths and deliberate reveal pauses when aligning real audio; do not cut a visual hold merely because no words are spoken.
+
+STORY
+An investigator's truthful interview transcript appears to clear a treasurer until its questions are placed beside a meeting-room door log.
+
+SCENES TO PRIORITIZE FOR CURIOSITY AND SHARING
+These selections are editorial hypotheses, not measured retention results or guaranteed viral scenes.
+Hook reading: The Impossible Claim / The Question: a truthful alibi can still mislead. This names a narrative device, not a proven performance cause.
+- S01 — Opening hook: An unbreakably truthful yes sits beside an unexplained absence.
+- S11 — Shareable reveal: The theft-time label collapses into an unknown when the original statement is read accurately.
+- S18 — Puzzle payoff: The same true answers fit hiding the tin inside the building.
+- S20 — Closing image: The unchanged yes becomes smaller when its question and missing interval are visible.
+Contiguous highlight candidate: S10 through S13. A continuous clue-to-hypothesis sequence: discovery time was mistaken for theft time, opening seven unaccounted minutes. For a complete standalone edit also retain the later recovery and admission; do not imply the hypothesis is proof.
+Excerpt length must be measured after audio alignment. Keep necessary rule, agency and outcome context; a highlighted passage is not automatically a finished standalone Short.
+
+EDITORIAL DECISIONS
+- Keep the three badge events beside the opening transcript. The viewer should be able to notice the seven-minute gap before Lea does.
+- Differentiate time of discovery from time of theft in every overlay. The caretaker corrects interpretation of an existing statement, rather than producing a late surprise clue.
+- Label the corridor route as a possibility until recovery and the voluntary admission corroborate it. Keep the original mistaken form attached at the end.
+
+IMAGE STYLE AND CONTINUITY
+Use this shared style block plus the relevant character/prop locks below and the individual scene IMAGE brief. The IMAGE field describes a still; EDIT describes later editorial work. OVERLAY text is added separately after generation.
+Create one finished 16:9 cinematic 3D documentary reconstruction still. People are pale off-white glossy faceless mannequins with natural proportions, elongated oval heads, subtle molded contours, no visible eyes, mouth or hair, plausible hands and no exposed toy joints. Use textured matte fabric, grounded real-scale sets and props, contact shadows, controlled plastic reflections, motivated window or practical light, deep readable shadows and intentional photographic depth. Use age-appropriate proportions when the scene explicitly includes a child. For object inserts and diagrams omit irrelevant people. Render one fixed visible moment, not a collage or a camera move. Keep the scene's specific outfit, object and geography. Leave document faces and screen areas clean for exact editable type in post; do not bake captions, logos, watermarks or guessed small print into the image.
+Visual references: ../../reference-assets/ImageGenerationStyle.md and ../../reference-assets/MANNEQUIN.md. These documents and their reference stills define the look; attach selected actual references when generating. No reference image inspection or generated-image approval is implied by this text plan.
+- Lea: glossy faceless adult mannequin in navy jacket. Owen: distinct adult in brown overshirt. Caretaker can be represented by neutral gray sleeves and a notebook. Keep the blue repair-fund tin identical.
+- Door reader covers the MEETING ROOM doorway, not the building exit. Log: 20:00 IN, 20:05 OUT, 20:12 IN. Bell: 20:15. Never assign an exact minute to moving the tin.
+- Hall geography: meeting room opens to a corridor containing office and service cupboard; exterior door lies farther along. The tin stays inside the building.
+- No one can knowingly assert a falsehood, but silence, selected truths and sincere mistakes remain. No magical truth detector, forced confession or device that certifies intention.
+- Bell is a faulty kitchen sensor, not a theft alarm. The money is intact when found behind folded tablecloths. All evidence and local interview practices are fictional.
+- Keep framing consistent with the 16:9 delivery default. Use character/outfit references for related scenes; repeat the named character lock when sending each separate image request.
+- For any depicted past event, identify an illustrative reconstruction clearly. Do not turn a factual note, room audio trace, personal memory or dream into authenticated real-world footage.
+- One primary image per scene is listed below. Where EDIT calls for an internal close view, derive a clean crop from adequate source resolution or generate a matching insert from the same IMAGE brief and continuity locks.
+- Change crop or editable emphasis at the narrated discovery so a long passage need not remain visually static. Do not invent a camera orbit or a new viewpoint from a single flat image.
+- Keep the opening label A fictional case from The Else Archive readable. This plan adds no new spoken dialogue, music, sound effects or narration.
+
+BEGIN COPY-READY SCENE HANDOFF
+
+S01 — The truthful answer / part 1
+SOURCE: script.txt paragraph 1 | Story function: hook
+PURPOSE: Pose the fair puzzle.
+NARRATION: If you knew a witness couldn't lie, which question would you stop asking? That gap let Owen leave the interview unchallenged. Nobody here can knowingly lie. Silence, sincere errors and selective answers remain possible. This transcript shows how one true moment came to stand for an entire evening.
+IMAGE: Macro interview transcript under a desk lamp, with the meeting-room badge log already visible alongside. Lea's navy cuff rests at the edge; focus on the precise question and its single-word answer.
+EDIT: Open on YES, then widen to its question and the visible log at 'entire evening'. Keep the crucial question fully legible.
+OVERLAY (editable, not generated into image): WERE YOU IN THE MEETING WHEN THE BELL RANG? YES. Opening label: A fictional case from The Else Archive.
+
+S02 — The missing tin / part 1
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Ground the missing object.
+NARRATION: The case begins at a neighborhood hall. Volunteers have collected a cash repair fund in a blue tin. During the evening meeting, a faulty kitchen sensor rings the evacuation bell. Once everyone returns, the hall's caretaker checks the office and finds the tin gone.
+IMAGE: Wide office doorway view in the neighborhood hall: caretaker's gray sleeve rests beside an empty desk position where the blue tin belongs. Meeting-room corridor in background; neutral overhead hall lighting.
+EDIT: Cut on 'neighborhood hall'; show a separate earlier tin insert, then this discovered absence. Keep the kitchen bell distinct from the missing-object imagery.
+OVERLAY (editable, not generated into image): REPAIR FUND; DISCOVERED MISSING AFTER THE BELL.
+
+S03 — The missing tin / part 2
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Plant the first error.
+NARRATION: The meeting minutes record the bell at eight fifteen. On the interview form, someone copies that time into a box headed time of theft. Lea does not cross it out. That is the first error, before Owen says anything.
+IMAGE: Overhead form and meeting minutes on Lea's desk. Her navy cuff is beside a pencil; the minutes' bell entry and copied theft-time box are both visible under a warm desk lamp.
+EDIT: Match the number from the minutes into the form on 'copies'; annotate the unsupported label as an editorial question, not a supernatural alert.
+OVERLAY (editable, not generated into image): BELL: 20:15; TIME OF THEFT: 20:15 [unsupported entry].
+
+S04 — What the room remembers / part 1
+SOURCE: script.txt paragraph 3 | Story function: evidence
+PURPOSE: Expose the interval.
+NARRATION: Owen is the volunteer treasurer. He has office access, and he attended the meeting. The room's door reader records people entering and leaving because the hall charges groups by use. It is an ordinary imperfect record of badge movements, not a machine that knows anyone's intentions. Owen's lines are simple: entered at eight, left at eight oh five, returned at eight twelve. The bell rang three minutes later.
+IMAGE: Close frontal documentary card on charcoal with three meeting-room badge entries and a separate bell row; pale white type and one restrained red bracket. No human or device display required.
+EDIT: Reveal entries in narrated order; finish with the gap bracket, keeping the bell outside the three log entries.
+OVERLAY (editable, not generated into image): MEETING ROOM: 20:00 IN / 20:05 OUT / 20:12 IN; BELL 20:15.
+
+S05 — What the room remembers / part 2
+SOURCE: script.txt paragraph 3 | Story function: evidence
+PURPOSE: Define what the log supports.
+NARRATION: Keep that small list beside the transcript. Lea had both in front of her. The log is useful within its limits. Someone might hold a door for another person. A badge could be carried through by somebody else. Here, witnesses confirm Owen used his own badge on returning. Lea marks that distinction instead of treating a device as a second kind of person who cannot lie.
+IMAGE: Oblique interview-desk insert of the badge log beside a witness note confirming Owen's return. Lea's navy sleeve and pencil are visible; clear lamp light separates raw events from witness corroboration.
+EDIT: Hold the log through its limitations; add the witness confirmation only when it is narrated. Do not turn the badge into an infallible truth symbol.
+OVERLAY (editable, not generated into image): BADGE MOVEMENT ≠ INTENTION; OWN BADGE USED ON RETURN — WITNESS CONFIRMED.
+
+S06 — The interview / part 1
+SOURCE: script.txt paragraph 4 | Story function: discovery
+PURPOSE: Keep the true answers exact.
+NARRATION: She asks whether Owen was in the meeting when the bell rang. Yes. Did anyone see him there? The chair and the person beside him. Did he take any of the repair money out of the building that evening? No.
+IMAGE: Medium two-shot across an ordinary interview desk: Lea in navy sits left, Owen in brown right, transcript between them. Neutral office window light; both hands remain relaxed and the exit is unobstructed.
+EDIT: Cut on the first question; show each question/answer as editable text in order. Keep the temporal condition attached to the first question.
+OVERLAY (editable, not generated into image): IN MEETING WHEN BELL RANG? YES. WITNESSES? CHAIR AND PERSON BESIDE HIM. TOOK REPAIR MONEY OUT OF BUILDING? NO.
+
+S07 — The interview / part 2
+SOURCE: script.txt paragraph 4 | Story function: discovery
+PURPOSE: Show the premature closure.
+NARRATION: Every answer is true. The chair confirms the first one, and Lea draws a line through Owen's name on her working list. She knows his badge recorded an absence, but treats the witnesses as an answer to it. They have only confirmed his return.
+IMAGE: Macro of Lea's working list with Owen's name crossed once, transcript and 20:12 return entry partly visible behind. Her navy cuff holds the page; lamp light concentrates attention on the crossed line.
+EDIT: Cut on 'Every answer is true'; reframe from witness confirmation to the crossed-out name on her mistaken conclusion.
+OVERLAY (editable, not generated into image): WITNESSES CONFIRM RETURN; EARLIER ABSENCE NOT EXPLAINED.
+
+S08 — The wrong kind of confidence / part 1
+SOURCE: script.txt paragraph 5 | Story function: consequence
+PURPOSE: Distinguish sincerity from completeness.
+NARRATION: Truthfulness is genuinely useful here. Lea does not need to wonder whether Owen invented seeing the chair. But that answer cannot tell her where he stood earlier. The original form makes all the answers look equally complete: one question, one line, one space for yes or no.
+IMAGE: Overhead transcript with neat yes/no rows aligned beside a timeline strip. Each answer has a narrow editorial bracket at its actual scope; Lea's notebook lies beyond the strip under neutral desk lighting.
+EDIT: Reveal each narrow bracket as its limit is explained. Do not draw a continuous alibi band over the entire evening.
+OVERLAY (editable, not generated into image): TRUE ANSWER; LIMITED QUESTION.
+
+S09 — The wrong kind of confidence / part 2
+SOURCE: script.txt paragraph 5 | Story function: consequence
+PURPOSE: Make the missing field visible.
+NARRATION: There is nowhere to mark which minutes each answer covers. The certainty comes from the arrangement of the page as much as from the people reading it. An empty interval has acquired the appearance of an explanation.
+IMAGE: Close overhead form insert showing tidy answer boxes and a blank margin beside the timeline. The 20:05–20:12 interval is sharply visible on a separate strip; ordinary paper texture, no magical stamp.
+EDIT: Cut on 'nowhere to mark'; widen from neat answer boxes to the unaccounted margin at 'empty interval'.
+OVERLAY (editable, not generated into image): 20:05–20:12: NOT COVERED BY THESE ANSWERS.
+
+S10 — An awkward correction / part 1
+SOURCE: script.txt paragraph 6 | Story function: turning_point
+PURPOSE: Let an ordinary question reopen the case.
+NARRATION: The hall's caretaker asks for the tin's description to post on a noticeboard. Lea gives her the form. The caretaker points at time of theft. She says she does not know when it disappeared. She only knows when she looked.
+IMAGE: Medium shared-desk view of caretaker's gray sleeve pointing to the theft-time heading while Lea in navy holds the original interview notes. Cool hall daylight; the noticeboard description request lies nearby.
+EDIT: Cut on the caretaker's request; hold the pointing hand at the heading while her distinction is narrated.
+OVERLAY (editable, not generated into image): I ONLY KNOW WHEN I LOOKED.
+
+S11 — An awkward correction / part 2
+SOURCE: script.txt paragraph 6 | Story function: turning_point
+PURPOSE: Correct the label, preserve the record.
+NARRATION: Lea checks her notes. The caretaker has said exactly that from the beginning. Nothing new has been discovered about the world. A familiar sentence has finally been allowed its full meaning. Lea puts a question mark beside eight fifteen and reopens the door log.
+IMAGE: Macro original caretaker statement beside the interview form, with a question mark at 20:15 and a new discovery line. Lea's navy cuff frames the papers; warm desk lamp makes both versions readable.
+EDIT: Match the caretaker statement to the corrected form on 'from the beginning'; strike the unsupported time once rather than deleting it.
+OVERLAY (editable, not generated into image): THEFT TIME: UNKNOWN; DISCOVERY: AFTER 20:15.
+
+S12 — The seven minutes / part 1
+SOURCE: script.txt paragraph 7 | Story function: reconstruction
+PURPOSE: Locate the unasked question.
+NARRATION: Between eight oh five and eight twelve, Owen was outside the meeting room. That does not prove he took anything. It gives Lea a question she has not asked. The office lies along the same corridor. So does a service cupboard.
+IMAGE: Fixed overhead hall cutaway showing meeting room, office and service cupboard along one corridor. A navy marker labels Lea's inquiry, while the exterior boundary remains distinct; neutral architectural diagram treatment.
+EDIT: Cut to the plan on 'Between'; reveal only the relevant rooms and interval. Keep the route unfilled until the hypothesis sentence.
+OVERLAY (editable, not generated into image): 20:05–20:12; POSSIBILITY, NOT PROOF.
+
+S13 — The seven minutes / part 2
+SOURCE: script.txt paragraph 7 | Story function: reconstruction
+PURPOSE: Test a route without asserting it happened.
+NARRATION: The front door is farther away. Owen could have moved the tin between those rooms without leaving the building, then returned before the bell. The explanation fits his answers and the badge log. It remains a possibility until something besides the shape of a sentence supports it.
+IMAGE: Same fixed overhead hall diagram with a dashed route from meeting room to office, cupboard and back. The exterior door lies beyond the route; thin white walls and restrained red dashed marks.
+EDIT: Trace the route in narrated order; stop before the building boundary. Keep the hypothetical label visible throughout.
+OVERLAY (editable, not generated into image): POSSIBLE ROUTE — ENTIRELY INSIDE BUILDING.
+
+S14 — What the cupboard adds / part 1
+SOURCE: script.txt paragraph 8 | Story function: evidence
+PURPOSE: Add physical corroboration.
+NARRATION: With the caretaker, Lea checks the hall's shared storage spaces under its ordinary access arrangements. Behind folded tablecloths in the service cupboard is the blue tin. The repair money is inside. The discovery answers where it went.
+IMAGE: Close cupboard view from Lea's shoulder: folded tablecloths lifted to reveal the same blue tin, open enough to show intact bundled money. Navy cuff and caretaker's gray sleeve; ordinary corridor light.
+EDIT: Cut on 'Behind folded tablecloths'; show the recovery before the location label. Avoid an accusatory cut to Owen before his admission.
+OVERLAY (editable, not generated into image): RECOVERED: SERVICE CUPBOARD; MONEY INSIDE.
+
+S15 — What the cupboard adds / part 2
+SOURCE: script.txt paragraph 8 | Story function: evidence
+PURPOSE: Preserve the limit of the find.
+NARRATION: It does not, by itself, identify who put it there. Lea brings Owen back and asks him to account for the seven minutes. She explains that he may decline. The inability to lie has never given her the ability to make another person speak.
+IMAGE: Medium interview-desk view with recovered blue tin foreground and Owen in brown seated beyond, Lea in navy opposite. The seven-minute question is on paper; exit remains visible in soft office daylight.
+EDIT: Hold tin and unanswered form together at 'does not ... identify'; cut to Owen only as the voluntary question is asked.
+OVERLAY (editable, not generated into image): WHO MOVED IT? NOT YET ESTABLISHED; MAY DECLINE TO ANSWER.
+
+S16 — An answer to the actual question / part 1
+SOURCE: script.txt paragraph 9 | Story function: decision
+PURPOSE: Give the actual answer.
+NARRATION: Owen chooses to answer. He moved the tin. The committee had delayed reimbursing volunteers, and he wanted the missing fund to force a reckoning. He had planned to return it after someone noticed. His motive explains his choice without authorizing it. Other volunteers spent the evening searching and suspecting one another. Owen had relied on their knowing he could not lie. Lea had relied on it too.
+IMAGE: Close oblique transcript insert recording Owen's admission, brown cuff beside the paper and blue tin behind. A reimbursement ledger sits separately, softly lit by the same desk lamp.
+EDIT: Reveal admission at 'He moved the tin'; bring the ledger into the crop at his motive. Keep motive separate from authorization.
+OVERLAY (editable, not generated into image): I MOVED THE TIN TO THE SERVICE CUPBOARD.
+
+S17 — An answer to the actual question / part 2
+SOURCE: script.txt paragraph 9 | Story function: decision
+PURPOSE: Show a costly choice, not inevitability.
+NARRATION: When he said he took no money out of the building, both knew a listener might hear a broader denial. Asked why he did not simply challenge the delayed payments in the meeting, Owen says he expected another postponement. The caretaker produces a reimbursement request that was already awaiting approval. His act interrupted a process that had problems; it did not establish that concealing the fund was the only way to change it.
+IMAGE: Overhead desk view of pending reimbursement request, disrupted search notes and Owen's admitted route. Caretaker's gray sleeve touches the existing request; neutral light keeps all documents equally readable.
+EDIT: Cut on the broader denial; reframe to the already-pending request when produced. Do not erase the genuine payment dispute.
+OVERLAY (editable, not generated into image): REIMBURSEMENT REQUEST: AWAITING APPROVAL; MOTIVE ≠ JUSTIFICATION.
+
+S18 — The corrected exhibit / part 1
+SOURCE: script.txt paragraph 10 | Story function: payoff
+PURPOSE: Resolve the full alibi.
+NARRATION: Here is the complete alibi. At eight fifteen, Owen was in the meeting. Earlier, he had hidden the fund inside the same building. Nobody had asked a question covering that earlier action. No lie was necessary.
+IMAGE: Fixed documentary timeline: meeting-room exit, shaded seven-minute interval containing the tin movement, return and bell. Blue tin icon sits inside the interval; charcoal background and crisp white labels.
+EDIT: Rebuild the whole timeline with the admission now attached. Stop the movement marker within the interval rather than assigning a fictional exact minute.
+OVERLAY (editable, not generated into image): 20:05 OUT; MOVE TIN [WITHIN INTERVAL]; 20:12 IN; 20:15 BELL.
+
+S19 — The corrected exhibit / part 2
+SOURCE: script.txt paragraph 10 | Story function: payoff
+PURPOSE: Keep accountability in the exhibit.
+NARRATION: The hall recovered its money and dealt separately with Owen's conduct and the unpaid claims. Lea attached the original questions to her final account, including the incorrect time she had accepted. Rewriting only the answers would have made the record neater and the lesson impossible to see.
+IMAGE: Overhead completed file with original mistaken interview form attached visibly, corrected timeline and separate reimbursement page. Lea's navy sleeve rests outside the paper; warm lamp shows the original crossed entry.
+EDIT: Cut on 'dealt separately'; reveal two distinct follow-up pages, then end on Lea's retained original questions.
+OVERLAY (editable, not generated into image): CONDUCT REVIEW; UNPAID CLAIMS; ORIGINAL QUESTIONS RETAINED.
+
+S20 — The margin / part 1
+SOURCE: script.txt paragraph 11 | Story function: close
+PURPOSE: Change the meaning of yes.
+NARRATION: The Archive keeps the transcript with its untidy margin. The true word yes has not changed. The question above it has become much smaller. Lea's revised form includes a place for what remains unknown, and a line asking which part of the timeline each answer actually supports.
+IMAGE: Return to opening macro angle on YES and the same full question, now with the corrected unknown interval visible in the margin. The original badge log remains alongside under the same lamp.
+EDIT: Match S01 precisely; widen to the question's small time scope at 'much smaller'. End on the new unknown field.
+OVERLAY (editable, not generated into image): WHICH INTERVAL DOES THIS ANSWER SUPPORT? WHAT REMAINS UNKNOWN?
+
+S21 — The margin / part 2
+SOURCE: script.txt paragraph 11 | Story function: close
+PURPOSE: Invite a precise question.
+NARRATION: It is less reassuring to look at. It is a better account of what she knows. Which question would you have asked Owen before crossing out his name?
+IMAGE: Close view of revised interview form with an empty supported-interval field, blue tin softly visible at the edge of the desk. Lea's navy cuff withdraws, leaving the form and question unobstructed.
+EDIT: Hold the blank field through the final viewer question. Finish on the corrected record after the main puzzle has already been answered.
+OVERLAY (editable, not generated into image): WHICH QUESTION WOULD YOU HAVE ASKED OWEN?
+
+END COPY-READY SCENE HANDOFF
+
+YT-VIRAL RESEARCH BASIS
+Public listing snapshot: December 7, 2026. Sample: 30 latest listed DUST videos and 30 latest listed What If videos. Approximate sampled medians: DUST 154,000 views; What If 380,000 views. Each multiple below is displayed views divided by that same channel's sample median; rounded public counts and unequal upload ages limit comparisons. These are adjacent formats, not tested matches for this channel.
+1. If All Humans Vanished, How Long Until Earth Erased Every Trace Of Us? — What If — about 7.11x; title formula: The Question. https://www.youtube.com/watch?v=Y7uddd-OtwU
+2. Planet | Sci-Fi Short Film | DUST — DUST — about 6.12x; title formula: Unclassified. https://www.youtube.com/watch?v=5ex-TziGcfA
+3. 096 | Sci-Fi Short Film | DUST — DUST — about 4.51x; title formula: Unclassified. https://www.youtube.com/watch?v=iQ5gf8iVsJ4
+4. Why it’s impossible to go above and below the Solar System — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=lEXocAzb4Ck
+5. What If Earth Became a Type III Civilization? — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=VGLSPU8lprc
+Ranks 4 and 5 tie at the precision of the displayed counts. Formula labels are title-pattern judgments, not explanations of why the videos performed. Unclassified means the tool found no matching formula; it does not mean the title lacks a creative structure.
+One shared observable structure: a single speculative subject or curiosity thread in the packaging. Listings do not establish common scene structure, editing rhythm, CTR or viewer retention. The feasible adaptation here is one ordinary artifact, one impossible rule and one human cost, followed to the existing character choice. Use the scene priorities above as tests of that creative approach.
+Full method, linked sample, saved-evidence paths and limitations: ../EDIT_RESEARCH.md.
+
+COPY-READY IMAGE REQUEST TEMPLATE
+```text
+Create one image for [SCENE ID]. Apply the IMAGE STYLE block, the named character/outfit/prop locks, and this scene's IMAGE brief. Produce one fixed 16:9 still. Leave exact document/screen text for editable overlays in post. Use the NARRATION for context only; do not put narration or EDIT camera instructions into the picture.
+```
+ship it, or change it?

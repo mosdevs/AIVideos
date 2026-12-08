@@ -1,0 +1,508 @@
+<template>
+<style>
+  #root {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    background: #0a0a0a;
+  }
+  #three-canvas {
+    position: absolute;
+    inset: 0;
+    width: 1920px;
+    height: 1080px;
+    display: block;
+  }
+  .ui-overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 10;
+    font-family: 'ArchiveInter', sans-serif;
+    color: #fff;
+  }
+  .label-card {
+    position: absolute;
+    left: 192px;
+    bottom: 114px;
+    max-width: 1510px;
+    background: rgba(14, 17, 22, 0.94);
+    padding: 24px 34px 28px;
+    border-left: 4px solid #bd4343;
+    box-sizing: border-box;
+    z-index: 11;
+  }
+  .eyebrow {
+    display: block;
+    color: #eea19a;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-bottom: 11px;
+  }
+  .copy {
+    font-size: 39px;
+    line-height: 1.28;
+    letter-spacing: -0.5px;
+  }
+  .fiction-label {
+    position: absolute;
+    left: 192px;
+    top: 110px;
+    font-size: 30px;
+    padding: 16px 24px;
+    background: rgba(14, 17, 22, 0.92);
+    border-left: 4px solid #bd4343;
+    z-index: 12;
+  }
+  .scramble-text {
+    display: inline-block;
+    font-family: 'ArchiveInter', monospace;
+    font-size: 44px;
+    line-height: 1.3;
+  }
+  @font-face {
+    font-family: 'ArchiveInter';
+    src: url('assets/fonts/Inter-400.woff2') format('woff2');
+    font-weight: 400;
+  }
+  @font-face {
+    font-family: 'ArchiveInter';
+    src: url('assets/fonts/Inter-700.woff2') format('woff2');
+    font-weight: 700;
+  }
+</style>
+<div id="root" data-composition-id="threejs-shell" data-width="1920" data-height="1080">
+  <canvas id="three-canvas"></canvas>
+  <div class="ui-overlay" id="ui-overlay">
+    <div id="fiction-label" class="clip fiction-label" data-start="0" data-duration="30" data-track-index="10" data-var-text="fictionLabel">A fictional case from The Else Archive</div>
+    <div id="label-card" class="clip label-card" data-start="0" data-duration="30" data-track-index="11" data-hold="true">
+      <span class="eyebrow" id="label-eyebrow">SCENE LABEL</span>
+      <div class="copy" id="label-copy">Scene description</div>
+    </div>
+    <div id="scramble-note" class="clip" data-start="2" data-duration="28" data-track-index="12" style="position:absolute;left:192px;bottom:130px;background:rgba(14,17,22,.92);padding:18px 26px;max-width:1320px;">
+      <span class="scramble-text" id="scramble-ink"></span>
+    </div>
+  </div>
+</div>
+<script>
+// ============================================================
+// Three.js Shell Composition — Reusable base for all shots
+// Provides: renderer, scene, camera, lighting, hf-seek integration,
+// AnimationMixer, pose system, camera move system
+// ============================================================
+
+(function() {
+  'use strict';
+
+  // ---- Configuration (override in shot composition) ----
+  const CONFIG = {
+    // Camera
+    camera: {
+      fov: 40,
+      near: 0.1,
+      far: 200,
+      position: new THREE.Vector3(0, 1.6, 4.5),
+      target: new THREE.Vector3(0, 1.2, 0)
+    },
+    // Mannequin
+    mannequin: {
+      modelPath: 'assets/models/mannequin.glb',
+      scale: 1.0,
+      position: new THREE.Vector3(0, 0, 0),
+      rotation: new THREE.Euler(0, 0, 0)
+    },
+    // Lighting rig
+    lighting: {
+      hdriPath: 'assets/lighting/studio.hdr',
+      practicals: [] // [{type, position, intensity, color, ...}]
+    },
+    // Animation
+    animation: {
+      idleEnabled: true,
+      idleIntensity: 0.3,
+      poseTransitionDuration: 0.8
+    },
+    // Camera moves (GSAP timelines keyed by name)
+    cameraMoves: {}
+  };
+
+  // ---- State ----
+  let renderer, scene, camera, composer;
+  let mannequin = null;
+  let mixer = null;
+  let clock = { delta: 0, lastTime: 0 }; // Not THREE.Clock — we use hf-seek delta
+  let currentPose = null;
+  let poseTransition = null;
+  let cameraMoveTimeline = null;
+  let isBuilt = false;
+  let buildPromise = null;
+  let hfSeekHandler = null;
+
+  // ---- DOM Elements ----
+  const canvas = document.getElementById('three-canvas');
+  const fictionLabel = document.getElementById('fiction-label');
+  const labelCard = document.getElementById('label-card');
+  const labelEyebrow = document.getElementById('label-eyebrow');
+  const labelCopy = document.getElementById('label-copy');
+  const scrambleInk = document.getElementById('scramble-ink');
+
+  // ---- Scramble text utility ----
+  const SCRAMBLE_CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*()';
+  function scrambleText(targetText, progress, seed) {
+    // progress: 0 = fully scrambled, 1 = fully resolved
+    // Deterministic per character using seed
+    let result = '';
+    for (let i = 0; i < targetText.length; i++) {
+      const char = targetText[i];
+      if (char === ' ' || char === '\n') { result += char; continue; }
+      const rand = seededRandom(seed + i * 137);
+      if (rand < progress) {
+        result += char;
+      } else {
+        result += SCRAMBLE_CHARS[Math.floor(seededRandom(seed + i * 997) * SCRAMBLE_CHARS.length)];
+      }
+    }
+    return result;
+  }
+  function seededRandom(seed) {
+    // Mulberry32
+    let t = seed += 0x6D2B79F5;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  }
+
+  // ---- HyperFrames Integration ----
+  function registerHfSeek() {
+    // Listen for hf-seek event from HyperFrames
+    window.addEventListener('hf-seek', (event) => {
+      const { time, deltaTime, isSeeking } = event.detail || {};
+      if (typeof time === 'number') {
+        onHfSeek(time, deltaTime || 0, isSeeking || false);
+      }
+    });
+
+    // Register build readiness
+    window.__hf = window.__hf || {};
+    window.__hf.buildReady = window.__hf.buildReady || Promise.resolve();
+    buildPromise = initializeThreeJS();
+    window.__hf.buildReady = buildPromise;
+  }
+
+  // ---- Three.js Initialization ----
+  async function initializeThreeJS() {
+    // Renderer
+    renderer = new THREE.WebGLRenderer({
+      canvas: canvas,
+      antialias: true,
+      alpha: false,
+      powerPreference: 'high-performance'
+    });
+    renderer.setSize(1920, 1080);
+    renderer.setPixelRatio(1);
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.0;
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+    // Scene
+    scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x0a0a0a);
+
+    // Camera
+    camera = new THREE.PerspectiveCamera(
+      CONFIG.camera.fov,
+      1920 / 1080,
+      CONFIG.camera.near,
+      CONFIG.camera.far
+    );
+    camera.position.copy(CONFIG.camera.position);
+    camera.lookAt(CONFIG.camera.target);
+
+    // Lighting
+    await setupLighting();
+
+    // Load mannequin
+    await loadMannequin();
+
+    // Start idle animation
+    if (CONFIG.animation.idleEnabled && mixer) {
+      startIdleAnimation();
+    }
+
+    isBuilt = true;
+    console.log('[Three.js Shell] Initialized successfully');
+  }
+
+  // ---- Lighting Setup ----
+  async function setupLighting() {
+    // Ambient base
+    const ambient = new THREE.AmbientLight(0x222233, 0.3);
+    scene.add(ambient);
+
+    // HDRI Environment (if available)
+    if (CONFIG.lighting.hdriPath) {
+      try {
+        const loader = new THREE.RGBELoader();
+        loader.setDataType(THREE.HalfFloatType);
+        const hdri = await new Promise((resolve, reject) => {
+          loader.load(CONFIG.lighting.hdriPath, resolve, undefined, reject);
+        });
+        hdri.mapping = THREE.EquirectangularReflectionMapping;
+        scene.environment = hdri;
+      } catch (e) {
+        console.warn('[Three.js Shell] HDRI load failed:', e.message);
+      }
+    }
+
+    // Practical lights from config
+    CONFIG.lighting.practicals.forEach((lightConfig, i) => {
+      let light;
+      switch (lightConfig.type) {
+        case 'spot':
+          light = new THREE.SpotLight(
+            lightConfig.color || 0xffffff,
+            lightConfig.intensity || 1,
+            lightConfig.distance || 10,
+            lightConfig.angle || Math.PI / 6,
+            lightConfig.penumbra || 0.3,
+            lightConfig.decay || 2
+          );
+          light.target.position.set(...(lightConfig.target || [0, 1.2, 0]));
+          scene.add(light.target);
+          break;
+        case 'point':
+          light = new THREE.PointLight(
+            lightConfig.color || 0xffffff,
+            lightConfig.intensity || 1,
+            lightConfig.distance || 10,
+            lightConfig.decay || 2
+          );
+          break;
+        case 'rect':
+          light = new THREE.RectAreaLight(
+            lightConfig.color || 0xffffff,
+            lightConfig.intensity || 1,
+            lightConfig.width || 2,
+            lightConfig.height || 2
+          );
+          break;
+        case 'dir':
+          light = new THREE.DirectionalLight(
+            lightConfig.color || 0xffffff,
+            lightConfig.intensity || 1
+          );
+          break;
+      }
+      if (light) {
+        light.position.set(...(lightConfig.position || [0, 3, 2]));
+        light.castShadow = lightConfig.shadow !== false;
+        if (light.castShadow) {
+          light.shadow.mapSize.width = 2048;
+          light.shadow.mapSize.height = 2048;
+          light.shadow.camera.near = 0.1;
+          light.shadow.camera.far = 20;
+        }
+        scene.add(light);
+        CONFIG.lighting.practicals[i]._threeLight = light;
+      }
+    });
+  }
+
+  // ---- Mannequin Loading ----
+  async function loadMannequin() {
+    const loader = new THREE.GLTFLoader();
+    const gltf = await new Promise((resolve, reject) => {
+      loader.load(CONFIG.mannequin.modelPath, resolve, undefined, reject);
+    });
+
+    mannequin = gltf.scene;
+    mannequin.scale.setScalar(CONFIG.mannequin.scale);
+    mannequin.position.copy(CONFIG.mannequin.position);
+    mannequin.rotation.copy(CONFIG.mannequin.rotation);
+    scene.add(mannequin);
+
+    // Setup shadows
+    mannequin.traverse((child) => {
+      if (child.isMesh) {
+        child.castShadow = true;
+        child.receiveShadow = true;
+        // Apply PBR skin material if not set
+        if (child.material && child.material.name?.includes('skin')) {
+          applySkinMaterial(child);
+        }
+      }
+    });
+
+    // Animation mixer
+    if (gltf.animations.length > 0) {
+      mixer = new THREE.AnimationMixer(mannequin);
+      // Store animation clips by name
+      mannequin.animations = {};
+      gltf.animations.forEach((clip) => {
+        mannequin.animations[clip.name] = clip;
+      });
+    }
+
+    console.log('[Three.js Shell] Mannequin loaded:', mannequin.animations ? Object.keys(mannequin.animations) : 'no animations');
+  }
+
+  function applySkinMaterial(mesh) {
+    // PBR skin material per MANNEQUIN.md specs
+    mesh.material = new THREE.MeshPhysicalMaterial({
+      color: 0xE2E4E8,
+      metalness: 0.02,
+      roughness: 0.22,
+      clearcoat: 1.0,
+      clearcoatRoughness: 0.06,
+      transmission: 0,
+      thickness: 0,
+      ior: 1.4,
+      specularIntensity: 0.5,
+      specularColor: 0xffffff
+    });
+  }
+
+  // ---- Pose System ----
+  function setPose(poseName, transitionDuration) {
+    if (!mannequin || !mannequin.animations || !mannequin.animations[poseName]) {
+      console.warn('[Three.js Shell] Pose not found:', poseName);
+      return;
+    }
+    const duration = transitionDuration !== undefined ? transitionDuration : CONFIG.animation.poseTransitionDuration;
+    const clip = mannequin.animations[poseName];
+    const action = mixer.clipAction(clip);
+    action.setLoop(THREE.LoopOnce, 1);
+    action.clampWhenFinished = true;
+
+    if (currentPose) {
+      currentPose.fadeOut(duration);
+    }
+    action.reset().fadeIn(duration).play();
+    currentPose = action;
+  }
+
+  function startIdleAnimation() {
+    if (!mixer || !mannequin.animations?.idle) return;
+    const idleClip = mannequin.animations.idle;
+    const idleAction = mixer.clipAction(idleClip);
+    idleAction.setLoop(THREE.LoopRepeat, Infinity);
+    idleAction.timeScale = CONFIG.animation.idleIntensity;
+    idleAction.play();
+    mannequin.idleAction = idleAction;
+  }
+
+  // ---- Camera Move System ----
+  function playCameraMove(moveName, onComplete) {
+    if (!CONFIG.cameraMoves[moveName]) {
+      console.warn('[Three.js Shell] Camera move not found:', moveName);
+      if (onComplete) onComplete();
+      return;
+    }
+    if (cameraMoveTimeline) cameraMoveTimeline.kill();
+
+    const move = CONFIG.cameraMoves[moveName];
+    cameraMoveTimeline = gsap.timeline({
+      onComplete: onComplete,
+      // We drive this via hf-seek time, not wall clock
+      paused: true
+    });
+
+    // The move defines camera position/rotation/target over its duration
+    // This is a template — actual implementation in shot composition
+    if (move.setup) move.setup(camera, scene);
+
+    // Store for hf-seek to drive
+    cameraMoveTimeline._hfMove = move;
+    cameraMoveTimeline._hfDuration = move.duration || 10;
+  }
+
+  function updateCameraMove(localTime) {
+    if (!cameraMoveTimeline || !cameraMoveTimeline._hfMove) return;
+    const move = cameraMoveTimeline._hfMove;
+    const duration = cameraMoveTimeline._hfDuration;
+    const progress = Math.min(localTime / duration, 1);
+
+    if (move.update) {
+      move.update(camera, scene, progress, localTime);
+    }
+  }
+
+  // ---- hf-seek Handler ----
+  function onHfSeek(globalTime, deltaTime, isSeeking) {
+    // Composition-local time (override in shot composition)
+    const compStart = parseFloat(document.getElementById('root').dataset.start || '0');
+    const localTime = globalTime - compStart;
+
+    if (localTime < 0) return;
+
+    // Update AnimationMixer with hf-seek delta (not THREE.Clock!)
+    if (mixer && deltaTime > 0) {
+      mixer.update(deltaTime);
+    }
+
+    // Update camera move
+    updateCameraMove(localTime);
+
+    // Update scramble text (if active)
+    updateScramble(localTime);
+
+    // Render frame
+    if (renderer && scene && camera) {
+      renderer.render(scene, camera);
+    }
+  }
+
+  // ---- Scramble Text ----
+  let scrambleTarget = '';
+  let scrambleSeed = Date.now();
+  let scrambleStartTime = 0;
+  let scrambleDuration = 1.5;
+
+  function setScrambleText(text, startTime, duration, seed) {
+    scrambleTarget = text;
+    scrambleStartTime = startTime || 0;
+    scrambleDuration = duration || 1.5;
+    scrambleSeed = seed || Date.now();
+  }
+
+  function updateScramble(localTime) {
+    if (!scrambleTarget) return;
+    const elapsed = localTime - scrambleStartTime;
+    if (elapsed < 0) return;
+    const progress = Math.min(elapsed / scrambleDuration, 1);
+    if (scrambleInk) {
+      scrambleInk.textContent = scrambleText(scrambleTarget, progress, scrambleSeed);
+    }
+  }
+
+  // ---- Label/UI Helpers ----
+  function setLabel(eyebrow, copy) {
+    if (labelEyebrow) labelEyebrow.textContent = eyebrow || '';
+    if (labelCopy) labelCopy.textContent = copy || '';
+  }
+
+  // ---- Public API for shot compositions ----
+  window.__threejsShell = {
+    CONFIG,
+    getScene: () => scene,
+    getCamera: () => camera,
+    getRenderer: () => renderer,
+    getMixer: () => mixer,
+    getMannequin: () => mannequin,
+    setPose,
+    playCameraMove,
+    setLabel,
+    setScrambleText,
+    onHfSeek,
+    isReady: () => isBuilt
+  };
+
+  // Initialize on load
+  registerHfSeek();
+
+})();
+</script>
+</template>

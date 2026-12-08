@@ -1,0 +1,73 @@
+[FORMAT: Gemini TTS handoff. STYLE lines are non-spoken delivery metadata for the passage that follows; map them to speech_metadata.style. Send only narration and inline pause tags as text. Select the channel's warm Archivist voice in the voice settings. Do not submit this whole file as a verbatim transcript.]
+
+[STYLE: warm, direct and quietly intriguing; stress the change from what Sera sold to what another person now needed]
+You can sell your fear here. Sera did, but someone else now needed the thing she wanted back. 
+
+[STYLE: calm and precise; explain the transfer plainly; distinguish capacity from memories and knowledge]
+In this world, a person can transfer the capacity to feel one emotion. Sera sold fear. Her memories and knowledge stayed. The capacity went to another person.
+
+[STYLE: observant and empathetic; a measured pace through familiar work and anticipatory dread]
+The return box tells us why this was more complicated than buyer's remorse. Sera worked above a small theater stage, checking lights and replacing cables. She knew the equipment. She also dreaded the climb long before she touched a ladder. When the exchange offered payment for her capacity to feel fear, she read the terms twice. 
+
+[STYLE: exact, slightly slower; emphasize 'absent'; let the first climb carry restrained relief]
+The certificate did not promise better judgment. It promised that fear would be absent. A buyer who currently lacked that capacity had already agreed to receive it. Sera signed, and the following Monday she climbed without the familiar dread.
+
+[STYLE: warm, lightly relieved; steady rhythm through the safety checks and genuine practical benefits]
+She still clipped the safety line. She still inspected the ladder. Without fear, the work became easier for her, and that was a real benefit. She asked for the shift she had wanted. She introduced herself to a neighbor instead of rehearsing the conversation in the hallway. The money paid an overdue bill. No hidden clause made those gains false. <short pause> 
+
+[STYLE: thoughtful and unhurried; soften into the comparison between two imperfect ways of living]
+A week later, when she opened the return form, she was not trying to erase a disastrous life. She was deciding which of two imperfect ways of living she preferred.
+
+[STYLE: quietly alert, with slight tension; keep the loose rung concrete and controlled rather than dramatic]
+The first complication was a loose rung on a ladder at home. Sera noticed the movement and climbed down. She had not forgotten what a fall could do. What surprised her was how ordinary continuing had felt, even while she understood the risk. 
+
+[STYLE: composed and practical; deliberate rhythm for the stop-and-inspect rule, then gentle concern about the missing response]
+That evening she wrote a rule: if the equipment moved unexpectedly, stop and inspect it. She could follow that rule. The next day she added another. Her knowledge remained useful, but she was finding places where she wanted a response she no longer had to be available alongside it.
+
+[STYLE: calm, respectful and matter-of-fact; acknowledge collaboration and competence]
+At the theater, she told her supervisor what had changed. Together they revised a check sheet and assigned a second person to a particular rigging task. That was sensible work practice in this fictional theater, not evidence that she had become incapable. She could do the job. 
+
+[STYLE: empathetic, slightly slower; stress 'did not want forever' and let the underlined sentence carry personal weight]
+She could also decide that managing the absence was a job she did not want forever. On the certificate, beneath the payment, a plain sentence said that knowledge of consequences would remain. Sera underlined it. She now understood how much of the arrangement that sentence left for her to choose.
+
+[STYLE: patient and precise; a mild increase in pressure as the broker's limit becomes clear]
+The broker could forward a request. It could not simply take back what another person now held. Oren, the recipient, agreed to meet. Years earlier he had sold his own fear during a difficult period. He had adapted, and had recently chosen to buy the capacity again. <short pause> 
+
+[STYLE: warm, fair-minded and thoughtful; give Oren's reasons full weight; end firmly on the single available capacity]
+He was preparing to share care of his young nephew. He wanted the feeling available, even though he already understood his responsibilities. Buying Sera's fear had given him that option. Returning it would remove it from him. There was one capacity on this certificate, not an extra for every reasonable person at the table.
+
+[STYLE: clear, measured and gently firm; distinguish a money refund from a reverse transfer]
+Sera offered to repay the original price. Oren said that money was not his only concern. The broker explained the difference between a refund and a reverse transfer. A refund was an agreement about money. Restoring her fear required an available capacity and the current holder's consent. <short pause> 
+
+[STYLE: quiet conviction; give 'consent' weight, then ease into the real alternatives without sounding dismissive]
+No checkbox could supply that consent for him. Sera could remain without fear. She could ask the broker to find another willing seller. She could wait. None of those alternatives was secretly forbidden. They were simply slower or less certain than the repair she had first imagined.
+
+[STYLE: serious, empathetic and unhurried; balance both people's boundaries without accusation]
+They left the form unsigned at the first meeting. Oren did not owe a stranger the exact resolution of her regret. Sera did not owe him a performance proving that she had suffered enough. 
+
+[STYLE: practical and cautiously hopeful; steady pace through the proposed week and installments]
+At the second meeting, Oren brought a practical proposal. His sister could postpone their new care arrangement for a week. If Sera could cover the broker's transfer fee and repay the sale price in installments, he would agree to return the capacity then. He would go back to the deliberate routines he had used before, while deciding whether to seek another offer.
+
+[STYLE: composed and purposeful; describe the week's preparations with grounded confidence]
+Sera accepted. She arranged ground-level work for that week because it suited her, and kept the safety checks she had helped improve. She did not spend the interval pretending to be afraid. 
+
+[STYLE: reflective, slightly slower; underline the difference between knowing and feeling without acting afraid]
+She knew the appointment mattered without feeling afraid that it might fail. That distinction was strange enough on its own. Oren spent the week writing down which decisions he wanted to discuss with his sister before the transfer. Neither person treated a feeling as a substitute for a plan. The broker recorded the agreement, but the consent signatures would still be taken at the appointment.
+
+[STYLE: deliberate and quietly weighty; separate 'He no longer had it' and 'She did' clearly]
+At the appointment, both read the terms again and chose to proceed. The capacity moved from Oren to Sera. He no longer had it. She did. <short pause> 
+
+[STYLE: warm, empathetic and resolved; stress 'valued' in both people's choices]
+Here is the answer on the return form: she wanted back a response she valued, even after discovering that she could live without it. The signature that made that possible belonged to someone who had also valued it. <short pause> 
+
+[STYLE: restrained anticipation easing into relief; let the hesitation and checks feel ordinary, then gently emphasize that fear is not a command]
+As Sera approached the theater ladder later, the familiar hesitation returned. She paused, checked the line, and climbed. The fear had come back. It had not become a command she had to obey.
+
+[STYLE: warm and reflective; natural rhythm through the gains that remain; a respectful seriousness for Oren's continuing routines]
+Her confident conversation with the neighbor remained a memory. The overdue bill stayed paid. The improved check sheet stayed on the theater wall. Returning the capacity had not rewound the week or canceled what she had learned. Oren kept his copy of the agreement and his deliberate routines. The file records no replacement purchase for him, and we do not need to invent one to make the choice comfortable. For a little while, they had wanted the same thing. They had resolved that conflict by naming what each could give and what neither could demand.
+
+[STYLE: thoughtful, intimate and measured; balance relief against a changed preference; ask the final either-or question evenly, without implying a correct answer]
+The certificate now carries a second completed transfer. Its first signature records relief. Its second records a different preference, reached with more knowledge. <short pause> 
+
+[STYLE: gentle, open curiosity; slow slightly and give both freedoms equal weight]
+Which would matter more to you in this exchange: the freedom from fear, or the freedom to feel it again?

@@ -1,0 +1,311 @@
+{
+  "file": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\render-attempts\\clip-11-repair-7a77f4ce2ea34024b3039dc086d0e791.mp4",
+  "start_frame": 9000,
+  "end_frame": 9900,
+  "expected_frames": 900,
+  "expected_duration_seconds": 30.0,
+  "fps": 30,
+  "status": "validated",
+  "created_utc": "2026-12-08T03:25:35.703305+00:00",
+  "review_directory": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\validation\\clip-11-repair-7a77f4ce2ea34024b3039dc086d0e791-20261208T032535-2b0d3721",
+  "checks": {
+    "dimensions": true,
+    "codec": true,
+    "frame_count": true,
+    "nominal_fps": true,
+    "video_duration": true,
+    "audio_stream": true,
+    "audio_container_duration": true,
+    "audio_start_time": true,
+    "constant_frame_timestamps": true,
+    "full_decode": true,
+    "decoded_frame_thumbnails": true,
+    "narration_correspondence": true,
+    "source_voice_unchanged": true,
+    "frame_partition": true,
+    "range_within_master": true
+  },
+  "errors": [],
+  "bytes": 3686831,
+  "sha256": "75926a4ee0048201304514682f1d5e2ce43d272c4ffae90a8190cd3aebfb2cd7",
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "level": 40,
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.640028",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1088,
+        "has_b_frames": 0,
+        "sample_aspect_ratio": "1:1",
+        "display_aspect_ratio": "16:9",
+        "pix_fmt": "yuv420p",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "chroma_location": "center",
+        "field_order": "progressive",
+        "refs": 2,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 460800,
+        "duration": "30.000000",
+        "bit_rate": "785901",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "900",
+        "nb_read_frames": "900",
+        "extradata_size": 52,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc63.24.100 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 1024,
+        "seek_preroll": 1024,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 1440000,
+        "duration": "30.000000",
+        "bit_rate": "189690",
+        "nb_frames": "1408",
+        "nb_read_frames": "1407",
+        "extradata_size": 2,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler"
+        }
+      }
+    ],
+    "format": {
+      "filename": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\render-attempts\\clip-11-repair-7a77f4ce2ea34024b3039dc086d0e791.mp4",
+      "nb_streams": 2,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "30.000000",
+      "size": "3686831",
+      "bit_rate": "983154",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "hyperframes_version": "0.10.18",
+        "hyperframes_renderer": "hyperframes",
+        "encoder": "Lavf63.16.100"
+      }
+    }
+  },
+  "audio_duration_seconds": 30.0,
+  "timestamp_step_min": 0.03333299999999895,
+  "timestamp_step_max": 0.03333400000000353,
+  "decoded_frame_thumbnails": [
+    {
+      "file": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\validation\\clip-11-repair-7a77f4ce2ea34024b3039dc086d0e791-20261208T032535-2b0d3721\\frame-001.jpg",
+      "local_frame": 0,
+      "global_frame": 9000,
+      "global_seconds": 300.0
+    },
+    {
+      "file": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\validation\\clip-11-repair-7a77f4ce2ea34024b3039dc086d0e791-20261208T032535-2b0d3721\\frame-002.jpg",
+      "local_frame": 325,
+      "global_frame": 9325,
+      "global_seconds": 310.8333333333333
+    },
+    {
+      "file": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\validation\\clip-11-repair-7a77f4ce2ea34024b3039dc086d0e791-20261208T032535-2b0d3721\\frame-003.jpg",
+      "local_frame": 326,
+      "global_frame": 9326,
+      "global_seconds": 310.8666666666667
+    },
+    {
+      "file": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\validation\\clip-11-repair-7a77f4ce2ea34024b3039dc086d0e791-20261208T032535-2b0d3721\\frame-004.jpg",
+      "local_frame": 450,
+      "global_frame": 9450,
+      "global_seconds": 315.0
+    },
+    {
+      "file": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\.work\\project\\validation\\clip-11-repair-7a77f4ce2ea34024b3039dc086d0e791-20261208T032535-2b0d3721\\frame-005.jpg",
+      "local_frame": 899,
+      "global_frame": 9899,
+      "global_seconds": 329.96666666666664
+    }
+  ],
+  "audio_correspondence": {
+    "pass": true,
+    "method": "Decoded mono 16k PCM normalized cross-correlation against unchanged Voice.wav at assigned master offset; local offset search +/-250ms; SFX ranges excluded +/-3s.",
+    "expected_source_start_seconds": 300.0,
+    "source_end_seconds": 330.0,
+    "decoded_audio_samples_16k": 480000,
+    "reference_samples_16k": 480000,
+    "coverage_pass": true,
+    "excluded_global_sfx_ranges": [
+      [
+        101.7,
+        108.07000000000001
+      ],
+      [
+        233.4,
+        240.9
+      ],
+      [
+        289.510542,
+        295.880542
+      ],
+      [
+        308.090542,
+        314.46054200000003
+      ],
+      [
+        320.233333,
+        326.603333
+      ]
+    ],
+    "comparisons": [
+      {
+        "correlation": 0.9999910256234951,
+        "offset_samples": 0,
+        "offset_seconds": 0.0,
+        "reference_local_seconds": 0.5,
+        "window_seconds": 2.0,
+        "reference_rms": 0.10379990377113579
+      },
+      {
+        "correlation": 0.9999910600066566,
+        "offset_samples": 0,
+        "offset_seconds": 0.0,
+        "reference_local_seconds": 1.5,
+        "window_seconds": 2.0,
+        "reference_rms": 0.1105785110923511
+      },
+      {
+        "correlation": 0.99997746272304,
+        "offset_samples": 0,
+        "offset_seconds": 0.0,
+        "reference_local_seconds": 2.5,
+        "window_seconds": 2.0,
+        "reference_rms": 0.12760679162390148
+      },
+      {
+        "correlation": 0.9999553622871696,
+        "offset_samples": 0,
+        "offset_seconds": 0.0,
+        "reference_local_seconds": 3.5,
+        "window_seconds": 2.0,
+        "reference_rms": 0.12237385741689615
+      },
+      {
+        "correlation": 0.9999752108849173,
+        "offset_samples": 0,
+        "offset_seconds": 0.0,
+        "reference_local_seconds": 5.5,
+        "window_seconds": 2.0,
+        "reference_rms": 0.10657216617338504
+      },
+      {
+        "correlation": 0.9999823653487732,
+        "offset_samples": 0,
+        "offset_seconds": 0.0,
+        "reference_local_seconds": 14.5,
+        "window_seconds": 2.0,
+        "reference_rms": 0.09112948062494185
+      },
+      {
+        "correlation": 0.9999857485967079,
+        "offset_samples": 0,
+        "offset_seconds": 0.0,
+        "reference_local_seconds": 15.5,
+        "window_seconds": 2.0,
+        "reference_rms": 0.12271555782995831
+      },
+      {
+        "correlation": 0.9999648748047031,
+        "offset_samples": 0,
+        "offset_seconds": 0.0,
+        "reference_local_seconds": 17.5,
+        "window_seconds": 2.0,
+        "reference_rms": 0.1154764851713605
+      }
+    ],
+    "limits": "Samples 2-second speech windows outside SFX. Does not independently transcribe or verify the sound effect mix."
+  },
+  "source_voice_sha256": "3d54be71bd9b633063d6cc9f1d6d66d7a8bc4c8248da39411474f70ddd2e107c"
+}

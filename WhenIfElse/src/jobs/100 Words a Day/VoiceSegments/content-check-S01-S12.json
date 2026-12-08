@@ -1,0 +1,31 @@
+{
+  "method": "Independent audio-only Gemini transcription; reference text compared locally afterward.",
+  "model": "gemini-3.5-flash-lite",
+  "start_scene": 1,
+  "end_scene": 12,
+  "scene_sha256": {
+    "S01": "631c58b4cae37d8f7afc12fdab10dcd3c908023b8d86c0dce6634116f4c7679c",
+    "S02": "fee9b27823628bcaa38df583d4d59855d69bcde6f1beb73bc5963c6597ebb5bf",
+    "S03": "e545ae9fd96a568d40fd5fe9b7cb10ad530b877555f8b530039c430e58c6613b",
+    "S04": "127955a404e1e45c4115cf5be6f17adfc193dcd8f0680070f750b7c7a40bddeb",
+    "S05": "c64a0aac8bca67a20518e8427131a0e1af0a26f107fc7f4f9f848297478432bd",
+    "S06": "e54fd46d23da30295a197090d8316a26b1c1776afcd9c41712fae62619b68520",
+    "S07": "b4d6c43b2bd6885d8ee6dfb32093abf51bd843dd7bcc52e415afdb94ed9686ec",
+    "S08": "c800ccf1c7fc1bf26ea89b02dbf5d647490283b77337501adf61ef937687b2bc",
+    "S09": "ea4491c6809dbc6a06d51faae08e12db7e719eb76cae92e1ec09f05c587c6eb0",
+    "S10": "4e8dd3649949d276f9777ea6df9f2112a7d76dbc9aa4469adc6939ee663344d5",
+    "S11": "efceadb51d9878b864f9f24bd7a925c77cadeac355ae9ef43596855e2b0c478f",
+    "S12": "49423aa2e21a7e57a725431020feeed79397cf61b3b46b2369aec7d962e8f8e4"
+  },
+  "expected_words": 547,
+  "transcribed_words": 548,
+  "matching_ratio": 0.9972602739726028,
+  "differences": [
+    {
+      "type": "replace",
+      "expected": "altogether",
+      "heard": "all together",
+      "expected_context": "market eight words twenty used altogether after that she sent her"
+    }
+  ]
+}

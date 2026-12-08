@@ -1,0 +1,229 @@
+The Dream Recording That Ended a Marriage
+EDIT SCRIPT / IMAGE SCENE PLAN
+Episode 16 | World: DREAM | Source: script.txt | Prepared: December 7, 2026
+
+SCOPE AND TIMING
+21 visual scenes. The complete 965-word source narration is retained in its original order.
+This is a text-anchored visual edit plan. No voiceover, footage, SRT, VTT or aligned transcript was supplied in these folders. Scene numbers and paragraph references are editorial anchors, not audio timecodes. Align each exact narration passage to the final voiceover before cutting or exporting.
+yt-edit: timed DEAD / FILLER / REPEAT detection was not run because these are untimed authored scripts. No dead-air duration, speech-cut percentage, retake finding or measured final runtime is claimed. Retain natural breaths and deliberate reveal pauses when aligning real audio; do not cut a visual hold merely because no words are spoken.
+
+STORY
+Milo secretly replays his wife Etta's dream and mistakes a departure scene for an admission. Their signed sharing agreement reveals a clearer event than the dream: a boundary was crossed, and the demand for permanent access prevents their attempted repair.
+
+SCENES TO PRIORITIZE FOR CURIOSITY AND SHARING
+These selections are editorial hypotheses, not measured retention results or guaranteed viral scenes.
+Hook reading: Before and After: private recordings become an access dispute; editorial classification, not a measured retention claim.
+- S01 — Opening hook: A dream image beside an agreement raises the gap between seeing and permission.
+- S07 — Shareable reveal: Selection brackets make the misleading edit visible without pretending the full dream proves intention.
+- S14 — Central dilemma: Unlimited access is offered as repair; the unsigned line makes refusal concrete.
+- S17 — Emotional payoff: The paper boundary, rather than the train image, explains the ending.
+Contiguous highlight candidate: S14 through S17. This contiguous passage gives the proposed condition, Etta refusal and the actual waking outcome; include a brief visual fiction/dream label throughout.
+Excerpt length must be measured after audio alignment. Keep necessary rule, agency and outcome context; a highlighted passage is not automatically a finished standalone Short.
+
+EDITORIAL DECISIONS
+- Lead with the paused dream and consent page together; the suspense concerns a boundary, not whether a dream proves infidelity.
+- Show the complete dream sequence before isolating the platform selection, so viewers can see what Milo removed without treating the restored sequence as a diagnosis.
+- Resolve the marriage through the signed original agreement and unsigned replacement. Keep the same camera angle for their final return.
+
+IMAGE STYLE AND CONTINUITY
+Use this shared style block plus the relevant character/prop locks below and the individual scene IMAGE brief. The IMAGE field describes a still; EDIT describes later editorial work. OVERLAY text is added separately after generation.
+Create one finished 16:9 cinematic 3D documentary reconstruction still. People are pale off-white glossy faceless mannequins with natural proportions, elongated oval heads, subtle molded contours, no visible eyes, mouth or hair, plausible hands and no exposed toy joints. Use textured matte fabric, grounded real-scale sets and props, contact shadows, controlled plastic reflections, motivated window or practical light, deep readable shadows and intentional photographic depth. Use age-appropriate proportions when the scene explicitly includes a child. For object inserts and diagrams omit irrelevant people. Render one fixed visible moment, not a collage or a camera move. Keep the scene's specific outfit, object and geography. Leave document faces and screen areas clean for exact editable type in post; do not bake captions, logos, watermarks or guessed small print into the image.
+Visual references: ../../reference-assets/ImageGenerationStyle.md and ../../reference-assets/MANNEQUIN.md. These documents and their reference stills define the look; attach selected actual references when generating. No reference image inspection or generated-image approval is implied by this text plan.
+- Etta wears a teal knitted cardigan; Milo wears a brown textured overshirt. Reuse one domestic table and charging area with the same recorder, player and two rings.
+- The train platform, childhood kitchen and water doorway belong to a plainly stylized dream file. They are not waking events, a confession, prophecy or evidence of an affair.
+- The original signed agreement predates this incident: own files private, ask for each playback, no forwarding without permission. A separate always-allow proposal remains unsigned.
+- Technical household-account access is not permission. Deletion requests do not guarantee every copy is gone; later separation and divorce follow waking choices.
+- Keep framing consistent with the 16:9 delivery default. Use character/outfit references for related scenes; repeat the named character lock when sending each separate image request.
+- For any depicted past event, identify an illustrative reconstruction clearly. Do not turn a factual note, room audio trace, personal memory or dream into authenticated real-world footage.
+- One primary image per scene is listed below. Where EDIT calls for an internal close view, derive a clean crop from adequate source resolution or generate a matching insert from the same IMAGE brief and continuity locks.
+- Change crop or editable emphasis at the narrated discovery so a long passage need not remain visually static. Do not invent a camera orbit or a new viewpoint from a single flat image.
+- Keep the opening label A fictional case from The Else Archive readable. This plan adds no new spoken dialogue, music, sound effects or narration.
+
+BEGIN COPY-READY SCENE HANDOFF
+
+S01 — A departure that did not happen / part 1
+SOURCE: script.txt paragraph 1 | Story function: hook
+PURPOSE: The image cannot explain intention.
+NARRATION: Before the replay, their dream recordings were private. Afterward, Milo wanted every file, and Etta had to decide what marriage required. In this world, a device can record the sights and sounds of a dream. It cannot tell you what the dreamer intends. The file on this table came with no such explanation.
+IMAGE: Close three-quarter view of a domestic table: a player paused on a stylized train platform sits beside two wedding rings and a signed sharing agreement. Teal-cardigan Etta and brown-overshirt Milo are softly visible beyond it. A warm table lamp focuses attention on the paper boundary.
+EDIT: Cut on "Before the replay, their dream recordings were..."; Begin composed on the player and paper together; finish the crop on the agreement.
+OVERLAY (editable, not generated into image): A fictional case from The Else Archive. DREAM FILE — NOT A RECORD OF INTENT.
+
+S02 — The clearer document / part 1
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: They had already agreed to private files.
+NARRATION: Read the page beside the player, and we can follow something more definite than a dream. Etta and Milo wrote their agreement after a recording embarrassed them both. Each could keep private files. Either could offer one to share. Permission had to be asked for each time.
+IMAGE: Overhead close-up of their signed agreement on textured wood beside the recorder. Teal and brown sleeves occupy opposite edges. A shaded lamp illuminates three blank editorial text bands while personal file thumbnails remain closed on a dim background screen.
+EDIT: Cut on "Read the page beside the player, and..."; Hold each agreement line as its matching narration arrives.
+OVERLAY (editable, not generated into image): OWN FILES PRIVATE; ASK FOR EACH PLAYBACK; NO FORWARDING WITHOUT PERMISSION.
+
+S03 — The clearer document / part 2
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Chosen sharing had been enjoyable.
+NARRATION: They signed because sharing had been enjoyable when it was chosen: a childhood house rebuilt incorrectly, a holiday with an impossible staircase, Milo trying to catch a train in slippers. They wanted to keep the pleasure without making a nightly inspection part of marriage.
+IMAGE: Fixed view of a recorder screen containing three small, clearly stylized dream thumbnails: an oddly rebuilt house, impossible stair and train-slipper scene. The signed agreement lies beside it. Warm domestic light keeps the device ordinary and the dream imagery visibly artificial.
+EDIT: Cut on "They signed because sharing had been enjoyable..."; Reframe across the three thumbnails, then end on the ask-each-time line.
+OVERLAY (editable, not generated into image): SHARED BY CHOICE.
+
+S04 — The file he was not invited to open / part 1
+SOURCE: script.txt paragraph 3 | Story function: discovery
+PURPOSE: Technical access exists in the backup.
+NARRATION: The shared household account could reach the backups. They used it for storage and device updates. It did not change their agreement about looking. One evening, Etta left her recorder charging while she went out. Milo saw a new file appear.
+IMAGE: Over-shoulder close view of Milo in a brown overshirt seated at the charging table, one new unopened file on the household-account screen. Etta recorder is connected beside the printed permission page. Screen glow and the table lamp reveal the unselected play control.
+EDIT: Cut on "The shared household account could reach the..."; Keep the file unopened in this shot; cut before playback begins.
+OVERLAY (editable, not generated into image): HOUSEHOLD BACKUP; NEW FILE.
+
+S05 — The file he was not invited to open / part 2
+SOURCE: script.txt paragraph 3 | Story function: discovery
+PURPOSE: He chooses access without asking.
+NARRATION: They had argued that morning about whether to move for her work. He wanted to know if the argument was still following her. Instead of waiting to ask, he opened the file. The player did not require him to explain why. He took its cooperation for something like permission.
+IMAGE: Hand-level still of Milo brown sleeve beside the player play control, with the printed ask-each-time agreement in the same sharp plane. The recorder charges at frame edge. Cool screen light and warm lamp light make technical access and permission visibly separate objects.
+EDIT: Cut on "They had argued that morning about whether..."; Crop from the reachable play control toward the ignored agreement; stop at the permission sentence.
+OVERLAY (editable, not generated into image): ASK FOR EACH PLAYBACK.
+
+S06 — What the recording contains / part 1
+SOURCE: script.txt paragraph 4 | Story function: explanation
+PURPOSE: The complete dream is discontinuous.
+NARRATION: In the dream, Etta stood beside a train with a suitcase. Milo was on the platform. She told him not to wait. Then the station changed into the kitchen where she had grown up. A door opened onto water. The recording preserved the changes because that was how she had experienced them while asleep.
+IMAGE: Single player-screen insert paused on a plainly stylized dream doorway from a childhood kitchen opening onto flat water. A small platform-and-suitcase thumbnail remains in the player timeline. Surrounding dark device casing and lamp reflection identify this as recorded dream imagery.
+EDIT: Cut on "In the dream, Etta stood beside a..."; Show the platform thumbnail before reframing onto the kitchen-water continuation; keep the DREAM label stable.
+OVERLAY (editable, not generated into image): DREAM RECORDING.
+
+S07 — What the recording contains / part 2
+SOURCE: script.txt paragraph 4 | Story function: explanation
+PURPOSE: The shorter selection seems easier to read.
+NARRATION: It did not label which image mattered, whether any image mattered, or why. Milo replayed the train scene and stopped before the water. The shorter clip looked much easier to understand. Even a complete playback would still be a complete dream. Restoring the water and the kitchen would correct his edit, but it would not turn the sequence into a decision Etta had made while awake.
+IMAGE: Close overhead still of the player editing interface: selection brackets enclose the train segment while kitchen and water thumbnails remain outside. A brown cuff rests beside the screen. Screen light keeps the selection and omitted images equally visible on ordinary glass.
+EDIT: Cut on "It did not label which image mattered,..."; Crop to selection brackets, then widen to show excluded frames; do not imply restored context establishes intention.
+OVERLAY (editable, not generated into image): SELECTED CLIP / OMITTED CONTINUATION. DREAM ≠ WAKING DECISION.
+
+S08 — A frame leaves the room / part 1
+SOURCE: script.txt paragraph 5 | Story function: consequence
+PURPOSE: A private frame is forwarded.
+NARRATION: When Etta returned, he asked whether she was planning to leave him. She asked what had prompted the question. He showed her the clip. Then he admitted he had sent a still to his sister to ask what she thought. Etta could discuss their move.
+IMAGE: Overhead domestic table still: an invented messaging screen displays the stylized platform still with a sent indicator, while Etta teal sleeve rests near her face-down recorder. The agreement remains visible beside it. Warm task light sharply isolates the forwarding evidence.
+EDIT: Cut on "When Etta returned, he asked whether she..."; Cut from the replay to the sent indicator at the admission; keep Etta response in narration.
+OVERLAY (editable, not generated into image): SENT TO SISTER.
+
+S09 — A frame leaves the room / part 2
+SOURCE: script.txt paragraph 5 | Story function: consequence
+PURPOSE: An outsider now judges an unshared experience.
+NARRATION: She could answer for choices she had made awake. She could not explain the train to a standard that would make the recording stop being suspicious to him. Now somebody outside the marriage had been invited to judge a private experience she had never chosen to share.
+IMAGE: Medium two-shot across the domestic table, Etta in teal with hands withdrawn from the player, Milo in brown facing her. The forwarded-frame phone lies between them, agreement nearer Etta. Muted lamp light and ordinary furniture hold the scene without an imagined affair insert.
+EDIT: Cut on "She could answer for choices she had..."; Hold the physical distance between hands and device; no accusatory dream montage.
+OVERLAY (editable, not generated into image): None.
+
+S10 — The argument they can actually examine / part 1
+SOURCE: script.txt paragraph 6 | Story function: reveal
+PURPOSE: The answerable question concerns his choice.
+NARRATION: Milo thought the first question was whether she meant the words in the dream. Etta put the agreement between them and asked why he had watched. That question had an answer. He had been afraid, had wanted reassurance, and had chosen a shortcut that could not reliably provide it.
+IMAGE: Close table-level still of Etta teal cuff placing the original signed agreement centrally between herself and Milo brown cuff. The player screen is dark behind the page. Lamp light gives sharp focus to the prior consent terms, leaving both figures softly outlined.
+EDIT: Cut on "Milo thought the first question was whether..."; Cut to the paper when Etta redirects the question; settle on the asked-per-playback line.
+OVERLAY (editable, not generated into image): ASK FOR EACH PLAYBACK.
+
+S11 — The argument they can actually examine / part 2
+SOURCE: script.txt paragraph 6 | Story function: reveal
+PURPOSE: An apology cannot erase all possible copies.
+NARRATION: He said he was sorry. He asked his sister to delete the image. She agreed, though no request could guarantee the image had never been copied. The argument began to concern what each person would do next, which was at least something they could choose.
+IMAGE: Close view of an invented message requesting deletion of the forwarded dream still, with a received agreement response. The original paper boundary remains beside the phone. Brown and teal cuffs are separated by the device; restrained screen light preserves uncertainty rather than a deletion celebration.
+EDIT: Cut on "He said he was sorry. He asked..."; Hold the request and reply; end without an all-copies-deleted animation.
+OVERLAY (editable, not generated into image): DELETION REQUESTED. FURTHER COPIES UNKNOWN.
+
+S12 — An attempt at repair / part 1
+SOURCE: script.txt paragraph 7 | Story function: choice_setup
+PURPOSE: Repair begins with separate storage and a real move.
+NARRATION: They stopped using the shared backup for personal files. Etta moved hers to a private account. Milo agreed not to ask for them as proof that she wanted to stay. They also talked about the real move, the one with a job offer and rent figures attached.
+IMAGE: Overhead still of two separately labeled storage-account cards beside a fictional job offer and rent notes, with the dream player set aside. Teal and brown sleeves face the documents. Warm daylight replaces screen glow, focusing attention on ordinary practical decisions.
+EDIT: Cut on "They stopped using the shared backup for..."; Move the crop from separate accounts to job and rent papers; keep exact amounts absent.
+OVERLAY (editable, not generated into image): SEPARATE PERSONAL ACCOUNTS; REAL MOVE.
+
+S13 — An attempt at repair / part 2
+SOURCE: script.txt paragraph 7 | Story function: choice_setup
+PURPOSE: They can discuss a future they have not watched.
+NARRATION: Etta proposed visiting the other city before deciding. Milo agreed. Nothing in the dream could settle that decision for them. For a short time, the conversations became more useful because they concerned a future neither person had already watched.
+IMAGE: Medium-wide table still of Etta teal sleeve indicating a visit-date note while Milo brown sleeve rests beside an ordinary city itinerary. The recorder remains unplayed at the far edge. Window daylight gives the papers and seated figures calm equal emphasis.
+EDIT: Cut on "Etta proposed visiting the other city before..."; Hold the proposed visit as an unresolved joint decision, then cut to the later proposal.
+OVERLAY (editable, not generated into image): PROPOSED VISIT — NOT YET A DECISION TO MOVE.
+
+S14 — The proposed new condition / part 1
+SOURCE: script.txt paragraph 8 | Story function: decision
+PURPOSE: Unlimited access becomes a proposed condition.
+NARRATION: Then Milo asked for a different agreement. If they were serious about rebuilding trust, he said, perhaps they should make every recording available to each other. It would remove the temptation to look secretly. Etta asked whether she could ever refuse without the refusal becoming evidence against her.
+IMAGE: Overhead close-up of an unsigned always-allow draft beside the original signed ask-each-time agreement. Etta teal hands stay clear of the new signature line; Milo brown sleeve rests beyond it. A table lamp keeps the two conflicting access terms in sharp focus.
+EDIT: Cut on "Then Milo asked for a different agreement...."; Crop from new access condition to untouched signature line; hold through Etta question.
+OVERLAY (editable, not generated into image): PROPOSED: ALWAYS ALLOW. UNSIGNED.
+
+S15 — The proposed new condition / part 2
+SOURCE: script.txt paragraph 8 | Story function: decision
+PURPOSE: Permanent access still cannot guarantee certainty.
+NARRATION: He could not tell her that it would. His fear was real. So was the price he was asking her to pay for it. An open folder would make his access permanent. It would not make his interpretation certain.
+IMAGE: Low table-level still of the same unsigned proposal, an open-file icon on the dark recorder screen and Etta teal cuff beyond the blank signature field. Milo brown torso is softly visible opposite. Lamp reflections shape the device while the signature remains the focal point.
+EDIT: Cut on "He could not tell her that it..."; Remain static on the unfilled field; avoid interpreting the dream for either person.
+OVERLAY (editable, not generated into image): ACCESS ≠ CERTAINTY.
+
+S16 — The marriage ends awake / part 1
+SOURCE: script.txt paragraph 9 | Story function: payoff
+PURPOSE: The ending follows later waking decisions.
+NARRATION: Etta declined. They separated, tried further conversations, and eventually agreed to divorce. The visit to the other city happened separately. No one produced a decisive interpretation of the train, and the story does not need one.
+IMAGE: Fixed overhead domestic table view: two wedding rings lie separated beside the unchanged agreement and unsigned replacement. A plain fictional case-note card provides space for a later outcome label. Neutral window light, ordinary paper and familiar recorder keep the ending restrained.
+EDIT: Cut on "Etta declined. They separated, tried further conversations,..."; Cut to separated rings only once later separation is narrated; add the outcome after divorce is stated.
+OVERLAY (editable, not generated into image): LATER: DIVORCE AGREED.
+
+S17 — The marriage ends awake / part 2
+SOURCE: script.txt paragraph 9 | Story function: payoff
+PURPOSE: The original agreement explains the ending.
+NARRATION: The marriage ended through waking decisions: a private file opened, an image forwarded, an apology followed by a request to make the boundary disappear. Here is the document that explains the ending. It is the agreement they both understood before anyone pressed play. The proposed replacement remains unsigned.
+IMAGE: Matched close view of the original agreement and unsigned replacement on the same wood table, with the dark player behind them and rings apart at the edges. Warm lamp light focuses on signatures present on one page and absent from the other.
+EDIT: Cut on "The marriage ended through waking decisions: a..."; Match the opening angle; shift the crop from player to the two different signature states.
+OVERLAY (editable, not generated into image): ORIGINAL AGREEMENT SIGNED / REPLACEMENT UNSIGNED.
+
+S18 — No answer hidden in the train / part 1
+SOURCE: script.txt paragraph 10 | Story function: return
+PURPOSE: Keeping or deleting dreams proves no honesty ranking.
+NARRATION: Etta kept some recordings and deleted others from her own storage. Milo put his recorder away for a while. Neither choice proves which person dreams more honestly. The train scene is still an image of someone leaving. At the beginning, it looked like the answer to why the marriage failed.
+IMAGE: Fixed view of the familiar recorder paused on the stylized train image, now beside a small personal-storage folder and a closed second recorder. Teal cardigan edge appears at one side. Soft window light keeps the dream image readable without making it the dominant evidence.
+EDIT: Cut on "Etta kept some recordings and deleted others..."; Hold the unchanging train still while the narration removes its supposed verdict.
+OVERLAY (editable, not generated into image): DREAM FILE — MEANING UNSETTLED.
+
+S19 — No answer hidden in the train / part 2
+SOURCE: script.txt paragraph 10 | Story function: return
+PURPOSE: More replay cannot close the interpretive gap.
+NARRATION: Now it points toward the question Milo tried to avoid asking directly, and toward the permission Etta had already answered. A recording can preserve an experience while leaving its meaning unsettled. More viewing does not automatically close that gap.
+IMAGE: Close three-quarter still of the original consent page sharply focused in front of a softly blurred train image on the player. Two rings remain separated on the table. Lamp light illuminates the permission line rather than any dream character.
+EDIT: Cut on "Now it points toward the question Milo..."; End the crop on permission; leave the train visibly subordinate in depth.
+OVERLAY (editable, not generated into image): ASK EACH TIME.
+
+S20 — The boundary after the file / part 1
+SOURCE: script.txt paragraph 11 | Story function: close
+PURPOSE: Being watched became a condition of belief.
+NARRATION: The most revealing act in this file happened while both people were awake. Etta was asked to make being watched a condition of being believed. She chose to leave instead. That ending does not tell every couple what to share.
+IMAGE: Medium table view of Etta teal sleeve beside the unsigned proposal, her chair set a little back, while Milo brown sleeve remains opposite. The recorder is dark and both figures hold still. A side window lights the empty signature space between their hands.
+EDIT: Cut on "The most revealing act in this file..."; Hold the blank line as the refusal is stated; no triumphant or diagnostic treatment.
+OVERLAY (editable, not generated into image): PROPOSED ACCESS CONDITION — DECLINED.
+
+S21 — The boundary after the file / part 2
+SOURCE: script.txt paragraph 11 | Story function: close
+PURPOSE: Permission must allow a meaningful refusal.
+NARRATION: It tells us what this couple had agreed, what was done, and which proposed repair one person could not accept. If you were writing their agreement, what would permission need to mean after the first time someone said no?
+IMAGE: Overhead final still of the signed original and blank replacement signature line, the recorder and separated rings at the outer edges. The same table-lamp reflection connects back to the opening. Leave clear lower-frame space for the final question, added in editing.
+EDIT: Cut on "It tells us what this couple had..."; Finish on the unfilled line; keep the original agreement visible beneath the closing question.
+OVERLAY (editable, not generated into image): What would permission need to mean after the first no?
+
+END COPY-READY SCENE HANDOFF
+
+YT-VIRAL RESEARCH BASIS
+Public listing snapshot: December 7, 2026. Sample: 30 latest listed DUST videos and 30 latest listed What If videos. Approximate sampled medians: DUST 154,000 views; What If 380,000 views. Each multiple below is displayed views divided by that same channel's sample median; rounded public counts and unequal upload ages limit comparisons. These are adjacent formats, not tested matches for this channel.
+1. If All Humans Vanished, How Long Until Earth Erased Every Trace Of Us? — What If — about 7.11x; title formula: The Question. https://www.youtube.com/watch?v=Y7uddd-OtwU
+2. Planet | Sci-Fi Short Film | DUST — DUST — about 6.12x; title formula: Unclassified. https://www.youtube.com/watch?v=5ex-TziGcfA
+3. 096 | Sci-Fi Short Film | DUST — DUST — about 4.51x; title formula: Unclassified. https://www.youtube.com/watch?v=iQ5gf8iVsJ4
+4. Why it’s impossible to go above and below the Solar System — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=lEXocAzb4Ck
+5. What If Earth Became a Type III Civilization? — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=VGLSPU8lprc
+Ranks 4 and 5 tie at the precision of the displayed counts. Formula labels are title-pattern judgments, not explanations of why the videos performed. Unclassified means the tool found no matching formula; it does not mean the title lacks a creative structure.
+One shared observable structure: a single speculative subject or curiosity thread in the packaging. Listings do not establish common scene structure, editing rhythm, CTR or viewer retention. The feasible adaptation here is one ordinary artifact, one impossible rule and one human cost, followed to the existing character choice. Use the scene priorities above as tests of that creative approach.
+Full method, linked sample, saved-evidence paths and limitations: ../EDIT_RESEARCH.md.
+
+COPY-READY IMAGE REQUEST TEMPLATE
+```text
+Create one image for [SCENE ID]. Apply the IMAGE STYLE block, the named character/outfit/prop locks, and this scene's IMAGE brief. Produce one fixed 16:9 still. Leave exact document/screen text for editable overlays in post. Use the NARRATION for context only; do not put narration or EDIT camera instructions into the picture.
+```
+ship it, or change it?

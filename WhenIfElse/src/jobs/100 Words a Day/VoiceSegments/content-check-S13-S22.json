@@ -1,0 +1,22 @@
+{
+  "method": "Independent audio-only Gemini transcription; reference text compared locally afterward.",
+  "model": "gemini-3.5-flash-lite",
+  "start_scene": 13,
+  "end_scene": 22,
+  "scene_sha256": {
+    "S13": "afa91bb6a97785a91b80723f572ee3189bc23fc94479c030229e7bef9086ae6e",
+    "S14": "5c38bd8a990338ab82d1b808b9a5c857e2118b4452f152af3777aad7278807a5",
+    "S15": "c2b116270ac46b3fd6709b75169725b324fc068f32d182d83228ad89f738ffc9",
+    "S16": "8bd0481dc1b25814f808c85431195e25f9926982568b9ec36ae7b1d3054b40ac",
+    "S17": "0b0905812a8b6f9aba14ba4c59d54932eec472d4a0451f9a949e899443e2dcc0",
+    "S18": "442d1336588355c0caa3abc133c227571a4da3ac0a5448e03abe8c18d75ad92a",
+    "S19": "aa7a76bc8abc10b7cdddc9cb7a3fee9eee8c7214425663a081a196ba5a6fb766",
+    "S20": "8311820f8ee1aced6380702a658762c8125fcbbef8794fc08320a65b458b224a",
+    "S21": "52f747c305cda21fa05cb9234db881e985f5ee786efd84b169b37c88e69f8b12",
+    "S22": "8738a475db3e0ad02e2246eedbefb634e46b21a6ccaa1677d184d629a6500714"
+  },
+  "expected_words": 476,
+  "transcribed_words": 476,
+  "matching_ratio": 1.0,
+  "differences": []
+}

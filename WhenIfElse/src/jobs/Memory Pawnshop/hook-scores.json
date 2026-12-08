@@ -1,0 +1,67 @@
+[
+  {
+    "hook": "Your first customer wants to pawn her first love. Before you sign, one empty box tells you what she could lose.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 100,
+      "STAKES": 74,
+      "CURIOSITY": 58,
+      "BREVITY": 100
+    },
+    "verdict": 61,
+    "band": "WORKABLE",
+    "formula": "The Warning"
+  },
+  {
+    "hook": "What would you ask before accepting someone's first love as collateral? Your first shift begins with a ticket nobody has finished filling.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 96,
+      "STAKES": 48,
+      "CURIOSITY": 75,
+      "BREVITY": 100
+    },
+    "verdict": 59,
+    "band": "WORKABLE",
+    "formula": "The Question"
+  },
+  {
+    "hook": "Before the transfer, first love fits in one box. After your first question, the customer asks for a smaller box.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 46,
+      "STAKES": 48,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 49,
+    "band": "WEAK",
+    "formula": "Before and After"
+  },
+  {
+    "hook": "You can return her memory without returning the days she lived without it. Your first ticket must account for both.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 96,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 43,
+    "band": "WEAK",
+    "formula": "The Impossible Claim"
+  },
+  {
+    "hook": "Here is your first pawn ticket: first love, thirty days. The signature is ready. The description is not.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 76,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 41,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  }
+]

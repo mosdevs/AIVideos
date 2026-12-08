@@ -1,0 +1,315 @@
+{
+  "folder": "Childhood Memory Refund",
+  "title": "Someone Bought His Childhood. Now They Want a Refund.",
+  "number": 11,
+  "world": "MEMORY",
+  "source_sha256": "3e33b8ad994fc628c1ed9b3b028b70d82f405aa422300e5bee975ea9b4b9334f",
+  "source_words": 1034,
+  "premise": "A buyer returns three genuine childhood recollections because the exchange advertised them as carefree. Seller Arun, buyer Ellis and clerk Iona must distinguish authenticity, description and enjoyment before deciding what should return and who should pay.",
+  "continuity": [
+    "Arun wears the source-specified olive work jacket; Ellis wears navy; Iona is the Vale clerk in the established charcoal-knit look. Keep one textured shop counter, three-item form, source list, promotional heading and settlement throughout.",
+    "Three bounded experiences are a birthday afternoon, station farewell and grandmother's storm kitchen. One experiential instance per item; sellers retain factual knowledge and separate memories but cannot privately replay transferred items. No staff preview, copied backup or whole-person transfer.",
+    "Hero comparison: source heading THREE AFTERNOONS BEFORE I WAS TWELVE versus shop heading A CAREFREE CHILDHOOD. The authentic details already mention late father, worry and leak; the disputed promise is the shop's heading.",
+    "Plant the dry chair, bucket and apple in the first storm image. Later show grandmother's adult hand and care within the same imperfect event, without removing the leak. Historical tableaux are explicitly subjective recollection reconstructions.",
+    "Refund is shop-funded and consensual, item by item. Birthday and station return to Arun; storm remains with Ellis at its agreed price. No intervening week is erased, no duplicate remains in custody, and Arun keeps his tools."
+  ],
+  "editorial_notes": [
+    "Lead with the authentic-items checkboxes and crossed-out storm entry. Delay why he keeps it, while explaining single-instance memory transfer early.",
+    "Show source and advertisement side by side rather than diagnosing the buyer or seller. The first storm composition must already contain the dry chair, bucket and apple so its later meaning is earned.",
+    "Separate the misleading heading from the transfer remedy. Keep both men's consent and the shop's cost visible, then return to the opening form with only two memories refunded."
+  ],
+  "priorities": [
+    {
+      "scene": "S01",
+      "role": "Opening hook",
+      "reason": "Authentic items on a refund request create an immediate contradiction."
+    },
+    {
+      "scene": "S11",
+      "role": "Shareable reveal",
+      "reason": "A shop's adjective changed the promise without changing the described memories."
+    },
+    {
+      "scene": "S17",
+      "role": "Emotional payoff",
+      "reason": "The leaking kitchen contains a dry chair and an act of care, explaining why Ellis keeps the storm."
+    },
+    {
+      "scene": "S18",
+      "role": "Closing payoff",
+      "reason": "Two memories return and one stays; the negotiated outcome respects both holders."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "paragraph": 1,
+      "part": 1,
+      "beat": "The checked boxes",
+      "function": "hook",
+      "narration": "Why would you return a childhood you knew was genuine? Ellis wanted his money back, but one memory complicated the refund. His form agrees that every item was authentic. The dispute turns on the heading above the item list: A Carefree Childhood.",
+      "purpose": "Make authenticity and the refund request collide.",
+      "image": "Macro of a fictional three-item refund form on Vale Exchange's counter: authenticity boxes checked, storm line crossed out. Ellis's navy cuff rests beside a pen. A desk lamp reveals paper fibers; reserve space for the MEMORY world label and concise fictional-case framing.",
+      "edit": "At \"Why would you return a childhood you...\", cut to the full still and hold the crossed-out storm line clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "A fictional case from The Else Archive; ALL ITEMS AUTHENTIC / A CAREFREE CHILDHOOD"
+    },
+    {
+      "id": "S02",
+      "paragraph": 2,
+      "part": 1,
+      "beat": "A childhood in three windows",
+      "function": "rule / turn",
+      "narration": "In this world, a memory can move from one person to another. There is one experiential instance. The seller stops being able to relive it; the buyer knows it came from somebody else. Facts, photographs and separate memories stay with the seller.",
+      "purpose": "Establish one moving experience without duplicated ownership.",
+      "image": "Dark documentary diagram of one memory tile moving from an olive-jacket source icon toward a navy-jacket recipient icon. Separate factual-notes and photograph icons stay beside the source. Restrained red line and white shapes, no experiential film preview and no duplicate tile.",
+      "edit": "At \"In this world, a memory can move...\", cut to this still. Begin on the full composition, then make one restrained crop toward the single memory tile; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "ONE EXPERIENTIAL INSTANCE / FACTS AND PHOTOGRAPHS REMAIN"
+    },
+    {
+      "id": "S03",
+      "paragraph": 2,
+      "part": 2,
+      "beat": "A childhood in three windows",
+      "function": "rule / turn",
+      "narration": "Arun had sold a birthday afternoon, a station farewell, and a storm watched from his grandmother's kitchen. Three windows into his childhood, not his whole childhood. Vale Exchange had listed each window separately. Ellis bought the bundle after reading the heading printed above the list: A Carefree Childhood.",
+      "purpose": "Define three items rather than an entire childhood.",
+      "image": "Overhead counter still of three separately itemized description cards beneath the shop's promotional heading: birthday, station farewell, storm kitchen. Olive and navy cuffs sit at opposing edges. Warm shop light keeps the three boundaries readable; no fourth memory or whole-childhood reel.",
+      "edit": "At \"Arun had sold a birthday afternoon, a...\", cut to this still. Begin on the full composition, then make one restrained crop toward the three-item list; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "A CAREFREE CHILDHOOD / BIRTHDAY / STATION / STORM"
+    },
+    {
+      "id": "S04",
+      "paragraph": 3,
+      "part": 1,
+      "beat": "Why buy it",
+      "function": "person",
+      "narration": "Ellis wanted something modest, at least in his own description. An afternoon without responsibility. He was tired of arranging every pleasant occasion in his life: buying the food, finding a date, checking who could come. Here was the remembered experience of having other people do those things.",
+      "purpose": "Give Ellis a recognizable reason to seek the purchase.",
+      "image": "Medium counter still of Ellis in a navy jacket with a crowded appointment calendar and event-planning notes beside the memory descriptions. A warm lamp lights overlapping ordinary responsibilities. Focus on his resting hands and calendar, without showing a paid experience before the transaction.",
+      "edit": "At \"Ellis wanted something modest, at least in...\", cut to this still. Begin on the full composition, then make one restrained crop toward the crowded calendar; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S05",
+      "paragraph": 3,
+      "part": 2,
+      "beat": "Why buy it",
+      "function": "person",
+      "narration": "He could have taken a day off or asked a friend to organize dinner. He knew that. What attracted him was the unfamiliar point of view. He would not become Arun, and the contract said so. He would briefly remember being cared for as Arun had.",
+      "purpose": "Show the desired viewpoint without pretending he becomes Arun.",
+      "image": "Close tabletop still of Ellis's navy-cuffed hand beside the factual descriptions and contract scope, with a day-off note and dinner invitation among ordinary alternatives. Warm counter light keeps the purchase terms dominant; no image of Ellis transformed into a child.",
+      "edit": "At \"He could have taken a day off...\", cut to this still. Begin on the full composition, then make one restrained crop toward the bounded source-perspective description; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "SOURCE PERSPECTIVE / NOT SOURCE IDENTITY"
+    },
+    {
+      "id": "S06",
+      "paragraph": 4,
+      "part": 1,
+      "beat": "The delivered goods",
+      "function": "first discovery",
+      "narration": "The birthday arrived with cake, paper decorations, and the feeling of waiting for a father who was late. The station farewell included an uncle's warm coat and a child's fear of getting on the wrong train. The storm contained a leaking ceiling.",
+      "purpose": "Plant both discomfort and care in the delivered memories.",
+      "image": "One storm-kitchen recollection reconstruction: a bucket sits beneath a visible ceiling leak, a dry chair stands nearby and an apple with a curling peel rests on the table. No child figure is needed. Warm kitchen lamp against rain-dark window, with chair, bucket and apple all clear.",
+      "edit": "At \"The birthday arrived with cake, paper decorations...\", cut to the full still and hold the dry chair beside leak clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "SUBJECTIVE RECOLLECTION RECONSTRUCTION"
+    },
+    {
+      "id": "S07",
+      "paragraph": 4,
+      "part": 2,
+      "beat": "The delivered goods",
+      "function": "first discovery",
+      "narration": "Ellis returned to Iona, the clerk, and said the memories were defective. She asked what was missing. Nothing, he said. The cake, coat and rain all matched the descriptions. She asked what had been added. Nothing. His complaint was that he had paid to feel carefree and had felt like a child.",
+      "purpose": "Let the complaint identify mood rather than missing facts.",
+      "image": "Medium three-quarter shop view of Ellis in navy facing Iona in charcoal knit, with cake, coat and rain description cards spread on the counter. Warm practical light makes his open-handed complaint and the matching item list readable; no staff playback machine offers proof.",
+      "edit": "At \"Ellis returned to Iona, the clerk, and...\", cut to this still. Begin on the full composition, then make one restrained crop toward the matching description cards; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "NOTHING MISSING / NOTHING ADDED"
+    },
+    {
+      "id": "S08",
+      "paragraph": 5,
+      "part": 1,
+      "beat": "The seller's side",
+      "function": "complication",
+      "narration": "Arun came to the counter with his copy of the descriptions. He had sold the experiences to fund tools for a new job. Now he could remember signing the transfer, but not the three events themselves. He knew the birthday had mattered. He knew the uncle's name.",
+      "purpose": "Show the seller's stake and his remaining factual knowledge.",
+      "image": "Counter medium still of Arun in an olive work jacket laying his source-approved descriptions beside a tools invoice. Ellis in navy and Iona in charcoal remain beyond. Warm shop light catches rough fabric and matte paper; focus on Arun's list, not a projected memory.",
+      "edit": "At \"Arun came to the counter with his...\", cut to this still. Begin on the full composition, then make one restrained crop toward the source list beside tools invoice; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S09",
+      "paragraph": 5,
+      "part": 2,
+      "beat": "The seller's side",
+      "function": "complication",
+      "narration": "He could not inspect Ellis's version against a private copy in his own head. There wasn't one. Iona could not inspect it without another transfer, either. They had consent forms and agreed descriptions. Those could establish the sale's boundaries. They could not certify a universal feeling.",
+      "purpose": "Keep consent forms from pretending to certify a universal feeling.",
+      "image": "Overhead of the three approved descriptions and signed boundaries, with one empty source-side memory position in a simple adjacent diagram. Olive and navy cuffs frame the papers. Neutral desk light keeps the evidence legible; no copied private preview or emotion-certification stamp.",
+      "edit": "At \"He could not inspect Ellis's version against...\", cut to this still. Begin on the full composition, then make one restrained crop toward the agreed description boundaries; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "DESCRIPTIONS ESTABLISH SCOPE / NO UNIVERSAL FEELING GUARANTEED"
+    },
+    {
+      "id": "S10",
+      "paragraph": 6,
+      "part": 1,
+      "beat": "Two descriptions",
+      "function": "evidence turn",
+      "narration": "Then Arun put his page beside the shop's advertisement. His heading read: Three Afternoons Before I Was Twelve. Under the birthday he had written that his father arrived after the candles. The station description included worry. The storm mentioned the leak. He had approved those lines.",
+      "purpose": "Reveal the seller's accurate heading and planted caveats.",
+      "image": "Close side-by-side counter view of Arun's source list and the shop advertisement. Source title and late-father, worry and leak details are evenly readable. Arun's olive cuff holds the source page; warm task light gives both papers equal weight, not a hidden tiny-print trick.",
+      "edit": "At \"Then Arun put his page beside the...\", cut to this still. Begin on the full composition, then make one restrained crop toward the source-approved heading; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "THREE AFTERNOONS BEFORE I WAS TWELVE"
+    },
+    {
+      "id": "S11",
+      "paragraph": 6,
+      "part": 2,
+      "beat": "Two descriptions",
+      "function": "evidence turn",
+      "narration": "A shop assistant had replaced the heading with A Carefree Childhood, hoping to make the bundle easier to understand. The details were still there. But the new heading asked the buyer to interpret them as exceptions to a promise the seller had never made.",
+      "purpose": "Expose the shop's unsupported promise.",
+      "image": "Matched overhead of the two identical item lists under different headings, with the promotional adjective isolated by a restrained red bracket. Navy and olive cuffs remain at opposite margins. Warm counter light, flat legible paper and no invented consumer-law seal.",
+      "edit": "At \"A shop assistant had replaced the heading...\", cut to the full still and hold the word Carefree in shop heading clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "SOURCE: THREE AFTERNOONS BEFORE I WAS TWELVE / SHOP: A CAREFREE CHILDHOOD"
+    },
+    {
+      "id": "S12",
+      "paragraph": 7,
+      "part": 1,
+      "beat": "What a refund cannot do",
+      "function": "widening consequence",
+      "narration": "Iona withdrew the advertisement. That answered who had written the misleading promise. It did not settle what should happen to the memories. Returning an item meant transferring that experience out of Ellis and back to Arun, if both agreed. Ellis would still remember buying it and making this complaint.",
+      "purpose": "Separate withdrawing an ad from returning an experience.",
+      "image": "Countertop still of the advertisement marked withdrawn beside an item-by-item return form with two consent fields. Iona's charcoal-knit cuff holds the forms steady. Warm lamp light makes each document distinct; a small one-instance return diagram has no reset or erase button.",
+      "edit": "At \"Iona withdrew the advertisement. That answered who...\", cut to this still. Begin on the full composition, then make one restrained crop toward the two consent fields; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "ADVERTISEMENT WITHDRAWN / RETURN REQUIRES BOTH CONSENTS"
+    },
+    {
+      "id": "S13",
+      "paragraph": 7,
+      "part": 2,
+      "beat": "What a refund cannot do",
+      "function": "widening consequence",
+      "narration": "Arun would still remember living without it. There was no return button that erased the intervening week. Arun also asked about the money. He had bought the tools. If the remedy required him to repay everything immediately, the corrected heading would leave him unable to work.",
+      "purpose": "Keep the intervening week and tools expense in the remedy.",
+      "image": "Close still of Arun's tools invoice beside his signed sale record and a new return proposal, with a calendar page marking the lived interval. Olive cuff touches the invoice. Soft shop light exposes paper layers; no reversed clock or erased purchase history.",
+      "edit": "At \"Arun would still remember living without it...\", cut to this still. Begin on the full composition, then make one restrained crop toward the tools invoice beside proposal; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "INTERVENING EVENTS REMAIN"
+    },
+    {
+      "id": "S14",
+      "paragraph": 8,
+      "part": 1,
+      "beat": "Who pays",
+      "function": "decision terms",
+      "narration": "The exchange made a proposal. It would fund the refund for returned items, accepting the cost of the heading it had supplied. Arun could consent to receive those experiences without repaying their sale price. Ellis could return all three, or only the ones he wanted to relinquish.",
+      "purpose": "Place the cost on the author of the misleading heading.",
+      "image": "Overhead settlement still on the counter, with the shop-funded line, individual return choices and two consent fields clear. Iona's charcoal-knit hand sets the source-approved list above the signatures. Warm desk light keeps ordinary fictional shop terms readable without a court ruling.",
+      "edit": "At \"The exchange made a proposal. It would...\", cut to this still. Begin on the full composition, then make one restrained crop toward the shop-funded remedy line; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "SHOP-FUNDED REMEDY / ITEM-BY-ITEM RETURN / BOTH HOLDERS CONSENT"
+    },
+    {
+      "id": "S15",
+      "paragraph": 8,
+      "part": 2,
+      "beat": "Who pays",
+      "function": "decision terms",
+      "narration": "Nothing required either man to accept. They read the proposal at the counter. Iona put the source description above the signature lines this time. Nobody added a warmer adjective. The agreement was a negotiated repair by this shop, not a rule that every unhappy recollection qualified for compensation.",
+      "purpose": "Leave both men free to accept or decline.",
+      "image": "Eye-level medium two-shot of Arun in olive and Ellis in navy reading the settlement together, Iona in charcoal behind the counter. The source descriptions sit above the pen. Warm practical light, restrained held poses and clear space around the unsigned lines.",
+      "edit": "At \"Nothing required either man to accept. They...\", cut to the full still and hold the unsigned settlement clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "None."
+    },
+    {
+      "id": "S16",
+      "paragraph": 9,
+      "part": 1,
+      "beat": "The storm",
+      "function": "character discovery",
+      "narration": "Ellis started filling in the item numbers. Then he crossed out the storm. Iona asked whether he had changed his mind about the leak. He had remembered something else inside the same experience. Arun's grandmother had moved a bucket, given the child the dry chair, and continued peeling an apple.",
+      "purpose": "Return to the storm entry before revealing its value.",
+      "image": "Macro of Ellis's navy-cuffed hand crossing the storm item out of the return request. The original storm description remains beside the form, and the pen touches only that line. Warm desk light makes the change legible without cancelling the other two returns.",
+      "edit": "At \"Ellis started filling in the item numbers...\", cut to the full still and hold the crossed-out storm item clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "STORM: RETAINED"
+    },
+    {
+      "id": "S17",
+      "paragraph": 9,
+      "part": 2,
+      "beat": "The storm",
+      "function": "character discovery",
+      "narration": "The ceiling had not stopped leaking. Somebody had made a place for him while it did. Ellis had wanted an afternoon when care was unnecessary. This one showed him care being given. He wanted to keep it, at its agreed share of the price.",
+      "purpose": "Show care being given inside an imperfect memory.",
+      "image": "Storm-kitchen recollection reconstruction from the planted viewpoint: grandmother's adult hand peels an apple beside the dry chair, bucket still beneath the leaking ceiling. Warm lamp light illuminates chair and peel against rain-dark glass. No flawless ceiling or happy-expression shortcut replaces the visible act of care.",
+      "edit": "At \"The ceiling had not stopped leaking. Somebody...\", cut to the full still and hold the dry chair and peeling hand clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "SUBJECTIVE RECOLLECTION RECONSTRUCTION"
+    },
+    {
+      "id": "S18",
+      "paragraph": 10,
+      "part": 1,
+      "beat": "The return",
+      "function": "resolution",
+      "narration": "Arun agreed to receive the birthday and the station farewell. Two experiences moved back. Ellis lost the ability to relive those particular moments, although he could still describe why he had returned them. The storm stayed with him. Arun read its description again. He did not demand its return.",
+      "purpose": "Return exactly two experiences with mutual consent.",
+      "image": "Clear dark transfer diagram: birthday and station tiles move from Ellis's navy side to Arun's olive side; storm stays at Ellis. Two consent checks accompany the return arrows. White shapes and restrained red highlights, with no duplicated tile left in shop custody.",
+      "edit": "At \"Arun agreed to receive the birthday and...\", cut to this still. Begin on the full composition, then make one restrained crop toward the two returned tiles; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "BIRTHDAY + STATION: RETURNED / STORM: RETAINED"
+    },
+    {
+      "id": "S19",
+      "paragraph": 10,
+      "part": 2,
+      "beat": "The return",
+      "function": "resolution",
+      "narration": "He had chosen to sell it, and Ellis had chosen to keep it on terms they now understood. The exchange refunded the other two items and retained the loss on its own account. Arun kept his tools. Iona filed the withdrawn headline with the settlement.",
+      "purpose": "Account for money and tools as well as memories.",
+      "image": "Countertop still of the completed two-item refund, Arun's tools invoice and the withdrawn advertisement in Iona's file. Olive, navy and charcoal-knit cuffs anchor the three roles. Warm desk light makes the shop's cost entry and storm's retained-price line readable without invented amounts.",
+      "edit": "At \"He had chosen to sell it, and...\", cut to this still. Begin on the full composition, then make one restrained crop toward the shop-funded refund record; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "TWO ITEMS REFUNDED / ARUN KEEPS TOOLS"
+    },
+    {
+      "id": "S20",
+      "paragraph": 11,
+      "part": 1,
+      "beat": "The final item list",
+      "function": "payoff / artifact return",
+      "narration": "The refund form now answers its own apparent contradiction. Everything happened as described. The shop had nevertheless promised the wrong thing. Ellis had not bought a defective childhood. He had bought three subjective moments under a heading that flattened them into a mood.",
+      "purpose": "Resolve the authentic-but-misleading contradiction.",
+      "image": "Match the opening refund-form macro, now with two returned item boxes and the crossed-out storm line explained beside the withdrawn headline. Ellis's navy cuff remains at the edge. Warm lamp light exposes the same paper texture; keep authenticity checks visible.",
+      "edit": "At \"The refund form now answers its own...\", cut to the full still and hold the authentic checks beside corrected outcome clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "AUTHENTIC MOMENTS / MISLEADING HEADING"
+    },
+    {
+      "id": "S21",
+      "paragraph": 11,
+      "part": 2,
+      "beat": "The final item list",
+      "function": "payoff / artifact return",
+      "narration": "The crossed-out storm records the part he decided to keep after learning what it was. Vale changed its headings to match descriptions that sellers had actually approved. The next childhood listing began with a place and an afternoon. It left the customer room to ask a question before agreeing to lose something in exchange.",
+      "purpose": "Show a better listing process without reselling unavailable memories.",
+      "image": "Counter still of a blank future-listing template headed source-approved description beside the closed settlement. Iona's charcoal-knit sleeve places the template in view. Soft shop light keeps the new empty heading field readable; do not advertise Arun's returned memories as newly for sale.",
+      "edit": "At \"The crossed-out storm records the part he...\", cut to this still. Begin on the full composition, then make one restrained crop toward the source-approved heading field; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "NEXT LISTING: SOURCE-APPROVED PLACE + AFTERNOON"
+    },
+    {
+      "id": "S22",
+      "paragraph": 12,
+      "part": 1,
+      "beat": "One remaining question",
+      "function": "close",
+      "narration": "One man went home with two parts of his past restored. Another carried a storm he had chosen more carefully the second time. The shop had a corrected advertisement and a bill for getting it wrong. Who do you think should have paid for the promise: the seller, the buyer, or the person who wrote the headline?",
+      "purpose": "Leave the question with the documented cost.",
+      "image": "Final overhead of three papers sharing the counter: Arun's source list, Ellis's completed refund and the shop's withdrawn headline with cost record. Warm lamp light gives each equal clarity; no person is required. Leave negative space for one final responsibility question.",
+      "edit": "At \"One man went home with two parts...\", cut to the full still and hold the three accountable documents clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "Who should have paid for the promise: seller, buyer, or headline writer?"
+    }
+  ],
+  "hook_formula": "The Question + The Comparison; an editorial reading of the opening and two competing headings.",
+  "best_excerpt": {
+    "start": "S14",
+    "end": "S19",
+    "reason": "A contiguous remedy sequence with the shop funding returns, the storm reconsideration and the completed two-item refund. Keep the three-memory and single-instance setup in surrounding context."
+  }
+}

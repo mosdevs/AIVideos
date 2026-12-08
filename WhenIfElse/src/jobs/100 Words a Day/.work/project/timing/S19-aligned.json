@@ -1,0 +1,332 @@
+{
+  "scene": "S19",
+  "source_start_seconds": 333.7205416666667,
+  "source_end_seconds": 350.08054166666665,
+  "speech_start_seconds": 333.8605416666667,
+  "speech_end_seconds": 349.9105416666667,
+  "confidence": 0.91940075,
+  "text": "The file did not magically make him agree. For a while, no reply arrived. Nina unpacked two cups instead of staring at the screen. She had made an invitation, not placed a claim on what he had to do next.",
+  "matches_script": true,
+  "words": [
+    {
+      "text": "The",
+      "start_seconds": 333.8605416666667,
+      "end_seconds": 334.0805416666667,
+      "local_start_seconds": 0.14,
+      "duration_seconds": 0.22,
+      "confidence": 0.96190137
+    },
+    {
+      "text": "file",
+      "start_seconds": 334.0805416666667,
+      "end_seconds": 334.5805416666667,
+      "local_start_seconds": 0.36,
+      "duration_seconds": 0.5,
+      "confidence": 0.9689322
+    },
+    {
+      "text": "did",
+      "start_seconds": 334.5805416666667,
+      "end_seconds": 334.8305416666667,
+      "local_start_seconds": 0.86,
+      "duration_seconds": 0.25,
+      "confidence": 0.9802408
+    },
+    {
+      "text": "not",
+      "start_seconds": 334.8305416666667,
+      "end_seconds": 335.2805416666667,
+      "local_start_seconds": 1.1099999999999999,
+      "duration_seconds": 0.45,
+      "confidence": 0.9864842
+    },
+    {
+      "text": "magically",
+      "start_seconds": 335.2805416666667,
+      "end_seconds": 335.87054166666667,
+      "local_start_seconds": 1.56,
+      "duration_seconds": 0.59,
+      "confidence": 0.98756963
+    },
+    {
+      "text": "make",
+      "start_seconds": 335.87054166666667,
+      "end_seconds": 336.1105416666667,
+      "local_start_seconds": 2.15,
+      "duration_seconds": 0.24,
+      "confidence": 0.98821855
+    },
+    {
+      "text": "him",
+      "start_seconds": 336.1105416666667,
+      "end_seconds": 336.2705416666667,
+      "local_start_seconds": 2.39,
+      "duration_seconds": 0.16,
+      "confidence": 0.9755275
+    },
+    {
+      "text": "agree.",
+      "start_seconds": 336.2705416666667,
+      "end_seconds": 336.8205416666667,
+      "local_start_seconds": 2.5500000000000003,
+      "duration_seconds": 0.55,
+      "confidence": 0.35815185
+    },
+    {
+      "text": "For",
+      "start_seconds": 337.4905416666667,
+      "end_seconds": 337.6605416666667,
+      "local_start_seconds": 3.77,
+      "duration_seconds": 0.17,
+      "confidence": 0.85344964
+    },
+    {
+      "text": "a",
+      "start_seconds": 337.6605416666667,
+      "end_seconds": 337.7205416666667,
+      "local_start_seconds": 3.94,
+      "duration_seconds": 0.06,
+      "confidence": 0.98960125
+    },
+    {
+      "text": "while,",
+      "start_seconds": 337.7205416666667,
+      "end_seconds": 338.3205416666667,
+      "local_start_seconds": 4.0,
+      "duration_seconds": 0.6,
+      "confidence": 0.98927736
+    },
+    {
+      "text": "no",
+      "start_seconds": 338.4605416666667,
+      "end_seconds": 338.7905416666667,
+      "local_start_seconds": 4.739999999999999,
+      "duration_seconds": 0.33,
+      "confidence": 0.9904031
+    },
+    {
+      "text": "reply",
+      "start_seconds": 338.7905416666667,
+      "end_seconds": 339.2605416666667,
+      "local_start_seconds": 5.069999999999999,
+      "duration_seconds": 0.47,
+      "confidence": 0.9824424
+    },
+    {
+      "text": "arrived.",
+      "start_seconds": 339.26054166666665,
+      "end_seconds": 339.94054166666666,
+      "local_start_seconds": 5.54,
+      "duration_seconds": 0.68,
+      "confidence": 0.72697705
+    },
+    {
+      "text": "Nina",
+      "start_seconds": 340.6505416666667,
+      "end_seconds": 341.1605416666667,
+      "local_start_seconds": 6.93,
+      "duration_seconds": 0.51,
+      "confidence": 0.9883787
+    },
+    {
+      "text": "unpacked",
+      "start_seconds": 341.18054166666667,
+      "end_seconds": 341.8605416666667,
+      "local_start_seconds": 7.46,
+      "duration_seconds": 0.68,
+      "confidence": 0.98950464
+    },
+    {
+      "text": "two",
+      "start_seconds": 341.8605416666667,
+      "end_seconds": 342.0805416666667,
+      "local_start_seconds": 8.14,
+      "duration_seconds": 0.22,
+      "confidence": 0.23997562
+    },
+    {
+      "text": "cups",
+      "start_seconds": 342.0805416666667,
+      "end_seconds": 342.6905416666667,
+      "local_start_seconds": 8.360000000000001,
+      "duration_seconds": 0.61,
+      "confidence": 0.8003513
+    },
+    {
+      "text": "instead",
+      "start_seconds": 342.7405416666667,
+      "end_seconds": 343.14054166666665,
+      "local_start_seconds": 9.020000000000001,
+      "duration_seconds": 0.4,
+      "confidence": 0.99073726
+    },
+    {
+      "text": "of",
+      "start_seconds": 343.14054166666665,
+      "end_seconds": 343.2405416666667,
+      "local_start_seconds": 9.42,
+      "duration_seconds": 0.1,
+      "confidence": 0.99294376
+    },
+    {
+      "text": "staring",
+      "start_seconds": 343.2405416666667,
+      "end_seconds": 343.69054166666666,
+      "local_start_seconds": 9.520000000000001,
+      "duration_seconds": 0.45,
+      "confidence": 0.9900633
+    },
+    {
+      "text": "at",
+      "start_seconds": 343.69054166666666,
+      "end_seconds": 343.78054166666664,
+      "local_start_seconds": 9.97,
+      "duration_seconds": 0.09,
+      "confidence": 0.983046
+    },
+    {
+      "text": "the",
+      "start_seconds": 343.7805416666667,
+      "end_seconds": 343.8805416666667,
+      "local_start_seconds": 10.06,
+      "duration_seconds": 0.1,
+      "confidence": 0.97814316
+    },
+    {
+      "text": "screen.",
+      "start_seconds": 343.88054166666666,
+      "end_seconds": 344.39054166666665,
+      "local_start_seconds": 10.16,
+      "duration_seconds": 0.51,
+      "confidence": 0.9823978
+    },
+    {
+      "text": "She",
+      "start_seconds": 345.14054166666665,
+      "end_seconds": 345.39054166666665,
+      "local_start_seconds": 11.42,
+      "duration_seconds": 0.25,
+      "confidence": 0.9897736
+    },
+    {
+      "text": "had",
+      "start_seconds": 345.39054166666665,
+      "end_seconds": 345.50054166666666,
+      "local_start_seconds": 11.67,
+      "duration_seconds": 0.11,
+      "confidence": 0.96602845
+    },
+    {
+      "text": "made",
+      "start_seconds": 345.50054166666666,
+      "end_seconds": 345.76054166666665,
+      "local_start_seconds": 11.780000000000001,
+      "duration_seconds": 0.26,
+      "confidence": 0.9849632
+    },
+    {
+      "text": "an",
+      "start_seconds": 345.76054166666665,
+      "end_seconds": 345.88054166666666,
+      "local_start_seconds": 12.040000000000001,
+      "duration_seconds": 0.12,
+      "confidence": 0.9747371
+    },
+    {
+      "text": "invitation,",
+      "start_seconds": 345.9205416666667,
+      "end_seconds": 346.5905416666667,
+      "local_start_seconds": 12.200000000000001,
+      "duration_seconds": 0.67,
+      "confidence": 0.97454923
+    },
+    {
+      "text": "not",
+      "start_seconds": 347.12054166666667,
+      "end_seconds": 347.38054166666666,
+      "local_start_seconds": 13.4,
+      "duration_seconds": 0.26,
+      "confidence": 0.89050084
+    },
+    {
+      "text": "placed",
+      "start_seconds": 347.38054166666666,
+      "end_seconds": 347.71054166666664,
+      "local_start_seconds": 13.66,
+      "duration_seconds": 0.33,
+      "confidence": 0.96954983
+    },
+    {
+      "text": "a",
+      "start_seconds": 347.7105416666667,
+      "end_seconds": 347.7805416666667,
+      "local_start_seconds": 13.99,
+      "duration_seconds": 0.07,
+      "confidence": 0.98285884
+    },
+    {
+      "text": "claim",
+      "start_seconds": 347.7805416666667,
+      "end_seconds": 348.3305416666667,
+      "local_start_seconds": 14.06,
+      "duration_seconds": 0.55,
+      "confidence": 0.98497754
+    },
+    {
+      "text": "on",
+      "start_seconds": 348.3305416666667,
+      "end_seconds": 348.49054166666673,
+      "local_start_seconds": 14.610000000000001,
+      "duration_seconds": 0.16,
+      "confidence": 0.9907947
+    },
+    {
+      "text": "what",
+      "start_seconds": 348.4905416666667,
+      "end_seconds": 348.6705416666667,
+      "local_start_seconds": 14.770000000000001,
+      "duration_seconds": 0.18,
+      "confidence": 0.9917752
+    },
+    {
+      "text": "he",
+      "start_seconds": 348.6705416666667,
+      "end_seconds": 348.82054166666666,
+      "local_start_seconds": 14.950000000000001,
+      "duration_seconds": 0.15,
+      "confidence": 0.97062635
+    },
+    {
+      "text": "had",
+      "start_seconds": 348.82054166666666,
+      "end_seconds": 349.03054166666664,
+      "local_start_seconds": 15.100000000000001,
+      "duration_seconds": 0.21,
+      "confidence": 0.99058735
+    },
+    {
+      "text": "to",
+      "start_seconds": 349.0305416666667,
+      "end_seconds": 349.1305416666667,
+      "local_start_seconds": 15.31,
+      "duration_seconds": 0.1,
+      "confidence": 0.95598954
+    },
+    {
+      "text": "do",
+      "start_seconds": 349.13054166666666,
+      "end_seconds": 349.2905416666667,
+      "local_start_seconds": 15.41,
+      "duration_seconds": 0.16,
+      "confidence": 0.9887218
+    },
+    {
+      "text": "next.",
+      "start_seconds": 349.2905416666667,
+      "end_seconds": 349.8505416666667,
+      "local_start_seconds": 15.57,
+      "duration_seconds": 0.56,
+      "confidence": 0.98977315
+    }
+  ]
+}

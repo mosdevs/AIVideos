@@ -1,0 +1,326 @@
+{
+  "folder": "Memory Pawnshop",
+  "title": "Your First Shift at the Memory Pawnshop",
+  "number": 14,
+  "world": "MEMORY",
+  "source_sha256": "6bda79d5844a57702475dcf44f46f29d56bad97fe06e6fab9fb557c83abdbd27",
+  "source_words": 1075,
+  "premise": "You are Vale Exchange's new clerk. A baker offers her first-love memory as collateral for an oven repair. The ticket's tiny scope field forces you to choose between a quick valid signature and a slower, more precise agreement that leaves the customer in charge.",
+  "continuity": [
+    "Mara wears a brown coat over a flour-marked bakery apron. Iona wears charcoal knit. The viewer-clerk appears as neutral sleeves and hands, never an added speaking character.",
+    "Reuse the Vale Exchange counter, pen, first-love ticket, sign sketch and repair quote. The same empty EXACT SCOPE field drives the opening and receives the final precise bench-event boundary.",
+    "One bounded experience enters sealed custody with no staff preview or copy. Knowledge, affection, the walk, missed bus and awning remain with Mara.",
+    "Term is thirty days with a written time; episode props use 17:00. Remote payment is accepted before expiry, return is by appointment, repayment occurs on day 28. Keep exact monetary amounts absent unless approved arithmetic exists."
+  ],
+  "editorial_notes": [
+    "Make the empty field the opening poster and save the pen set down for the misunderstanding reveal. The larger loan is never secretly signed.",
+    "Present both offers with equal visual status. Show the lower advance beside the sign savings so a narrower scope has a visible cost.",
+    "Return the experience only after day-28 repayment and consent; keep the intervening-weeks record visible so the positive outcome does not erase the tradeoff."
+  ],
+  "priorities": [
+    {
+      "scene": "S01",
+      "role": "Opening hook",
+      "reason": "One blank scope field turns first love into a concrete unresolved transaction."
+    },
+    {
+      "scene": "S10",
+      "role": "Shareable reveal",
+      "reason": "Customer means the kiss while the valuation means an afternoon; both ordinary readings collide."
+    },
+    {
+      "scene": "S14",
+      "role": "Central decision",
+      "reason": "Mara chooses the smaller loan and postpones the sign, preserving agency and cost."
+    },
+    {
+      "scene": "S22",
+      "role": "Emotional payoff",
+      "reason": "A precise ticket leaves a whole afternoon outside the loan and answers the opening field."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "paragraph": 1,
+      "part": 1,
+      "beat": "Your first item",
+      "function": "hook",
+      "narration": "Your first customer wants to pawn her first love. Before you sign, one empty box tells you what she could lose. Under item, she has written First Love. Under exact scope, nothing.",
+      "purpose": "A signature is ready but the item is undefined.",
+      "image": "Extreme close-up of an unsigned pawn ticket on a worn counter, Mara brown-coated cuff holding a pen above it. The item field is occupied while the scope box is empty. A warm desk lamp puts the blank field in sharp focus.",
+      "edit": "Cut on \"Your first customer wants to pawn her...\"; Open directly on the empty box; stop the crop before the pen touches paper.",
+      "overlay": "A fictional case from The Else Archive. ITEM: FIRST LOVE / EXACT SCOPE: [blank]. MEMORY."
+    },
+    {
+      "id": "S02",
+      "paragraph": 1,
+      "part": 2,
+      "beat": "Your first item",
+      "function": "hook",
+      "narration": "This world lets people move a lived memory into somebody else's custody. They lose access to the experience until it returns. Your customer is waiting with a pen. Her name is Mara. She has already read the terms.",
+      "purpose": "Mara is informed and waiting.",
+      "image": "Medium counter view of Mara in brown coat and flour-marked apron seated opposite the viewer-clerk neutral sleeves, pen resting ready beside the ticket. Charcoal-knit Iona is softly visible nearby. Window daylight and a desk lamp keep her posture composed and the unsigned paper clear.",
+      "edit": "Cut on \"This world lets people move a lived...\"; Establish the waiting person after the field; no distressed-incapable visual shorthand.",
+      "overlay": "MARA."
+    },
+    {
+      "id": "S03",
+      "paragraph": 2,
+      "part": 1,
+      "beat": "What the ticket does",
+      "function": "turn / mechanics",
+      "narration": "Your job is to decide whether this is an offer you can responsibly accept, then record exactly what the customer chooses. A pawn is a loan secured by an item. At Vale Exchange, the item stays in locked custody for thirty days.",
+      "purpose": "A pawn is a secured loan with custody.",
+      "image": "Overhead still of the first-love ticket, a sealed custody box and a thirty-day calendar strip on the counter. Neutral clerk sleeves sit at the lower edge. Task light makes the loan form and locked container concrete without a memory-preview screen.",
+      "edit": "Cut on \"Your job is to decide whether this...\"; Crop from loan ticket to sealed custody; keep only one event marker.",
+      "overlay": "30-DAY CUSTODY TERM."
+    },
+    {
+      "id": "S04",
+      "paragraph": 2,
+      "part": 2,
+      "beat": "What the ticket does",
+      "function": "turn / mechanics",
+      "narration": "Repay by the expiry and the memory can move back. Miss it, and the shop may transfer it to a buyer. No copy remains for Mara. Facts and photographs remain hers. So do her other memories. Your supervisor, Iona, points to the expiry field. Write the date and the time, she says.",
+      "purpose": "The deadline changes availability, not retained facts.",
+      "image": "Close counter still of Iona charcoal sleeve indicating the expiry-date-and-time field beside a simple custody-return/sale diagram. Mara brown cuff rests near a photograph retained on her side. Cool daylight keeps conditions legible without invented prices.",
+      "edit": "Cut on \"Repay by the expiry and the memory...\"; Reveal return and expiry branches with their corresponding sentences; finish on written time.",
+      "overlay": "EXPIRY DATE AND TIME; 17:00. NO COPY."
+    },
+    {
+      "id": "S05",
+      "paragraph": 3,
+      "part": 1,
+      "beat": "The repair",
+      "function": "person / stakes",
+      "narration": "Mara runs a bakery. Its oven needs a replacement part before she can fill next week's orders. A catering invoice will probably cover the repair, but the customer paying it has not confirmed the date. She could wait and cancel the orders.",
+      "purpose": "The repair has a real payment deadline.",
+      "image": "Overhead still of an oven repair quotation and unpaid catering invoice beside a small bread bag, Mara brown and flour-marked sleeves at the edge. Window light reveals the practical bakery need through paper and props, without requiring a separate bakery set.",
+      "edit": "Cut on \"Mara runs a bakery. Its oven needs...\"; Move the crop from repair need to unpaid invoice; retain uncertain payment status.",
+      "overlay": "OVEN REPAIR; CATERING PAYMENT PENDING."
+    },
+    {
+      "id": "S06",
+      "paragraph": 3,
+      "part": 2,
+      "beat": "The repair",
+      "function": "person / stakes",
+      "narration": "She could ask a friend for a loan; she has asked, and the friend offered part. She could spend the money saved for a new sign. That would still leave a gap. The first-love memory would secure a larger advance. She expects to redeem it. The ticket cannot promise that she will.",
+      "purpose": "Alternatives exist but leave a gap.",
+      "image": "Close view of Mara brown sleeve beside a partial friend-loan note, sign-saving sketch and first-love valuation slip. A bread bag anchors the bakery context. Warm desk light gives each option equal clarity while a blank sum field avoids invented amounts.",
+      "edit": "Cut on \"She could ask a friend for a...\"; Hold the three funding sources together before emphasizing the remaining gap.",
+      "overlay": "PARTIAL FRIEND LOAN / SIGN SAVINGS / MEMORY ADVANCE."
+    },
+    {
+      "id": "S07",
+      "paragraph": 4,
+      "part": 1,
+      "beat": "She knows the terms",
+      "function": "first discovery",
+      "narration": "You ask Mara to explain what she thinks will happen. She describes it accurately. She will still know whom she loved. She will still care about the people in her life. She will lose the ability to relive the pledged experience.",
+      "purpose": "Understanding terms does not define the event.",
+      "image": "Medium counter two-shot from the clerk side, Mara brown coat and apron with one hand near her retained photograph, Iona charcoal sleeve beside a completed-understanding checklist. The exact-scope field remains blank. Soft window light keeps all evidence visible.",
+      "edit": "Cut on \"You ask Mara to explain what she...\"; Hold the accurate checklist, then end the crop on the still-empty scope field.",
+      "overlay": "UNDERSTANDING CONFIRMED; EXACT SCOPE: [blank]."
+    },
+    {
+      "id": "S08",
+      "paragraph": 4,
+      "part": 2,
+      "beat": "She knows the terms",
+      "function": "first discovery",
+      "narration": "If the loan expires and a buyer takes it, getting it back will require that buyer's agreement. Being worried about an oven has not made her unable to choose. Your manual says informed agreement is required. It does not say that someone must feel cheerful before a signature counts. You are almost ready to proceed.",
+      "purpose": "An uncertain cost does not remove her agency.",
+      "image": "Close overhead still of the unsigned ticket beside an ordinary consent manual, Mara brown cuff resting calmly near her own pen. The expiry condition lies visible across the top. Desk-lamp light emphasizes clear terms without portraying her as helpless.",
+      "edit": "Cut on \"If the loan expires and a buyer...\"; Keep pen and unsigned field still; do not mark distress as a failed-capacity test.",
+      "overlay": "RETURN AFTER SALE REQUIRES BUYER AGREEMENT."
+    },
+    {
+      "id": "S09",
+      "paragraph": 5,
+      "part": 1,
+      "beat": "One ordinary question",
+      "function": "artifact discovery",
+      "narration": "Then you ask her what First Love means on this ticket. Mara describes the first afternoon she spent with Ana. A walk beside the river. An argument about the quickest route. A kiss on a bench. Later, missing the bus and laughing under a shop awning.",
+      "purpose": "First love contains several distinct events.",
+      "image": "Single overhead layout of four simple object cards: riverside walk, bench kiss, missed bus and rainy awning, arranged beside the broad first-love ticket. Mara brown cuff points beside the sequence. Neutral lamp light keeps these descriptions clearly diagrammatic, not experiential previews.",
+      "edit": "Cut on \"Then you ask her what First Love...\"; Expose the cards in narration order; no romantic montage or staff playback.",
+      "overlay": "WALK / BENCH KISS / MISSED BUS / AWNING."
+    },
+    {
+      "id": "S10",
+      "paragraph": 5,
+      "part": 2,
+      "beat": "One ordinary question",
+      "function": "artifact discovery",
+      "narration": "The shorthand fits in the item box. The afternoon contains several experiences. You ask which of them she intends to pledge. Mara puts down the pen. She thought the label meant the kiss. The draft valuation assumed the whole agreed afternoon. Both of you were using ordinary words.",
+      "purpose": "Two reasonable meanings do not match.",
+      "image": "Macro counter still of Mara pen set flat beside the unsigned scope box, with one bench-event card and a larger afternoon boundary beside it. Brown and neutral sleeves stay clear of the page. Task light focuses on the halted signature and mismatched boundaries.",
+      "edit": "Cut on \"The shorthand fits in the item box....\"; Cut to the pen when she puts it down; hold before comparing the two scopes.",
+      "overlay": "MARA MEANT: KISS. DRAFT VALUED: AFTERNOON."
+    },
+    {
+      "id": "S11",
+      "paragraph": 6,
+      "part": 1,
+      "beat": "A smaller offer",
+      "function": "consequence",
+      "narration": "Iona checks the proposed boundary. A bounded memory of the kiss can be pledged on its own. This is no new power; the shop already transfers agreed events rather than words printed in a catalog. But a shorter experience attracts a smaller advance here.",
+      "purpose": "Narrowing the event lowers the advance.",
+      "image": "Overhead close-up of Iona charcoal sleeve beside two offer sheets, one broad afternoon boundary and one narrow bench-event boundary. The original pen remains on the counter. Soft daylight and task light make both scopes readable with blank numeric areas.",
+      "edit": "Cut on \"Iona checks the proposed boundary. A bounded...\"; Crop from narrow boundary to its lower-advance marker; keep the broad offer available.",
+      "overlay": "FULL AFTERNOON / BOUNDED KISS; LOWER ADVANCE."
+    },
+    {
+      "id": "S12",
+      "paragraph": 6,
+      "part": 2,
+      "beat": "A smaller offer",
+      "function": "consequence",
+      "narration": "Mara would keep the walk, the argument, and the rain under the awning. She would need to find more money for the repair. You lay both offers side by side, including their repayment amounts. A smaller box on the ticket has produced a smaller number. Precision has made the decision clearer, not painless.",
+      "purpose": "Precision preserves events but leaves a cash gap.",
+      "image": "Fixed overhead still of the two offers beside retained walk, bus and awning cards, a repair quote and sign sketch. Mara brown sleeve rests outside both documents. Warm task light shows preserved events and remaining repair need in one composition.",
+      "edit": "Cut on \"Mara would keep the walk, the argument,...\"; Move the crop from retained cards toward repair quote; stop between the two offers.",
+      "overlay": "SMALLER MEMORY / SMALLER ADVANCE."
+    },
+    {
+      "id": "S13",
+      "paragraph": 7,
+      "part": 1,
+      "beat": "Whose choice",
+      "function": "decision",
+      "narration": "You could recommend the larger loan because it solves the repair. You could refuse both because you cannot make Mara experience the future cost in advance. Neither response belongs on the ticket as her decision. You explain what each offer changes, then let her look at the papers without talking over her.",
+      "purpose": "The clerk must leave the decision with her.",
+      "image": "Medium counter view from the clerk side, neutral hands withdrawn while Mara in brown and flour-marked apron studies both offer sheets. Iona charcoal figure stands back. Window daylight keeps the pen on Mara side and the exit visible beyond her.",
+      "edit": "Cut on \"You could recommend the larger loan because...\"; Hold the space around her papers; no pointing finger or forced approval graphic.",
+      "overlay": "MARA CHOOSES."
+    },
+    {
+      "id": "S14",
+      "paragraph": 7,
+      "part": 2,
+      "beat": "Whose choice",
+      "function": "decision",
+      "narration": "She chooses the smaller memory. She will use the sign savings and her friend's offer for the rest. The bakery will keep its faded lettering a little longer. She would rather postpone the sign than pledge the whole afternoon. You record that plan without calling it the correct answer.",
+      "purpose": "She sacrifices the new sign instead.",
+      "image": "Close counter still of Mara brown sleeve selecting the narrower offer while the faded-sign sketch is moved to the side beside friend-loan and savings notes. A bread bag sits behind the repair quote. Warm lamp light focuses on her hand and selected boundary.",
+      "edit": "Cut on \"She chooses the smaller memory. She will...\"; Cut to her selection; crop afterward to the postponed sign sketch.",
+      "overlay": "BOUNDED KISS SELECTED; NEW SIGN POSTPONED."
+    },
+    {
+      "id": "S15",
+      "paragraph": 8,
+      "part": 1,
+      "beat": "The signed boundary",
+      "function": "commitment",
+      "narration": "The final description begins at the bench, just before the kiss, and ends when they stand to leave it. Mara reads it back. You confirm the thirty-day date, the time, and the ordinary payment methods. She can pay remotely before expiry and arrange the return appointment afterward; a closed shop door will not secretly shorten her deadline.",
+      "purpose": "The signed item and deadline become precise.",
+      "image": "Overhead form insert with the bench-event start and end boundaries on a separate scope strip, thirty-day expiry-time field and remote-payment note. Mara brown cuff rests beside it. Desk-lamp light keeps every consequential term in a single readable plane.",
+      "edit": "Cut on \"The final description begins at the bench,...\"; Reveal scope before expiry and payment method; keep the signature area unfilled until next scene.",
+      "overlay": "BEFORE THE KISS → STANDING TO LEAVE; 30 DAYS; 17:00; REMOTE PAYMENT ACCEPTED."
+    },
+    {
+      "id": "S16",
+      "paragraph": 8,
+      "part": 2,
+      "beat": "The signed boundary",
+      "function": "commitment",
+      "narration": "Iona signs off the revised offer. Mara signs the consent. One experience enters locked custody. Nobody behind the counter gets to try it. You give her a factual copy of the description and a ticket for something she can no longer relive.",
+      "purpose": "One agreed experience enters sealed custody.",
+      "image": "Close counter view of Mara's brown cuff beside her signed consent and Iona's charcoal cuff beside supervisor signoff. A sealed custody box stands behind the counter; only a factual description copy and ticket remain on Mara's side. Clear task light shows no memory contents or external event token.",
+      "edit": "Cut on \"Iona signs off the revised offer. Mara...\"; Show signatures before custody indicator; leave the factual copy with Mara.",
+      "overlay": "ONE EXPERIENCE IN CUSTODY; RETURN BY APPOINTMENT."
+    },
+    {
+      "id": "S17",
+      "paragraph": 9,
+      "part": 1,
+      "beat": "Living in the interval",
+      "function": "consequence",
+      "narration": "A week later, Mara stops by with a revised payment estimate. The oven works. The catering money is still pending. She has visited the river bench and found that knowing its importance feels different without the event behind it. The place does not play her memory back.",
+      "purpose": "A week without the event feels different.",
+      "image": "Medium counter still of Mara brown coat and apron presenting an updated invoice beside her ticket, with a small empty-bench object tableau in foreground. Cool window light emphasizes an ordinary account of absence; no glow, replay or magically returning kiss appears.",
+      "edit": "Cut on \"A week later, Mara stops by with...\"; Cut to the revised estimate before showing the bench illustration.",
+      "overlay": "ONE WEEK LATER; CATERING PAYMENT PENDING."
+    },
+    {
+      "id": "S18",
+      "paragraph": 9,
+      "part": 2,
+      "beat": "Living in the interval",
+      "function": "consequence",
+      "narration": "She can remember the walk and the missed bus because she did not pledge those experiences. She can also remember this new visit. She says the missing part is harder to describe than the form suggested. She does not ask you to pretend that means she never understood the form.",
+      "purpose": "Retained and new experiences coexist with the gap.",
+      "image": "Overhead diagram still of retained walk and missed-bus cards beside a new bench-visit card, with the pledged bench-kiss card represented only by a custody marker. Mara brown sleeve rests nearby. Task light distinguishes separate events without erasing the missing one.",
+      "edit": "Cut on \"She can remember the walk and the...\"; Keep the pledged event unavailable while adding the new-visit label.",
+      "overlay": "RETAINED EVENTS / NEW VISIT / PLEDGED EVENT IN CUSTODY."
+    },
+    {
+      "id": "S19",
+      "paragraph": 10,
+      "part": 1,
+      "beat": "Day twenty-eight",
+      "function": "resolution",
+      "narration": "On day twenty-eight, Mara repays. The catering payment has arrived in time. You check the ticket against the custody record and arrange the return with her consent. The single experience moves back. The loan closes. Nothing erases the weeks when she knew the bench mattered but could not remember why it had felt that way.",
+      "purpose": "Repayment permits a consensual return.",
+      "image": "Close overhead counter still of the matching ticket and custody record beside a day-28 payment confirmation. Mara brown and Iona charcoal sleeves frame one returned event marker. Warm task light highlights the record match and early payment rather than an automatic timer.",
+      "edit": "Cut on \"On day twenty-eight, Mara repays. The catering...\"; Show payment confirmation and match before return arrow; finish on loan closure.",
+      "overlay": "DAY 28; PAYMENT CONFIRMED; REDEEMED."
+    },
+    {
+      "id": "S20",
+      "paragraph": 10,
+      "part": 2,
+      "beat": "Day twenty-eight",
+      "function": "resolution",
+      "narration": "Those weeks are part of her life now, too. She still has the old sign. She asks you to keep the precise description on the closed ticket. It records the choice she actually made, instead of the larger one you almost assumed.",
+      "purpose": "The loan closes without deleting the interval.",
+      "image": "Medium counter still of Mara brown sleeve placing the redeemed ticket beside the old sign sketch and dated interim payment notes. The custody box is closed behind Iona charcoal figure. Daylight focuses on the precise description and unchanged worn-sign plan.",
+      "edit": "Cut on \"Those weeks are part of her life...\"; Widen from redeemed status to the dated interim notes; retain the exact scope.",
+      "overlay": "CLOSED TICKET; PRECISE DESCRIPTION RETAINED."
+    },
+    {
+      "id": "S21",
+      "paragraph": 11,
+      "part": 1,
+      "beat": "The box that mattered",
+      "function": "payoff",
+      "narration": "That empty box was the most important part of your first ticket. The signature could establish agreement only after there was something precise to agree about. You did not need to discover a hidden incapacity or rescue Mara from her own judgment.",
+      "purpose": "Agreement required something definite to agree about.",
+      "image": "Matched macro view of the opening ticket, now showing the exact bench-event boundary where the empty box had been. The same pen lies beside Mara factual copy under the same desk lamp. Focus on description rather than decorative signature flourish.",
+      "edit": "Cut on \"That empty box was the most important...\"; Match the opening crop and reveal the completed field with its explanation.",
+      "overlay": "EXACT SCOPE: BENCH EVENT."
+    },
+    {
+      "id": "S22",
+      "paragraph": 11,
+      "part": 2,
+      "beat": "The box that mattered",
+      "function": "payoff",
+      "narration": "You needed to notice that First Love meant different things on two sides of the counter. The form now records a bench, a boundary, a deadline, and a return. It leaves a whole afternoon outside the loan. Your first customer understood the terms. Your first useful act was helping make those terms describe her choice.",
+      "purpose": "The whole afternoon stays outside the narrow loan.",
+      "image": "Overhead still of the redeemed bench-event ticket centered inside a narrow bracket, with walk, missed-bus and awning cards outside it. Mara brown cuff is visible at one edge. Warm desk light makes the spared experiences and fulfilled deadline equally readable.",
+      "edit": "Cut on \"You needed to notice that First Love...\"; Widen from completed field to the retained-event cards; stop on the resolved boundary.",
+      "overlay": "A BENCH; A BOUNDARY; A DEADLINE; A RETURN."
+    },
+    {
+      "id": "S23",
+      "paragraph": 12,
+      "part": 1,
+      "beat": "The next signature",
+      "function": "close",
+      "narration": "The next customer sits down. You turn the form so both of you can read it. Before the signature, there is room for a question. What would you need the ticket to say before you handed over a memory?",
+      "purpose": "The useful question comes before the next signature.",
+      "image": "Fixed counter-level close view of a fresh unsigned ticket turned toward a new customer, only neutral clerk sleeves and customer hands visible. The scope field is empty and the pen rests aside. Familiar desk-lamp light gives the next question room without beginning another plot.",
+      "edit": "Cut on \"The next customer sits down. You turn...\"; Hold the blank scope field under the final question; no new mystery hook after closure.",
+      "overlay": "What would the ticket need to say?"
+    }
+  ],
+  "best_excerpt": {
+    "start": "S09",
+    "end": "S14",
+    "reason": "A contiguous miniature dilemma: define the memory, expose the mismatch, compare offers and show Mara own costly choice."
+  },
+  "hook_formula": "The Direct Address / The Reveal: a blank artifact field carries a practical choice; editorial classification only."
+}

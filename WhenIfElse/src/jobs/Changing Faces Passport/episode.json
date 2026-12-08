@@ -1,0 +1,195 @@
+{
+  "number": 19,
+  "title": "The Passport Office Where Everyone Changes Faces",
+  "keyword": "Changing Faces Passport",
+  "world": "FACE",
+  "premise": "A passport clerk uses stable identifiers to help Noor repair a missing name-change link before a family trip, in a society where faces change each sunrise.",
+  "audience_promise": "Show how identity can be proved without a stable face, what an otherwise valid fingerprint cannot answer, and how the missing record is recovered.",
+  "world_card": {
+    "baseline": "Bodies, voices, fingerprints, memories, relationships and ordinary records remain continuous.",
+    "altered_rule": "Each person's facial appearance changes at sunrise while their identity and other bodily traits remain continuous.",
+    "scope": "All people; ordinary aging still occurs. Faces may vary in proportions, not the remainder of the body or civic identity.",
+    "timing": "This has always occurred; passports are already designed for changing faces.",
+    "mechanics": "Local sunrise triggers the face change; this episode occurs in one ordinary daylight region without unusual flight or polar timing. No face-based moral signal, memory change, fingerprint reset or voice change.",
+    "alternatives": "Stable civic IDs, fingerprints, verified issuer records, voice and supporting relationships; ticket correction to an existing valid name is a practical fallback.",
+    "adaptations": "This fictional passport office stores daily portrait strips for recent appearance and uses stable identifiers for continuity. Name changes require issuer linkage; missing migration indexes can be checked manually.",
+    "tradeoff": "A changing face encourages better identity methods, but a reliable identifier still cannot answer every question about someone's current records.",
+    "status": "Proposed impossible fiction. Passport, registry and carrier procedures are invented; not travel advice."
+  },
+  "packaging": [
+    {
+      "title": "The Passport Office Where Everyone Changes Faces",
+      "thumbnail": "One passport, three faceless head-profile outline portraits, identical name and fingerprints. Text: SAME PERSON."
+    },
+    {
+      "title": "Her Fingerprints Matched. Her Travel Records Didn't.",
+      "thumbnail": "Passport and ticket show different surnames; small daily portraits show why faces cannot solve it."
+    }
+  ],
+  "hooks": [
+    {
+      "text": "Noor's face changed at sunrise. Her fingerprints still matched her passport. The missing record concerned a name, not a face.",
+      "formula": "The Reveal",
+      "reason": "Immediately rules out the lazy face-mismatch mystery and opens the real record problem."
+    },
+    {
+      "text": "This is Noor's passport: three faces, one person. The clerk found a problem the fingerprints could not answer.",
+      "formula": "The Receipt",
+      "reason": "A fiction-labeled passport delivers the premise while withholding a specific administrative gap."
+    },
+    {
+      "text": "If your face changed every morning, how would you prove who you were? Noor could do that. Something else stopped her paperwork.",
+      "formula": "The Direct Address",
+      "reason": "Answers the obvious workaround early and redirects curiosity to the true conflict."
+    },
+    {
+      "text": "Here is the passport photograph that became outdated at sunrise. Nobody at this office thought that was the problem.",
+      "formula": "The Reveal",
+      "reason": "Daily portrait change is normal here, so the institutional adaptation appears immediately."
+    },
+    {
+      "text": "Noor kept her fingerprints, voice, and memories without keeping yesterday's face. Her passport office had learned which details mattered.",
+      "formula": "The Impossible Claim",
+      "reason": "Defines continuous identity through concrete retained features rather than unlimited transformation."
+    }
+  ],
+  "causal_outline": [
+    "Daily portraits are normal; fingerprints and stable ID quickly verify the traveler.",
+    "Ticket uses a new legal surname, while passport and migrated index lack the verified name-change link.",
+    "A planted receipt gives the archive batch reference; a functioning fallback avoids an artificial travel crisis.",
+    "Clerk checks the original issuer entry and repairs the missing cross-reference instead of improvising identity from appearance.",
+    "Passport now links both names; family recognizes Noor through an ordinary shared habit, distinct from official proof."
+  ],
+  "beats": [
+    {
+      "name": "Yesterday's portrait",
+      "function": "hook",
+      "narration": "[HOOK] Everyone's face changes at sunrise here. Fingerprints, voice and memories stay continuous. Look below the portraits, at two surnames that should be linked.",
+      "on_screen": "Immediate passport with portrait sequence and stable civic ID; ticket surname differs. Label: A fictional case from The Else Archive. Facial changes represented by head-contour diagram consistent with mannequin style.",
+      "sound": "Narration only.",
+      "continuity": "Noor wears teal coat and crescent brooch throughout; hands and fingerprints stay identical.",
+      "production": "No realistic eyes or mouths; differentiate mannequin head proportions subtly, with labeled portrait silhouettes.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "A familiar request",
+      "function": "turn",
+      "narration": "Noor is going to her granddaughter's school performance across the border. She reaches the passport desk with a travel booking, her current document, and a folded receipt from an earlier appointment. Sana, the clerk, checks her fingerprints against the existing passport record. They match. The civic number matches too. Sana does not ask her to look more like yesterday's photograph. That would be a strange request in an office where nobody has kept yesterday's face, including the clerk.",
+      "on_screen": "Desk documents and a successful fingerprint continuity match. Sana's own daily staff portrait strip shows different recent contours.",
+      "sound": "Narration only.",
+      "continuity": "Identity check succeeds early; face mismatch is never treated as suspicion by itself.",
+      "production": "Fictional UI, not actual passport system or government seal.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "What the match proves",
+      "function": "discovery",
+      "narration": "The match tells Sana that this is the person enrolled under the existing record. It does not tell her whether the surname on today's booking has been formally linked to that record. The passport says Noor Vale. The ticket says Noor Reed. Noor changed her surname earlier that year. She completed the appointment and was told the update would follow. The folded receipt has the same civic number and an archive reference. Her account is plausible. Sana still needs the issuer's completed entry, rather than an assumption about what happened next.",
+      "on_screen": "Passport VALE; booking REED; same civic ID on receipt. Label distinction: WHO IS PRESENT / WHICH NAME IS VERIFIED.",
+      "sound": "Narration only.",
+      "continuity": "Name change is an ordinary voluntary civic change, not produced by sunrise.",
+      "production": "Legible two-name diagram; plant archive reference BATCH 41 / ENTRY 6.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The missing link",
+      "function": "consequence",
+      "narration": "The new registry index finds no link under Reed. Its record migration is incomplete, and the old index uses the name registered before an update. Sana checks the normal civic-number lookup. It retrieves Noor's established identity, but the name-change attachment was stored in a separate paper batch that has not yet been cross-referenced. The machine has not forgotten who Noor is. Two filing systems have failed to point to the same page. It is a smaller problem, and a more solvable one.",
+      "on_screen": "Identity record VALID; name-change attachment NOT LINKED. Diagram shows modern index and paper batch as separate systems.",
+      "sound": "Narration only.",
+      "continuity": "Fingerprint and civic-number tools work; administrative attachment is the missing data.",
+      "production": "No implausible ERROR: FACE INVALID screen.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "A route around the queue",
+      "function": "alternatives",
+      "narration": "Noor could travel on the existing passport if the carrier corrected her booking to Vale. Sana calls the carrier with Noor's permission and confirms that option is available before departure. There is a small amendment fee. Noor can afford it, and Sana writes down the booking reference. The trip no longer depends on a perfect archive search. Noor asks whether they can still try to finish the update. Otherwise the same mismatch will be waiting for her the next time she goes somewhere.",
+      "on_screen": "Fallback written on card: CARRIER CAN CORRECT TICKET TO VALID PASSPORT NAME; CONFIRMED FOR THIS BOOKING. Noor keeps card beside receipt.",
+      "sound": "Narration only; no actual phone call or external action.",
+      "continuity": "This is a fictional carrier policy for this booking; not a real-world general rule.",
+      "production": "Single narrator describes call; no new voice asset.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The reference in the fold",
+      "function": "reveal",
+      "narration": "They flatten the old receipt. The archive reference sits across the crease: batch forty-one, entry six. A note beneath it says filed under previous surname. Sana has seen the same instruction on other migration slips. She requests that specific batch from the records desk. No guess about Noor's personality is required. No witness has to swear that today's cheekbones belong to the person they love. A number on an unremarkable receipt tells the clerk where a formal decision should have been recorded. Sana records the missing cross-reference as a migration fault, so the next person with the same batch problem need not begin with an argument about their appearance. She gives Noor the request number. If the shift changes before the page arrives, another clerk can continue the check. Help should survive the person who first offered it.",
+      "on_screen": "Flatten crease; show BATCH 41 / ENTRY 6 and FILED UNDER PREVIOUS SURNAME. Request goes to internal records desk.",
+      "sound": "Narration only; pause on planted reference.",
+      "continuity": "Reference visible from early receipt insert; not new information conjured at payoff.",
+      "production": "Macro paper crease and sharp editable type.",
+      "pause_seconds": 1
+    },
+    {
+      "name": "A different kind of recognition",
+      "function": "human_stakes",
+      "narration": "While they wait, Noor reads a message from her granddaughter. It asks whether she is wearing the crescent brooch. Noor is. The child likes to find her in a crowded arrival hall before checking the family meeting board. In a world of changing faces, people use voices, familiar objects and ordinary habits to find one another. None is perfect. Someone else could wear a brooch. Noor places the phone beside the passport. A granddaughter's recognition and an official identity check are doing different jobs.",
+      "on_screen": "Message: CRESCENT BROOCH? Noor touches matching brooch. Passport's stable ID stays separate from family message.",
+      "sound": "Narration only.",
+      "continuity": "Brooch is a personal cue, never the official evidence used for approval.",
+      "production": "One existing phone and costume prop; no granddaughter scene yet.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The page that stayed put",
+      "function": "evidence",
+      "narration": "The records clerk sends the scanned batch page through the office's internal system. Entry six is there under Vale, with Noor's civic number, the authorized change to Reed, and the issuing officer's completed certification. Sana checks the certification against the issuer record. It is valid. The problem was the absent cross-reference. She can now attach the verified name change to the existing identity, instead of opening a second identity that would separate Noor from her own history.",
+      "on_screen": "Batch page entry 6; same ID, VALE TO REED, completed issuer certification. Cross-reference connects to established record.",
+      "sound": "Narration only.",
+      "continuity": "Official issuer verification, not a plausible-looking uploaded scan alone, supports update.",
+      "production": "Invented certification mark without imitation of real official seals; narrow document focus.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The choice at the counter",
+      "function": "decision",
+      "narration": "Noor can leave with an interim correction or wait while Sana completes the replacement. They check the time against the confirmed departure and choose to finish it. The ticket fallback remains available if printing fails. Sana shows Noor the new surname before issuing the document. Noor checks every letter. After a morning spent discussing remarkable changes of face, the final safeguard is a person noticing whether her own name has been typed correctly. She asks for a copy of the completed link to keep with her receipts. Noor puts the carrier's fallback reference back in her bag rather than tearing it up. It has done useful work already: she can check the new document without watching every passing minute as a threat to the trip. Sana asks her to compare the civic number as well as the name. Both match the verified source.",
+      "on_screen": "Noor proofreads NOOR REED; fallback card remains beside clock. Verified link copy printed with document.",
+      "sound": "Narration only.",
+      "continuity": "Enough time exists; no unexplained last-second miracle or ignored viable alternative.",
+      "production": "Clock need not show exact fictional minute; maintain a consistent available interval.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The identity that continued",
+      "function": "payoff",
+      "narration": "The new passport carries today's portrait and the same civic number. It records Reed as the current name and links Vale as the earlier one. That is what was missing. The face change had not defeated the identity check; the fingerprints had done their job from the beginning. Sana needed another kind of evidence for another kind of question. She closes the case with a repaired record, not a judgment that Noor looks sufficiently like herself. Tomorrow's face will require no new explanation of that surname.",
+      "on_screen": "Return to passport; same civic ID spans portrait sequence, earlier name VALE links to current REED. Status: VERIFIED LINK COMPLETE.",
+      "sound": "Narration only; pause on continuous ID line.",
+      "continuity": "No promise that faces or records become permanent; only this missing link is resolved.",
+      "production": "Match opening passport insert; avoid misleading facial-biometric animation.",
+      "pause_seconds": 2
+    },
+    {
+      "name": "The meeting place",
+      "function": "close",
+      "narration": "At the arrival hall, Noor stands at the family's agreed meeting point. Her granddaughter spots the crescent, then hears her call. Later, she asks to see the new passport. She studies the recent portraits, then returns to the page where Noor's name is now correct. The office has recorded continuity with numbers and certified links. The child recognizes someone who always arrives carrying a folded program to save a seat. What detail would someone who loves you recognize if your face changed tomorrow?",
+      "on_screen": "Arrival suggested by generic sign and two faceless figures; crescent brooch, saved school program, passport. End on name and stable ID.",
+      "sound": "Narration only; no new character voice recording.",
+      "continuity": "Child figure has no facial acting; Noor's clothing and brooch unchanged since desk scene.",
+      "production": "Optional third simple location vignette; can convey arrival with phone message and program instead if assets limited.",
+      "pause_seconds": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST SP 800-63A-4 — Digital Identity Guidelines: Identity Proofing and Enrollment",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63a.html",
+      "supports": "Background only: distinguishes validating identity evidence and attributes from verifying that the applicant is the person to whom evidence was issued. Page read via ordinary HTTP on 7 December 2026 after web-tool rejection. It does not specify passport procedures or support the impossible face rule."
+    }
+  ],
+  "fact_fiction_note": "All registry, carrier and passport rules are invented for this scenario. No claim is made about any real border accepting a name amendment, interim passport or particular biometric. The verified research supports only the general distinction between evidence, attributes and the person presenting them.",
+  "canon_update": [
+    "FACE: daily local-sunrise facial change leaves voice, fingerprints, memory, rest of body and civic identity continuous.",
+    "Local passports use recent portrait sequences and stable IDs; a missing migrated name-change cross-reference requires issuer confirmation.",
+    "Noor's existing identity is verified first; authorized surname update is attached after batch 41 entry 6 is recovered. Carrier correction is an available fallback."
+  ],
+  "production_requirements": [
+    "Noor in teal coat and crescent brooch; Sana in charcoal office clothing; faceless head-contour variants.",
+    "Passport desk and records-screen inserts; arrival can be a modest final vignette.",
+    "Passport portraits, fingerprint match, old appointment receipt, ticket, archive entry and corrected link; all text typeset."
+  ],
+  "ending_audit": "Opening promises identity continuity and a missing record. Stable identifiers work immediately; planted receipt recovers separately needed name authorization. The passport changes from apparent mismatch to a legible continuous history. Family recognition closes emotionally without substituting for official proof.",
+  "continuity_review": "Fingerprints, voice and records are never ignored to manufacture conflict. Facial change is normal and irrelevant to the verified name gap. Both a feasible fallback and issuer-backed repair exist. No second power, instant memory reset or real travel-law claim."
+}

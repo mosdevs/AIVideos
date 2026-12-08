@@ -1,0 +1,73 @@
+[FORMAT: Gemini TTS handoff. STYLE lines are non-spoken delivery metadata for the passage that follows; map them to speech_metadata.style. Send only narration and inline pause tags as text. Select the channel's warm Archivist voice in the voice settings. Do not submit this whole file as a verbatim transcript.]
+
+[STYLE: warm, quietly curious and measured; stress the distinction between changing a grade and changing a mistake]
+The correction changed her grade. In a school where nobody forgets, what could it change about the mistake? 
+
+[STYLE: patient and exact; distinguish remembering from understanding without sounding clinical]
+Here, everyone retains access to attended experiences. Remembering a lesson does not guarantee understanding. Etta's report had begun to confuse the two.
+
+[STYLE: gentle and observant; let Etta's wish to join the club feel ordinary and important]
+Read the correction beside the first grade, and we can see what the teacher was trying to preserve. Etta wanted a place in the school's model-building club. The application asked for a current mathematics report. Her report carried a warning about fractions, written after her first lesson. 
+
+[STYLE: empathetic, slightly slower; acknowledge the sting of the remembered classroom moment, then gently emphasize the missing explanation]
+She could recall the teacher's diagrams, the scrape of her chair, and the laughter when she gave her answer. So could the classmates who had attended that moment. None of those memories supplied the explanation she had missed. Her report treated that first attempt as though it remained her only attempt.
+
+[STYLE: clear, conversational and precise; give the cake comparison time to make sense]
+The problem had compared one third and one quarter of the same-sized cake. Etta had chosen the quarter because four was greater than three. She remembered that reasoning exactly. She could also recall Ren saying that more pieces meant smaller pieces when the whole stayed the same. <short pause> 
+
+[STYLE: thoughtful, with restrained concern; emphasize 'use it'; let the crooked line illustrate what stayed and what still needed work]
+But retaining a sentence was not the same as being able to use it. At home she copied the remembered diagram with extraordinary accuracy, including a crooked line on the plate. Then she got a differently drawn example wrong. The crooked line had stayed. The idea still needed work.
+
+[STYLE: warm and balanced; acknowledge recall's practical help without making it sound like a cure-all]
+Permanent recall had helped her in other ways. She could revisit a demonstration after the room was quiet. She could remember which step came before another and find the place where she became confused. It did not mean she watched every memory all the time, or that embarrassment remained equally sharp forever. Etta spent plenty of afternoons thinking about other things. 
+
+[STYLE: gently intent; slow into the old judgment becoming consequential and stress 'now']
+The trouble arose when the club application made one old judgment consequential again. She did not need a cure for remembering. She needed someone to ask what she understood now.
+
+[STYLE: patient and empathetic; keep the exchange with Ren natural rather than performing separate characters]
+Ren offered another assessment. Etta asked whether he would remove the first mark if she passed. He could change the report, he said, but he could not change what had happened in the room. Crossing out a grade would not make anyone forget hearing it. <short pause> 
+
+[STYLE: clear and cautiously hopeful; separate 'then' from 'now'; soften at Etta's request for privacy]
+He proposed two dates and two fields: what she had said then, and what she could explain now. Etta wanted the new result sent to the club. She did not want her first answer performed for the class again. Ren agreed. A reassessment did not need an audience to count.
+
+[STYLE: attentive, measured and gently encouraging; make the equal-whole problem easy to follow]
+He placed two paper circles on the desk. One third or one quarter: which was larger? Etta gave the corrected answer and explained the equal whole. Then Ren changed one circle for a much larger one. <short pause> 
+
+[STYLE: quiet curiosity, a little slower; allow uncertainty to sound thoughtful; give 'condition' and her request to draw gentle weight]
+Etta paused. The fractions alone could no longer settle the size of the pieces. She had learned a useful rule, but it had a condition. This time the pause mattered more than a quick confident answer. She asked whether she could draw the pieces. Ren gave her another sheet instead of marking hesitation as failure.
+
+[STYLE: warm, observant and steadily encouraging; move naturally through practice, new mistakes and revised reasons]
+Over the next lessons, she practiced explaining what counted as the whole. Sometimes she used blocks. Sometimes she drew. Ren asked her to show why a tempting answer failed, rather than repeat a remembered correction. She made new mistakes. Those remained available to recall too, along with the reasons she later changed them. 
+
+[STYLE: reflective and precise; emphasize 'revision' and 'additional evidence' without turning the passage into a lecture]
+A memory could now point to a revision instead of only a verdict. The school had not found a way around its world's rule. The teacher was deciding what to do with the additional evidence the rule left available.
+
+[STYLE: calm with restrained concern; treat the administrative convenience fairly while exposing its limit]
+The club coordinator initially returned the report with the original warning highlighted. Places were limited, and first-attempt marks were easy to compare. That was a real administrative convenience. It was also an incomplete reason to decide whether Etta could measure a model now. Ren could simply ask for an exception. 
+
+[STYLE: quietly purposeful; firm clarity on reviewing current work and offering the same route to other applicants]
+Instead, he asked the coordinator to review the current task against the club's stated requirements. Etta would build and explain a small scale drawing. The same route would be offered to any applicant whose old report did not reflect current work.
+
+[STYLE: observant, gently alert; a slight tightening as Etta notices the unit mismatch]
+Etta drew a room and chose a scale. When Ren asked about the doorway, she noticed she had used two different units. She stopped, labeled them, and corrected the drawing. <short pause> 
+
+[STYLE: warm and respectful; avoid a miraculous-transformation tone; let practiced work and a diagnosable error carry the progress]
+The old Etta had also been capable of noticing things. This task did not reveal a new species of child. It showed particular work she had practiced and a particular error she could now diagnose. The coordinator checked the revised measurements against the model. They fit. Etta had supplied the evidence the club actually needed. Her first fraction answer was neither denied nor relevant to every later line she drew.
+
+[STYLE: soft relief, measured and warm; let the place offered land without a celebratory burst]
+She was offered a place. Here is what the correction changed. Under the original fraction mark, Ren wrote that Etta could identify the whole, explain the comparison, and detect inconsistent units in a new task. He added the assessment date and the work itself. <short pause> 
+
+[STYLE: quiet conviction; stress 'the present'; soften into the new afternoon Etta can remember]
+The first answer remained part of the record, but it was no longer allowed to impersonate the present. Everyone who had heard it could still remember it. Etta could now remember the afternoon she corrected a drawing well enough for someone else to build from it.
+
+[STYLE: thoughtful, composed and humane; let Ren's correction of his own report sound accountable]
+At the next staff review, Ren changed the report template. He kept a field for first attempts when they helped explain learning, and added space for later evidence. Beside his own earlier warning about Etta, he wrote that the warning had been too broad. He could remember writing it. He wanted the record to show he had learned something as well. 
+
+[STYLE: gentle and matter-of-fact; respect her own pace, then let the measuring of the next room feel like a simple continuation]
+Etta did not have to forgive him on schedule, or demonstrate that she had become immune to embarrassment. She went to the club and began measuring its next small room.
+
+[STYLE: reflective warmth and unhurried curiosity; balance the remembered mistake with the available correction; invite the final answer without prescribing it]
+The report contains a mistake nobody in that classroom can forget. It also contains a correction they do not have to ignore. <short pause> 
+
+[STYLE: gentle, open invitation; slow a little and stress 'beside it']
+If every first attempt stayed available, what would you want a school to record beside it?

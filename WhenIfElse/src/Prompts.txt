@@ -1,0 +1,13 @@
+Starting:
+
+Read AGENTS.md and produce only jobs/Video One.
+Complete all scenes and export numbered 15-second MP4 clips
+into that folder. Validate the outputs, report the results,
+and stop. Do not start another folder.
+
+
+Resume:
+
+Resume only jobs/Video One from its saved progress.
+Preserve validated clips, finish the remaining work, and stop.
+

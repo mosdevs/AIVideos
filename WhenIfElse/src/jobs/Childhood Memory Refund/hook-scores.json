@@ -1,0 +1,67 @@
+[
+  {
+    "hook": "Why would you return a childhood you knew was genuine? Ellis wanted his money back, but one memory complicated the refund.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 96,
+      "STAKES": 22,
+      "CURIOSITY": 58,
+      "BREVITY": 100
+    },
+    "verdict": 47,
+    "band": "WEAK",
+    "formula": "The Question"
+  },
+  {
+    "hook": "Before the purchase, three childhood memories looked carefree. Afterward, the buyer had a complaint about moments the seller could no longer remember.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 48,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 41,
+    "band": "WEAK",
+    "formula": "The Deadline"
+  },
+  {
+    "hook": "The buyer wanted to return a storm, a birthday, and a station platform. The clerk asked why the storm was crossed out.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 36,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "Here is the refund form for somebody else's childhood. Every item was genuine; the trouble started with the shop's headline.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 34,
+    "band": "WEAK",
+    "formula": "The Reveal"
+  },
+  {
+    "hook": "Ellis bought three childhood memories without buying a happy childhood. His refund request forced the shop to explain the difference.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 34,
+    "band": "WEAK",
+    "formula": "The Impossible Claim"
+  }
+]

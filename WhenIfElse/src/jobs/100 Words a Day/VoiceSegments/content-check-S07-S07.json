@@ -1,0 +1,10 @@
+{
+  "method": "Independent audio-only Gemini transcription; reference text compared locally afterward.",
+  "model": "gemini-3.5-flash-lite",
+  "start_scene": 7,
+  "end_scene": 7,
+  "expected_words": 46,
+  "transcribed_words": 46,
+  "matching_ratio": 1.0,
+  "differences": []
+}

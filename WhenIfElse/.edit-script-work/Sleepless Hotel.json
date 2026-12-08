@@ -1,0 +1,303 @@
+{
+  "folder": "Sleepless Hotel",
+  "title": "Nobody Needed Sleep. The Hotel Was Fully Booked.",
+  "number": 3,
+  "world": "WAKE",
+  "source_sha256": "443dcff4d281c966695cd71a2c5dbdd05ff1e4d4fe73e336da7976c1f2514657",
+  "source_words": 972,
+  "premise": "Hotel owner Mara follows an invoice for eight uninterrupted hours to discover why healthy, permanently wakeful guests still reserve rooms.",
+  "continuity": [
+    "Mara: glossy faceless adult mannequin, olive cardigan; Nessa: distinct adult mannequin, rust jacket. Reception clerk wears muted charcoal. Keep names visually separated from other episodes.",
+    "Room 6 contains a chair near the window, kettle, book and one remaining bed. The bed stays made throughout Nessa's stay. Remove the monitor and desk before her reservation.",
+    "Humans need no sleep to stay healthy, but may sleep voluntarily. No exhaustion, health penalty or universal ban on beds.",
+    "Booking is eight uninterrupted hours with agreed genuine-emergency contact via reception. The door locks from inside; Nessa can leave and choose which routine messages to collect.",
+    "Privacy is not surveillance: show no camera in the guest room. Free reading-room alternative and staffed reception boundaries remain visible."
+  ],
+  "editorial_notes": [
+    "Show the unused bed and changed service before widening into social commentary. The repeated removal requests supply the quiet comic reveal.",
+    "Stage the routine phone call against the already-established agreement; keep emergency exceptions visible before the caller tests them.",
+    "Use light, page and bookmark inserts to distinguish time passing from accomplishment. Return to the blank purpose field instead of making rest earn a productivity result."
+  ],
+  "priorities": [
+    {
+      "scene": "S01",
+      "role": "Opening hook",
+      "reason": "A hotel booking in a world without necessary sleep is a clear contradiction."
+    },
+    {
+      "scene": "S06",
+      "role": "Shareable reveal",
+      "reason": "The guest rejects the upgrades and asks for fewer things, making the actual service visual."
+    },
+    {
+      "scene": "S11",
+      "role": "Boundary test",
+      "reason": "The signed preference answers the caller without a new rule."
+    },
+    {
+      "scene": "S19",
+      "role": "Emotional payoff",
+      "reason": "The blank purpose field finally reads as the service purchased, rather than missing information."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "paragraph": 1,
+      "part": 1,
+      "beat": "The untouched bed",
+      "function": "hook",
+      "narration": "If you never needed sleep, would you still pay for a hotel? Look at what this guest asked Mara to remove. Humans here stay healthy without sleep, but can still choose it. We will follow one reservation to find what remains useful when the need for a bed disappears.",
+      "purpose": "Set up the hotel paradox.",
+      "image": "Close high-angle view of Room 6's invoice on a bedside table, a perfectly made bed behind it and an empty chair by the window. Cool morning daylight; focus on the room-service line.",
+      "edit": "Open on the invoice; widen to the untouched bed on 'need for a bed disappears'. Do not begin with an empty branding card.",
+      "overlay": "ROOM 6. Opening corner label: A fictional case from The Else Archive; NO NEED FOR SLEEP ≠ NO ABILITY TO SLEEP."
+    },
+    {
+      "id": "S02",
+      "paragraph": 2,
+      "part": 1,
+      "beat": "The wrong renovation",
+      "function": "turn",
+      "narration": "Mara inherited a small hotel above a bakery. When sleep became optional, she removed half the beds and installed desks. Her advertisements offered another eight productive hours. Guests could already find those almost anywhere. The desks were unused. The beds were unused.",
+      "purpose": "Show the failed assumption.",
+      "image": "Wide symmetrical view of an empty hotel room with an unused desk, monitor and made bed; Mara in an olive cardigan stands in the doorway. Broad window light shows ordinary worn furniture and no guests.",
+      "edit": "Cut on 'removed half the beds'; use a clean layout overlay for the earlier renovation, then return to the unoccupied room.",
+      "overlay": "ANOTHER EIGHT PRODUCTIVE HOURS — OLD ADVERTISEMENT."
+    },
+    {
+      "id": "S03",
+      "paragraph": 2,
+      "part": 2,
+      "beat": "The wrong renovation",
+      "function": "turn",
+      "narration": "The bills, which had never shown any interest in sleeping, continued to arrive. Mara considered closing. Then a customer called to ask whether she had a room without a screen. Mara had to check which ones could be unplugged.",
+      "purpose": "Make the practical problem concrete.",
+      "image": "Reception-counter close view: unpaid hotel bills beside an old booking sheet, a telephone and Mara's olive sleeve. A warm counter lamp makes the paper legible; the room behind is quiet and empty.",
+      "edit": "Cut to the bills at the dry joke; end on the telephone at the request for a room without a screen.",
+      "overlay": "REQUEST: ROOM WITHOUT A SCREEN."
+    },
+    {
+      "id": "S04",
+      "paragraph": 3,
+      "part": 1,
+      "beat": "The customer's request",
+      "function": "discovery",
+      "narration": "The customer was Nessa, who coordinated deliveries for a cooperative. Her office ran around the clock in shifts. The shifts ended; the messages did not. Nobody thought of each request as an intrusion. It would only take a moment, and Nessa was awake.",
+      "purpose": "Show availability mistaken for duty.",
+      "image": "Over-shoulder view of Nessa in a rust jacket at a cooperative office desk, her completed shift card next to a phone with stacked neutral message blocks. Cool overhead office light; no readable invented messages.",
+      "edit": "Cut on 'Nessa'; isolate the ended shift and active message pile in one frame. Keep the body alert rather than exhausted.",
+      "overlay": "SHIFT ENDED; MESSAGES CONTINUE."
+    },
+    {
+      "id": "S05",
+      "paragraph": 3,
+      "part": 2,
+      "beat": "The customer's request",
+      "function": "discovery",
+      "narration": "At home, she shared a small room with someone who taught music remotely. She could turn off her phone. She could not turn a small apartment into somewhere else. What she wanted from Mara was ordinary: a door that closed.",
+      "purpose": "Explain why a door matters.",
+      "image": "Wide domestic view of a compact shared room: Nessa in rust sits beside a closed book while a housemate's remote-music workstation occupies the far side. Daylight and layered furniture show limited space without caricature.",
+      "edit": "Cut at 'At home'; keep both uses of the room visible. Match the doorframe shape into the hotel scene at the end of the passage.",
+      "overlay": "None."
+    },
+    {
+      "id": "S06",
+      "paragraph": 4,
+      "part": 1,
+      "beat": "The list of removals",
+      "function": "discovery",
+      "narration": "Mara offered a larger monitor. Nessa asked her to remove the monitor. Mara offered a desk with charging ports. Nessa asked whether the desk could go too. They settled on a chair near the window, a kettle, and a room key.",
+      "purpose": "Reveal the real request.",
+      "image": "Medium-wide Room 6 after the removals: Nessa in rust stands beside a chair, kettle and key, with an empty desk footprint against the wall and a made bed at the edge. Soft window light.",
+      "edit": "On the repeated removal requests, use labeled editorial silhouettes that disappear individually. Finish on the actual still with chair, kettle and key.",
+      "overlay": "REMOVE MONITOR; REMOVE DESK."
+    },
+    {
+      "id": "S07",
+      "paragraph": 4,
+      "part": 2,
+      "beat": "The list of removals",
+      "function": "discovery",
+      "narration": "The booking form still had a box for the purpose of the visit. Nessa left it blank. Mara almost asked. Instead, she wrote down the actual service: eight uninterrupted hours, with a contact route for a genuine emergency.",
+      "purpose": "Turn absence into a service.",
+      "image": "Macro booking form under the reception lamp: purpose box empty, service line beside an ordinary brass Room 6 key. Mara's olive cuff remains outside the writing area; focus favors the empty box.",
+      "edit": "Cut on 'booking form'; leave the purpose field blank. Move the crop to the service line only when Mara writes what is actually provided.",
+      "overlay": "PURPOSE: [leave blank]; SERVICE: EIGHT UNINTERRUPTED HOURS."
+    },
+    {
+      "id": "S08",
+      "paragraph": 5,
+      "part": 1,
+      "beat": "What interruption means",
+      "function": "mechanics",
+      "narration": "That sentence needed some small print. The hotel could decline routine calls. It could not suspend other people's rights or conceal a real emergency. Before arriving, Nessa arranged a named colleague to handle the next shift. Her family had the reception number. Mara would knock only for the agreed urgent reasons. If Nessa wanted to leave, she could leave. The door locked from inside.",
+      "purpose": "Establish the limits before the test.",
+      "image": "Overhead reception-counter view of the agreement, contact card and Room 6 key. Mara's olive sleeve and Nessa's rust sleeve flank the paper. Light from the counter lamp clearly separates routine and urgent contact sections.",
+      "edit": "Reveal each agreed exception with its narration. Finish on the key at 'door locked from inside'; do not imply confinement.",
+      "overlay": "ROUTINE MESSAGES HELD; URGENT CONTACT VIA RECEPTION; GUEST MAY LEAVE."
+    },
+    {
+      "id": "S09",
+      "paragraph": 5,
+      "part": 2,
+      "beat": "What interruption means",
+      "function": "mechanics",
+      "narration": "The invoice purchased a service, not permission for Mara to decide what counted as a worthwhile life. Mara adds another sentence after Nessa reads the draft: the guest decides which routine messages to collect at checkout. She will not have to listen to all of them before being allowed to leave. Nessa signs beneath that line. The difference between postponing an obligation and choosing one has become part of the booking.",
+      "purpose": "Let the guest own the decision.",
+      "image": "Close oblique booking-form view: Nessa's glossy hand with rust cuff rests beside her signature below a new message-collection line. The unchanged blank purpose box remains visible higher on the page.",
+      "edit": "Reframe from the contact section to the new line on 'guest decides'; hold the signature without adding a compulsory message pile.",
+      "overlay": "GUEST CHOOSES ROUTINE MESSAGES TO COLLECT AT CHECKOUT."
+    },
+    {
+      "id": "S10",
+      "paragraph": 6,
+      "part": 1,
+      "beat": "The first held message",
+      "function": "test",
+      "narration": "During the reservation, a supervisor called. A customer wanted an answer from Nessa specifically. Mara asked whether anyone was in danger. No. Was the named colleague unavailable? Also no. The caller said Nessa would probably prefer to handle it.",
+      "purpose": "Test the promise.",
+      "image": "Medium reception view of Mara in olive cardigan with phone at her ear, one hand beside the signed agreement and urgent-contact checklist. A warm lamp isolates the working counter; stairs lead to the guest rooms behind her.",
+      "edit": "Cut at 'supervisor called'; stay at reception while the criteria are checked. Keep the signed form visible as the reason for the decision.",
+      "overlay": "DANGER? NO. COVER COLLEAGUE AVAILABLE? YES."
+    },
+    {
+      "id": "S11",
+      "paragraph": 6,
+      "part": 2,
+      "beat": "The first held message",
+      "function": "test",
+      "narration": "Mara looked at the signed form and said the guest had already expressed a preference. She took a message. It was a very small act of hospitality. Upstairs, Nessa turned a page in a book she had begun several months earlier.",
+      "purpose": "Pay off the signed preference.",
+      "image": "Close reception-counter still: Mara's olive cuff beside a routine message slip and the guest's signed preference. The phone rests in its cradle; a soft pool of lamp light isolates the slip without menace.",
+      "edit": "Cut to the signature on 'already expressed a preference'; match the slip's rectangle to Nessa's open book on the last sentence.",
+      "overlay": "ROUTINE MESSAGE HELD."
+    },
+    {
+      "id": "S12",
+      "paragraph": 7,
+      "part": 1,
+      "beat": "An unmeasured stay",
+      "function": "widening",
+      "narration": "Mara had expected the guest to accomplish something. A book finished, perhaps. A plan, or a new qualification. Nessa did not finish the book. She watched the light move across the wall. She remained awake, then got up and made tea.",
+      "purpose": "Release the demand to accomplish.",
+      "image": "Medium side view of Nessa in rust sitting awake in the window chair, unfinished book open loosely on her lap. A made bed remains background, and a long band of sunlight crosses the plain wall.",
+      "edit": "Begin with the book; widen to the still guest and shifting-light area when she watches the wall. Keep the book visibly unfinished.",
+      "overlay": "None."
+    },
+    {
+      "id": "S13",
+      "paragraph": 7,
+      "part": 2,
+      "beat": "An unmeasured stay",
+      "function": "widening",
+      "narration": "She could have chosen to sleep; her body needed neither option more than the other. The room was useful either way. For those hours, another person's request did not become her task simply because she was conscious enough to hear it.",
+      "purpose": "Clarify the actual benefit.",
+      "image": "Close bedside still life with kettle, cup, Room 6 key and the partly read book; the made bed and empty chair are softly visible behind. Daylight shapes the handle and paper without a health graphic.",
+      "edit": "Cut on 'could have chosen to sleep'; hold bed and chair in the same composition. End on the closed door boundary at 'task'.",
+      "overlay": "AWAKE DOES NOT MEAN AVAILABLE."
+    },
+    {
+      "id": "S14",
+      "paragraph": 8,
+      "part": 1,
+      "beat": "A service others can provide",
+      "function": "alternatives",
+      "narration": "The hotel was not the only answer. A public reading room offered free quiet sessions. Some households made their own agreements. At Nessa's cooperative, people were beginning to leave one another alone after a shift ended. Mara put the reading room's opening hours on her counter.",
+      "purpose": "Keep alternatives honest.",
+      "image": "Reception-counter close view of a free public reading-room card beside the hotel's invoice and opening-hours sheet. Mara's olive sleeve is just visible; warm lamp light treats both options equally.",
+      "edit": "Cut on 'not the only answer'; reveal the free option before returning to the hotel's service.",
+      "overlay": "PUBLIC READING ROOM — FREE QUIET SESSIONS."
+    },
+    {
+      "id": "S15",
+      "paragraph": 8,
+      "part": 2,
+      "beat": "A service others can provide",
+      "function": "alternatives",
+      "narration": "Someone might use them instead of buying a room. A closed door with privacy still cost money, and not everyone could afford it. She could acknowledge that without pretending her little hotel could solve the city's housing problem.",
+      "purpose": "Show a real limit to the service.",
+      "image": "Medium-wide hotel reception: Mara in olive cardigan sets the reading-room card in a clear holder beside an ordinary price list. A modest worn counter and small staircase give the business a believable scale.",
+      "edit": "Hold both price and free-alternative card together on 'instead'; do not use a triumphant occupancy montage.",
+      "overlay": "PRIVACY ROOM: PAID SERVICE; FREE ALTERNATIVE AVAILABLE."
+    },
+    {
+      "id": "S16",
+      "paragraph": 9,
+      "part": 1,
+      "beat": "Who guards the guard",
+      "function": "decision",
+      "narration": "More reservations arrived. A pair wanted to talk somewhere neither had chores. A traveler wanted a room to practice a difficult conversation aloud. Mara was pleased until a clerk asked when reception was allowed to be unavailable. Keeping everyone else's boundary could become another endless shift. They set staffing blocks, recorded handovers, and closed the desk for a short interval when nobody was checking in.",
+      "purpose": "Extend the boundary to workers.",
+      "image": "Overhead reception worktable with staffing blocks, a handover notebook and a clerk's charcoal sleeve pointing at an unstaffed interval. Warm counter light; check-in ledger and duty-contact card remain separate.",
+      "edit": "Transition from the growing reservation sheet to the rota at the clerk's question. Stop the crop on the protected off-duty block.",
+      "overlay": "STAFFING BLOCKS; HANDOVER; DESK CLOSED BETWEEN CHECK-INS."
+    },
+    {
+      "id": "S17",
+      "paragraph": 9,
+      "part": 2,
+      "beat": "Who guards the guard",
+      "function": "decision",
+      "narration": "Urgent calls had an agreed duty person. Healthy without sleep did not mean employed without an ending. One regular guest later spends an entire reservation doing accounts. Mara does not stop him. On another visit he does nothing visible at all. Both stays cost the same. She removes a proposed line from the advertising that promised customers would return improved. Nobody has agreed to be inspected for improvement at reception.",
+      "purpose": "Remove the improvement test.",
+      "image": "Close counter view of a draft hotel advertisement with the improvement promise struck once, beside the duty-contact sheet and two identical-priced invoices. Mara's olive cuff holds the draft flat under a desk lamp.",
+      "edit": "Emphasize the duty person first; reframe to the crossed-out advertising promise only when Mara removes it.",
+      "overlay": "RETURN IMPROVED — [crossed out]; SAME STAY PRICE."
+    },
+    {
+      "id": "S18",
+      "paragraph": 10,
+      "part": 1,
+      "beat": "The line on the bill",
+      "function": "payoff",
+      "narration": "When Nessa checked out, Mara asked whether the room had been satisfactory. Nessa said yes and returned the key. The invoice listed the room, the length of stay, and messages held at reception. Under purpose, the box was still blank.",
+      "purpose": "Close the transaction plainly.",
+      "image": "Eye-level medium reception view: Nessa in rust returns the Room 6 key to Mara in olive. The checkout invoice lies between them, purpose box still blank; warm counter light and calm posture.",
+      "edit": "Match the check-in counter orientation; cut to the invoice after the key touches the desk. Do not add a satisfaction score.",
+      "overlay": "ROOM 6; MESSAGES HELD; PURPOSE: [leave blank]."
+    },
+    {
+      "id": "S19",
+      "paragraph": 10,
+      "part": 2,
+      "beat": "The line on the bill",
+      "function": "payoff",
+      "narration": "Here is what the reservation had bought: a place where that blank did not require an explanation. The hotel filled because waking hours and available hours had become confused, and some people wanted a practical way to tell them apart.",
+      "purpose": "Reveal what the blank means.",
+      "image": "Macro of the same checkout invoice from the opening angle, with the purpose field empty and the room-service line complete. Key and folded message slips sit beyond the text area in shallow focus.",
+      "edit": "Return to S01's paper angle on 'Here is what'; crop from purchased service to the blank field and stop.",
+      "overlay": "WAKING HOURS ≠ AVAILABLE HOURS."
+    },
+    {
+      "id": "S20",
+      "paragraph": 11,
+      "part": 1,
+      "beat": "The available room",
+      "function": "close",
+      "narration": "Mara kept one bed in every remaining room. Some guests used them. Some moved a chair closer to the window. The sign outside said fully booked, although the hotel had never contained less activity. Nessa took the unfinished book home.",
+      "purpose": "Let occupancy look quiet.",
+      "image": "Wide Room 6 view after checkout: one made bed, window chair, kettle and no monitor. Foreground doorway frames Mara in olive inspecting the quiet room; soft late daylight.",
+      "edit": "Cut on 'kept one bed'; use a separate editable occupancy label when the sign is mentioned, while keeping the room inactive.",
+      "overlay": "HOTEL: FULLY BOOKED."
+    },
+    {
+      "id": "S21",
+      "paragraph": 11,
+      "part": 2,
+      "beat": "The available room",
+      "function": "close",
+      "narration": "Its place marker had moved only a little. At her next shift, a colleague handled the first message without asking whether she had checked it during her stay. Which hours of your day would you keep, even if you no longer needed to sleep?",
+      "purpose": "Carry the change home.",
+      "image": "Close domestic tabletop: Nessa's rust cuff beside the same unfinished book, its bookmark only slightly advanced, and her next-shift card. Daylight creates a calm, ordinary end frame with room for the question.",
+      "edit": "Match the book from S12; hold the small bookmark change, then let the viewer question finish over the still.",
+      "overlay": "WHICH HOURS WOULD YOU KEEP?"
+    }
+  ],
+  "hook_formula": "The Question / The Impossible Claim: why pay for a room when sleep is optional? Editorial interpretation only.",
+  "best_excerpt": {
+    "start": "S10",
+    "end": "S13",
+    "reason": "The routine call, the signed refusal and Nessa's uneventful stay make a contiguous miniature about availability. Include the established booking context in any excerpt caption."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "The Else Archive — Three.js Mannequin Starter",
+  "version": "1.0.0",
+  "skill": "hyperframes",
+  "runtime": "0.10.18",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "workflow": "threejs-mannequin"
+}

@@ -1,0 +1,229 @@
+His Clone Wanted Half the Inheritance
+EDIT SCRIPT / IMAGE SCENE PLAN
+Episode 18 | World: COPY | Source: script.txt | Prepared: December 7, 2026
+
+SCOPE AND TIMING
+21 visual scenes. The complete 1012-word source narration is retained in its original order.
+This is a text-anchored visual edit plan. No voiceover, footage, SRT, VTT or aligned transcript was supplied in these folders. Scene numbers and paragraph references are editorial anchors, not audio timecodes. Align each exact narration passage to the final voiceover before cutting or exporting.
+yt-edit: timed DEAD / FILLER / REPEAT detection was not run because these are untimed authored scripts. No dead-air duration, speech-cut percentage, retake finding or measured final runtime is claimed. Retain natural breaths and deliberate reveal pauses when aligning real audio; do not cut a visual hold merely because no words are spoken.
+
+STORY
+A will names one of two men who remember the same father. The excluded copy asks for half, and a workshop inventory separates a clear legal answer from a harder family choice.
+
+SCENES TO PRIORITIZE FOR CURIOSITY AND SHARING
+These selections are editorial hypotheses, not measured retention results or guaranteed viral scenes.
+Hook reading: The Direct Address / The Question: a fairness dilemma offered to the viewer; editorial classification, not measured performance.
+- S01 — Opening hook: Identical adults face one singular asset and one name; the fairness problem reads immediately.
+- S10 — Shareable reveal: The ledger records both sons after copying, challenging the assumption that only one relationship was real.
+- S19 — Emotional payoff: One-name will beside two-name agreement resolves ownership without rewriting the father.
+- S21 — Closing discussion: A repaired chair turns an abstract half-share into something the brothers make together.
+Contiguous highlight candidate: S18 through S21. The contiguous ending states the voluntary outcome and shows its human meaning before asking the inheritance question.
+Excerpt length must be measured after audio alignment. Keep necessary rule, agency and outcome context; a highlighted passage is not automatically a finished standalone Short.
+
+EDITORIAL DECISIONS
+- Give the valid will its answer early; sustain curiosity with whether Eli chooses to share, rather than pretending the legal beneficiary is a mystery.
+- Change visual evidence from photograph to receipts to ledger; each object answers a different question. Keep the father off-screen instead of inventing a conclusive motive.
+- Return to the same clamp and chair after the paperwork; this makes belonging visible through a new shared action.
+
+IMAGE STYLE AND CONTINUITY
+Use this shared style block plus the relevant character/prop locks below and the individual scene IMAGE brief. The IMAGE field describes a still; EDIT describes later editorial work. OVERLAY text is added separately after generation.
+Create one finished 16:9 cinematic 3D documentary reconstruction still. People are pale off-white glossy faceless mannequins with natural proportions, elongated oval heads, subtle molded contours, no visible eyes, mouth or hair, plausible hands and no exposed toy joints. Use textured matte fabric, grounded real-scale sets and props, contact shadows, controlled plastic reflections, motivated window or practical light, deep readable shadows and intentional photographic depth. Use age-appropriate proportions when the scene explicitly includes a child. For object inserts and diagrams omit irrelevant people. Render one fixed visible moment, not a collage or a camera move. Keep the scene's specific outfit, object and geography. Leave document faces and screen areas clean for exact editable type in post; do not bake captions, logos, watermarks or guessed small print into the image.
+Visual references: ../../reference-assets/ImageGenerationStyle.md and ../../reference-assets/MANNEQUIN.md. These documents and their reference stills define the look; attach selected actual references when generating. No reference image inspection or generated-image approval is implied by this text plan.
+- Eli wears a navy textured work jacket; Ren wears a tan woven coat. Their adult mannequin bodies and heads match exactly; neither receives a sinister visual treatment.
+- Reuse one timber workshop: worn bench, chair awaiting repair, old clamp, inventory ledger and family photograph. Keep their positions consistent between opening and final repair.
+- The will names Eli alone and postdates copying. Ledger work notes recognize two relationships but do not change the will. The later two-signature transfer is voluntary and follows debt settlement.
+- Memory branches diverged eight years ago; no telepathy, duplicated building, shared later memories or automatic clone entitlement. Child in the photograph is a proportionate child mannequin, not an adult miniature.
+- Keep framing consistent with the 16:9 delivery default. Use character/outfit references for related scenes; repeat the named character lock when sending each separate image request.
+- For any depicted past event, identify an illustrative reconstruction clearly. Do not turn a factual note, room audio trace, personal memory or dream into authenticated real-world footage.
+- One primary image per scene is listed below. Where EDIT calls for an internal close view, derive a clean crop from adequate source resolution or generate a matching insert from the same IMAGE brief and continuity locks.
+- Change crop or editable emphasis at the narrated discovery so a long passage need not remain visually static. Do not invent a camera orbit or a new viewpoint from a single flat image.
+- Keep the opening label A fictional case from The Else Archive readable. This plan adds no new spoken dialogue, music, sound effects or narration.
+
+BEGIN COPY-READY SCENE HANDOFF
+
+S01 — The one-name will / part 1
+SOURCE: script.txt paragraph 1 | Story function: hook
+PURPOSE: One childhood, one named heir.
+NARRATION: If your clone remembered your entire childhood, would you owe him half your inheritance? Eli found his name alone in the will. An adult here can create one independent physical copy with matching memories. Property stays singular. The will gives one of these men the same workshop both remember.
+IMAGE: Wide overhead view of a single will on a worn workshop bench, Eli in navy at left and his identical adult copy Ren in tan at right. An old chair photograph rests beside the page. Window daylight keeps the lone beneficiary line sharp.
+EDIT: Cut on "If your clone remembered your entire childhood,..."; Hold the complete triangle of two men and one document; finish on the single beneficiary line.
+OVERLAY (editable, not generated into image): A fictional case from The Else Archive. ELI. COPY.
+
+S02 — A rule that gives an answer / part 1
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: The fictional rule already settles title.
+NARRATION: The district's estate rule is plain. A valid final will that names a registered adult gives the property to that person after the estate's debts are settled. Shared memories do not create another beneficiary. These are this fictional district's rules; another society could choose differently.
+IMAGE: Top-down document insert on dark timber: an estate rule sheet, a final will and a debt folder in separate areas. Natural window light rakes across paper grain; leave wide blank margins for editable labels. No official real-world crest or seal.
+EDIT: Cut on "The district's estate rule is plain. A..."; Use a static insert; reveal the debt-before-residue label with its spoken explanation.
+OVERLAY (editable, not generated into image): NAMED CIVIC ID; DEBTS BEFORE RESIDUE. Fictional district rule.
+
+S03 — A rule that gives an answer / part 2
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: The will was made after copying.
+NARRATION: Their father signed the will after Eli created Ren. The civic number is Eli's current number. This is not an old document accidentally left behind by a change in identity. The legal answer is available on the first page.
+IMAGE: Close view of the will beneath a desk lamp, its signature date and Eli civic-number field marked with removable paper tabs. A simple three-stop timeline lies alongside it. Focus on dates, leaving the workshop background softly blurred.
+EDIT: Cut on "Their father signed the will after Eli..."; Crop from timeline to the matching identity field; stop before the legal-answer sentence ends.
+OVERLAY (editable, not generated into image): COPYING → FINAL WILL → ESTATE. ELI.
+
+S04 — Why Ren comes back / part 1
+SOURCE: script.txt paragraph 3 | Story function: person
+PURPOSE: Ren brings a shared childhood artifact.
+NARRATION: Ren has come for the funeral carrying a photograph of a boy learning to repair a chair. Both men remember standing where that boy stands. They remember the smell of glue, their father correcting the angle of a clamp, and being allowed to stay after closing.
+IMAGE: Overhead close-up of Ren tan-coated forearms placing a worn photograph beside an old iron clamp on the bench. The photograph depicts a child learning chair repair with a parent, rendered as an ordinary family reconstruction. Side daylight reveals paper and metal texture.
+EDIT: Cut on "Ren has come for the funeral carrying..."; Keep the photograph fully visible before cropping toward the familiar clamp.
+OVERLAY (editable, not generated into image): None.
+
+S05 — Why Ren comes back / part 2
+SOURCE: script.txt paragraph 3 | Story function: person
+PURPOSE: His demand is about belonging.
+NARRATION: Ren did not borrow those recollections from Eli yesterday. They have been part of his life since it began. He asks for half the workshop because half seems to him the smallest way of saying that childhood belongs to him too.
+IMAGE: Eye-level two-shot across the bench: Ren in tan keeps one hand beside the photograph while Eli in navy listens on the opposite side. The workshop chair stands between them in depth. Warm window light gives both figures equal visual weight.
+EDIT: Cut on "Ren did not borrow those recollections from..."; Hold the two-shot through the request; avoid a villain reaction insert.
+OVERLAY (editable, not generated into image): HALF?
+
+S06 — Eight different years / part 1
+SOURCE: script.txt paragraph 4 | Story function: discovery
+PURPOSE: The eight later years differ.
+NARRATION: Eli points to the last eight years. He stayed, ran the workshop and helped his father through an illness. Ren moved away. Neither can retrieve the other's later memories. Ren knows about the illness because people told him and because he visited.
+IMAGE: High-angle still of Eli navy sleeves beside a workshop rota and care calendar, with Ren tan sleeve opposite beside dated travel and repair-business papers. One childhood photograph sits above both groups. A desk lamp illuminates the two separate histories.
+EDIT: Cut on "Eli points to the last eight years...."; Move the crop from shared photograph to the two later document groups.
+OVERLAY (editable, not generated into image): 8 YEARS AFTER COPYING.
+
+S07 — Eight different years / part 2
+SOURCE: script.txt paragraph 4 | Story function: discovery
+PURPOSE: Knowledge of later lives is secondhand.
+NARRATION: Eli knows about Ren's small repair business for the same reason. When they say they remember their father, they are no longer describing the same collection of days. The photograph explains the beginning of both relationships. It cannot explain everything that happened afterward.
+IMAGE: Medium-wide workshop table view, Ren in tan showing a repair-business card to Eli in navy; their shared childhood photograph remains flat between them. A dusty window lights the bench and two distinct stacks of later correspondence. Focus on the exchange of evidence.
+EDIT: Cut on "Eli knows about Ren's small repair business..."; Keep the communication visible; finish with the photograph below the two later stacks.
+OVERLAY (editable, not generated into image): SHARED BEFORE COPYING; SEPARATE AFTER.
+
+S08 — What the numbers include / part 1
+SOURCE: script.txt paragraph 5 | Story function: stakes
+PURPOSE: Half the asset also affects a livelihood.
+NARRATION: The workshop is most of the estate. It is also where Eli earns his living. Giving away half would affect decisions about tools, rent, and whether the business can be sold. Ren's proposal is not merely a request for a keepsake. Eli has receipts for supplies he purchased for their father. Those documented debts will be handled before the inheritance. His time caring for him is harder to turn into a number.
+IMAGE: Wide view down the workshop bench with tools, unfinished paid orders and receipts in the foreground; Eli in navy stands beyond them. Ren in tan remains beside the sole doorway. Daylight reveals worn timber and real workspace constraints.
+EDIT: Cut on "The workshop is most of the estate...."; Start wide enough to show this is a working business, then crop toward the receipts.
+OVERLAY (editable, not generated into image): WORKSHOP; TOOLS; DOCUMENTED DEBTS.
+
+S09 — What the numbers include / part 2
+SOURCE: script.txt paragraph 5 | Story function: stakes
+PURPOSE: Expenses and affection need different accounting.
+NARRATION: Ren cannot erase it by pointing out that he remembers loving the same man. Ren puts away the photograph while they examine the receipts. Eli has paid some expenses from his own account, and the dates matter. They agree to distinguish those payments from the value of the building before discussing a division. Neither should have to turn every act of affection into an invoice to be heard.
+IMAGE: Overhead still of Ren tan sleeve closing the photograph envelope while Eli navy sleeve points to dated supply receipts. Separate piles hold documented expenses and building valuation pages. Neutral desk light makes both piles legible without inventing financial amounts.
+EDIT: Cut on "Ren cannot erase it by pointing out..."; Hold the separation of the two piles; highlight dates only as narrated.
+OVERLAY (editable, not generated into image): PAID EXPENSES / BUILDING VALUE.
+
+S10 — The inventory in the drawer / part 1
+SOURCE: script.txt paragraph 6 | Story function: reveal
+PURPOSE: The ledger records both sons contributions.
+NARRATION: They sort the workshop inventory because the estate requires an account of what is there. Their father used the same ledger for years. Beside one repaired cabinet is a later note: Ren brought the hinges. Beside another: Eli finished the legs.
+IMAGE: Macro view of a cracked inventory ledger open beside cabinet hinges and a repaired wooden leg. Two handwritten entry areas occupy the sharp plane beneath a warm task lamp. Eli navy and Ren tan cuffs frame opposite edges without covering the notes.
+EDIT: Cut on "They sort the workshop inventory because the..."; Cut directly to the ledger; expose the two entries in narration order.
+OVERLAY (editable, not generated into image): Ren brought the hinges. Eli finished the legs.
+
+S11 — The inventory in the drawer / part 2
+SOURCE: script.txt paragraph 6 | Story function: reveal
+PURPOSE: Recognition does not amend the will.
+NARRATION: These entries are dated after copying. They are ordinary work notes, not an amendment to the will. They establish something different. Their father had known two adults and recorded what each had done. Ren had not vanished from his life when he left the town.
+IMAGE: Top-down still of the inventory ledger and unchanged will separated by the old clamp. A date tab on the ledger falls after the copying marker on an adjacent chronology strip. Cool window light preserves the distinct paper textures.
+EDIT: Cut on "These entries are dated after copying. They..."; Crop from ledger dates to unchanged will; leave the documents spatially separate.
+OVERLAY (editable, not generated into image): WORK NOTES, NOT WILL AMENDMENT.
+
+S12 — The question beneath half / part 1
+SOURCE: script.txt paragraph 7 | Story function: turning_point
+PURPOSE: Ren names the fear behind his request.
+NARRATION: Ren admits that being left out feels like being told he is the spare version. Eli says the will does not tell him why their father made this choice. Perhaps he wanted the person running the workshop to keep control.
+IMAGE: Medium two-shot along the bench, Ren tan-coated shoulders slightly lowered, Eli navy sleeves resting open on the tabletop. The photograph and ledger remain between them. Soft side-window light keeps both blank heads and attentive hands readable.
+EDIT: Cut on "Ren admits that being left out feels..."; Hold the listening posture; remove decorative labels during the admission.
+OVERLAY (editable, not generated into image): None.
+
+S13 — The question beneath half / part 2
+SOURCE: script.txt paragraph 7 | Story function: turning_point
+PURPOSE: The documents cannot reveal the fathers motive.
+NARRATION: Perhaps he meant something else and never explained it. Neither knows. The ledger supports two relationships. The will supports one transfer. The documents cannot be made to answer the same question just because that would make the argument easier.
+IMAGE: Overhead view of the will and ledger in two pools of the same task-lamp light, the photograph positioned above them. No portrait speaks and no hidden letter appears. Sharp focus distinguishes the lone will-name field from two dated work entries.
+EDIT: Cut on "Perhaps he meant something else and never..."; Use a static comparison; label each document only for the question it can answer.
+OVERLAY (editable, not generated into image): PROPERTY TRANSFER / RECORDED RELATIONSHIP.
+
+S14 — The alternative that costs less / part 1
+SOURCE: script.txt paragraph 8 | Story function: alternatives
+PURPOSE: Each alternative has a real cost.
+NARRATION: Eli could keep everything and give Ren a few tools. He offers that first. Ren says tools would matter, but they would not answer his original request. Eli could also sell the building and divide the money. That would end the workshop as Eli knows it.
+IMAGE: Medium-wide view of the workshop with a small tool case in front, a property-sale sheet on the bench and the working chair behind. Eli navy and Ren tan stand equidistant from the options. Window light preserves the useful room beyond the papers.
+EDIT: Cut on "Eli could keep everything and give Ren..."; Move the crop from tool case to sale sheet, then stop on the occupied workshop.
+OVERLAY (editable, not generated into image): KEEPSAKES / SELL AND SPLIT.
+
+S15 — The alternative that costs less / part 2
+SOURCE: script.txt paragraph 8 | Story function: alternatives
+PURPOSE: Co-ownership includes future decisions and expense.
+NARRATION: They put both options on paper, along with the debts, the business costs, and the possibility of owning it together. For the first time, half has a shape other than an accusation. It includes half the decisions and half the future expense.
+IMAGE: Top-down still of three option sheets on a scarred wooden bench. The third includes empty areas for decisions, costs and exit terms; the other two remain visible. Two different sleeves rest outside the papers under balanced overhead task light.
+EDIT: Cut on "They put both options on paper, along..."; Keep all options readable before emphasizing the third; do not mark it morally compulsory.
+OVERLAY (editable, not generated into image): KEEP / SELL / CO-OWN; DECISIONS; COSTS.
+
+S16 — A new agreement / part 1
+SOURCE: script.txt paragraph 9 | Story function: decision
+PURPOSE: The new transfer is chosen after careful work.
+NARRATION: They choose the third option after a month of accounts and conversations. Eli voluntarily transfers half the net workshop interest once the estate debts are settled. A separate agreement protects his use of the work space while the business continues, shares major expenses, and sets out what happens if either later wants to sell. Ren commits part of his own savings to the next repairs. It is not a perfect equality of their past eight years.
+IMAGE: Close view of a separately dated co-ownership draft, repair quotation and Ren savings contribution note on the bench. Eli navy and Ren tan hands rest at their own signature areas. Warm lamp light separates this fresh agreement from the older will behind it.
+EDIT: Cut on "They choose the third option after a..."; Reveal the new agreement at the choice sentence; retain the debt-settlement condition in view.
+OVERLAY (editable, not generated into image): ONE MONTH LATER; HALF THE NET WORKSHOP INTEREST.
+
+S17 — A new agreement / part 2
+SOURCE: script.txt paragraph 9 | Story function: decision
+PURPOSE: Sharing needs practical boundaries.
+NARRATION: It is a practical commitment about the years they can still affect. The agreement takes several drafts. Ren wants a key. Eli wants notice before anyone moves the tools he uses for paid orders. Both requests fit on the same page. They also list which personal tools belong to whom. The workshop they share does not require every possession, working hour or future decision to become identical.
+IMAGE: Overhead insert of a brass workshop key, the co-ownership draft and two individually grouped tool inventories. The old clamp lies in Eli group. A window reflection touches the key while the requested-use terms remain in sharp focus.
+EDIT: Cut on "It is a practical commitment about the..."; Crop from key to tool notice and finish on the two signature areas.
+OVERLAY (editable, not generated into image): KEY ACCESS; NOTICE BEFORE MOVING WORK TOOLS; PERSONAL TOOLS.
+
+S18 — What happened to the half / part 1
+SOURCE: script.txt paragraph 10 | Story function: payoff
+PURPOSE: Eli voluntarily changes the outcome.
+NARRATION: Ren receives half the workshop interest, but the estate does not award it to him for remembering the same childhood. Eli makes a new choice with property he had the right to keep. That distinction matters to both of them.
+IMAGE: Eye-level medium view at the bench: Eli navy sleeve slides a signed second document toward Ren tan sleeve while the original will stays closed nearby. The workshop remains visible behind them. Clear daylight emphasizes the offered paper rather than a triumphant pose.
+EDIT: Cut on "Ren receives half the workshop interest, but..."; Hold the offering gesture; make the voluntary transfer label appear with the distinction.
+OVERLAY (editable, not generated into image): VOLUNTARY TRANSFER AFTER ESTATE DEBTS.
+
+S19 — What happened to the half / part 2
+SOURCE: script.txt paragraph 10 | Story function: payoff
+PURPOSE: Two decisions remain on two documents.
+NARRATION: Ren is not declared half a person. Eli's later responsibilities are not declared imaginary. The original will stays unchanged, with one name. Beside it goes a second document with two. The first records their father's decision. The second records what his sons decide to do after it.
+IMAGE: Matched overhead view of the opening bench: the original will still has one beneficiary field, and a later agreement beside it has two signatures. The same photograph and clamp anchor continuity. A task lamp keeps all consequential fields equally readable.
+EDIT: Cut on "Ren is not declared half a person...."; Match the opening angle; widen from the unchanged will to include the second document.
+OVERLAY (editable, not generated into image): ONE-NAME WILL / TWO-SIGNATURE AGREEMENT.
+
+S20 — Two hands on the clamp / part 1
+SOURCE: script.txt paragraph 11 | Story function: close
+PURPOSE: Ren learns a later detail from Eli.
+NARRATION: Later, they repair the chair from the photograph. Eli has used the old clamp for years. Ren remembers its pressure but needs to learn the small repair their father made to it after he left. Eli shows him.
+IMAGE: Tight hand-level still of Eli navy sleeve indicating a small repair on the old clamp as Ren tan sleeve steadies the same chair. Dusty timber and iron fill the foreground. Window side light isolates the altered clamp part in sharp focus.
+EDIT: Cut on "Later, they repair the chair from the..."; Crop toward the small repair as it is explained; keep both hands visible.
+OVERLAY (editable, not generated into image): None.
+
+S21 — Two hands on the clamp / part 2
+SOURCE: script.txt paragraph 11 | Story function: close
+PURPOSE: They create a shared afternoon now.
+NARRATION: The two men begin with the same remembered lesson and finish with a new afternoon that belongs to both. The ledger gets another line. The building has one address, and now their agreement has two signatures. Would shared childhood memories change how you divided that inheritance?
+IMAGE: Medium-wide workshop still of Eli in navy and Ren in tan jointly repairing the chair beside the open ledger. The worn photograph sits at the bench edge. Late window light warms the new work, with the two-signature agreement resting safely away from glue.
+EDIT: Cut on "The two men begin with the same..."; End on the new ledger line and paired signatures; hold the story image beneath the final question.
+OVERLAY (editable, not generated into image): ELI AND REN — CHAIR.
+
+END COPY-READY SCENE HANDOFF
+
+YT-VIRAL RESEARCH BASIS
+Public listing snapshot: December 7, 2026. Sample: 30 latest listed DUST videos and 30 latest listed What If videos. Approximate sampled medians: DUST 154,000 views; What If 380,000 views. Each multiple below is displayed views divided by that same channel's sample median; rounded public counts and unequal upload ages limit comparisons. These are adjacent formats, not tested matches for this channel.
+1. If All Humans Vanished, How Long Until Earth Erased Every Trace Of Us? — What If — about 7.11x; title formula: The Question. https://www.youtube.com/watch?v=Y7uddd-OtwU
+2. Planet | Sci-Fi Short Film | DUST — DUST — about 6.12x; title formula: Unclassified. https://www.youtube.com/watch?v=5ex-TziGcfA
+3. 096 | Sci-Fi Short Film | DUST — DUST — about 4.51x; title formula: Unclassified. https://www.youtube.com/watch?v=iQ5gf8iVsJ4
+4. Why it’s impossible to go above and below the Solar System — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=lEXocAzb4Ck
+5. What If Earth Became a Type III Civilization? — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=VGLSPU8lprc
+Ranks 4 and 5 tie at the precision of the displayed counts. Formula labels are title-pattern judgments, not explanations of why the videos performed. Unclassified means the tool found no matching formula; it does not mean the title lacks a creative structure.
+One shared observable structure: a single speculative subject or curiosity thread in the packaging. Listings do not establish common scene structure, editing rhythm, CTR or viewer retention. The feasible adaptation here is one ordinary artifact, one impossible rule and one human cost, followed to the existing character choice. Use the scene priorities above as tests of that creative approach.
+Full method, linked sample, saved-evidence paths and limitations: ../EDIT_RESEARCH.md.
+
+COPY-READY IMAGE REQUEST TEMPLATE
+```text
+Create one image for [SCENE ID]. Apply the IMAGE STYLE block, the named character/outfit/prop locks, and this scene's IMAGE brief. Produce one fixed 16:9 still. Leave exact document/screen text for editable overlays in post. Use the NARRATION for context only; do not put narration or EDIT camera instructions into the picture.
+```
+ship it, or change it?

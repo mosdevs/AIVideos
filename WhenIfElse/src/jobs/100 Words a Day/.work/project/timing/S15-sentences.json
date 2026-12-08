@@ -1,0 +1,376 @@
+[
+  {
+    "text": "She could wait until midnight on the city's common clock when everyone's allowance would reset",
+    "position": 0.22,
+    "duration": 5.9,
+    "confidence": 0.8797648,
+    "words": [
+      {
+        "text": "She",
+        "position": 0.0,
+        "duration": 0.25,
+        "confidence": 0.9218771
+      },
+      {
+        "text": "could",
+        "position": 0.25,
+        "duration": 0.18,
+        "confidence": 0.13455832
+      },
+      {
+        "text": "wait",
+        "position": 0.43,
+        "duration": 0.27,
+        "confidence": 0.21642366
+      },
+      {
+        "text": "until",
+        "position": 0.7,
+        "duration": 0.29,
+        "confidence": 0.9411697
+      },
+      {
+        "text": "midnight",
+        "position": 0.99,
+        "duration": 0.71,
+        "confidence": 0.93102527
+      },
+      {
+        "text": "on",
+        "position": 1.73,
+        "duration": 0.17,
+        "confidence": 0.92862743
+      },
+      {
+        "text": "the",
+        "position": 1.9,
+        "duration": 0.09,
+        "confidence": 0.999
+      },
+      {
+        "text": "city's",
+        "position": 1.99,
+        "duration": 0.39,
+        "confidence": 0.9522378
+      },
+      {
+        "text": "common",
+        "position": 2.38,
+        "duration": 0.41,
+        "confidence": 0.94668776
+      },
+      {
+        "text": "clock",
+        "position": 2.79,
+        "duration": 0.5,
+        "confidence": 0.9494322
+      },
+      {
+        "text": "when",
+        "position": 3.58,
+        "duration": 0.23,
+        "confidence": 0.9488931
+      },
+      {
+        "text": "everyone's",
+        "position": 3.89,
+        "duration": 0.61,
+        "confidence": 0.9465493
+      },
+      {
+        "text": "allowance",
+        "position": 4.5,
+        "duration": 0.55,
+        "confidence": 0.93729204
+      },
+      {
+        "text": "would",
+        "position": 5.05,
+        "duration": 0.15,
+        "confidence": 0.95410365
+      },
+      {
+        "text": "reset",
+        "position": 5.2,
+        "duration": 0.61,
+        "confidence": 0.94452846
+      }
+    ]
+  },
+  {
+    "text": "That was hours away and nothing disastrous would happen if she waited",
+    "position": 0.0,
+    "duration": 4.24,
+    "confidence": 0.9310312,
+    "words": [
+      {
+        "text": "That",
+        "position": 0.0,
+        "duration": 0.32,
+        "confidence": 0.889067
+      },
+      {
+        "text": "was",
+        "position": 0.32,
+        "duration": 0.25,
+        "confidence": 0.9531584
+      },
+      {
+        "text": "hours",
+        "position": 0.57,
+        "duration": 0.42,
+        "confidence": 0.9478128
+      },
+      {
+        "text": "away",
+        "position": 0.99,
+        "duration": 0.27,
+        "confidence": 0.95392066
+      },
+      {
+        "text": "and",
+        "position": 1.72,
+        "duration": 0.29,
+        "confidence": 0.9484665
+      },
+      {
+        "text": "nothing",
+        "position": 2.01,
+        "duration": 0.37,
+        "confidence": 0.94260013
+      },
+      {
+        "text": "disastrous",
+        "position": 2.38,
+        "duration": 0.68,
+        "confidence": 0.9434986
+      },
+      {
+        "text": "would",
+        "position": 3.06,
+        "duration": 0.14,
+        "confidence": 0.95739913
+      },
+      {
+        "text": "happen",
+        "position": 3.2,
+        "duration": 0.34,
+        "confidence": 0.9492898
+      },
+      {
+        "text": "if",
+        "position": 3.54,
+        "duration": 0.09,
+        "confidence": 0.9355249
+      },
+      {
+        "text": "she",
+        "position": 3.63,
+        "duration": 0.15,
+        "confidence": 0.9387524
+      },
+      {
+        "text": "waited",
+        "position": 3.78,
+        "duration": 0.42,
+        "confidence": 0.8486302
+      }
+    ]
+  },
+  {
+    "text": "This was not a rescue with an artificial shortage of ways to ask for help",
+    "position": 0.31,
+    "duration": 4.28,
+    "confidence": 0.9320221,
+    "words": [
+      {
+        "text": "This",
+        "position": 0.0,
+        "duration": 0.29,
+        "confidence": 0.94660795
+      },
+      {
+        "text": "was",
+        "position": 0.29,
+        "duration": 0.16,
+        "confidence": 0.9533603
+      },
+      {
+        "text": "not",
+        "position": 0.45,
+        "duration": 0.19,
+        "confidence": 0.9381446
+      },
+      {
+        "text": "a",
+        "position": 0.64,
+        "duration": 0.09,
+        "confidence": 0.53559935
+      },
+      {
+        "text": "rescue",
+        "position": 0.75,
+        "duration": 0.6,
+        "confidence": 0.9322176
+      },
+      {
+        "text": "with",
+        "position": 1.39,
+        "duration": 0.17,
+        "confidence": 0.95160824
+      },
+      {
+        "text": "an",
+        "position": 1.56,
+        "duration": 0.08,
+        "confidence": 0.81720304
+      },
+      {
+        "text": "artificial",
+        "position": 1.68,
+        "duration": 0.59,
+        "confidence": 0.9438757
+      },
+      {
+        "text": "shortage",
+        "position": 2.27,
+        "duration": 0.5,
+        "confidence": 0.9385954
+      },
+      {
+        "text": "of",
+        "position": 2.77,
+        "duration": 0.13,
+        "confidence": 0.946983
+      },
+      {
+        "text": "ways",
+        "position": 2.9,
+        "duration": 0.32,
+        "confidence": 0.95387995
+      },
+      {
+        "text": "to",
+        "position": 3.22,
+        "duration": 0.14,
+        "confidence": 0.9530083
+      },
+      {
+        "text": "ask",
+        "position": 3.36,
+        "duration": 0.27,
+        "confidence": 0.95007676
+      },
+      {
+        "text": "for",
+        "position": 3.63,
+        "duration": 0.13,
+        "confidence": 0.93333226
+      },
+      {
+        "text": "help",
+        "position": 3.76,
+        "duration": 0.42,
+        "confidence": 0.9448942
+      }
+    ]
+  },
+  {
+    "text": "It was a quiet evening she wanted to share with someone who was still deciding",
+    "position": 0.0,
+    "duration": 4.59,
+    "confidence": 0.9056112,
+    "words": [
+      {
+        "text": "It",
+        "position": 0.0,
+        "duration": 0.12,
+        "confidence": 0.94824094
+      },
+      {
+        "text": "was",
+        "position": 0.12,
+        "duration": 0.15,
+        "confidence": 0.95328766
+      },
+      {
+        "text": "a",
+        "position": 0.27,
+        "duration": 0.07,
+        "confidence": 0.9276116
+      },
+      {
+        "text": "quiet",
+        "position": 0.36,
+        "duration": 0.63,
+        "confidence": 0.8667618
+      },
+      {
+        "text": "evening",
+        "position": 1.01,
+        "duration": 0.51,
+        "confidence": 0.9327183
+      },
+      {
+        "text": "she",
+        "position": 1.58,
+        "duration": 0.18,
+        "confidence": 0.94156986
+      },
+      {
+        "text": "wanted",
+        "position": 1.76,
+        "duration": 0.3,
+        "confidence": 0.936737
+      },
+      {
+        "text": "to",
+        "position": 2.06,
+        "duration": 0.08,
+        "confidence": 0.94665927
+      },
+      {
+        "text": "share",
+        "position": 2.14,
+        "duration": 0.35,
+        "confidence": 0.9365935
+      },
+      {
+        "text": "with",
+        "position": 2.49,
+        "duration": 0.13,
+        "confidence": 0.9439461
+      },
+      {
+        "text": "someone",
+        "position": 2.62,
+        "duration": 0.53,
+        "confidence": 0.95169574
+      },
+      {
+        "text": "who",
+        "position": 3.2,
+        "duration": 0.16,
+        "confidence": 0.89305365
+      },
+      {
+        "text": "was",
+        "position": 3.36,
+        "duration": 0.19,
+        "confidence": 0.95219016
+      },
+      {
+        "text": "still",
+        "position": 3.55,
+        "duration": 0.33,
+        "confidence": 0.9468775
+      },
+      {
+        "text": "deciding",
+        "position": 3.88,
+        "duration": 0.63,
+        "confidence": 0.7739268
+      }
+    ]
+  }
+]

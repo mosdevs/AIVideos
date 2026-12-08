@@ -1,0 +1,205 @@
+{
+  "number": 10,
+  "title": "The School Where Nobody Ever Forgets a Mistake",
+  "keyword": "Perfect Memory School",
+  "world": "RECALL",
+  "premise": "A student whose first fraction answer remains perfectly recallable needs a report that shows what she can do now. Her teacher adds evidence of changed reasoning without pretending to erase the original moment.",
+  "audience_promise": "Show how a school can recognize growth when the old mistake remains available to everyone who attended it.",
+  "world_card": {
+    "baseline": "Attention, perspective, emotion, comprehension, practice and skill remain distinct.",
+    "altered_rule": "People retain permanent access to memories of their own attended experiences.",
+    "scope": "Everyone, but only what they personally attended; not unseen events or a perfect account of reality.",
+    "timing": "Always true; institutions have adapted in different ways.",
+    "mechanics": "No involuntary continuous replay, telepathy, automatic understanding or erasure. Recalling the experience preserves its perspective and any original misunderstanding. Later understanding can change interpretation without deleting the event.",
+    "alternatives": "Practice, explanations, new assessments, choice over public disclosure and keeping old records in context.",
+    "adaptations": "This fictional school initially emphasizes first-attempt records; a teacher adds dated reassessment and reasoning fields.",
+    "tradeoff": "Reliable access to past experience can help learning while old labels still distort current assessment.",
+    "status": "Proposed fiction, not a clinical claim about autobiographical-memory conditions."
+  },
+  "packaging": [
+    {
+      "title": "The School Where Nobody Ever Forgets a Mistake",
+      "thumbnail": "Report card: FIRST ATTEMPT / CAN EXPLAIN NOW."
+    },
+    {
+      "title": "Her Teacher Corrected the Grade. The Memory Stayed.",
+      "thumbnail": "A wrong fraction answer beneath a dated correction."
+    }
+  ],
+  "hooks": [
+    {
+      "text": "The correction changed her grade. In a school where nobody forgets, what could it change about the mistake?",
+      "formula": "The Question",
+      "reason": "Names the distinction the report must solve."
+    },
+    {
+      "text": "Here is Etta's report card. The wrong answer is still there, but it no longer tells the whole story.",
+      "formula": "The Reveal",
+      "reason": "Keeps the central artifact visible and unresolved."
+    },
+    {
+      "text": "You could remember every lesson in this school and still need someone to explain the first one differently.",
+      "formula": "The Impossible Claim",
+      "reason": "Separates retention and comprehension."
+    },
+    {
+      "text": "This was the answer everyone remembered. This is the explanation her teacher added without removing it.",
+      "formula": "Before and After",
+      "reason": "An additive correction fits permanent memory."
+    },
+    {
+      "text": "Etta never forgot getting the fraction wrong. Her teacher refused to let that become her final result.",
+      "formula": "The Impossible Claim",
+      "reason": "Establishes a hopeful response rather than inevitable suffering."
+    }
+  ],
+  "causal_outline": [
+    "Report preserves first wrong answer -> remembered lesson does not ensure understanding.",
+    "Student needs current assessment for club entry -> teacher tests explanation rather than recall.",
+    "New example reveals partial understanding -> specific practice leads to demonstrable growth.",
+    "Dated report shows both attempts -> public mistake remains but no longer stands alone."
+  ],
+  "beats": [
+    {
+      "name": "The two dates",
+      "function": "hook",
+      "narration": "[HOOK] Here, everyone retains access to attended experiences. Remembering a lesson does not guarantee understanding. Etta's report had begun to confuse the two.",
+      "on_screen": "Report card with original fraction answer and later dated field. A fictional case from The Else Archive.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Etta mustard school cardigan; teacher Ren gray shirt.",
+      "production": "Typeset school document; age-appropriate faceless child rig needed later.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The application",
+      "function": "turn",
+      "narration": "Read the correction beside the first grade, and we can see what the teacher was trying to preserve. Etta wanted a place in the school's model-building club. The application asked for a current mathematics report. Her report carried a warning about fractions, written after her first lesson. She could recall the teacher's diagrams, the scrape of her chair, and the laughter when she gave her answer. So could the classmates who had attended that moment. None of those memories supplied the explanation she had missed. Her report treated that first attempt as though it remained her only attempt.",
+      "on_screen": "Club application beside report; classroom tableau avoids mocking close-ups.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Only attending pupils recall event; no universal knowledge.",
+      "production": "Two sets: classroom and report desk.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The first mistake",
+      "function": "body",
+      "narration": "The problem had compared one third and one quarter of the same-sized cake. Etta had chosen the quarter because four was greater than three. She remembered that reasoning exactly. She could also recall Ren saying that more pieces meant smaller pieces when the whole stayed the same. But retaining a sentence was not the same as being able to use it. At home she copied the remembered diagram with extraordinary accuracy, including a crooked line on the plate. Then she got a differently drawn example wrong. The crooked line had stayed. The idea still needed work.",
+      "on_screen": "Equal cake diagrams;1/3 and1/4; precise redraw beside novel example.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Equal whole explicit; no basic fraction error in visuals.",
+      "production": "Editable simple diagrams, not photoreal food.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "What memory made useful",
+      "function": "body",
+      "narration": "Permanent recall had helped her in other ways. She could revisit a demonstration after the room was quiet. She could remember which step came before another and find the place where she became confused. It did not mean she watched every memory all the time, or that embarrassment remained equally sharp forever. Etta spent plenty of afternoons thinking about other things. The trouble arose when the club application made one old judgment consequential again. She did not need a cure for remembering. She needed someone to ask what she understood now.",
+      "on_screen": "Chosen memory diagram opens then closes; Etta building simple model.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Recall voluntary, no mandatory distress.",
+      "production": "Graphic selection metaphor, no medical brain simulation.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The teacher's offer",
+      "function": "body",
+      "narration": "Ren offered another assessment. Etta asked whether he would remove the first mark if she passed. He could change the report, he said, but he could not change what had happened in the room. Crossing out a grade would not make anyone forget hearing it. He proposed two dates and two fields: what she had said then, and what she could explain now. Etta wanted the new result sent to the club. She did not want her first answer performed for the class again. Ren agreed. A reassessment did not need an audience to count.",
+      "on_screen": "New fields FIRST ATTEMPT / CURRENT REASONING; private desk, class absent.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Etta controls disclosure; old memory not erased.",
+      "production": "Readable revision of original report layout.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The second problem",
+      "function": "body",
+      "narration": "He placed two paper circles on the desk. One third or one quarter: which was larger? Etta gave the corrected answer and explained the equal whole. Then Ren changed one circle for a much larger one. Etta paused. The fractions alone could no longer settle the size of the pieces. She had learned a useful rule, but it had a condition. This time the pause mattered more than a quick confident answer. She asked whether she could draw the pieces. Ren gave her another sheet instead of marking hesitation as failure.",
+      "on_screen": "Equal circles become unequal circles; Etta draws actual pieces.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Not teaching that1/4 is generally larger; compare specific sizes visibly.",
+      "production": "Use circles with unambiguous measurements and cut lines.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "A different kind of evidence",
+      "function": "body",
+      "narration": "Over the next lessons, she practiced explaining what counted as the whole. Sometimes she used blocks. Sometimes she drew. Ren asked her to show why a tempting answer failed, rather than repeat a remembered correction. She made new mistakes. Those remained available to recall too, along with the reasons she later changed them. A memory could now point to a revision instead of only a verdict. The school had not found a way around its world's rule. The teacher was deciding what to do with the additional evidence the rule left available.",
+      "on_screen": "Blocks, drawings and dated explanations accumulate; no instant improvement chart.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Practice over several lessons, not transferred competence.",
+      "production": "Desk-top props and concise date cards.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The old label returns",
+      "function": "decision",
+      "narration": "The club coordinator initially returned the report with the original warning highlighted. Places were limited, and first-attempt marks were easy to compare. That was a real administrative convenience. It was also an incomplete reason to decide whether Etta could measure a model now. Ren could simply ask for an exception. Instead, he asked the coordinator to review the current task against the club's stated requirements. Etta would build and explain a small scale drawing. The same route would be offered to any applicant whose old report did not reflect current work.",
+      "on_screen": "Application returned; current-task route added beside existing criteria.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "No special secret exemption or guaranteed club entry.",
+      "production": "Coordinator can remain reported role; artifact exchange suffices.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The task she could explain",
+      "function": "decision",
+      "narration": "Etta drew a room and chose a scale. When Ren asked about the doorway, she noticed she had used two different units. She stopped, labeled them, and corrected the drawing. The old Etta had also been capable of noticing things. This task did not reveal a new species of child. It showed particular work she had practiced and a particular error she could now diagnose. The coordinator checked the revised measurements against the model. They fit. Etta had supplied the evidence the club actually needed. Her first fraction answer was neither denied nor relevant to every later line she drew.",
+      "on_screen": "Doorway units highlighted and corrected; miniature fits drawing.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Keep dimension arithmetic consistent; present specific ability.",
+      "production": "Simple model and ruler; no technical drawing tutorial required.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "What the correction said",
+      "function": "payoff",
+      "narration": "She was offered a place. Here is what the correction changed. Under the original fraction mark, Ren wrote that Etta could identify the whole, explain the comparison, and detect inconsistent units in a new task. He added the assessment date and the work itself. The first answer remained part of the record, but it was no longer allowed to impersonate the present. Everyone who had heard it could still remember it. Etta could now remember the afternoon she corrected a drawing well enough for someone else to build from it.",
+      "on_screen": "Revised report and accepted application; original mark still visible with context.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Grade recognizes current competence; no memory deletion.",
+      "production": "Return to opening document position.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The teacher's line",
+      "function": "return",
+      "narration": "At the next staff review, Ren changed the report template. He kept a field for first attempts when they helped explain learning, and added space for later evidence. Beside his own earlier warning about Etta, he wrote that the warning had been too broad. He could remember writing it. He wanted the record to show he had learned something as well. Etta did not have to forgive him on schedule, or demonstrate that she had become immune to embarrassment. She went to the club and began measuring its next small room.",
+      "on_screen": "Teacher's dated correction beneath broad warning; Etta measures model.",
+      "sound": "Narration only; allow 2 seconds of quiet after this beat.",
+      "continuity": "School change modest template decision, not universal reform.",
+      "production": "Hands and objects carry tone.",
+      "pause_seconds": 2
+    },
+    {
+      "name": "Both pages",
+      "function": "close",
+      "narration": "The report contains a mistake nobody in that classroom can forget. It also contains a correction they do not have to ignore. If every first attempt stayed available, what would you want a school to record beside it?",
+      "on_screen": "Original and corrected report together; final current-work field.",
+      "sound": "Narration only; allow 2 seconds of quiet after this beat.",
+      "continuity": "One viewer ask; no claim that all remembered pain disappears.",
+      "production": "Hold two readable dates.",
+      "pause_seconds": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "Institute of Education Sciences, What Works Clearinghouse — Organizing Instruction and Study to Improve Student Learning",
+      "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/1",
+      "supports": "Background only: guide recommends connecting abstract and concrete representations and asking deep explanatory questions. Informed fictional teaching scenes, not proof of outcomes in a perfect-recall world. Direct HTTP read 7 December 2026."
+    }
+  ],
+  "fact_fiction_note": "Permanent recall, pupils, school records, policy and club are fictional. No clinical memory condition, learning effect size or universal pedagogy result is asserted. Source read directly after web search returned HTTP400.",
+  "canon_update": [
+    "RECALL preserves access to attended subjective experiences, not comprehension or objective reality.",
+    "Recall is not continual involuntary suffering.",
+    "Etta's later evidence earns a club place and Ren adds contextual reassessment fields."
+  ],
+  "production_requirements": [
+    "Classroom and desk; two principal age-appropriate faceless characters.",
+    "Correct circle fraction diagrams and scale-drawing units.",
+    "Exact dated report entries; no humiliating reaction montage.",
+    "No lip sync or extra pupil voices needed."
+  ],
+  "ending_audit": "Two dates on opening report become original attempt plus demonstrated current understanding. Old memory stays while evidence changes its institutional meaning.",
+  "continuity_review": "No erasure, objective replay, instant understanding or adult rig passed off as child. New assessment remains private until Etta chooses application; classroom memories restricted to attendees."
+}

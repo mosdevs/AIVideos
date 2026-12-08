@@ -1,0 +1,190 @@
+{
+  "status": "PROCESSING",
+  "input_file": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\Narration.tts",
+  "input_name": "Narration",
+  "script_hash": "209a5d08db61180daed9a96b98bb1cfa",
+  "total_partitions": 22,
+  "completed_partitions": 22,
+  "current_partition": 22,
+  "start_time": 1796670722.2817383,
+  "elapsed_seconds": 251.0,
+  "log_file": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\generation.log",
+  "partition_files": [
+    {
+      "part_num": 1,
+      "filename": "Narration_part01.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part01.wav",
+      "bytes": 1901896,
+      "char_count": 251,
+      "resumed": true
+    },
+    {
+      "part_num": 2,
+      "filename": "Narration_part02.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part02.wav",
+      "bytes": 1686856,
+      "char_count": 287,
+      "resumed": true
+    },
+    {
+      "part_num": 3,
+      "filename": "Narration_part03.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part03.wav",
+      "bytes": 1552456,
+      "char_count": 237,
+      "resumed": true
+    },
+    {
+      "part_num": 4,
+      "filename": "Narration_part04.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part04.wav",
+      "bytes": 1318216,
+      "char_count": 197,
+      "resumed": true
+    },
+    {
+      "part_num": 5,
+      "filename": "Narration_part05.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part05.wav",
+      "bytes": 1652296,
+      "char_count": 274,
+      "resumed": true
+    },
+    {
+      "part_num": 6,
+      "filename": "Narration_part06.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part06.wav",
+      "bytes": 1706056,
+      "char_count": 244,
+      "resumed": true
+    },
+    {
+      "part_num": 7,
+      "filename": "Narration_part07.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part07.wav",
+      "bytes": 1935404,
+      "char_count": 259,
+      "resumed": true
+    },
+    {
+      "part_num": 8,
+      "filename": "Narration_part08.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part08.wav",
+      "bytes": 1429576,
+      "char_count": 247,
+      "resumed": true
+    },
+    {
+      "part_num": 9,
+      "filename": "Narration_part09.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part09.wav",
+      "bytes": 1709896,
+      "char_count": 279,
+      "resumed": true
+    },
+    {
+      "part_num": 10,
+      "filename": "Narration_part10.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part10.wav",
+      "bytes": 1610056,
+      "char_count": 245,
+      "resumed": true
+    },
+    {
+      "part_num": 11,
+      "filename": "Narration_part11.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part11.wav",
+      "bytes": 1510216,
+      "char_count": 242,
+      "resumed": true
+    },
+    {
+      "part_num": 12,
+      "filename": "Narration_part12.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part12.wav",
+      "bytes": 1790536,
+      "char_count": 292,
+      "resumed": true
+    },
+    {
+      "part_num": 13,
+      "filename": "Narration_part13.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part13.wav",
+      "bytes": 2196524,
+      "char_count": 269,
+      "resumed": false
+    },
+    {
+      "part_num": 14,
+      "filename": "Narration_part14.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part14.wav",
+      "bytes": 1605164,
+      "char_count": 245,
+      "resumed": false
+    },
+    {
+      "part_num": 15,
+      "filename": "Narration_part15.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part15.wav",
+      "bytes": 2023724,
+      "char_count": 323,
+      "resumed": false
+    },
+    {
+      "part_num": 16,
+      "filename": "Narration_part16.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part16.wav",
+      "bytes": 1754924,
+      "char_count": 251,
+      "resumed": false
+    },
+    {
+      "part_num": 17,
+      "filename": "Narration_part17.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part17.wav",
+      "bytes": 1969964,
+      "char_count": 275,
+      "resumed": false
+    },
+    {
+      "part_num": 18,
+      "filename": "Narration_part18.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part18.wav",
+      "bytes": 2165804,
+      "char_count": 282,
+      "resumed": false
+    },
+    {
+      "part_num": 19,
+      "filename": "Narration_part19.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part19.wav",
+      "bytes": 1570604,
+      "char_count": 204,
+      "resumed": false
+    },
+    {
+      "part_num": 20,
+      "filename": "Narration_part20.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part20.wav",
+      "bytes": 1716524,
+      "char_count": 253,
+      "resumed": false
+    },
+    {
+      "part_num": 21,
+      "filename": "Narration_part21.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part21.wav",
+      "bytes": 1962284,
+      "char_count": 261,
+      "resumed": false
+    },
+    {
+      "part_num": 22,
+      "filename": "Narration_part22.wav",
+      "filepath": "C:\\Users\\Administrator\\Desktop\\AI Videos\\WhenIfElse\\src\\jobs\\100 Words a Day\\VoiceSegments\\mcp-output\\Narration_part22.wav",
+      "bytes": 2211884,
+      "char_count": 256,
+      "resumed": false
+    }
+  ]
+}

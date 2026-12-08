@@ -1,0 +1,237 @@
+The School Where Nobody Ever Forgets a Mistake
+EDIT SCRIPT / IMAGE SCENE PLAN
+Episode 10 | World: RECALL | Source: script.txt | Prepared: December 7, 2026
+
+SCOPE AND TIMING
+22 visual scenes. The complete 1013-word source narration is retained in its original order.
+This is a text-anchored visual edit plan. No voiceover, footage, SRT, VTT or aligned transcript was supplied in these folders. Scene numbers and paragraph references are editorial anchors, not audio timecodes. Align each exact narration passage to the final voiceover before cutting or exporting.
+yt-edit: timed DEAD / FILLER / REPEAT detection was not run because these are untimed authored scripts. No dead-air duration, speech-cut percentage, retake finding or measured final runtime is claimed. Retain natural breaths and deliberate reveal pauses when aligning real audio; do not cut a visual hold merely because no words are spoken.
+
+STORY
+A student whose first fraction answer remains perfectly recallable needs a report that shows what she can do now. Her teacher adds evidence of changed reasoning without pretending to erase the original moment.
+
+SCENES TO PRIORITIZE FOR CURIOSITY AND SHARING
+These selections are editorial hypotheses, not measured retention results or guaranteed viral scenes.
+Hook reading: The Question / a two-state record: correction without erasure; editorial classification only.
+- S01 — Opening hook: Two dated marks make a school where nobody forgets immediately personal.
+- S05 — Shareable reveal: The crooked line stays perfectly remembered while the idea is still wrong, a concise visual distinction.
+- S16 — Central discovery: Etta notices and repairs inconsistent units instead of receiving a miraculous new ability.
+- S20 — Emotional payoff: The teacher records his own learning beside the child correction, extending the idea without claiming universal reform.
+Contiguous highlight candidate: S18 through S22. This contiguous ending contains the club outcome, the revised evidence and the teacher learning before the final question.
+Excerpt length must be measured after audio alignment. Keep necessary rule, agency and outcome context; a highlighted passage is not automatically a finished standalone Short.
+
+EDITORIAL DECISIONS
+- Show first mark and later dated correction together at the start; the question concerns what a record should mean, not whether a mistake can be magically erased.
+- Use exact recollection of a crooked diagram line to distinguish visual memory from understanding. Keep the child dignified; no replayed laughter or humiliation montage.
+- Build the payoff through a corrected doorway-unit problem and the teacher own correction, so both pupil and institution demonstrate learning.
+
+IMAGE STYLE AND CONTINUITY
+Use this shared style block plus the relevant character/prop locks below and the individual scene IMAGE brief. The IMAGE field describes a still; EDIT describes later editorial work. OVERLAY text is added separately after generation.
+Create one finished 16:9 cinematic 3D documentary reconstruction still. People are pale off-white glossy faceless mannequins with natural proportions, elongated oval heads, subtle molded contours, no visible eyes, mouth or hair, plausible hands and no exposed toy joints. Use textured matte fabric, grounded real-scale sets and props, contact shadows, controlled plastic reflections, motivated window or practical light, deep readable shadows and intentional photographic depth. Use age-appropriate proportions when the scene explicitly includes a child. For object inserts and diagrams omit irrelevant people. Render one fixed visible moment, not a collage or a camera move. Keep the scene's specific outfit, object and geography. Leave document faces and screen areas clean for exact editable type in post; do not bake captions, logos, watermarks or guessed small print into the image.
+Visual references: ../../reference-assets/ImageGenerationStyle.md and ../../reference-assets/MANNEQUIN.md. These documents and their reference stills define the look; attach selected actual references when generating. No reference image inspection or generated-image approval is implied by this text plan.
+- Etta is a school-age mannequin in a mustard knitted school cardigan with age-appropriate body proportions. Teacher Ren is an adult in a grey woven shirt. Do not use a scaled adult body for the child.
+- Reuse one classroom desk, report, club application, paper circles, blocks and a small room model. Private reassessment takes place without classmates watching.
+- Perfect recall concerns attended experiences, not universal knowledge or understanding. Etta can choose what to think about; embarrassment is not shown as permanent involuntary torment.
+- Equal-whole diagrams must show 1/3 larger than 1/4. Unequal-whole comparisons need visibly different whole sizes; use editable precise diagrams. Keep room-plan units consistent and avoid unapproved numerical dimensions.
+- Keep framing consistent with the 16:9 delivery default. Use character/outfit references for related scenes; repeat the named character lock when sending each separate image request.
+- For any depicted past event, identify an illustrative reconstruction clearly. Do not turn a factual note, room audio trace, personal memory or dream into authenticated real-world footage.
+- One primary image per scene is listed below. Where EDIT calls for an internal close view, derive a clean crop from adequate source resolution or generate a matching insert from the same IMAGE brief and continuity locks.
+- Change crop or editable emphasis at the narrated discovery so a long passage need not remain visually static. Do not invent a camera orbit or a new viewpoint from a single flat image.
+- Keep the opening label A fictional case from The Else Archive readable. This plan adds no new spoken dialogue, music, sound effects or narration.
+
+BEGIN COPY-READY SCENE HANDOFF
+
+S01 — The two dates / part 1
+SOURCE: script.txt paragraph 1 | Story function: hook
+PURPOSE: A correction changes what the first mark means.
+NARRATION: The correction changed her grade. In a school where nobody forgets, what could it change about the mistake? Here, everyone retains access to attended experiences. Remembering a lesson does not guarantee understanding. Etta's report had begun to confuse the two.
+IMAGE: Overhead school-desk close-up of Etta report with an original fraction warning and a later dated field, mustard-cardigan child-sized cuff near the page. Paper circles sit nearby. Soft classroom window light focuses on the two dates rather than a red failure stamp.
+EDIT: Cut on "The correction changed her grade. In a..."; Open with both fields visible; crop between dates while preserving the original mark.
+OVERLAY (editable, not generated into image): A fictional case from The Else Archive. FIRST ATTEMPT / LATER EVIDENCE.
+
+S02 — The application / part 1
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: An old warning now affects a wanted opportunity.
+NARRATION: Read the correction beside the first grade, and we can see what the teacher was trying to preserve. Etta wanted a place in the school's model-building club. The application asked for a current mathematics report. Her report carried a warning about fractions, written after her first lesson.
+IMAGE: Close desk-level still of a model-building-club application beside Etta mathematics report, mustard sleeves carefully aligning the papers. A small unfinished room model sits in background. Clear window light links the application requirement to the old fraction warning.
+EDIT: Cut on "Read the correction beside the first grade,..."; Move the crop from club application to the report warning; stop before classmates enter focus.
+OVERLAY (editable, not generated into image): CURRENT MATHEMATICS REPORT REQUIRED.
+
+S03 — The application / part 2
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Remembering the scene cannot supply understanding.
+NARRATION: She could recall the teacher's diagrams, the scrape of her chair, and the laughter when she gave her answer. So could the classmates who had attended that moment. None of those memories supplied the explanation she had missed. Her report treated that first attempt as though it remained her only attempt.
+IMAGE: Medium classroom still of Etta in mustard seated with a carefully copied lesson diagram and the club application. Empty desks and a soft blackboard remain behind her. Daylight keeps her posture thoughtful rather than ashamed; no laughing classmates are staged.
+EDIT: Cut on "She could recall the teacher's diagrams, the..."; Hold the remembered diagram and current application together without a humiliation flashback.
+OVERLAY (editable, not generated into image): RECALL ≠ UNDERSTANDING.
+
+S04 — The first mistake / part 1
+SOURCE: script.txt paragraph 3 | Story function: body
+PURPOSE: Her original reasoning misread the denominator.
+NARRATION: The problem had compared one third and one quarter of the same-sized cake. Etta had chosen the quarter because four was greater than three. She remembered that reasoning exactly. She could also recall Ren saying that more pieces meant smaller pieces when the whole stayed the same.
+IMAGE: Overhead desk still of two precisely editable equal-sized cake-circle diagrams, one partitioned into thirds and one into quarters. Etta mustard cuff rests beside her original answer area. Neutral classroom light keeps equal outer diameters and one marked share in each circle sharp.
+EDIT: Cut on "The problem had compared one third and..."; Reveal the original choice as an error; show the equal-whole condition beside the comparison.
+OVERLAY (editable, not generated into image): EQUAL WHOLES: 1/3 > 1/4. ORIGINAL ANSWER: 1/4.
+
+S05 — The first mistake / part 2
+SOURCE: script.txt paragraph 3 | Story function: body
+PURPOSE: Accurate copying preserves a detail, not the idea.
+NARRATION: But retaining a sentence was not the same as being able to use it. At home she copied the remembered diagram with extraordinary accuracy, including a crooked line on the plate. Then she got a differently drawn example wrong. The crooked line had stayed. The idea still needed work.
+IMAGE: Close overhead still of Etta mustard sleeves beside an accurately copied circle diagram with one crooked plate line and a differently arranged comparison sheet. A pencil lies between them. Warm home-lamp light sharply reveals the unnecessary crooked detail and unanswered new problem.
+EDIT: Cut on "But retaining a sentence was not the..."; Crop to the crooked line, then widen to the different example; do not imply instant mastery.
+OVERLAY (editable, not generated into image): THE LINE WAS REMEMBERED; THE IDEA NEEDED WORK.
+
+S06 — What memory made useful / part 1
+SOURCE: script.txt paragraph 4 | Story function: body
+PURPOSE: Recall can be a useful chosen tool.
+NARRATION: Permanent recall had helped her in other ways. She could revisit a demonstration after the room was quiet. She could remember which step came before another and find the place where she became confused. It did not mean she watched every memory all the time, or that embarrassment remained equally sharp forever.
+IMAGE: Medium desk still of Etta in mustard revisiting a lesson sketch beside numbered demonstration cards, small blocks arranged within reach. A closed recall-note folder sits nearby. Soft classroom daylight makes her chosen focus and practical materials readable without intrusive floating memories.
+EDIT: Cut on "Permanent recall had helped her in other..."; Use a static materials view; highlight only the step the narration discusses.
+OVERLAY (editable, not generated into image): CHOSEN RECALL; FIND THE CONFUSING STEP.
+
+S07 — What memory made useful / part 2
+SOURCE: script.txt paragraph 4 | Story function: body
+PURPOSE: The present task calls for present evidence.
+NARRATION: Etta spent plenty of afternoons thinking about other things. The trouble arose when the club application made one old judgment consequential again. She did not need a cure for remembering. She needed someone to ask what she understood now.
+IMAGE: Medium-wide classroom still of Etta mustard cardigan beside a small building model, club application and old report on her desk. Other ordinary activities fill the background softly. Window light emphasizes the current work instead of trapping her inside the old memory.
+EDIT: Cut on "Etta spent plenty of afternoons thinking about..."; Return crop to the application when it becomes consequential again.
+OVERLAY (editable, not generated into image): WHAT DOES SHE UNDERSTAND NOW?
+
+S08 — The teacher's offer / part 1
+SOURCE: script.txt paragraph 5 | Story function: body
+PURPOSE: A private reassessment can change the report.
+NARRATION: Ren offered another assessment. Etta asked whether he would remove the first mark if she passed. He could change the report, he said, but he could not change what had happened in the room. Crossing out a grade would not make anyone forget hearing it.
+IMAGE: Eye-level two-shot at an otherwise empty classroom desk, adult Ren in a grey shirt opposite school-age Etta in mustard. The original report lies between them. Quiet window daylight keeps their hands and report clear, with no observing class.
+EDIT: Cut on "Ren offered another assessment. Etta asked whether..."; Hold the private conversation space; keep original mark visible throughout.
+OVERLAY (editable, not generated into image): PRIVATE REASSESSMENT.
+
+S09 — The teacher's offer / part 2
+SOURCE: script.txt paragraph 5 | Story function: body
+PURPOSE: Two dates preserve history and current reasoning.
+NARRATION: He proposed two dates and two fields: what she had said then, and what she could explain now. Etta wanted the new result sent to the club. She did not want her first answer performed for the class again. Ren agreed. A reassessment did not need an audience to count.
+IMAGE: Overhead desk insert of a new two-field assessment page beside the original report; Ren grey sleeve rests by the headings, Etta mustard sleeve by a disclosure note. A shaded desk lamp focuses on blank current-work space and separate dated first attempt.
+EDIT: Cut on "He proposed two dates and two fields:..."; Reveal the two headings in order, then stop on the private current-result field.
+OVERLAY (editable, not generated into image): FIRST ATTEMPT / CURRENT REASONING. SHARE NEW RESULT WITH CLUB.
+
+S10 — The second problem / part 1
+SOURCE: script.txt paragraph 6 | Story function: body
+PURPOSE: Understanding includes identifying the whole.
+NARRATION: He placed two paper circles on the desk. One third or one quarter: which was larger? Etta gave the corrected answer and explained the equal whole. Then Ren changed one circle for a much larger one. Etta paused. The fractions alone could no longer settle the size of the pieces.
+IMAGE: Fixed overhead classroom desk still of two equal paper circles with exact third and quarter portions, plus a clearly larger spare circle to the side. Etta mustard cuff holds a pencil; Ren grey cuff rests beyond the papers. Daylight preserves precise geometry.
+EDIT: Cut on "He placed two paper circles on the..."; Show equal-whole answer first; on the swap sentence replace only the editable whole diagram, keeping scale obvious.
+OVERLAY (editable, not generated into image): EQUAL WHOLES: 1/3 > 1/4. THEN CHANGE THE WHOLE.
+
+S11 — The second problem / part 2
+SOURCE: script.txt paragraph 6 | Story function: body
+PURPOSE: A considered pause reveals a condition.
+NARRATION: She had learned a useful rule, but it had a condition. This time the pause mattered more than a quick confident answer. She asked whether she could draw the pieces. Ren gave her another sheet instead of marking hesitation as failure.
+IMAGE: Close desk-level still of Etta mustard sleeve beginning a fresh drawing beside two visibly unequal paper circles, with Ren grey sleeve offering another sheet. Window light isolates pencil, paper edges and different whole sizes. Neither sheet carries a failure stamp.
+EDIT: Cut on "She had learned a useful rule, but..."; Hold the pause, then crop toward the new drawing paper; do not punish hesitation visually.
+OVERLAY (editable, not generated into image): COMPARE ACTUAL PIECES WHEN WHOLES DIFFER.
+
+S12 — A different kind of evidence / part 1
+SOURCE: script.txt paragraph 7 | Story function: body
+PURPOSE: Practice asks for explanations, not a remembered slogan.
+NARRATION: Over the next lessons, she practiced explaining what counted as the whole. Sometimes she used blocks. Sometimes she drew. Ren asked her to show why a tempting answer failed, rather than repeat a remembered correction. She made new mistakes.
+IMAGE: Overhead still of several dated practice sheets with blocks, diagrams and written reasoning areas on Etta desk, mustard cuff beside a pencil. Ren grey sleeve remains at the far edge. Classroom daylight reveals distinct attempts without a steep improvement graph.
+EDIT: Cut on "Over the next lessons, she practiced explaining..."; Move the crop across dated attempts; keep new mistakes visible alongside revisions.
+OVERLAY (editable, not generated into image): EXPLAIN WHY; IDENTIFY THE WHOLE.
+
+S13 — A different kind of evidence / part 2
+SOURCE: script.txt paragraph 7 | Story function: body
+PURPOSE: Recall now includes reasons for revision.
+NARRATION: Those remained available to recall too, along with the reasons she later changed them. A memory could now point to a revision instead of only a verdict. The school had not found a way around its world's rule. The teacher was deciding what to do with the additional evidence the rule left available.
+IMAGE: Close still of paired practice pages, one mistaken comparison and a later explanation attached beside it, Etta mustard cuff resting at the margin. Soft desk light sharpens their linked dates. The folder contains both pages rather than a shredded or vanished old answer.
+EDIT: Cut on "Those remained available to recall too, along..."; Hold both pages; reveal the later-reason field without deleting the first attempt.
+OVERLAY (editable, not generated into image): MISTAKE + REASON FOR REVISION.
+
+S14 — The old label returns / part 1
+SOURCE: script.txt paragraph 8 | Story function: decision
+PURPOSE: A convenient old label still blocks assessment.
+NARRATION: The club coordinator initially returned the report with the original warning highlighted. Places were limited, and first-attempt marks were easy to compare. That was a real administrative convenience. It was also an incomplete reason to decide whether Etta could measure a model now.
+IMAGE: Overhead insert of the returned club application with the original warning highlighted, a small room model visible at its edge. Etta mustard sleeve holds the corner without covering the old mark. Neutral window light keeps the administrative obstacle ordinary rather than sinister.
+EDIT: Cut on "The club coordinator initially returned the report..."; Cut directly to returned application; crop from warning to the club task requirement.
+OVERLAY (editable, not generated into image): ORIGINAL WARNING / CURRENT REQUIREMENTS.
+
+S15 — The old label returns / part 2
+SOURCE: script.txt paragraph 8 | Story function: decision
+PURPOSE: The fair route tests work against shared criteria.
+NARRATION: Ren could simply ask for an exception. Instead, he asked the coordinator to review the current task against the club's stated requirements. Etta would build and explain a small scale drawing. The same route would be offered to any applicant whose old report did not reflect current work.
+IMAGE: Top-down still of a scale-drawing task sheet beside the club stated requirements and a note offering the same review route to other applicants. Ren grey cuff and Etta mustard cuff occupy opposite edges. Clear classroom light keeps the common criteria central.
+EDIT: Cut on "Ren could simply ask for an exception...."; Hold the shared criteria before moving to Etta blank task sheet.
+OVERLAY (editable, not generated into image): CURRENT TASK REVIEW — SAME ROUTE FOR APPLICANTS.
+
+S16 — The task she could explain / part 1
+SOURCE: script.txt paragraph 9 | Story function: decision
+PURPOSE: She catches inconsistent units in a new task.
+NARRATION: Etta drew a room and chose a scale. When Ren asked about the doorway, she noticed she had used two different units. She stopped, labeled them, and corrected the drawing. The old Etta had also been capable of noticing things. This task did not reveal a new species of child.
+IMAGE: Close overhead desk still of Etta mustard sleeve correcting unit labels on a small room-and-doorway plan, a ruler and model wall beside it. Ren grey sleeve rests clear of her pencil. Daylight focuses on two mismatched unit fields before correction.
+EDIT: Cut on "Etta drew a room and chose a..."; Highlight the mismatch as she notices it; replace labels only after the correction sentence.
+OVERLAY (editable, not generated into image): UNIT MISMATCH → CONSISTENT UNITS.
+
+S17 — The task she could explain / part 2
+SOURCE: script.txt paragraph 9 | Story function: decision
+PURPOSE: Her explanation can be checked against the model.
+NARRATION: It showed particular work she had practiced and a particular error she could now diagnose. The coordinator checked the revised measurements against the model. They fit. Etta had supplied the evidence the club actually needed. Her first fraction answer was neither denied nor relevant to every later line she drew.
+IMAGE: Low desk-level still of Etta mustard cuffs beside a corrected room plan and matching model doorway, with a coordinator hand placing a ruler alongside the model. Window light sharply reveals the fit, paper labels and physical scale reference.
+EDIT: Cut on "It showed particular work she had practiced..."; Crop from corrected plan to fitting doorway; no sweeping claim about all future ability.
+OVERLAY (editable, not generated into image): CHECK CURRENT DRAWING AGAINST MODEL.
+
+S18 — What the correction said / part 1
+SOURCE: script.txt paragraph 10 | Story function: payoff
+PURPOSE: The revised report records particular competence.
+NARRATION: She was offered a place. Here is what the correction changed. Under the original fraction mark, Ren wrote that Etta could identify the whole, explain the comparison, and detect inconsistent units in a new task. He added the assessment date and the work itself.
+IMAGE: Overhead still of an accepted club application and revised mathematics report, original fraction mark still above a dated current-evidence field. Etta mustard cuff rests beside her scale drawing. Soft classroom light keeps the work itself visible as support.
+EDIT: Cut on "She was offered a place. Here is..."; Reveal acceptance after evidence has been shown; finish on the dated competence field.
+OVERLAY (editable, not generated into image): IDENTIFIES THE WHOLE; EXPLAINS COMPARISON; DETECTS INCONSISTENT UNITS.
+
+S19 — What the correction said / part 2
+SOURCE: script.txt paragraph 10 | Story function: payoff
+PURPOSE: The old answer cannot stand for the present.
+NARRATION: The first answer remained part of the record, but it was no longer allowed to impersonate the present. Everyone who had heard it could still remember it. Etta could now remember the afternoon she corrected a drawing well enough for someone else to build from it.
+IMAGE: Medium classroom desk view of Etta mustard cardigan holding the corrected plan beside the report, with the model doorway in foreground. The original warning remains on the page in context. Bright readable window light supports accomplishment without implying the old memory disappeared.
+EDIT: Cut on "The first answer remained part of the..."; Hold original and current work together; crop toward the new dated evidence.
+OVERLAY (editable, not generated into image): FIRST ANSWER RETAINED; CURRENT EVIDENCE ADDED.
+
+S20 — The teacher's line / part 1
+SOURCE: script.txt paragraph 11 | Story function: return
+PURPOSE: Ren corrects his own earlier warning.
+NARRATION: At the next staff review, Ren changed the report template. He kept a field for first attempts when they helped explain learning, and added space for later evidence. Beside his own earlier warning about Etta, he wrote that the warning had been too broad.
+IMAGE: Macro desk still of Ren grey cuff beside a revised report template and his dated correction under the broad warning. Etta current work lies nearby as evidence. A practical desk lamp focuses on the teacher new line rather than a redacted old record.
+EDIT: Cut on "At the next staff review, Ren changed..."; Cut to his pen and correction line when staff review begins; keep original wording visible.
+OVERLAY (editable, not generated into image): EARLIER WARNING TOO BROAD. LATER EVIDENCE.
+
+S21 — The teacher's line / part 2
+SOURCE: script.txt paragraph 11 | Story function: return
+PURPOSE: Learning changes the next ordinary task.
+NARRATION: He could remember writing it. He wanted the record to show he had learned something as well. Etta did not have to forgive him on schedule, or demonstrate that she had become immune to embarrassment. She went to the club and began measuring its next small room.
+IMAGE: Medium-wide club-room still of school-age Etta in mustard measuring a new small model room with a ruler. Her revised report sits closed at the desk edge, adult Ren grey figure distant and unobtrusive. Soft daylight gives her current activity priority over compulsory reconciliation.
+EDIT: Cut on "He could remember writing it. He wanted..."; Widen from paperwork to the next measurement; no required forgiveness pose.
+OVERLAY (editable, not generated into image): None.
+
+S22 — Both pages / part 1
+SOURCE: script.txt paragraph 12 | Story function: close
+PURPOSE: A remembered mistake can coexist with a correction.
+NARRATION: The report contains a mistake nobody in that classroom can forget. It also contains a correction they do not have to ignore. If every first attempt stayed available, what would you want a school to record beside it?
+IMAGE: Final overhead still of both report pages beside Etta scale drawing and a small model wall, mustard cardigan cuff near the current-evidence field. Warm classroom light keeps all pages readable. Leave clear lower-frame space for the single closing question.
+EDIT: Cut on "The report contains a mistake nobody in..."; Hold both pages rather than fading out the first; end on space for later evidence.
+OVERLAY (editable, not generated into image): What should a school record beside a first attempt?
+
+END COPY-READY SCENE HANDOFF
+
+YT-VIRAL RESEARCH BASIS
+Public listing snapshot: December 7, 2026. Sample: 30 latest listed DUST videos and 30 latest listed What If videos. Approximate sampled medians: DUST 154,000 views; What If 380,000 views. Each multiple below is displayed views divided by that same channel's sample median; rounded public counts and unequal upload ages limit comparisons. These are adjacent formats, not tested matches for this channel.
+1. If All Humans Vanished, How Long Until Earth Erased Every Trace Of Us? — What If — about 7.11x; title formula: The Question. https://www.youtube.com/watch?v=Y7uddd-OtwU
+2. Planet | Sci-Fi Short Film | DUST — DUST — about 6.12x; title formula: Unclassified. https://www.youtube.com/watch?v=5ex-TziGcfA
+3. 096 | Sci-Fi Short Film | DUST — DUST — about 4.51x; title formula: Unclassified. https://www.youtube.com/watch?v=iQ5gf8iVsJ4
+4. Why it’s impossible to go above and below the Solar System — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=lEXocAzb4Ck
+5. What If Earth Became a Type III Civilization? — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=VGLSPU8lprc
+Ranks 4 and 5 tie at the precision of the displayed counts. Formula labels are title-pattern judgments, not explanations of why the videos performed. Unclassified means the tool found no matching formula; it does not mean the title lacks a creative structure.
+One shared observable structure: a single speculative subject or curiosity thread in the packaging. Listings do not establish common scene structure, editing rhythm, CTR or viewer retention. The feasible adaptation here is one ordinary artifact, one impossible rule and one human cost, followed to the existing character choice. Use the scene priorities above as tests of that creative approach.
+Full method, linked sample, saved-evidence paths and limitations: ../EDIT_RESEARCH.md.
+
+COPY-READY IMAGE REQUEST TEMPLATE
+```text
+Create one image for [SCENE ID]. Apply the IMAGE STYLE block, the named character/outfit/prop locks, and this scene's IMAGE brief. Produce one fixed 16:9 still. Leave exact document/screen text for editable overlays in post. Use the NARRATION for context only; do not put narration or EDIT camera instructions into the picture.
+```
+ship it, or change it?

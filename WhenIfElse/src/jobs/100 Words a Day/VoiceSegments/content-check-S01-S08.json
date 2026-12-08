@@ -1,0 +1,17 @@
+{
+  "method": "Independent audio-only Gemini transcription; reference text compared locally afterward.",
+  "model": "gemini-3.5-flash-lite",
+  "start_scene": 1,
+  "end_scene": 8,
+  "expected_words": 361,
+  "transcribed_words": 361,
+  "matching_ratio": 0.9944598337950139,
+  "differences": [
+    {
+      "type": "replace",
+      "expected": "note spent",
+      "heard": "notes in",
+      "expected_context": "wait the photograph and the note spent nothing nobody had lost the"
+    }
+  ]
+}

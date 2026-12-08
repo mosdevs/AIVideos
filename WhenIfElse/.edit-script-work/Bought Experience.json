@@ -1,0 +1,315 @@
+{
+  "folder": "Bought Experience",
+  "title": "He Bought 30 Years of Experience. He Failed the Interview.",
+  "number": 8,
+  "world": "SKILL",
+  "source_sha256": "f951855f6e010f0b0d8ae28ff059452926b4917dc225cdee2cb0ef49efe772c3",
+  "source_words": 1002,
+  "premise": "A buyer with genuine transferred instrument-repair skill fails a coordinator interview because the customer's requirements and team handoff matter as much as his impressive bench work.",
+  "continuity": [
+    "Proposed cast lock: Tomas wears a charcoal woven work shirt; assistant wears the source-specified teal apron; interviewer wears a muted grey jacket. Use the same generic keyed instrument, test bench, original part, substitute part and parts envelope throughout the exercise.",
+    "Real bench procedures transfer, with the seller losing precisely those routines. No autobiography, professional relationships, formal qualifications or all-purpose judgment transfer; do not illustrate the purchase as thirty years of shared autobiographical footage.",
+    "The customer explicitly needs the original mechanism retained in the demonstration instrument, not merely saved in an envelope. Show that sentence before the substitution. The written rubric already includes BENCH / BRIEF / HANDOVER.",
+    "Tomas fails this coordinator interview; he passes bench technique and later accepts paid supervised bench work. The second assignment is a different customer job, not a secret redo that erases the first assessment.",
+    "Keep repair images generic and non-instructional. Do not present a hazardous instrument-repair tutorial, real qualification, salary statistic or guaranteed promotion."
+  ],
+  "editorial_notes": [
+    "Show certificate and rejection together from the first image; let the technical repair succeed visibly so the title contradiction is fair.",
+    "Plant the retain-original requirement at S08 before the substitution and let the envelope expose the misunderstanding at S10. Reuse the front/back work order as the investigative spine.",
+    "Keep BENCH: PASS legible alongside the failed coordination headings. The smaller job offer and the later question must read as useful next steps, without treating purchased ability as fake or promising future promotion."
+  ],
+  "priorities": [
+    {
+      "scene": "S01",
+      "role": "Opening hook",
+      "reason": "A thirty-year certificate and a failed interview occupy one frame."
+    },
+    {
+      "scene": "S10",
+      "role": "Shareable reveal",
+      "reason": "The original part is safely in an envelope, yet that is precisely the wrong interpretation of the brief."
+    },
+    {
+      "scene": "S14",
+      "role": "Explanatory payoff",
+      "reason": "A passed bench column and two failed coordination columns explain the contradiction without devaluing the skill."
+    },
+    {
+      "scene": "S18",
+      "role": "Emotional payoff",
+      "reason": "Work order first, tool second makes Tomas's changed question visible."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "paragraph": 1,
+      "part": 1,
+      "beat": "Two verdicts",
+      "function": "hook",
+      "narration": "Here is his 30-year skill certificate. The rejection explains what the certificate never claimed to sell. Here, practiced skills can move between people. The seller spent thirty years learning the listed repair routines. Tomas bought the routines, not a work history.",
+      "purpose": "Present the contradiction the story must explain.",
+      "image": "Overhead still of Tomas's skill certificate beside a workshop assessment on a worn wooden bench. His charcoal cuff enters beside a generic keyed instrument. Neutral work-lamp light keeps the impressive heading and the passed/failed columns equally readable; no real certification seal.",
+      "edit": "At \"Here is his 30-year skill certificate. The...\", cut to the full still and hold the certificate beside assessment clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "A fictional case from The Else Archive; 30 YEARS / BENCH: PASS / COORDINATION: FAIL"
+    },
+    {
+      "id": "S02",
+      "paragraph": 2,
+      "part": 1,
+      "beat": "What he could do",
+      "function": "turn",
+      "narration": "The reason for the rejection sits on a work order, so begin there. Tomas had applied to coordinate repairs at a community instrument workshop. At the test bench, he aligned a sticking key mechanism with steady hands. He replaced a worn pad and adjusted the spring until the movement was clean.",
+      "purpose": "Prove that the purchased technique works.",
+      "image": "Bench-level close view of Tomas's charcoal-clad forearms making one controlled adjustment on a generic keyed instrument. An interviewer's grey sleeve rests beside a rubric. Bright task light gives the metal and pad contact convincing detail; avoid an instructive step-by-step mechanism diagram.",
+      "edit": "At \"The reason for the rejection sits on...\", cut to this still. Begin on the full composition, then make one restrained crop toward the steady hands at the test bench; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S03",
+      "paragraph": 2,
+      "part": 2,
+      "beat": "What he could do",
+      "function": "turn",
+      "narration": "These were genuine skills. The purchased routines worked. He did not need to pretend to remember the lessons in which their previous owner had learned them. The interviewer watched the mechanism settle and put a mark in the first column.",
+      "purpose": "Separate real ability from a borrowed autobiography.",
+      "image": "Close still of the settled instrument mechanism beside the first checked assessment column. Tomas's charcoal cuff and the interviewer's grey cuff stay at opposite edges. Neutral workshop light makes the clean mechanism and ordinary checkmark sharp together; no floating remembered classroom scenes.",
+      "edit": "At \"These were genuine skills. The purchased routines...\", cut to this still. Begin on the full composition, then make one restrained crop toward the checked bench-technique column; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "BENCH TECHNIQUE: PASS"
+    },
+    {
+      "id": "S04",
+      "paragraph": 3,
+      "part": 1,
+      "beat": "The actual purchase",
+      "function": "body",
+      "narration": "His certificate listed the transferred procedures one by one. The seller would no longer be able to perform those particular routines without learning them again. Tomas had read that part carefully. The large heading called the package thirty years of experience.",
+      "purpose": "Bound the purchase to listed procedures.",
+      "image": "Macro of the certificate's itemized bench routines beneath its large thirty-year heading, lying beside a signed transfer inventory. Tomas's charcoal-cuffed hand holds the page flat. A work lamp reveals paper and ink; show ordinary editable list typography rather than magical skill icons.",
+      "edit": "At \"His certificate listed the transferred procedures one...\", cut to this still. Begin on the full composition, then make one restrained crop toward the procedure inventory; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "PRACTICED BENCH TECHNIQUES"
+    },
+    {
+      "id": "S05",
+      "paragraph": 3,
+      "part": 2,
+      "beat": "The actual purchase",
+      "function": "body",
+      "narration": "Beneath it, the smaller description said practiced bench techniques. It did not contain the seller's childhood, professional friendships, customer history, or every decision the seller had ever made. The transaction was real. Its headline was simply much easier to carry in your head than its inventory.",
+      "purpose": "Expose the gap between a headline and its scope.",
+      "image": "Still of the full certificate on the bench, with clear room around the heading and smaller inventory. A closed personal-photo album and plain contacts notebook sit outside its boundary as editorial props, without source memories displayed. Neutral task light keeps the inventory dominant.",
+      "edit": "At \"Beneath it, the smaller description said practiced...\", cut to this still. Begin on the full composition, then make one restrained crop toward the bounded inventory; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "TRANSFERS: LISTED ROUTINES / EXCLUDES: WORK HISTORY, RELATIONSHIPS, QUALIFICATIONS"
+    },
+    {
+      "id": "S06",
+      "paragraph": 4,
+      "part": 1,
+      "beat": "What the job required",
+      "function": "body",
+      "narration": "The coordinator's posting had also been specific. Repair work was one part of the role. Another was agreeing what the customer needed, allocating parts, and leaving the next worker a usable record. Tomas had spent years handling stock at a different business.",
+      "purpose": "Establish the coordinator role before judging it.",
+      "image": "Overhead of the job posting and familiar rubric beside the keyed instrument and a parts tray. Tomas's charcoal cuff points to three headings on the page. Cool workshop daylight gives even legibility, avoiding a concealed back-page condition or surprise test reveal.",
+      "edit": "At \"The coordinator's posting had also been specific...\", cut to this still. Begin on the full composition, then make one restrained crop toward the three advertised responsibilities; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "BENCH / BRIEF / HANDOVER"
+    },
+    {
+      "id": "S07",
+      "paragraph": 4,
+      "part": 2,
+      "beat": "What the job required",
+      "function": "body",
+      "narration": "He expected that experience, combined with the bought routines, would be enough. It was a reasonable possibility to test. It was not something the certificate could settle. The workshop gave him the same written exercise and rating headings used for its other applicants. No surprise criterion was waiting behind the door.",
+      "purpose": "Show that the same assessment applies from the beginning.",
+      "image": "Medium tabletop still of Tomas seated at the test bench with the complete written exercise and three-column rating sheet plainly before him. Grey-jacket interviewer sits across; the teal-apron assistant remains beyond. Neutral daylight makes all pages visible, without ominous hidden paperwork.",
+      "edit": "At \"He expected that experience, combined with the...\", cut to the full still and hold the exercise and rating sheet clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "SAME EXERCISE / SAME HEADINGS"
+    },
+    {
+      "id": "S08",
+      "paragraph": 5,
+      "part": 1,
+      "beat": "The customer's sentence",
+      "function": "body",
+      "narration": "The exercise involved an instrument due for a community demonstration. A supplied substitute part would make the mechanism smoother. The customer's work order asked the shop to retain the original part for the demonstration, where its worn motion would help explain an old playing technique.",
+      "purpose": "Plant the original-part requirement before the error.",
+      "image": "Close overhead of a work order beside an original worn part and a smoother substitute in separate bench trays. Tomas's charcoal cuff is just outside the instruction line. Task light keeps the requested demonstration goal and original part in one sharp plane.",
+      "edit": "At \"The exercise involved an instrument due for...\", cut to this still. Begin on the full composition, then make one restrained crop toward the retain-original requirement; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "RETAIN THE ORIGINAL PART FOR THE DEMONSTRATION"
+    },
+    {
+      "id": "S09",
+      "paragraph": 5,
+      "part": 2,
+      "beat": "The customer's sentence",
+      "function": "body",
+      "narration": "If that requirement could not be met, the coordinator was to contact the customer before substituting anything. The instruction was on the front page. The reverse held the handover section. Tomas read the repair description and began measuring. He had noticed the words. He had not yet made them the goal.",
+      "purpose": "Show the overlooked consultation step.",
+      "image": "Oblique work-order insert with the customer's substitution condition visible on the front page and handover section turned partly underneath. Tomas's measuring tool rests beside the page. Work-lamp light reveals the paper thickness and text; focus on the required contact-before-substitution sentence.",
+      "edit": "At \"If that requirement could not be met...\", cut to this still. Begin on the full composition, then make one restrained crop toward the consultation instruction; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "CONTACT THE CUSTOMER BEFORE SUBSTITUTING"
+    },
+    {
+      "id": "S10",
+      "paragraph": 6,
+      "part": 1,
+      "beat": "A good repair to the wrong brief",
+      "function": "body",
+      "narration": "He fitted the substitute part. The instrument responded beautifully. When a workshop assistant asked whether the original needed to be retained, Tomas said he would keep it in the parts envelope. That answered a different question. Keeping the removed piece was not the same as leaving it in the instrument for a demonstration.",
+      "purpose": "Make a technically good repair visibly miss its brief.",
+      "image": "Bench close-up of the installed smooth substitute in the instrument while the removed original rests in a labeled parts envelope. Tomas wears charcoal; the assistant's teal-apron edge appears nearby. Task light makes both locations clear, with the retain-original work order still beside them.",
+      "edit": "At \"He fitted the substitute part. The instrument...\", cut to the full still and hold the original part in envelope clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "KEPT IN ENVELOPE ≠ RETAINED IN THE INSTRUMENT"
+    },
+    {
+      "id": "S11",
+      "paragraph": 6,
+      "part": 2,
+      "beat": "A good repair to the wrong brief",
+      "function": "body",
+      "narration": "The assistant did not secretly sabotage the test or conceal an answer. She recorded the exchange and let him complete the task. In a real assignment she would have paused the handoff. Here, the object stayed on the test bench.",
+      "purpose": "Keep the assistant's role transparent and fair.",
+      "image": "Medium test-bench view of the teal-apron assistant recording the exchange on a clipboard while Tomas in charcoal completes the object. The interviewer in grey remains at the same table. Broad neutral light, restrained poses and all paperwork in view; no concealed trick or sabotaged tool.",
+      "edit": "At \"The assistant did not secretly sabotage the...\", cut to this still. Begin on the full composition, then make one restrained crop toward the assistant's observation note; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S12",
+      "paragraph": 7,
+      "part": 1,
+      "beat": "The second page",
+      "function": "body",
+      "narration": "The handover page asked what had changed and whether the customer's approval had been obtained. Tomas wrote that performance was improved. The interviewer asked improved for which purpose. Only then did he turn back to the first page. The new mechanism was better at the task he had selected.",
+      "purpose": "Turn the performance claim back toward the customer goal.",
+      "image": "Macro of the reversed work order with Tomas's handover entry beside the interviewer's grey-cuffed hand. The first-page demonstration request remains visible along the fold. Work-lamp light keeps the note and requested purpose legible together; instrument softly beyond.",
+      "edit": "At \"The handover page asked what had changed...\", cut to this still. Begin on the full composition, then make one restrained crop toward the handover performance claim; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "PERFORMANCE IMPROVED / IMPROVED FOR WHICH PURPOSE?"
+    },
+    {
+      "id": "S13",
+      "paragraph": 7,
+      "part": 2,
+      "beat": "The second page",
+      "function": "body",
+      "narration": "It was worse at the specific demonstration someone had requested. He could reinstall the original, and offered to do so. That would repair the test object. It would not change what the exercise had revealed about how he was using information from other people.",
+      "purpose": "Show that fixing the object cannot undo the assessment.",
+      "image": "Still of Tomas's charcoal-clad hand beside the removable substitute and preserved original, with the work order open to the demonstration requirement. The instrument stays on the test bench. Neutral light reveals all parts accounted for; no customer is shown receiving a wrong repair.",
+      "edit": "At \"It was worse at the specific demonstration...\", cut to this still. Begin on the full composition, then make one restrained crop toward the original and substitute parts; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "TEST OBJECT CAN BE RESTORED"
+    },
+    {
+      "id": "S14",
+      "paragraph": 8,
+      "part": 1,
+      "beat": "What failed",
+      "function": "decision",
+      "narration": "The interviewer showed him the completed headings. Bench technique passed. Interpreting the brief and coordinating the handover did not. That was why he had failed this interview for this role. It did not prove that purchased skill was worthless or that Tomas could never become a coordinator.",
+      "purpose": "Explain the specific failure instead of condemning the person.",
+      "image": "Overhead assessment beside the certificate: one passed heading and two failed headings are aligned for comparison. Tomas's charcoal cuffs rest below the documents. Even task light gives each result equal clarity; leave out a large blanket rejection stamp across the person's name.",
+      "edit": "At \"The interviewer showed him the completed headings...\", cut to the full still and hold the three assessment results clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "BENCH: PASS / BRIEF: FAIL / HANDOVER: FAIL"
+    },
+    {
+      "id": "S15",
+      "paragraph": 8,
+      "part": 2,
+      "beat": "What failed",
+      "function": "decision",
+      "narration": "It showed a gap between a package of procedures and the particular responsibility he had applied to carry. He asked to see the rubric again. This time he read it without trying to fit it around the impressive thing he could already do.",
+      "purpose": "Let Tomas read the gap without defending the headline.",
+      "image": "Medium-close of Tomas in his charcoal work shirt seated quietly at the workshop desk, looking down toward the complete rubric. The certificate is visible but secondary. Soft side daylight shapes the blank head and cloth folds; focus on his open hands beside the assessment.",
+      "edit": "At \"It showed a gap between a package...\", cut to the full still and hold the unobscured rubric clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "None."
+    },
+    {
+      "id": "S16",
+      "paragraph": 9,
+      "part": 1,
+      "beat": "The offer he nearly refused",
+      "function": "decision",
+      "narration": "The workshop did not offer him the coordinator position. It did have a paid bench opening, supervised by the person responsible for customer briefs. Tomas nearly refused. He had spent money expecting to arrive further along, and the smaller title made the purchase feel smaller too.",
+      "purpose": "Make the smaller offer a real emotional decision.",
+      "image": "Top-down still of a paid bench-role offer beside the coordinator assessment and certificate. Tomas's charcoal-cuffed hand holds the offer at one edge rather than signing yet. Warm work-lamp light makes the smaller title and supervision line readable without invented salary amounts.",
+      "edit": "At \"The workshop did not offer him the...\", cut to this still. Begin on the full composition, then make one restrained crop toward the paid bench-role offer; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "PAID BENCH ROLE / SUPERVISED CUSTOMER BRIEFS"
+    },
+    {
+      "id": "S17",
+      "paragraph": 9,
+      "part": 2,
+      "beat": "The offer he nearly refused",
+      "function": "decision",
+      "narration": "Then he compared the job with the actual inventory on his certificate. This was work for which the new ability was immediately useful. He would still have to learn the workshop's records, parts system and ways of consulting customers. None of that made his steady hands disappear.",
+      "purpose": "Match the new role to the ability actually purchased.",
+      "image": "Close still of the bench offer aligned beside the certificate's procedure inventory, with a plain workshop records folder beyond. Tomas's charcoal sleeve enters from below. Neutral task light keeps the matching routine names and the new learning folder distinct; no purchased skill disappears.",
+      "edit": "At \"Then he compared the job with the...\", cut to this still. Begin on the full composition, then make one restrained crop toward the inventory beside bench offer; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "USEFUL ABILITY / FURTHER LEARNING"
+    },
+    {
+      "id": "S18",
+      "paragraph": 10,
+      "part": 1,
+      "beat": "A different question",
+      "function": "payoff",
+      "narration": "He accepted the bench role. On his next assignment, he placed the work order beside the instrument before choosing a tool. The customer wanted a stiff action preserved for a particular player. Tomas asked which part of the stiffness mattered. The coordinator checked, and together they identified a smaller repair that kept it.",
+      "purpose": "Show a better question preceding tool choice.",
+      "image": "Bench-level medium still of Tomas in charcoal with a new customer work order placed between his resting hands and an unopened tool roll. The coordinator's grey sleeve indicates the requested part. Work-lamp light highlights paper first, instrument second, with the specified original mechanism still fitted.",
+      "edit": "At \"He accepted the bench role. On his...\", cut to this still. Begin on the full composition, then make one restrained crop toward the work order before tool roll; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S19",
+      "paragraph": 10,
+      "part": 2,
+      "beat": "A different question",
+      "function": "payoff",
+      "narration": "This time, his technical ability served the requested result. The certificate had supplied a useful way to act. A question supplied the missing reason for choosing that action. He could practice both, but they had not arrived through the same transaction.",
+      "purpose": "Let ability serve the agreed purpose.",
+      "image": "Close still of the second assignment's instrument with the requested stiff action preserved and only the smaller agreed repair marked on its work sheet. Tomas's charcoal cuff rests beside the original part. Neutral light keeps the work order and mechanism sharp without a detailed repair tutorial.",
+      "edit": "At \"This time, his technical ability served the...\", cut to this still. Begin on the full composition, then make one restrained crop toward the preserved specified mechanism; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "ASK THE PURPOSE / SELECT THE ACTION"
+    },
+    {
+      "id": "S20",
+      "paragraph": 11,
+      "part": 1,
+      "beat": "Thirty years on paper",
+      "function": "return",
+      "narration": "The certificate remained on the shelf above his bench. Tomas did not tear it up or alter the heading. Under it he placed the assessment with its two failed columns, where he could find it before applying again.",
+      "purpose": "Retain both success and failure as working references.",
+      "image": "Medium-wide of Tomas's occupied bench with the thirty-year certificate and three-column assessment displayed together above it. His charcoal shirt and teal-apron colleague remain recognizable. Warm workshop light gives the two documents and well-used tools equal weight; neither page is torn or hidden.",
+      "edit": "At \"The certificate remained on the shelf above...\", cut to this still. Begin on the full composition, then make one restrained crop toward the certificate and assessment together; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S21",
+      "paragraph": 11,
+      "part": 2,
+      "beat": "Thirty years on paper",
+      "function": "return",
+      "narration": "The seller's thirty years had shaped the routines he now possessed. His own next year would include mistakes, customers, colleagues, and decisions that no one had sold him. The file gives no date for a second interview. A beginning does not need to pretend to be a guaranteed promotion.",
+      "purpose": "Leave the next year open rather than promise a promotion.",
+      "image": "Quiet workshop medium view of Tomas in charcoal at a lived-in bench with work orders, parts system folder and certificate overhead. A blank future application folder sits closed to the side. Soft daylight illuminates daily work, not a staged second-interview acceptance.",
+      "edit": "At \"The seller's thirty years had shaped the...\", cut to the full still and hold the ordinary work orders clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "None."
+    },
+    {
+      "id": "S22",
+      "paragraph": 12,
+      "part": 1,
+      "beat": "The inventory",
+      "function": "close",
+      "narration": "At first, the certificate looked like a shortcut around a working life. At the end, it reads as an inventory: valuable, specific, and incomplete. What part of a job would you want someone to demonstrate even if they had already bought the technical skill?",
+      "purpose": "Return the certificate to a valuable, bounded inventory.",
+      "image": "Macro of the certificate's readable procedure list with the assessment partly visible below on the same shelf. Worn paper and wood are lit by the task lamp; no figure is required. Leave a clean side margin for the final competence question, retaining the original heading.",
+      "edit": "At \"At first, the certificate looked like a...\", cut to the full still and hold the procedure inventory clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "WHAT THIS TRANSFERS"
+    }
+  ],
+  "hook_formula": "The Reveal + The Comparison; editorial title-pattern judgment, not a measured explanation of views.",
+  "best_excerpt": {
+    "start": "S08",
+    "end": "S15",
+    "reason": "A contiguous demonstration of the stated customer goal, the technically good substitution, the wrong handover and the specific assessment result. The excerpt contains both the error and its explanation."
+  }
+}

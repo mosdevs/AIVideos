@@ -1,0 +1,372 @@
+{
+  "scene": "S03",
+  "source_start_seconds": 37.98191666666666,
+  "source_end_seconds": 54.152875,
+  "speech_start_seconds": 38.111916666666666,
+  "speech_end_seconds": 53.99191666666667,
+  "confidence": 0.99015534,
+  "text": "They could write, sign, use a screen, or play a prepared message. They did all of those things. The difficulty was deciding which words Nina wanted her father to hear from her live voice on a day neither of them wanted to call an ending.",
+  "matches_script": true,
+  "words": [
+    {
+      "text": "They",
+      "start_seconds": 38.111916666666666,
+      "end_seconds": 38.32191666666667,
+      "local_start_seconds": 0.13,
+      "duration_seconds": 0.21,
+      "confidence": 0.9899909
+    },
+    {
+      "text": "could",
+      "start_seconds": 38.32191666666667,
+      "end_seconds": 38.48191666666666,
+      "local_start_seconds": 0.33999999999999997,
+      "duration_seconds": 0.16,
+      "confidence": 0.9598527
+    },
+    {
+      "text": "write,",
+      "start_seconds": 38.48191666666666,
+      "end_seconds": 39.001916666666666,
+      "local_start_seconds": 0.5,
+      "duration_seconds": 0.52,
+      "confidence": 0.98539823
+    },
+    {
+      "text": "sign,",
+      "start_seconds": 39.181916666666666,
+      "end_seconds": 39.98191666666666,
+      "local_start_seconds": 1.2000000000000002,
+      "duration_seconds": 0.8,
+      "confidence": 0.99063724
+    },
+    {
+      "text": "use",
+      "start_seconds": 40.14191666666667,
+      "end_seconds": 40.431916666666666,
+      "local_start_seconds": 2.1599999999999997,
+      "duration_seconds": 0.29,
+      "confidence": 0.9922286
+    },
+    {
+      "text": "a",
+      "start_seconds": 40.431916666666666,
+      "end_seconds": 40.501916666666666,
+      "local_start_seconds": 2.4499999999999997,
+      "duration_seconds": 0.07,
+      "confidence": 0.9912665
+    },
+    {
+      "text": "screen,",
+      "start_seconds": 40.501916666666666,
+      "end_seconds": 41.07191666666667,
+      "local_start_seconds": 2.52,
+      "duration_seconds": 0.57,
+      "confidence": 0.9906038
+    },
+    {
+      "text": "or",
+      "start_seconds": 41.331916666666665,
+      "end_seconds": 41.691916666666664,
+      "local_start_seconds": 3.35,
+      "duration_seconds": 0.36,
+      "confidence": 0.989694
+    },
+    {
+      "text": "play",
+      "start_seconds": 41.691916666666664,
+      "end_seconds": 41.96191666666667,
+      "local_start_seconds": 3.71,
+      "duration_seconds": 0.27,
+      "confidence": 0.9917775
+    },
+    {
+      "text": "a",
+      "start_seconds": 41.96191666666667,
+      "end_seconds": 42.06191666666667,
+      "local_start_seconds": 3.98,
+      "duration_seconds": 0.1,
+      "confidence": 0.992736
+    },
+    {
+      "text": "prepared",
+      "start_seconds": 42.06191666666667,
+      "end_seconds": 42.471916666666665,
+      "local_start_seconds": 4.08,
+      "duration_seconds": 0.41,
+      "confidence": 0.991112
+    },
+    {
+      "text": "message.",
+      "start_seconds": 42.471916666666665,
+      "end_seconds": 42.941916666666664,
+      "local_start_seconds": 4.49,
+      "duration_seconds": 0.47,
+      "confidence": 0.9907774
+    },
+    {
+      "text": "They",
+      "start_seconds": 43.46191666666667,
+      "end_seconds": 43.681916666666666,
+      "local_start_seconds": 5.4799999999999995,
+      "duration_seconds": 0.22,
+      "confidence": 0.9899631
+    },
+    {
+      "text": "did",
+      "start_seconds": 43.681916666666666,
+      "end_seconds": 43.88191666666667,
+      "local_start_seconds": 5.7,
+      "duration_seconds": 0.2,
+      "confidence": 0.98130316
+    },
+    {
+      "text": "all",
+      "start_seconds": 43.88191666666667,
+      "end_seconds": 44.06191666666667,
+      "local_start_seconds": 5.8999999999999995,
+      "duration_seconds": 0.18,
+      "confidence": 0.9894296
+    },
+    {
+      "text": "of",
+      "start_seconds": 44.06191666666667,
+      "end_seconds": 44.14191666666667,
+      "local_start_seconds": 6.08,
+      "duration_seconds": 0.08,
+      "confidence": 0.99021643
+    },
+    {
+      "text": "those",
+      "start_seconds": 44.14191666666667,
+      "end_seconds": 44.38191666666667,
+      "local_start_seconds": 6.16,
+      "duration_seconds": 0.24,
+      "confidence": 0.9921049
+    },
+    {
+      "text": "things.",
+      "start_seconds": 44.38191666666667,
+      "end_seconds": 44.791916666666665,
+      "local_start_seconds": 6.3999999999999995,
+      "duration_seconds": 0.41,
+      "confidence": 0.99113464
+    },
+    {
+      "text": "The",
+      "start_seconds": 45.651916666666665,
+      "end_seconds": 45.82191666666667,
+      "local_start_seconds": 7.67,
+      "duration_seconds": 0.17,
+      "confidence": 0.9887244
+    },
+    {
+      "text": "difficulty",
+      "start_seconds": 45.82191666666667,
+      "end_seconds": 46.511916666666664,
+      "local_start_seconds": 7.84,
+      "duration_seconds": 0.69,
+      "confidence": 0.9912447
+    },
+    {
+      "text": "was",
+      "start_seconds": 46.511916666666664,
+      "end_seconds": 46.751916666666666,
+      "local_start_seconds": 8.530000000000001,
+      "duration_seconds": 0.24,
+      "confidence": 0.9916185
+    },
+    {
+      "text": "deciding",
+      "start_seconds": 46.751916666666666,
+      "end_seconds": 47.31191666666667,
+      "local_start_seconds": 8.770000000000001,
+      "duration_seconds": 0.56,
+      "confidence": 0.9906571
+    },
+    {
+      "text": "which",
+      "start_seconds": 47.31191666666666,
+      "end_seconds": 47.621916666666664,
+      "local_start_seconds": 9.33,
+      "duration_seconds": 0.31,
+      "confidence": 0.99112135
+    },
+    {
+      "text": "words",
+      "start_seconds": 47.621916666666664,
+      "end_seconds": 48.07191666666667,
+      "local_start_seconds": 9.64,
+      "duration_seconds": 0.45,
+      "confidence": 0.99319905
+    },
+    {
+      "text": "Nina",
+      "start_seconds": 48.07191666666667,
+      "end_seconds": 48.39191666666667,
+      "local_start_seconds": 10.090000000000002,
+      "duration_seconds": 0.32,
+      "confidence": 0.99180055
+    },
+    {
+      "text": "wanted",
+      "start_seconds": 48.39191666666667,
+      "end_seconds": 48.73191666666667,
+      "local_start_seconds": 10.41,
+      "duration_seconds": 0.34,
+      "confidence": 0.9915067
+    },
+    {
+      "text": "her",
+      "start_seconds": 48.73191666666666,
+      "end_seconds": 48.88191666666666,
+      "local_start_seconds": 10.75,
+      "duration_seconds": 0.15,
+      "confidence": 0.99184424
+    },
+    {
+      "text": "father",
+      "start_seconds": 48.88191666666667,
+      "end_seconds": 49.26191666666667,
+      "local_start_seconds": 10.9,
+      "duration_seconds": 0.38,
+      "confidence": 0.99228615
+    },
+    {
+      "text": "to",
+      "start_seconds": 49.261916666666664,
+      "end_seconds": 49.361916666666666,
+      "local_start_seconds": 11.280000000000001,
+      "duration_seconds": 0.1,
+      "confidence": 0.9917604
+    },
+    {
+      "text": "hear",
+      "start_seconds": 49.361916666666666,
+      "end_seconds": 49.861916666666666,
+      "local_start_seconds": 11.38,
+      "duration_seconds": 0.5,
+      "confidence": 0.9915425
+    },
+    {
+      "text": "from",
+      "start_seconds": 49.861916666666666,
+      "end_seconds": 50.041916666666665,
+      "local_start_seconds": 11.88,
+      "duration_seconds": 0.18,
+      "confidence": 0.9921007
+    },
+    {
+      "text": "her",
+      "start_seconds": 50.041916666666665,
+      "end_seconds": 50.20191666666666,
+      "local_start_seconds": 12.06,
+      "duration_seconds": 0.16,
+      "confidence": 0.9906864
+    },
+    {
+      "text": "live",
+      "start_seconds": 50.20191666666666,
+      "end_seconds": 50.50191666666666,
+      "local_start_seconds": 12.22,
+      "duration_seconds": 0.3,
+      "confidence": 0.99361855
+    },
+    {
+      "text": "voice",
+      "start_seconds": 50.501916666666666,
+      "end_seconds": 50.99191666666667,
+      "local_start_seconds": 12.520000000000001,
+      "duration_seconds": 0.49,
+      "confidence": 0.99055254
+    },
+    {
+      "text": "on",
+      "start_seconds": 51.38191666666667,
+      "end_seconds": 51.58191666666667,
+      "local_start_seconds": 13.4,
+      "duration_seconds": 0.2,
+      "confidence": 0.990358
+    },
+    {
+      "text": "a",
+      "start_seconds": 51.581916666666665,
+      "end_seconds": 51.651916666666665,
+      "local_start_seconds": 13.600000000000001,
+      "duration_seconds": 0.07,
+      "confidence": 0.9873495
+    },
+    {
+      "text": "day",
+      "start_seconds": 51.651916666666665,
+      "end_seconds": 51.89191666666667,
+      "local_start_seconds": 13.67,
+      "duration_seconds": 0.24,
+      "confidence": 0.9849069
+    },
+    {
+      "text": "neither",
+      "start_seconds": 51.89191666666667,
+      "end_seconds": 52.34191666666667,
+      "local_start_seconds": 13.91,
+      "duration_seconds": 0.45,
+      "confidence": 0.99175394
+    },
+    {
+      "text": "of",
+      "start_seconds": 52.34191666666666,
+      "end_seconds": 52.45191666666666,
+      "local_start_seconds": 14.360000000000001,
+      "duration_seconds": 0.11,
+      "confidence": 0.99302375
+    },
+    {
+      "text": "them",
+      "start_seconds": 52.45191666666666,
+      "end_seconds": 52.71191666666666,
+      "local_start_seconds": 14.47,
+      "duration_seconds": 0.26,
+      "confidence": 0.9904817
+    },
+    {
+      "text": "wanted",
+      "start_seconds": 52.71191666666667,
+      "end_seconds": 53.001916666666666,
+      "local_start_seconds": 14.73,
+      "duration_seconds": 0.29,
+      "confidence": 0.98399985
+    },
+    {
+      "text": "to",
+      "start_seconds": 53.001916666666666,
+      "end_seconds": 53.09191666666667,
+      "local_start_seconds": 15.020000000000001,
+      "duration_seconds": 0.09,
+      "confidence": 0.99176115
+    },
+    {
+      "text": "call",
+      "start_seconds": 53.09191666666666,
+      "end_seconds": 53.35191666666666,
+      "local_start_seconds": 15.110000000000001,
+      "duration_seconds": 0.26,
+      "confidence": 0.99254876
+    },
+    {
+      "text": "an",
+      "start_seconds": 53.35191666666667,
+      "end_seconds": 53.46191666666667,
+      "local_start_seconds": 15.370000000000001,
+      "duration_seconds": 0.11,
+      "confidence": 0.99085647
+    },
+    {
+      "text": "ending.",
+      "start_seconds": 53.46191666666667,
+      "end_seconds": 53.901916666666665,
+      "local_start_seconds": 15.48,
+      "duration_seconds": 0.44,
+      "confidence": 0.9895745
+    }
+  ]
+}

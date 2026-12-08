@@ -1,0 +1,67 @@
+[
+  {
+    "hook": "If your face changed every morning, how would you prove who you were? Noor could do that. Something else stopped her paperwork.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 100,
+      "STAKES": 22,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 46,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "Here is the passport photograph that became outdated at sunrise. Nobody at this office thought that was the problem.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 36,
+    "band": "WEAK",
+    "formula": "The Reveal"
+  },
+  {
+    "hook": "Noor kept her fingerprints, voice, and memories without keeping yesterday's face. Her passport office had learned which details mattered.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 36,
+    "band": "WEAK",
+    "formula": "The Impossible Claim"
+  },
+  {
+    "hook": "Noor's face changed at sunrise. Her fingerprints still matched her passport. The missing record concerned a name, not a face.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 35,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "This is Noor's passport: three faces, one person. The clerk found a problem the fingerprints could not answer.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 35,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  }
+]

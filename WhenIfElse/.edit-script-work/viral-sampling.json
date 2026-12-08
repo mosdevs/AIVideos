@@ -1,0 +1,18 @@
+[
+  {
+    "channel": "DUST",
+    "channel_id": "UC7sDT8jZ76VLV1u__krUutA",
+    "source": "https://www.youtube.com/@watchdust/videos?hl=en",
+    "sample": "first public videos page, default latest order, no continuation, no Shorts tab",
+    "count": 30,
+    "snapshot": "watchdust-public-listing.html"
+  },
+  {
+    "channel": "What If",
+    "channel_id": "UCphTF9wHwhCt-BzIq-s4V-g",
+    "source": "https://www.youtube.com/@WhatIfScienceShow/videos?hl=en",
+    "sample": "first public videos page, default latest order, no continuation, no Shorts tab",
+    "count": 30,
+    "snapshot": "whatif-public-listing.html"
+  }
+]

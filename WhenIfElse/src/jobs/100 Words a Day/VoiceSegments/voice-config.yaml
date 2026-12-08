@@ -1,0 +1,29 @@
+generator:
+  model: gemini-3.1-flash-tts-preview
+partitioning:
+  max_chars_per_partition: 1300
+  respect_existing_delimiters: true
+voices:
+  language_code: en-US
+  default_voice: Charon
+  scene: A single male narrator recording an intimate fictional documentary in a quiet studio.
+  context: >-
+    One consistent male narrator throughout. Warm, restrained documentary storytelling,
+    observant and quietly curious, with natural measured pacing and General American English.
+    Read every word of the transcript exactly, including the quoted dialogue in the same narrator voice.
+    Treat Nina as NEE-nuh. Give questions and the invitation gentle emotional weight.
+    Speak only the transcript. No introductions, commentary, music, or sound effects.
+  speakers:
+    "Speaker 1":
+      voice_name: Charon
+      profile: A warm, mature male documentary narrator with an informative, grounded voice.
+      directors_note: >-
+        General American English. Natural conversational pace, approximately 145 words per minute.
+        Clear diction, gentle emotion, subtle pauses at sentence boundaries.
+        Keep the same pitch, accent, volume, and pace across the recording.
+audio:
+  format: wav
+  sample_rate: 48000
+  sample_width_bytes: 2
+  channels: 1
+  inter_partition_pause_ms: 300

@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-07",
+  "status": "20 complete writing drafts",
+  "episodes": 20,
+  "hook_candidates_scored": 100,
+  "total_narration_words": 19935,
+  "method": "Installed yt-script/hookscore.py run on five written alternatives per episode; score is a wording heuristic, not audience data. Spoken words counted as lexical tokens with apostrophes/hyphens inside words. Runtime = words/150 plus explicitly planned holds.",
+  "validation": [
+    {
+      "episode": 1,
+      "checks": "pass",
+      "title_matches_supplied": true,
+      "five_hooks_scored_by_installed_tool": true,
+      "narration_matches_selected_directed_script": true,
+      "all_beats_directed": true,
+      "runtime_recalculated": true,
+      "script_sha256": "d520392668036eba0e4dbd01f20c3c2037789221086f24f0f023b9cc6e57cb21"
+    },
+    {
+      "episode": 2,
+      "checks": "pass",
+      "title_matches_supplied": true,
+      "five_hooks_scored_by_installed_tool": true,
+      "narration_matches_selected_directed_script": true,
+      "all_beats_directed": true,
+      "runtime_recalculated": true,
+      "script_sha256": "85ccec3f40b7b27e0ea2b415449cbbac9eae846123a7a504e5209c2346bac078"
+    },
+    {
+      "episode": 3,
+      "checks": "pass",
+      "title_matches_supplied": true,
+      "five_hooks_scored_by_installed_tool": true,
+      "narration_matches_selected_directed_script": true,
+      "all_beats_directed": true,
+      "runtime_recalculated": true,
+      "script_sha256": "89f8727232ac401eb81061559a3be803e142482ba351aea22c3b598f4265c6a9"
+    },
+    {
+      "episode": 4,
+      "checks": "pass",
+      "title_matches_supplied": true,
+      "five_hooks_scored_by_installed_tool": true,
+      "narration_matches_selected_directed_script": true,
+      "all_beats_directed": true,
+      "runtime_recalculated": true,
+      "script_sha256": "e3ed1366c81b003224016abdfe49661d0e7d86ba89b4f84780cd656b22df6565"
+    },
+    {
+      "episode": 5,
+      "checks": "pass",
+      "title_matches_supplied": true,
+      "five_hooks_scored_by_installed_tool": true,
+      "narration_matches_selected_directed_script": true,
+      "all_beats_directed": true,
+      "runtime_recalculated": true,
+      "script_sha256": "175d288e589b590b7b9f36cae642ad47776f6d0b5a49910631c98fccb24bad29"
+    },
+    {
+      "episode": 6,
+      "checks": "pass",
+      "title_matches_supplied": true,
+      "five_hooks_scored_by_installed_tool": true,
+      "narration_matches_selected_directed_script": true,
+      "all_beats_directed": true,
+      "runtime_recalculated": true,
+      "script_sha256": "0745943aef68f90f81a63a79e329987b3db727a08166d7c68869b45c848f5387"
+    },
+    {
+      "episode": 7,
+      "checks": "pass",
+      "title_matches_supplied": true,
+      "five_hooks_scored_by_installed_tool": true,
+      "narration_matches_selected_directed_script": true,
+      "all_beats_directed": true,
+      "runtime_recalculated": true,
+      "script_sha256": "7c7a8cfc42c2813938e1db345a2ddf2727353d4e312eb71b6e5f4c9eb2b8d680"
+    },
+    {
+      "episode": 8,
+      "checks": "pass",
+      "title_matches_supplied": true,
+      "five_hooks_scored_by_installed_tool": true,
+      "narration_matches_selected_directed_script": true,
+      "all_beats_directed": true,
+      "runtime_recalculated": true,
+      "script_sha256": "5e12df2d405f87a34eedf73a46ae219944fa63963cb2e9857d908b31d0a0f404"
+    },
+    {
+      "episode": 9,
+      "checks": "pass",
+      "title_matches_supplied": true,
+      "five_hooks_scored_by_installed_tool": true,
+      "narration_matches_selected_directed_script": true,
+      "all_beats_directed": true,
+      "runtime_recalculated": true,
+      "script_sha256": "e56bbdb2e4cb58363f859bcb8f59acf945be559e51be1997bd427cf01b76c6e8"
+    },
+    {
+      "episode": 10,
+      "checks": "pass",
+      "title_matches_supplied": true,
+      "five_hooks_scored_by_installed_tool": true,
+      "narration_matches_selected_directed_script": true,
+      "all_beats_directed": true,
+      "runtime_recalculated": true,
+      "script_sha256": "bf5e21ac279aa3be61f3d713384312a1f31d79e6556f48319f1000dcdd4c1936"
+    },
+    {
+      "episode": 11,
+      "checks": "pass",
+      "title_matches_supplied": true,
+      "five_hooks_scored_by_installed_tool": true,
+      "narration_matches_selected_directed_script": true,
+      "all_beats_directed": true,
+      "runtime_recalculated": true,
+      "script_sha256": "ea24f2bf4afda544bb889e57f48675eff9d86ad5d542180d0e3c07d1f2b2e70b"
+    },
+    {
+      "episode": 12,
+      "checks": "pass",
+      "title_matches_supplied": true,
+      "five_hooks_scored_by_installed_tool": true,
+      "narration_matches_selected_directed_script": true,
+      "all_beats_directed": true,
+      "runtime_recalculated": true,
+      "script_sha256": "6e601660ac59df91488e3bde5a2fb70f465dafdb0e1a31ca1ac8b4e1b5c41bac"
+    },
+    {
+      "episode": 13,
+      "checks": "pass",
+      "title_matches_supplied": true,
+      "five_hooks_scored_by_installed_tool": true,
+      "narration_matches_selected_directed_script": true,
+      "all_beats_directed": true,
+      "runtime_recalculated": true,
+      "script_sha256": "10e3278856361ba287d82761caf84515301c332cfc5bc5d44a5f103ab8e271f4"
+    },
+    {
+      "episode": 14,
+      "checks": "pass",
+      "title_matches_supplied": true,
+      "five_hooks_scored_by_installed_tool": true,
+      "narration_matches_selected_directed_script": true,
+      "all_beats_directed": true,
+      "runtime_recalculated": true,
+      "script_sha256": "d41c494d6b01026d0231aeec5fe14488d38d010d8f2c42b28470b1a1b5d17930"
+    },
+    {
+      "episode": 15,
+      "checks": "pass",
+      "title_matches_supplied": true,
+      "five_hooks_scored_by_installed_tool": true,
+      "narration_matches_selected_directed_script": true,
+      "all_beats_directed": true,
+      "runtime_recalculated": true,
+      "script_sha256": "0b1d780db03f69f767c27f115c67ea21106cd27c4d33c2311ecc534c256bd3e6"
+    },
+    {
+      "episode": 16,
+      "checks": "pass",
+      "title_matches_supplied": true,
+      "five_hooks_scored_by_installed_tool": true,
+      "narration_matches_selected_directed_script": true,
+      "all_beats_directed": true,
+      "runtime_recalculated": true,
+      "script_sha256": "ecb22809b010663237a8670c86dfbeea8c9884f15f661761cf7864e3444d9480"
+    },
+    {
+      "episode": 17,
+      "checks": "pass",
+      "title_matches_supplied": true,
+      "five_hooks_scored_by_installed_tool": true,
+      "narration_matches_selected_directed_script": true,
+      "all_beats_directed": true,
+      "runtime_recalculated": true,
+      "script_sha256": "bbfcaacfe2942022154a37330146643e8eedc1800338c554d1df6140027cb705"
+    },
+    {
+      "episode": 18,
+      "checks": "pass",
+      "title_matches_supplied": true,
+      "five_hooks_scored_by_installed_tool": true,
+      "narration_matches_selected_directed_script": true,
+      "all_beats_directed": true,
+      "runtime_recalculated": true,
+      "script_sha256": "a77ecfb2d93d483d5ac6fbeefecf4ee38398b30c5f55af2eb02e3edf6e9d3f3f"
+    },
+    {
+      "episode": 19,
+      "checks": "pass",
+      "title_matches_supplied": true,
+      "five_hooks_scored_by_installed_tool": true,
+      "narration_matches_selected_directed_script": true,
+      "all_beats_directed": true,
+      "runtime_recalculated": true,
+      "script_sha256": "4d5bb677900cb68d17a26775a9beaf6afa856e2a429526bbe952faa9084287b3"
+    },
+    {
+      "episode": 20,
+      "checks": "pass",
+      "title_matches_supplied": true,
+      "five_hooks_scored_by_installed_tool": true,
+      "narration_matches_selected_directed_script": true,
+      "all_beats_directed": true,
+      "runtime_recalculated": true,
+      "script_sha256": "965c37bdc2bbd02ed758cf120e5573b1667eb346d437dcd9f80160de2e725a48"
+    }
+  ],
+  "editorial_review": "All 20 episodes received a separate reviewer pass for rule consistency, title/selected-hook accuracy, opening/payoff, alternatives, chronology and one closing ask. Found and corrected alibi hook overstatement, three memory alternate-hook inaccuracies, one absolute memory-return wording, daughter-card chronology and ring repair terminology. WORDS dialogue budget independently checked as12+8+31+26+20+3=100.",
+  "limits": [
+    "Drafts and proposed canon need creator editorial review.",
+    "No audience analytics or retention results were measured.",
+    "No fresh yt-viral competitor ranking was run; the earlier supplied title-pack benchmark was not independently reverified or represented as new research.",
+    "Public authoritative background pages were read directly by HTTP after the web search tool rejected requests. Sources and precise limits are in each notes file.",
+    "No voiceover, assets, rendered media, exact audio alignment or media-production readiness was verified."
+  ]
+}

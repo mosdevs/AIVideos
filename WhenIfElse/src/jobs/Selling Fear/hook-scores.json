@@ -1,0 +1,67 @@
+[
+  {
+    "hook": "You can sell your fear here. Sera did, but someone else now needed the thing she wanted back.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 96,
+      "STAKES": 22,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 45,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "Her certificate promised she would never feel fear again. Why did she keep it beside a return request?",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 48,
+      "CURIOSITY": 59,
+      "BREVITY": 100
+    },
+    "verdict": 43,
+    "band": "WEAK",
+    "formula": "The Question"
+  },
+  {
+    "hook": "Here is the certificate that removed Sera's fear. The return box needed a signature she could not provide.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 35,
+    "band": "WEAK",
+    "formula": "The Reveal"
+  },
+  {
+    "hook": "This was the document she called freedom. This is the same document after a week without fear.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 34,
+    "band": "WEAK",
+    "formula": "Before and After"
+  },
+  {
+    "hook": "She knew the ladder was unsafe. Without fear, knowing still left her with a decision she had to make.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 34,
+    "band": "WEAK",
+    "formula": "The Impossible Claim"
+  }
+]

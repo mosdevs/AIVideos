@@ -1,0 +1,6 @@
+{
+  "all_22_scene_texts_match_final_script": true,
+  "final_script_word_count": 1015,
+  "joined_scene_text_word_count": 1015,
+  "audio_content_verification": "Existing independent audio-only provider checks in VoiceSegments/content-check-S01-S12.json and content-check-S13-S22.json: 0.99726 and 1.0 match ratios; only altogether/all together spelling difference. No new external transcription sent."
+}

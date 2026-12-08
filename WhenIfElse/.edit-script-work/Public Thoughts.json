@@ -1,0 +1,302 @@
+{
+  "folder": "Public Thoughts",
+  "title": "The First Job Interview After Thoughts Became Public",
+  "number": 5,
+  "world": "THOUGHT",
+  "source_sha256": "dfdf3a8767400c3b0ab9670d7ab533139edc7a96ec857c38d3d2aebbc4beaa7f",
+  "source_words": 974,
+  "premise": "A candidate and interviewer learn how to conduct an assessment when inner speech becomes audible, using a marked transcript to distinguish passing thoughts from chosen answers.",
+  "continuity": [
+    "Laila wears blue knit; Martin wears a grey waistcoat. Use the same two adult mannequin bodies throughout, including separate call rooms. Keep identical neutral visual treatment for both inner-voice streams.",
+    "Only present conscious verbal inner speech becomes audible within three meters. No mental images, hidden motives, all-seeing brain graphics or moral-color thought labels.",
+    "Use clearly distinct INNER and OFFERED ANSWER columns. I could move the figures is an ambiguous preparation fragment; the integrity scoring box stays unmarked until a fair assessment.",
+    "Separate rooms must place the people beyond the audible range; ordinary microphones need muting while thinking. Original record access is restricted by agreement, not magically deleted. Paid trial has explicit privacy limits."
+  ],
+  "editorial_notes": [
+    "Lead with the inner line above a blank answer field. Show why a fragment can look like evidence before letting Laila give the full distinction.",
+    "Give Martin the same visual inner-voice treatment as Laila; mutual exposure prevents the manager from becoming an all-knowing moral judge.",
+    "Demonstrate the physical room-and-mute workaround, then assess a real scheduling task. Return to the corrected transcript to close the opening promise."
+  ],
+  "priorities": [
+    {
+      "scene": "S01",
+      "role": "Opening hook",
+      "reason": "An interview transcript can contain a candidate thought before any chosen answer."
+    },
+    {
+      "scene": "S07",
+      "role": "Shareable reveal",
+      "reason": "The integrity pen hovers over a blank answer, making the premature judgment visible."
+    },
+    {
+      "scene": "S12",
+      "role": "Practical reversal",
+      "reason": "Separate rooms and a mute switch restore drafting space without reversing the world rule."
+    },
+    {
+      "scene": "S17",
+      "role": "Emotional payoff",
+      "reason": "Heard during preparation; not the candidate answer gives the opening line a fairer meaning."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "paragraph": 1,
+      "part": 1,
+      "beat": "Two lines",
+      "function": "hook",
+      "narration": "The interview transcript recorded Laila's thoughts before her answers. One line almost cost her the job she had come to discuss. Conscious inner speech has become audible within three meters. Mental images stay private. This firm must decide whether hearing a sentence makes it an answer.",
+      "purpose": "The transcript gets ahead of the answer.",
+      "image": "Overhead close-up of a two-column interview transcript, one inner-speech row occupied while the offered-answer row is empty. Laila blue-knit cuff and Martin grey-waistcoat edge frame opposite sides. Cool office window light focuses on the mismatch between the columns.",
+      "edit": "Cut on \"The interview transcript recorded Laila's thoughts before...\"; Open on occupied INNER and empty answer fields; reveal the range rule alongside narration.",
+      "overlay": "A fictional case from The Else Archive. INNER / OFFERED ANSWER. AUDIBLE WITHIN 3 METERS."
+    },
+    {
+      "id": "S02",
+      "paragraph": 2,
+      "part": 1,
+      "beat": "The appointment remains",
+      "function": "turn",
+      "narration": "Laila arrives for a scheduling job at a delivery cooperative. She has prepared examples of routes she has organized and a question about the hours. The interview was arranged before the change. Nobody cancels it.",
+      "purpose": "She arrives prepared for an ordinary job.",
+      "image": "Medium-wide interview-room still of Laila in blue knit seated opposite Martin in a grey waistcoat, route examples and printed questions neatly laid before her. Window light and pale wood keep the setting familiar. A room corner provides clear scale for their close seating.",
+      "edit": "Cut on \"Laila arrives for a scheduling job at...\"; Establish both people and the job materials before inner text appears.",
+      "overlay": "SCHEDULING INTERVIEW."
+    },
+    {
+      "id": "S03",
+      "paragraph": 2,
+      "part": 2,
+      "beat": "The appointment remains",
+      "function": "turn",
+      "narration": "Martin, the manager, says the new situation may at least make everyone honest. His inner voice adds that he hopes nobody asks him about the salary range. Laila looks down at the printed questions. The range is the first thing she has underlined.",
+      "purpose": "The managers thoughts expose him too.",
+      "image": "Close table-level still of Laila blue sleeve beside an underlined salary-range question, Martin grey-waistcoat torso opposite with agenda in hand. Blank editorial text space sits above his papers. Cool daylight keeps the wage question sharp without adding a salary amount.",
+      "edit": "Cut on \"Martin, the manager, says the new situation...\"; Shift the crop from Martin statement area to the underlined question; use equal inner-voice styling.",
+      "overlay": "MARTIN INNER: HOPES NOBODY ASKS ABOUT SALARY RANGE."
+    },
+    {
+      "id": "S04",
+      "paragraph": 3,
+      "part": 1,
+      "beat": "The candidate attempts silence",
+      "function": "consequence",
+      "narration": "Laila tries to think about nothing. The attempt gives her a remarkably clear sentence about how badly she is doing at thinking about nothing. Martin hears that too. He suggests she relax. His thoughts are rehearsing the same instruction to himself.",
+      "purpose": "Trying to suppress thought creates more inner words.",
+      "image": "Medium two-shot of Laila in blue knit holding still over her question sheet while Martin grey-waistcoat hands rest beside his own notes. Clear office light and an uncluttered table support the awkward shared pause. No brain images or mind-reading screens appear.",
+      "edit": "Cut on \"Laila tries to think about nothing. The...\"; Hold the awkward stillness; populate only the INNER text stream during the attempt.",
+      "overlay": "INNER: TRYING TO THINK ABOUT NOTHING. SPOKEN: [blank]."
+    },
+    {
+      "id": "S05",
+      "paragraph": 3,
+      "part": 2,
+      "beat": "The candidate attempts silence",
+      "function": "consequence",
+      "narration": "Neither person has acquired access to the other's whole mind. They cannot see remembered images or inspect motives. They hear the words that happen to be forming now, without the pauses and revisions that normally keep a conversation manageable.",
+      "purpose": "They hear verbal fragments, not whole minds.",
+      "image": "Fixed overhead explanatory layout beside the interview papers: a three-meter ring around two simple person markers and a strip for present verbal sentences. An opaque closed-image card sits outside the exposed category. Neutral task light keeps the diagram spare and legible.",
+      "edit": "Cut on \"Neither person has acquired access to the...\"; Reveal scope and limits in separate steps; stop before any inferred-motive label.",
+      "overlay": "PRESENT INNER WORDS ONLY; IMAGES AND MOTIVES NOT REVEALED."
+    },
+    {
+      "id": "S06",
+      "paragraph": 4,
+      "part": 1,
+      "beat": "The disputed line",
+      "function": "discovery",
+      "narration": "Martin asks what she would do if a delivery target could not be met. Laila is considering several approaches when a sentence surfaces: I could move the figures. She means changing the promised time on the schedule, but has not yet decided how to explain it.",
+      "purpose": "An ambiguous phrase appears during preparation.",
+      "image": "Close overhead transcript view with Laila blue cuff beside the INNER field and an untouched offered-answer area below. A scheduling route sheet provides context behind it. Cool window light isolates the exact fragment without a red guilt marker.",
+      "edit": "Cut on \"Martin asks what she would do if...\"; Reveal the fragment only in INNER; keep the answer field empty.",
+      "overlay": "INNER: I COULD MOVE THE FIGURES."
+    },
+    {
+      "id": "S07",
+      "paragraph": 4,
+      "part": 2,
+      "beat": "The disputed line",
+      "function": "discovery",
+      "narration": "Martin hears falsifying the results. He puts his pen beside a scoring box headed integrity. Laila's answer has not started. The transcript already contains something that looks enough like one to become a problem.",
+      "purpose": "A scoring box invites a premature verdict.",
+      "image": "Macro still of Martin grey cuff and pen resting beside an unmarked integrity scoring box, the inner fragment above and offered-answer field still blank. Paper and pen are sharply lit by a desk lamp. No tick, cross or fraud image appears.",
+      "edit": "Cut on \"Martin hears falsifying the results. He puts...\"; Cut to the pen at the integrity sentence; hold the box unmarked through the final line.",
+      "overlay": "INTEGRITY [unmarked]; OFFERED ANSWER [blank]."
+    },
+    {
+      "id": "S08",
+      "paragraph": 5,
+      "part": 1,
+      "beat": "What she chooses to say",
+      "function": "reveal",
+      "narration": "Laila asks for the target to be defined. Is the problem an unrealistic promise, or an actual delay? Given an unrealistic promise, she would inform the customer and record a revised time. Given a delay, she would record the delay. She would not change the record to make a failed delivery look successful. Those are the distinctions she offers as her answer. Martin now has more information than the fragment supplied.",
+      "purpose": "Her chosen answer distinguishes promise from record.",
+      "image": "Overhead still of Laila blue sleeves beside two scheduling cards, one for an unrealistic promised time and one for an actual delay, with a clean response field between them. Office daylight keeps the alternatives readable and the original fragment physically separate above.",
+      "edit": "Cut on \"Laila asks for the target to be...\"; Reveal her chosen distinctions in narration order; never overwrite the original fragment with them.",
+      "overlay": "REVISE PROMISE AND INFORM CUSTOMER / RECORD ACTUAL DELAY; DO NOT FALSIFY RESULTS."
+    },
+    {
+      "id": "S09",
+      "paragraph": 5,
+      "part": 2,
+      "beat": "What she chooses to say",
+      "function": "reveal",
+      "narration": "He also has a choice about whether to use it. Martin asks whether he may put one follow-up to her about record accuracy. Laila agrees. She gives a specific example from earlier work and identifies what another employee could check. A worrying fragment can start a fair question. It does not have to become a verdict before the person is allowed to respond.",
+      "purpose": "A fragment can start a question without ending assessment.",
+      "image": "Medium table two-shot of Martin grey waistcoat holding a follow-up card and Laila blue knit indicating an example of earlier work on paper. Both hands remain open above the table. Balanced daylight emphasizes cooperative clarification rather than interrogation.",
+      "edit": "Cut on \"He also has a choice about whether...\"; Hold both participants in the same frame; crop to the checkable example at its mention.",
+      "overlay": "FOLLOW-UP BY AGREEMENT; CHECKABLE WORK EXAMPLE."
+    },
+    {
+      "id": "S10",
+      "paragraph": 6,
+      "part": 1,
+      "beat": "The other exposed mind",
+      "function": "turning_point",
+      "narration": "Martin's inner voice says he has used that phrase himself. Then another thought arrives about whether an unfilled vacancy will damage his own appraisal. Laila hears it. She could treat that as proof he only cares about his score.",
+      "purpose": "Martin also has a worried self-interested fragment.",
+      "image": "Close view of Martin grey-waistcoat torso and hands beside an appraisal sheet, Laila blue shoulder soft in foreground. Neutral space above his papers allows the same inner-stream typography. Cool window light avoids making his face or clothes sinister.",
+      "edit": "Cut on \"Martin's inner voice says he has used...\"; Use the same text treatment as Laila INNER; do not label the fragment a motive verdict.",
+      "overlay": "MARTIN INNER: VACANCY / APPRAISAL WORRY."
+    },
+    {
+      "id": "S11",
+      "paragraph": 6,
+      "part": 2,
+      "beat": "The other exposed mind",
+      "function": "turning_point",
+      "narration": "She could also recognize a worried sentence from a person with several obligations. She asks whether they can agree what the interview is assessing. Martin reads the question sheet. It contains no category for every thought that crosses a person's mind.",
+      "purpose": "The rubric defines the actual job criteria.",
+      "image": "Top-down still of the existing interview rubric between Laila blue sleeve and Martin grey cuff, with scheduling, communication and record-accuracy fields. Their inner-transcript sheet lies separately at the edge. Neutral task light makes the agreed assessment categories primary.",
+      "edit": "Cut on \"She could also recognize a worried sentence...\"; Crop from intrusive transcript to existing rubric; hold on the actual categories.",
+      "overlay": "SCHEDULING / COMMUNICATION / RECORD ACCURACY."
+    },
+    {
+      "id": "S12",
+      "paragraph": 7,
+      "part": 1,
+      "beat": "A practical boundary",
+      "function": "alternatives",
+      "narration": "The meeting room is not large enough to put three meters between them and still read the same papers. They could move to either end of the hall, but everyone passing would hear part of the conversation. Laila suggests using separate rooms and the firm's ordinary call system. The microphone can be muted while she thinks. She can type a response, read it, and choose when to send it.",
+      "purpose": "Ordinary distance and muting create drafting space.",
+      "image": "Single fixed high-angle still of Laila in blue knit alone in a private office on an ordinary muted call, a typed draft unsent on the monitor. A floorplan card shows a separate room beyond three meters for Martin. Cool screen light and window fill keep the mute control sharp.",
+      "edit": "Cut on \"The meeting room is not large enough...\"; Establish separate-room geography first; emphasize mute before the drafting sentence. Keep the call device ordinary.",
+      "overlay": "SEPARATE ROOMS, BEYOND 3 METERS; MICROPHONE MUTED; DRAFT UNSENT."
+    },
+    {
+      "id": "S13",
+      "paragraph": 7,
+      "part": 2,
+      "beat": "A practical boundary",
+      "function": "alternatives",
+      "narration": "The new rule has not removed doors, distance, or the difference between drafting a sentence and delivering one. Martin initially offers this arrangement as a favor. Laila asks whether every candidate will be given the same choice. Otherwise someone less comfortable asking could be assessed under different conditions. He adds the option to the remaining appointments. They have changed a small procedure they control, rather than pretending they can reverse what happened that morning.",
+      "purpose": "The option becomes a shared procedure.",
+      "image": "Overhead still of an interview-appointment sheet with a separate-room option added beside every remaining slot, Laila blue cuff near the common-choice note. A muted-call icon and simple room map sit nearby. Clear office daylight supports a modest procedural change.",
+      "edit": "Cut on \"The new rule has not removed doors,...\"; Move the crop from a single candidate option to the remaining appointment list.",
+      "overlay": "SAME CHOICE FOR EVERY CANDIDATE."
+    },
+    {
+      "id": "S14",
+      "paragraph": 8,
+      "part": 1,
+      "beat": "An answer with consequences",
+      "function": "test",
+      "narration": "They continue with a work sample. Two routes require the same vehicle at the same time. Laila marks the conflict, asks which delivery has an agreed deadline, and proposes a revised plan. Martin asks how she would tell the affected customer. She writes the message.",
+      "purpose": "The sample tests actual scheduling judgment.",
+      "image": "Overhead desk still in Laila private room, blue sleeves beside two route cards competing for one vehicle token. A deadline note and draft customer message lie nearby. Window light focuses on the vehicle conflict and her ordinary pencil marks.",
+      "edit": "Cut on \"They continue with a work sample. Two...\"; Reveal the resource conflict, then the agreed deadline and revised plan with narration.",
+      "overlay": "ONE VEHICLE / TWO ROUTES; AGREED DEADLINE."
+    },
+    {
+      "id": "S15",
+      "paragraph": 8,
+      "part": 2,
+      "beat": "An answer with consequences",
+      "function": "test",
+      "narration": "It includes the delay. The sample cannot prove she will always make good decisions. It can show what she does with this problem, given time to think and enough information to understand it. That is closer to the job she applied for.",
+      "purpose": "Her submitted message includes the delay.",
+      "image": "Close desk-level still of Laila blue cuff beside a completed customer-message draft and revised route sheet, with a muted microphone indicator on the monitor. Cool screen light keeps the delay statement sharp and ordinary work materials visible.",
+      "edit": "Cut on \"It includes the delay. The sample cannot...\"; Crop to the delay disclosure; hold the work sample rather than a perfect-employee badge.",
+      "overlay": "CUSTOMER MESSAGE INCLUDES THE DELAY."
+    },
+    {
+      "id": "S16",
+      "paragraph": 9,
+      "part": 1,
+      "beat": "The record she can read",
+      "function": "decision",
+      "narration": "They return to the transcript. Laila asks that involuntarily audible material not be scored as if she had submitted it. Martin agrees to a marked assessment copy, with the original recording access restricted while they settle its retention together. He cannot make the morning unhappen.",
+      "purpose": "The original record and assessment copy have different roles.",
+      "image": "Overhead still of an original transcript in a restricted-access folder beside a marked assessment copy, Laila blue sleeve and Martin grey cuff at opposite edges. The work sample remains below both. Neutral desk light preserves both versions as existing documents.",
+      "edit": "Cut on \"They return to the transcript. Laila asks...\"; Show restricted original and separate scored copy; no universal delete effect.",
+      "overlay": "ORIGINAL ACCESS RESTRICTED BY AGREEMENT / MARKED ASSESSMENT COPY."
+    },
+    {
+      "id": "S17",
+      "paragraph": 9,
+      "part": 2,
+      "beat": "The record she can read",
+      "function": "decision",
+      "narration": "He can distinguish what he heard from what she offered. Across the disputed line, he writes: heard during preparation; not the candidate's answer. Her chosen answer and work sample remain below it. She reads the correction before agreeing to continue.",
+      "purpose": "The correction distinguishes hearing from an answer.",
+      "image": "Macro view of the disputed inner line on the assessment copy with a clear annotation area across it, Laila blue cuff near the lower chosen-answer field. Martin grey cuff rests beside the pen. Window light gives the correction enough clean space to read.",
+      "edit": "Cut on \"He can distinguish what he heard from...\"; Hold the complete annotation before cropping to her chosen answer and work sample.",
+      "overlay": "HEARD DURING PREPARATION; NOT THE CANDIDATE'S ANSWER."
+    },
+    {
+      "id": "S18",
+      "paragraph": 10,
+      "part": 1,
+      "beat": "A job she may decline",
+      "function": "payoff",
+      "narration": "The corrected assessment supports an offer, subject to an ordinary paid trial. Laila asks her original question about pay. Martin answers it aloud. Then they discuss where she would work. A quiet room for concentrated tasks, shared meetings by agreement, and muted calls for preparation are feasible.",
+      "purpose": "The offer includes pay and feasible working conditions.",
+      "image": "Medium desk still of Laila in blue knit reading a paid-trial offer beside the original salary question and a quiet-room plan. Martin grey-waistcoat figure is visible on an ordinary call screen. Soft daylight makes the terms specific without inventing wage figures.",
+      "edit": "Cut on \"The corrected assessment supports an offer, subject...\"; Reveal the pay response after her question; then crop toward the written workspace terms.",
+      "overlay": "PAID TRIAL; PAY ANSWERED; QUIET ROOM; AGREED MEETINGS; MUTED PREPARATION."
+    },
+    {
+      "id": "S19",
+      "paragraph": 10,
+      "part": 2,
+      "beat": "A job she may decline",
+      "function": "payoff",
+      "narration": "A promise that nobody will ever overhear her is not. Laila accepts the trial with those limits written down. The useful outcome is neither perfect honesty nor perfect privacy. It is an assessment she can recognize as her own work.",
+      "purpose": "She accepts bounded conditions, not perfect privacy.",
+      "image": "Close overhead still of the paid-trial agreement signed beside an explicit limitations field, Laila blue cuff holding her copy. A muted-call device and shared-meeting plan sit at the edge. Clear office light keeps practical safeguards and limits equally readable.",
+      "edit": "Cut on \"A promise that nobody will ever overhear...\"; Hold limits before acceptance; avoid an always-private shield animation.",
+      "overlay": "NO GUARANTEE NOBODY WILL OVERHEAR; TRIAL ACCEPTED."
+    },
+    {
+      "id": "S20",
+      "paragraph": 11,
+      "part": 1,
+      "beat": "The important column",
+      "function": "close",
+      "narration": "The first transcript has more words than any interview Martin has conducted. The corrected copy has more spaces. One for thinking. One for asking what a sentence meant. One for an answer that a person has actually chosen.",
+      "purpose": "The corrected record leaves room for thinking.",
+      "image": "Matched opening overhead transcript composition, now with annotated preparation lines and a fuller chosen-answer field beside the same route work sample. Laila blue cuff rests nearby. Cool window light keeps both the abundant original words and deliberately spaced assessment readable.",
+      "edit": "Cut on \"The first transcript has more words than...\"; Match the opening crop; widen to include the corrected answer space.",
+      "overlay": "THINK / CLARIFY / OFFER AN ANSWER."
+    },
+    {
+      "id": "S21",
+      "paragraph": 11,
+      "part": 2,
+      "beat": "The important column",
+      "function": "close",
+      "narration": "The Archive keeps both versions beside the same work sample. Knowing more about someone's mind had not spared either of them the work of listening. What boundary would you ask for before entering that interview room?",
+      "purpose": "Listening still requires a fair distinction.",
+      "image": "Final overhead still of original and corrected transcripts beside the completed scheduling work sample, blue and grey sleeves at separate outer edges. Soft office daylight focuses on the offered-answer column. Leave clear lower-frame space for the single closing question.",
+      "edit": "Cut on \"The Archive keeps both versions beside the...\"; End on chosen answer and work sample; keep intrusive fragment subordinate beneath its correction.",
+      "overlay": "What boundary would you ask for before the interview?"
+    }
+  ],
+  "best_excerpt": {
+    "start": "S16",
+    "end": "S19",
+    "reason": "The contiguous corrected-record and trial-offer passage resolves the hiring problem while retaining realistic privacy limits."
+  },
+  "hook_formula": "The Reveal / an evidence contradiction: a thought looks like an answer before any answer is offered; editorial classification only."
+}

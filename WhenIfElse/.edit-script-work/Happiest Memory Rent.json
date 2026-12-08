@@ -1,0 +1,314 @@
+{
+  "folder": "Happiest Memory Rent",
+  "title": "She Paid Rent With Her Happiest Memory",
+  "number": 1,
+  "world": "MEMORY",
+  "source_sha256": "89dc49534f9597616806d8db6ead808839f63a6035cd64f68e5443101131883b",
+  "source_words": 995,
+  "premise": "A rent receipt lists Tess's first word as Lena's payment. Faced with a shortfall, Lena must decide which experience she can live without; the paid receipt eventually becomes a record of a choice rather than a way to recover what she sold.",
+  "continuity": [
+    "Lena wears a rust knitted cardigan. Iona wears charcoal knit at Vale Exchange. Tess is a school-age child mannequin with age-appropriate proportions; show hands and posture rather than adult anatomy at smaller scale.",
+    "Recurring objects: yellow cup, small laundry basket, sewing machine, photograph envelope and refrigerator receipt. The receipt always names Tess, first word, kitchen and retains Please leave the description unchanged.",
+    "Only one bounded first-word experience transfers. Facts, photographs, skills, affection, later memories and Tess herself remain; no experiential sample, hidden copy or automatic refund.",
+    "Any basket-and-cup vignette illustrates an account rather than objective playback. The new basket evening does not restore the sold moment. Buyer still holds the memory at the ending."
+  ],
+  "editorial_notes": [
+    "Open on the actual receipt detail and return to that exact framing, gradually widening to the home it helped preserve.",
+    "Show alternatives and the unsigned first visit before commitment. The decision is difficult because the work tool and the experience each have value.",
+    "Make the emotional reveal Lena honest distinction between knowing the story and remembering being there. End with a genuinely new basket moment, without a recovery effect."
+  ],
+  "priorities": [
+    {
+      "scene": "S01",
+      "role": "Opening hook",
+      "reason": "A daughter first word listed as rent payment gives the impossible rule a familiar cost."
+    },
+    {
+      "scene": "S13",
+      "role": "Shareable reveal",
+      "reason": "Lena asks to keep the precise receipt wording because the ordinary record will outlast access to the event."
+    },
+    {
+      "scene": "S17",
+      "role": "Central dilemma",
+      "reason": "Tess asks if she was sold; the person-versus-experience distinction becomes emotionally necessary."
+    },
+    {
+      "scene": "S19",
+      "role": "Emotional payoff",
+      "reason": "A new awkward basket evening shows ongoing life without undoing the sacrifice."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "paragraph": 1,
+      "part": 1,
+      "beat": "The impossible payment",
+      "function": "hook",
+      "narration": "What would you lose to keep your home? Lena sold her daughter's first word, but the receipt stayed on the refrigerator. The balance is zero. Under payment received: Tess, first word, kitchen. Below it is Lena's instruction: Please leave the description unchanged.",
+      "purpose": "The receipt names an impossible rent payment.",
+      "image": "Macro refrigerator still of a rent receipt pinned beside a child school drawing, Lena rust-cardigan cuff holding its lower corner. A yellow cup sits on the kitchen counter below. Window light makes the payment row and unchanged-description instruction the sharp focal plane.",
+      "edit": "Cut on \"What would you lose to keep your...\"; Begin on the payment detail; widen only enough to establish the home.",
+      "overlay": "A fictional case from The Else Archive. BALANCE 0; Tess, first word, kitchen; Please leave the description unchanged."
+    },
+    {
+      "id": "S02",
+      "paragraph": 2,
+      "part": 1,
+      "beat": "What moves",
+      "function": "rule / turn",
+      "narration": "In this world, a person can transfer a memory to somebody else. The experience moves; it does not make a copy. Sell a particular afternoon and you can still know where you went. You can keep the photograph.",
+      "purpose": "Transfer moves one experience without copying.",
+      "image": "Fixed overhead explanatory still: one event card lies between two plain person markers, while a photograph and several separate memory cards remain beside the donor. A lamp makes paper edges tactile against dark wood. No glowing brain or copied event appears.",
+      "edit": "Cut on \"In this world, a person can transfer...\"; Use one editable transfer arrow with the rule sentence; retain all other cards in place.",
+      "overlay": "ONE EXPERIENCE; NO COPY. FACTS AND PHOTOGRAPHS REMAIN."
+    },
+    {
+      "id": "S03",
+      "paragraph": 2,
+      "part": 2,
+      "beat": "What moves",
+      "function": "rule / turn",
+      "narration": "You cannot step back inside that afternoon in your mind. Other afternoons remain yours. Skills remain yours. Lena would still know her daughter. The offer concerned a single moment when Tess was small enough to sit inside the laundry basket, and called her Mama for the first time.",
+      "purpose": "The item is one first-word moment.",
+      "image": "Single object vignette of a small laundry basket and yellow cup on a kitchen floor, Lena rust-cardigan sleeve at the frame edge. Soft morning window light highlights the cup handle and basket weave. No replay screen or reconstructed spoken child face appears.",
+      "edit": "Cut on \"You cannot step back inside that afternoon...\"; Hold the bounded objects; clarify this is an illustration of the described event.",
+      "overlay": "ILLUSTRATION OF THE DESCRIBED EVENT."
+    },
+    {
+      "id": "S04",
+      "paragraph": 3,
+      "part": 1,
+      "beat": "The shortage",
+      "function": "person / objective",
+      "narration": "Lena was short of the rent after the workshop cut her shifts. Work had resumed, but the next payment would arrive after the due date. She had already asked the landlord for time. He offered a short extension; the wages would still arrive later.",
+      "purpose": "Income timing creates the shortage.",
+      "image": "Overhead kitchen table still of a pay calendar, rent due notice and short-extension message beside Lena rust sleeves. A sewing machine stands in depth. Warm household light focuses on the gap between due date and expected wages without inventing sums.",
+      "edit": "Cut on \"Lena was short of the rent after...\"; Move the crop between the two dates; stop on the remaining gap.",
+      "overlay": "RENT DUE / WAGES LATER."
+    },
+    {
+      "id": "S05",
+      "paragraph": 3,
+      "part": 2,
+      "beat": "The shortage",
+      "function": "person / objective",
+      "narration": "Her sister could lend part of the difference. Selling the old sewing machine would cover another part, but that machine also brought in repair work. None of these choices was impossible. Each left a different hole. Moving meant a deposit she did not have.",
+      "purpose": "Available alternatives each have a cost.",
+      "image": "Medium table-level still of Lena in rust beside a sister loan note, sewing machine and moving-deposit sheet. The yellow cup sits nearest her hand. Window light keeps the useful machine materially convincing and the alternatives equally visible.",
+      "edit": "Cut on \"Her sister could lend part of the...\"; Hold all three alternatives before cropping to the work tool.",
+      "overlay": "PARTIAL LOAN / SELL WORK TOOL / MOVING DEPOSIT."
+    },
+    {
+      "id": "S06",
+      "paragraph": 4,
+      "part": 1,
+      "beat": "The offers",
+      "function": "first discovery",
+      "narration": "Vale Exchange stood between a repair shop and a bakery. Its window offered payment for recollections that belonged to somebody else. Iona, the clerk, did not experience a sample. Lena supplied descriptions: a train journey, an afternoon swimming, the first word. The train offer was small.",
+      "purpose": "Vale values descriptions rather than previews.",
+      "image": "Medium-wide Vale Exchange still: charcoal-knit Iona stands behind a wood counter, rust-cardigan Lena opposite with three offer slips. A bakery window is visible beyond the shop entrance. Cool daylight and a desk lamp focus on the ordinary paperwork.",
+      "edit": "Cut on \"Vale Exchange stood between a repair shop...\"; Cut to counter descriptions; keep all memory-preview imagery absent.",
+      "overlay": "TRAIN JOURNEY / SWIMMING / FIRST WORD. DESCRIPTIONS ONLY."
+    },
+    {
+      "id": "S07",
+      "paragraph": 4,
+      "part": 2,
+      "beat": "The offers",
+      "function": "first discovery",
+      "narration": "There were many pleasant journeys for sale. The first word attracted a buyer who wanted the experience of being recognized by a child. That buyer's reason was recorded as a preference, not a right to Lena's life. Lena could refuse every offer and leave.",
+      "purpose": "A buyer preference creates the larger offer.",
+      "image": "Close overhead counter view of three valuation slips, the first-word description nearer Lena rust cuff and the train slip farther away. Iona charcoal sleeve remains withdrawn. Task-lamp light makes the offers readable while the shop exit stays soft in depth.",
+      "edit": "Cut on \"There were many pleasant journeys for sale....\"; Crop toward the first-word offer only as the buyer preference is stated.",
+      "overlay": "BUYER PREFERENCE; OFFER MAY BE REFUSED."
+    },
+    {
+      "id": "S08",
+      "paragraph": 5,
+      "part": 1,
+      "beat": "The boundary",
+      "function": "widening consequence",
+      "narration": "The first-word offer would cover the remaining rent. Lena called it her happiest memory, then asked whether she would lose the whole day. Iona drew a line around the agreed event: the basket, the cup, the word, Lena's immediate response. Breakfast afterward was separate.",
+      "purpose": "They define exactly what would leave.",
+      "image": "Overhead still of a scope form beside physical basket-and-cup icon cards, with the breakfast card deliberately outside an event bracket. Lena rust and Iona charcoal sleeves frame the paper. Neutral desk light isolates the unsigned boundary field.",
+      "edit": "Cut on \"The first-word offer would cover the remaining...\"; Build the editable event bracket in narration order; leave breakfast outside it.",
+      "overlay": "BASKET; CUP; FIRST WORD; IMMEDIATE RESPONSE."
+    },
+    {
+      "id": "S09",
+      "paragraph": 5,
+      "part": 2,
+      "beat": "The boundary",
+      "function": "widening consequence",
+      "narration": "So was every later time Tess called for her. The form described those boundaries before anything moved. It also warned that a buyer might keep the experience indefinitely. A later return required the buyer's agreement. Earning the money again would not require them to sell it back.",
+      "purpose": "Later calls stay; return requires agreement.",
+      "image": "Fixed close view of the scope form and separate later-memory cards on the counter, Lena rust cuff beside a return-condition strip. The yellow-cup event is one bounded card, distinct from every later occasion. Cool window light keeps the condition sharp.",
+      "edit": "Cut on \"So was every later time Tess called...\"; Keep retained events visible as the return condition is added.",
+      "overlay": "RETURN REQUIRES HOLDER CONSENT."
+    },
+    {
+      "id": "S10",
+      "paragraph": 6,
+      "part": 1,
+      "beat": "The preparation",
+      "function": "choice preparation",
+      "narration": "Lena went home without signing. She wrote down what happened. Tess had been reaching for the yellow cup. Lena had thought the word was meant for somebody behind her. She had turned, although nobody else was there. Writing preserved an account.",
+      "purpose": "Before signing she preserves an account.",
+      "image": "Overhead home-table still of Lena rust sleeves writing beside the yellow cup, small basket and open photograph envelope. The unsigned offer lies farther from her hand. Warm lamp light focuses on ordinary handwritten paper, not a memory-storage device.",
+      "edit": "Cut on \"Lena went home without signing. She wrote...\"; Hold the unsigned offer behind the written account; cut at the new paragraph.",
+      "overlay": "WRITTEN ACCOUNT — BEFORE TRANSFER."
+    },
+    {
+      "id": "S11",
+      "paragraph": 6,
+      "part": 2,
+      "beat": "The preparation",
+      "function": "choice preparation",
+      "narration": "It could not preserve the feeling of being the person who heard it. Lena knew that distinction in advance. She read the page once, folded it, and put it with the family photographs. Then she compared the offer with the sewing machine again. One could help pay next month's rent.",
+      "purpose": "The written account cannot preserve first-person feeling.",
+      "image": "Medium still of Lena in rust holding a folded note beside the photograph envelope, sewing machine occupying the opposite side of the table. A yellow cup catches a warm lamp reflection. Focus separates the useful work tool from the factual account.",
+      "edit": "Cut on \"It could not preserve the feeling of...\"; Move the crop from folded paper to sewing machine; end between the alternatives.",
+      "overlay": "FACTUAL ACCOUNT / WORK TOOL."
+    },
+    {
+      "id": "S12",
+      "paragraph": 7,
+      "part": 1,
+      "beat": "The signature",
+      "function": "decision",
+      "narration": "The following morning, she chose the memory. Iona read the boundaries back. Lena corrected the cup's color on the draft, then signed. The experience moved into the exchange's locked custody until delivery to its buyer. No copy remained behind the counter.",
+      "purpose": "A precise signature precedes transfer.",
+      "image": "Macro counter view of Lena rust cuff beside a corrected yellow-cup description and signed scope form; Iona charcoal sleeve rests beyond the paperwork. A sealed custody tile sits at the edge. Desk-lamp light makes the correction and signature sharp.",
+      "edit": "Cut on \"The following morning, she chose the memory....\"; Show the correction before the single transfer indicator; never duplicate the event card.",
+      "overlay": "YELLOW CUP; AGREED EVENT BOUNDARY; LOCKED CUSTODY."
+    },
+    {
+      "id": "S13",
+      "paragraph": 7,
+      "part": 2,
+      "beat": "The signature",
+      "function": "decision",
+      "narration": "Vale paid the agreed amount into Lena's rent account and printed the receipt. The event description had been shortened to childhood memory. Lena asked for the longer version. If she could no longer remember the moment, she wanted the record to say exactly which moment had kept them here.",
+      "purpose": "She asks the receipt to name the lost moment.",
+      "image": "Close overhead Vale counter still of a receipt with a broad description crossed once and a longer replacement field beneath. Lena rust sleeve indicates the detail; Iona charcoal sleeve holds a pen clear of the text. Warm task light emphasizes the requested wording.",
+      "edit": "Cut on \"Vale paid the agreed amount into Lena's...\"; Reveal shortened description, then typeset the precise replacement as requested.",
+      "overlay": "Tess, first word, kitchen. Please leave the description unchanged."
+    },
+    {
+      "id": "S14",
+      "paragraph": 8,
+      "part": 1,
+      "beat": "The familiar story",
+      "function": "consequence",
+      "narration": "That evening, Tess found the old yellow cup. She was older now and liked stories about the person she had been before she could remember being anyone. Tell me the basket story, she said. Lena knew the answer. She had written it yesterday.",
+      "purpose": "Tess requests the familiar story.",
+      "image": "Eye-level kitchen-table still of school-age Tess hands holding the old yellow cup opposite Lena rust-cardigan hands beside the photograph envelope. A basket rests under a cupboard. Warm evening lamp light concentrates attention on cup, note and the space between them.",
+      "edit": "Cut on \"That evening, Tess found the old yellow...\"; Cut to the cup before the request; hold both generations hands without face acting.",
+      "overlay": "None."
+    },
+    {
+      "id": "S15",
+      "paragraph": 8,
+      "part": 2,
+      "beat": "The familiar story",
+      "function": "consequence",
+      "narration": "She could describe turning toward an empty doorway. But there was no remembered kitchen behind the words. She reached for the folded page, then stopped pretending she had only forgotten a detail. I sold that memory, she told Tess. I still know the story. I cannot remember being there.",
+      "purpose": "Knowing the story differs from remembering being there.",
+      "image": "Tight table-level still of Lena's rust cuff and glossy hand resting beside the folded note, with Tess's smaller hands near the cup. The receipt is visible in the background. Soft lamplight sharply defines the factual paper rather than an imagined flashback.",
+      "edit": "Cut on \"She could describe turning toward an empty...\"; Keep the present table visible through the admission; no recovered-kitchen dissolve.",
+      "overlay": "I still know the story. I cannot remember being there."
+    },
+    {
+      "id": "S16",
+      "paragraph": 9,
+      "part": 1,
+      "beat": "What Tess asks",
+      "function": "relationship turn",
+      "narration": "Tess asked whether saying Mama again would bring it back. It would not. Another person could describe the event, too, if anyone else had witnessed it. A recording could show it. Neither could return Lena's first-person memory.",
+      "purpose": "Repetition cannot return the first-person event.",
+      "image": "Single overhead still of the yellow cup, Lena factual note and a simple event card marked as held elsewhere. Tess child-sized hands rest beside the cup, Lena rust cuffs opposite. Warm light leaves no mystical reflection or returning-image effect.",
+      "edit": "Cut on \"Tess asked whether saying Mama again would...\"; Use a static diagram insert; keep the event card with its holder.",
+      "overlay": "NEW WORDS ≠ RETURNED EXPERIENCE."
+    },
+    {
+      "id": "S17",
+      "paragraph": 9,
+      "part": 2,
+      "beat": "What Tess asks",
+      "function": "relationship turn",
+      "narration": "Tess looked at the receipt and asked whether she had been sold. Lena said no. Her daughter belonged to herself. An experience from Lena's life had moved to someone else. The distinction mattered to the contract. Saying it aloud mattered more to the small person sitting across the table.",
+      "purpose": "Tess herself was never part of the sale.",
+      "image": "Medium kitchen-table still with Lena rust-cardigan open hand near Tess smaller hand, the receipt and yellow cup placed to one side. Each figure has their own clear personal space. Warm practical light gives the people priority over the transfer paperwork.",
+      "edit": "Cut on \"Tess looked at the receipt and asked...\"; Hold the open hand and separate event prop as the distinction is spoken.",
+      "overlay": "PERSON ≠ TRANSFERRED EXPERIENCE."
+    },
+    {
+      "id": "S18",
+      "paragraph": 10,
+      "part": 1,
+      "beat": "Another evening",
+      "function": "earned relief",
+      "narration": "They read Lena's note together. Tess objected to the description of her basket: it sounded much too small. Lena fetched it from the cupboard. It was too small now. Tess tried putting one foot inside and had to hold the table.",
+      "purpose": "The old basket reveals how much she has grown.",
+      "image": "Low fixed kitchen view of school-age Tess testing one foot inside the same small laundry basket while steadying a hand on the table. Lena rust sleeve rests nearby, ready to help. Warm household light reveals basket scale and plausible balance.",
+      "edit": "Cut on \"They read Lena's note together. Tess objected...\"; Keep the supporting hand and basket visible; no shrinking or age-transformation transition.",
+      "overlay": "None."
+    },
+    {
+      "id": "S19",
+      "paragraph": 10,
+      "part": 2,
+      "beat": "Another evening",
+      "function": "earned relief",
+      "narration": "Lena laughed, then asked her to step out before the handle broke. This evening would not replace the sold one. It had its own cup, its own awkward movement, its own reason for laughing. Lena would remember it without needing to pretend that something had been restored.",
+      "purpose": "This evening becomes its own memory.",
+      "image": "Medium kitchen still of Tess stepping safely out of the basket as Lena rust-cardigan shoulders relax, yellow cup on the table in foreground. The old written account remains folded nearby. Warm lamplight carries relief through hands and posture without a restored-memory glow.",
+      "edit": "Cut on \"Lena laughed, then asked her to step...\"; Widen from basket to present-day table; hold the new ordinary moment.",
+      "overlay": "A NEW EVENING — NOT A REPLACEMENT."
+    },
+    {
+      "id": "S20",
+      "paragraph": 11,
+      "part": 1,
+      "beat": "The paid receipt",
+      "function": "payoff / artifact return",
+      "narration": "That is why the receipt stayed on the refrigerator. It did not contain a hidden route back to the first word. It named what Lena had paid, and the home that payment had kept open. She left the account of the old moment in the photograph envelope.",
+      "purpose": "The receipt records a cost and a home.",
+      "image": "Matched opening refrigerator close-up of the unchanged receipt, now with Lena rust sleeve closing the photograph envelope below. The yellow cup and school drawing remain fixed. Window light focuses on the exact payment description and surrounding lived-in kitchen.",
+      "edit": "Cut on \"That is why the receipt stayed on...\"; Match the opening receipt crop before widening to the retained home.",
+      "overlay": "Tess, first word, kitchen."
+    },
+    {
+      "id": "S21",
+      "paragraph": 11,
+      "part": 2,
+      "beat": "The paid receipt",
+      "function": "payoff / artifact return",
+      "narration": "The receipt belonged beside the shopping list and Tess's school drawing, among things still happening. When the workshop wages arrived, she paid the next rent with money. She kept the sewing machine. The buyer kept the memory. The story did not make those costs disappear.",
+      "purpose": "Later wages do not erase the original price.",
+      "image": "Wide kitchen still: the receipt hangs beside a shopping list and school drawing; Lena rust-cardigan figure sits near the sewing machine with an ordinary next-rent payment note. The yellow cup stays on the counter. Clear daylight supports ongoing life rather than a financial miracle.",
+      "edit": "Cut on \"The receipt belonged beside the shopping list...\"; Widen to machine and next-rent note only as each outcome is narrated.",
+      "overlay": "NEXT RENT: MONEY. BUYER RETAINS THE MEMORY."
+    },
+    {
+      "id": "S22",
+      "paragraph": 12,
+      "part": 1,
+      "beat": "One question",
+      "function": "close",
+      "narration": "Lena had once called that moment her happiest. She could still tell you why. On the refrigerator, a child's first word now described something more than a beginning: it described a difficult decision to preserve room for what came next. If the choice were yours, which would you protect: the memory, or the place where you could make another?",
+      "purpose": "The choice protected room for what comes next.",
+      "image": "Final fixed kitchen still with yellow cup beneath the exact receipt and school drawing, small laundry basket by the cupboard and sewing machine in depth. Warm window light keeps the home readable. Leave modest lower-frame space for the viewer question.",
+      "edit": "Cut on \"Lena had once called that moment her...\"; Hold the resolved home image beneath the question; avoid a new recovery tease.",
+      "overlay": "The memory, or the place where you could make another?"
+    }
+  ],
+  "best_excerpt": {
+    "start": "S14",
+    "end": "S19",
+    "reason": "This contiguous family exchange includes the honest explanation, Tess concern and a new memory; it offers a complete emotional turn instead of a disconnected shock line."
+  },
+  "hook_formula": "The Question / The Impossible Claim: a familiar housing need paid with one intimate event; editorial classification only."
+}

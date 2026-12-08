@@ -1,0 +1,303 @@
+{
+  "folder": "Truthful Alibi",
+  "title": "He Couldn't Lie. His Alibi Still Fooled Everyone.",
+  "number": 4,
+  "world": "TRUTH",
+  "source_sha256": "05748e06ba5c81d834c39b44e8bfebecb259913b3aad890de214b8ae94a4c205",
+  "source_words": 984,
+  "premise": "An investigator's truthful interview transcript appears to clear a treasurer until its questions are placed beside a meeting-room door log.",
+  "continuity": [
+    "Lea: glossy faceless adult mannequin in navy jacket. Owen: distinct adult in brown overshirt. Caretaker can be represented by neutral gray sleeves and a notebook. Keep the blue repair-fund tin identical.",
+    "Door reader covers the MEETING ROOM doorway, not the building exit. Log: 20:00 IN, 20:05 OUT, 20:12 IN. Bell: 20:15. Never assign an exact minute to moving the tin.",
+    "Hall geography: meeting room opens to a corridor containing office and service cupboard; exterior door lies farther along. The tin stays inside the building.",
+    "No one can knowingly assert a falsehood, but silence, selected truths and sincere mistakes remain. No magical truth detector, forced confession or device that certifies intention.",
+    "Bell is a faulty kitchen sensor, not a theft alarm. The money is intact when found behind folded tablecloths. All evidence and local interview practices are fictional."
+  ],
+  "editorial_notes": [
+    "Keep the three badge events beside the opening transcript. The viewer should be able to notice the seven-minute gap before Lea does.",
+    "Differentiate time of discovery from time of theft in every overlay. The caretaker corrects interpretation of an existing statement, rather than producing a late surprise clue.",
+    "Label the corridor route as a possibility until recovery and the voluntary admission corroborate it. Keep the original mistaken form attached at the end."
+  ],
+  "priorities": [
+    {
+      "scene": "S01",
+      "role": "Opening hook",
+      "reason": "An unbreakably truthful yes sits beside an unexplained absence."
+    },
+    {
+      "scene": "S11",
+      "role": "Shareable reveal",
+      "reason": "The theft-time label collapses into an unknown when the original statement is read accurately."
+    },
+    {
+      "scene": "S18",
+      "role": "Puzzle payoff",
+      "reason": "The same true answers fit hiding the tin inside the building."
+    },
+    {
+      "scene": "S20",
+      "role": "Closing image",
+      "reason": "The unchanged yes becomes smaller when its question and missing interval are visible."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "paragraph": 1,
+      "part": 1,
+      "beat": "The truthful answer",
+      "function": "hook",
+      "narration": "If you knew a witness couldn't lie, which question would you stop asking? That gap let Owen leave the interview unchallenged. Nobody here can knowingly lie. Silence, sincere errors and selective answers remain possible. This transcript shows how one true moment came to stand for an entire evening.",
+      "purpose": "Pose the fair puzzle.",
+      "image": "Macro interview transcript under a desk lamp, with the meeting-room badge log already visible alongside. Lea's navy cuff rests at the edge; focus on the precise question and its single-word answer.",
+      "edit": "Open on YES, then widen to its question and the visible log at 'entire evening'. Keep the crucial question fully legible.",
+      "overlay": "WERE YOU IN THE MEETING WHEN THE BELL RANG? YES. Opening label: A fictional case from The Else Archive."
+    },
+    {
+      "id": "S02",
+      "paragraph": 2,
+      "part": 1,
+      "beat": "The missing tin",
+      "function": "turn",
+      "narration": "The case begins at a neighborhood hall. Volunteers have collected a cash repair fund in a blue tin. During the evening meeting, a faulty kitchen sensor rings the evacuation bell. Once everyone returns, the hall's caretaker checks the office and finds the tin gone.",
+      "purpose": "Ground the missing object.",
+      "image": "Wide office doorway view in the neighborhood hall: caretaker's gray sleeve rests beside an empty desk position where the blue tin belongs. Meeting-room corridor in background; neutral overhead hall lighting.",
+      "edit": "Cut on 'neighborhood hall'; show a separate earlier tin insert, then this discovered absence. Keep the kitchen bell distinct from the missing-object imagery.",
+      "overlay": "REPAIR FUND; DISCOVERED MISSING AFTER THE BELL."
+    },
+    {
+      "id": "S03",
+      "paragraph": 2,
+      "part": 2,
+      "beat": "The missing tin",
+      "function": "turn",
+      "narration": "The meeting minutes record the bell at eight fifteen. On the interview form, someone copies that time into a box headed time of theft. Lea does not cross it out. That is the first error, before Owen says anything.",
+      "purpose": "Plant the first error.",
+      "image": "Overhead form and meeting minutes on Lea's desk. Her navy cuff is beside a pencil; the minutes' bell entry and copied theft-time box are both visible under a warm desk lamp.",
+      "edit": "Match the number from the minutes into the form on 'copies'; annotate the unsupported label as an editorial question, not a supernatural alert.",
+      "overlay": "BELL: 20:15; TIME OF THEFT: 20:15 [unsupported entry]."
+    },
+    {
+      "id": "S04",
+      "paragraph": 3,
+      "part": 1,
+      "beat": "What the room remembers",
+      "function": "evidence",
+      "narration": "Owen is the volunteer treasurer. He has office access, and he attended the meeting. The room's door reader records people entering and leaving because the hall charges groups by use. It is an ordinary imperfect record of badge movements, not a machine that knows anyone's intentions. Owen's lines are simple: entered at eight, left at eight oh five, returned at eight twelve. The bell rang three minutes later.",
+      "purpose": "Expose the interval.",
+      "image": "Close frontal documentary card on charcoal with three meeting-room badge entries and a separate bell row; pale white type and one restrained red bracket. No human or device display required.",
+      "edit": "Reveal entries in narrated order; finish with the gap bracket, keeping the bell outside the three log entries.",
+      "overlay": "MEETING ROOM: 20:00 IN / 20:05 OUT / 20:12 IN; BELL 20:15."
+    },
+    {
+      "id": "S05",
+      "paragraph": 3,
+      "part": 2,
+      "beat": "What the room remembers",
+      "function": "evidence",
+      "narration": "Keep that small list beside the transcript. Lea had both in front of her. The log is useful within its limits. Someone might hold a door for another person. A badge could be carried through by somebody else. Here, witnesses confirm Owen used his own badge on returning. Lea marks that distinction instead of treating a device as a second kind of person who cannot lie.",
+      "purpose": "Define what the log supports.",
+      "image": "Oblique interview-desk insert of the badge log beside a witness note confirming Owen's return. Lea's navy sleeve and pencil are visible; clear lamp light separates raw events from witness corroboration.",
+      "edit": "Hold the log through its limitations; add the witness confirmation only when it is narrated. Do not turn the badge into an infallible truth symbol.",
+      "overlay": "BADGE MOVEMENT ≠ INTENTION; OWN BADGE USED ON RETURN — WITNESS CONFIRMED."
+    },
+    {
+      "id": "S06",
+      "paragraph": 4,
+      "part": 1,
+      "beat": "The interview",
+      "function": "discovery",
+      "narration": "She asks whether Owen was in the meeting when the bell rang. Yes. Did anyone see him there? The chair and the person beside him. Did he take any of the repair money out of the building that evening? No.",
+      "purpose": "Keep the true answers exact.",
+      "image": "Medium two-shot across an ordinary interview desk: Lea in navy sits left, Owen in brown right, transcript between them. Neutral office window light; both hands remain relaxed and the exit is unobstructed.",
+      "edit": "Cut on the first question; show each question/answer as editable text in order. Keep the temporal condition attached to the first question.",
+      "overlay": "IN MEETING WHEN BELL RANG? YES. WITNESSES? CHAIR AND PERSON BESIDE HIM. TOOK REPAIR MONEY OUT OF BUILDING? NO."
+    },
+    {
+      "id": "S07",
+      "paragraph": 4,
+      "part": 2,
+      "beat": "The interview",
+      "function": "discovery",
+      "narration": "Every answer is true. The chair confirms the first one, and Lea draws a line through Owen's name on her working list. She knows his badge recorded an absence, but treats the witnesses as an answer to it. They have only confirmed his return.",
+      "purpose": "Show the premature closure.",
+      "image": "Macro of Lea's working list with Owen's name crossed once, transcript and 20:12 return entry partly visible behind. Her navy cuff holds the page; lamp light concentrates attention on the crossed line.",
+      "edit": "Cut on 'Every answer is true'; reframe from witness confirmation to the crossed-out name on her mistaken conclusion.",
+      "overlay": "WITNESSES CONFIRM RETURN; EARLIER ABSENCE NOT EXPLAINED."
+    },
+    {
+      "id": "S08",
+      "paragraph": 5,
+      "part": 1,
+      "beat": "The wrong kind of confidence",
+      "function": "consequence",
+      "narration": "Truthfulness is genuinely useful here. Lea does not need to wonder whether Owen invented seeing the chair. But that answer cannot tell her where he stood earlier. The original form makes all the answers look equally complete: one question, one line, one space for yes or no.",
+      "purpose": "Distinguish sincerity from completeness.",
+      "image": "Overhead transcript with neat yes/no rows aligned beside a timeline strip. Each answer has a narrow editorial bracket at its actual scope; Lea's notebook lies beyond the strip under neutral desk lighting.",
+      "edit": "Reveal each narrow bracket as its limit is explained. Do not draw a continuous alibi band over the entire evening.",
+      "overlay": "TRUE ANSWER; LIMITED QUESTION."
+    },
+    {
+      "id": "S09",
+      "paragraph": 5,
+      "part": 2,
+      "beat": "The wrong kind of confidence",
+      "function": "consequence",
+      "narration": "There is nowhere to mark which minutes each answer covers. The certainty comes from the arrangement of the page as much as from the people reading it. An empty interval has acquired the appearance of an explanation.",
+      "purpose": "Make the missing field visible.",
+      "image": "Close overhead form insert showing tidy answer boxes and a blank margin beside the timeline. The 20:05–20:12 interval is sharply visible on a separate strip; ordinary paper texture, no magical stamp.",
+      "edit": "Cut on 'nowhere to mark'; widen from neat answer boxes to the unaccounted margin at 'empty interval'.",
+      "overlay": "20:05–20:12: NOT COVERED BY THESE ANSWERS."
+    },
+    {
+      "id": "S10",
+      "paragraph": 6,
+      "part": 1,
+      "beat": "An awkward correction",
+      "function": "turning_point",
+      "narration": "The hall's caretaker asks for the tin's description to post on a noticeboard. Lea gives her the form. The caretaker points at time of theft. She says she does not know when it disappeared. She only knows when she looked.",
+      "purpose": "Let an ordinary question reopen the case.",
+      "image": "Medium shared-desk view of caretaker's gray sleeve pointing to the theft-time heading while Lea in navy holds the original interview notes. Cool hall daylight; the noticeboard description request lies nearby.",
+      "edit": "Cut on the caretaker's request; hold the pointing hand at the heading while her distinction is narrated.",
+      "overlay": "I ONLY KNOW WHEN I LOOKED."
+    },
+    {
+      "id": "S11",
+      "paragraph": 6,
+      "part": 2,
+      "beat": "An awkward correction",
+      "function": "turning_point",
+      "narration": "Lea checks her notes. The caretaker has said exactly that from the beginning. Nothing new has been discovered about the world. A familiar sentence has finally been allowed its full meaning. Lea puts a question mark beside eight fifteen and reopens the door log.",
+      "purpose": "Correct the label, preserve the record.",
+      "image": "Macro original caretaker statement beside the interview form, with a question mark at 20:15 and a new discovery line. Lea's navy cuff frames the papers; warm desk lamp makes both versions readable.",
+      "edit": "Match the caretaker statement to the corrected form on 'from the beginning'; strike the unsupported time once rather than deleting it.",
+      "overlay": "THEFT TIME: UNKNOWN; DISCOVERY: AFTER 20:15."
+    },
+    {
+      "id": "S12",
+      "paragraph": 7,
+      "part": 1,
+      "beat": "The seven minutes",
+      "function": "reconstruction",
+      "narration": "Between eight oh five and eight twelve, Owen was outside the meeting room. That does not prove he took anything. It gives Lea a question she has not asked. The office lies along the same corridor. So does a service cupboard.",
+      "purpose": "Locate the unasked question.",
+      "image": "Fixed overhead hall cutaway showing meeting room, office and service cupboard along one corridor. A navy marker labels Lea's inquiry, while the exterior boundary remains distinct; neutral architectural diagram treatment.",
+      "edit": "Cut to the plan on 'Between'; reveal only the relevant rooms and interval. Keep the route unfilled until the hypothesis sentence.",
+      "overlay": "20:05–20:12; POSSIBILITY, NOT PROOF."
+    },
+    {
+      "id": "S13",
+      "paragraph": 7,
+      "part": 2,
+      "beat": "The seven minutes",
+      "function": "reconstruction",
+      "narration": "The front door is farther away. Owen could have moved the tin between those rooms without leaving the building, then returned before the bell. The explanation fits his answers and the badge log. It remains a possibility until something besides the shape of a sentence supports it.",
+      "purpose": "Test a route without asserting it happened.",
+      "image": "Same fixed overhead hall diagram with a dashed route from meeting room to office, cupboard and back. The exterior door lies beyond the route; thin white walls and restrained red dashed marks.",
+      "edit": "Trace the route in narrated order; stop before the building boundary. Keep the hypothetical label visible throughout.",
+      "overlay": "POSSIBLE ROUTE — ENTIRELY INSIDE BUILDING."
+    },
+    {
+      "id": "S14",
+      "paragraph": 8,
+      "part": 1,
+      "beat": "What the cupboard adds",
+      "function": "evidence",
+      "narration": "With the caretaker, Lea checks the hall's shared storage spaces under its ordinary access arrangements. Behind folded tablecloths in the service cupboard is the blue tin. The repair money is inside. The discovery answers where it went.",
+      "purpose": "Add physical corroboration.",
+      "image": "Close cupboard view from Lea's shoulder: folded tablecloths lifted to reveal the same blue tin, open enough to show intact bundled money. Navy cuff and caretaker's gray sleeve; ordinary corridor light.",
+      "edit": "Cut on 'Behind folded tablecloths'; show the recovery before the location label. Avoid an accusatory cut to Owen before his admission.",
+      "overlay": "RECOVERED: SERVICE CUPBOARD; MONEY INSIDE."
+    },
+    {
+      "id": "S15",
+      "paragraph": 8,
+      "part": 2,
+      "beat": "What the cupboard adds",
+      "function": "evidence",
+      "narration": "It does not, by itself, identify who put it there. Lea brings Owen back and asks him to account for the seven minutes. She explains that he may decline. The inability to lie has never given her the ability to make another person speak.",
+      "purpose": "Preserve the limit of the find.",
+      "image": "Medium interview-desk view with recovered blue tin foreground and Owen in brown seated beyond, Lea in navy opposite. The seven-minute question is on paper; exit remains visible in soft office daylight.",
+      "edit": "Hold tin and unanswered form together at 'does not ... identify'; cut to Owen only as the voluntary question is asked.",
+      "overlay": "WHO MOVED IT? NOT YET ESTABLISHED; MAY DECLINE TO ANSWER."
+    },
+    {
+      "id": "S16",
+      "paragraph": 9,
+      "part": 1,
+      "beat": "An answer to the actual question",
+      "function": "decision",
+      "narration": "Owen chooses to answer. He moved the tin. The committee had delayed reimbursing volunteers, and he wanted the missing fund to force a reckoning. He had planned to return it after someone noticed. His motive explains his choice without authorizing it. Other volunteers spent the evening searching and suspecting one another. Owen had relied on their knowing he could not lie. Lea had relied on it too.",
+      "purpose": "Give the actual answer.",
+      "image": "Close oblique transcript insert recording Owen's admission, brown cuff beside the paper and blue tin behind. A reimbursement ledger sits separately, softly lit by the same desk lamp.",
+      "edit": "Reveal admission at 'He moved the tin'; bring the ledger into the crop at his motive. Keep motive separate from authorization.",
+      "overlay": "I MOVED THE TIN TO THE SERVICE CUPBOARD."
+    },
+    {
+      "id": "S17",
+      "paragraph": 9,
+      "part": 2,
+      "beat": "An answer to the actual question",
+      "function": "decision",
+      "narration": "When he said he took no money out of the building, both knew a listener might hear a broader denial. Asked why he did not simply challenge the delayed payments in the meeting, Owen says he expected another postponement. The caretaker produces a reimbursement request that was already awaiting approval. His act interrupted a process that had problems; it did not establish that concealing the fund was the only way to change it.",
+      "purpose": "Show a costly choice, not inevitability.",
+      "image": "Overhead desk view of pending reimbursement request, disrupted search notes and Owen's admitted route. Caretaker's gray sleeve touches the existing request; neutral light keeps all documents equally readable.",
+      "edit": "Cut on the broader denial; reframe to the already-pending request when produced. Do not erase the genuine payment dispute.",
+      "overlay": "REIMBURSEMENT REQUEST: AWAITING APPROVAL; MOTIVE ≠ JUSTIFICATION."
+    },
+    {
+      "id": "S18",
+      "paragraph": 10,
+      "part": 1,
+      "beat": "The corrected exhibit",
+      "function": "payoff",
+      "narration": "Here is the complete alibi. At eight fifteen, Owen was in the meeting. Earlier, he had hidden the fund inside the same building. Nobody had asked a question covering that earlier action. No lie was necessary.",
+      "purpose": "Resolve the full alibi.",
+      "image": "Fixed documentary timeline: meeting-room exit, shaded seven-minute interval containing the tin movement, return and bell. Blue tin icon sits inside the interval; charcoal background and crisp white labels.",
+      "edit": "Rebuild the whole timeline with the admission now attached. Stop the movement marker within the interval rather than assigning a fictional exact minute.",
+      "overlay": "20:05 OUT; MOVE TIN [WITHIN INTERVAL]; 20:12 IN; 20:15 BELL."
+    },
+    {
+      "id": "S19",
+      "paragraph": 10,
+      "part": 2,
+      "beat": "The corrected exhibit",
+      "function": "payoff",
+      "narration": "The hall recovered its money and dealt separately with Owen's conduct and the unpaid claims. Lea attached the original questions to her final account, including the incorrect time she had accepted. Rewriting only the answers would have made the record neater and the lesson impossible to see.",
+      "purpose": "Keep accountability in the exhibit.",
+      "image": "Overhead completed file with original mistaken interview form attached visibly, corrected timeline and separate reimbursement page. Lea's navy sleeve rests outside the paper; warm lamp shows the original crossed entry.",
+      "edit": "Cut on 'dealt separately'; reveal two distinct follow-up pages, then end on Lea's retained original questions.",
+      "overlay": "CONDUCT REVIEW; UNPAID CLAIMS; ORIGINAL QUESTIONS RETAINED."
+    },
+    {
+      "id": "S20",
+      "paragraph": 11,
+      "part": 1,
+      "beat": "The margin",
+      "function": "close",
+      "narration": "The Archive keeps the transcript with its untidy margin. The true word yes has not changed. The question above it has become much smaller. Lea's revised form includes a place for what remains unknown, and a line asking which part of the timeline each answer actually supports.",
+      "purpose": "Change the meaning of yes.",
+      "image": "Return to opening macro angle on YES and the same full question, now with the corrected unknown interval visible in the margin. The original badge log remains alongside under the same lamp.",
+      "edit": "Match S01 precisely; widen to the question's small time scope at 'much smaller'. End on the new unknown field.",
+      "overlay": "WHICH INTERVAL DOES THIS ANSWER SUPPORT? WHAT REMAINS UNKNOWN?"
+    },
+    {
+      "id": "S21",
+      "paragraph": 11,
+      "part": 2,
+      "beat": "The margin",
+      "function": "close",
+      "narration": "It is less reassuring to look at. It is a better account of what she knows. Which question would you have asked Owen before crossing out his name?",
+      "purpose": "Invite a precise question.",
+      "image": "Close view of revised interview form with an empty supported-interval field, blue tin softly visible at the edge of the desk. Lea's navy cuff withdraws, leaving the form and question unobstructed.",
+      "edit": "Hold the blank field through the final viewer question. Finish on the corrected record after the main puzzle has already been answered.",
+      "overlay": "WHICH QUESTION WOULD YOU HAVE ASKED OWEN?"
+    }
+  ],
+  "hook_formula": "The Impossible Claim / The Question: a truthful alibi can still mislead. This names a narrative device, not a proven performance cause.",
+  "best_excerpt": {
+    "start": "S10",
+    "end": "S13",
+    "reason": "A continuous clue-to-hypothesis sequence: discovery time was mistaken for theft time, opening seven unaccounted minutes. For a complete standalone edit also retain the later recovery and admission; do not imply the hypothesis is proof."
+  }
+}

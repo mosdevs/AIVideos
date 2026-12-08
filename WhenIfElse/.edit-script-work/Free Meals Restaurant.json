@@ -1,0 +1,302 @@
+{
+  "folder": "Free Meals Restaurant",
+  "title": "The Restaurant That Charged for Free Meals",
+  "number": 15,
+  "world": "FOOD",
+  "source_sha256": "a86d57b57cf99fca41ec473a286df91f7781afb65d01f75cfea5337f396d833f",
+  "source_words": 967,
+  "premise": "On his first evening after retirement, Davi considers paying a restaurant to serve the same meal available free across the street. Its advance price notice and a reservation slip reveal exactly what a voluntary hospitality charge can buy.",
+  "continuity": [
+    "Davi wears a navy work jacket over a plain grey shirt; after S11 the jacket hangs visibly until he leaves carrying it over his arm. Sana wears a cream apron.",
+    "Both dining rooms serve identical lentils, roast vegetables, bread and fruit from batch L-24. Public-kitchen tables are welcoming, clean and socially useful; no premium restaurant garnish.",
+    "Food costs the guest 0 units. Agreed hosting costs 12 units for two hours, with no hidden extra purchase, gratuity or surprise fee. The public provision still uses real resources.",
+    "Sana offers limited service and optional conversation while serving other guests; no promised friendship, therapy or purchase of happiness. Reuse the farewell timetable and occasion slip."
+  ],
+  "editorial_notes": [
+    "Show FOOD 0 / HOSTING 12 immediately, then cross the street to establish the genuine free alternative before explaining the restaurant.",
+    "Keep meal framing and food identical between locations; show value through table service, choice and occasion rather than inventing luxury food.",
+    "Use the jacket removal and changed occasion wording as the central visual turn; return to the public table after the paid evening."
+  ],
+  "priorities": [
+    {
+      "scene": "S01",
+      "role": "Opening hook",
+      "reason": "The itemized contradiction makes the premise understandable in one glance."
+    },
+    {
+      "scene": "S11",
+      "role": "Shareable reveal",
+      "reason": "Last day at work becomes first evening retired, a small wording change with emotional meaning."
+    },
+    {
+      "scene": "S18",
+      "role": "Emotional payoff",
+      "reason": "The bill delivers the exact answer promised at the opening."
+    },
+    {
+      "scene": "S21",
+      "role": "Closing discussion",
+      "reason": "The free table remains a real choice, supporting a nuanced service-value discussion."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "paragraph": 1,
+      "part": 1,
+      "beat": "Zero plus twelve",
+      "function": "hook",
+      "narration": "If your dinner were already free, what would you pay a restaurant for? Davi's bill names the service he almost walked past. In this world, a public meal system feeds everyone without charging at the counter. Food still takes work and resources. The policy pays for the staples. This restaurant sells something alongside them.",
+      "purpose": "A free dinner has a non-food charge.",
+      "image": "Overhead close-up of an itemized restaurant bill beside a plain lentil bowl, bread and water on a textured wooden table. Davi navy work-jacket cuff lies at one edge. Warm window light focuses on the food and hosting rows, with no luxury garnish.",
+      "edit": "Cut on \"If your dinner were already free, what...\"; Start on the itemized answer as a visual puzzle; keep narration explaining its limits.",
+      "overlay": "A fictional case from The Else Archive. FOOD 0 / HOSTING 12 / TOTAL 12. FOOD."
+    },
+    {
+      "id": "S02",
+      "paragraph": 2,
+      "part": 1,
+      "beat": "Cross the street first",
+      "function": "turn",
+      "narration": "To understand the bill, cross the street before entering the restaurant. The public kitchen has the same lentils, roast vegetables, bread, and fruit. A delivery label identifies the shared batch. There are tables inside. People talk, clear their places, and occasionally stay longer than the meal requires.",
+      "purpose": "The free alternative serves the same batch.",
+      "image": "Wide eye-level public-kitchen still: a shared table holds lentils, roast vegetables, bread and fruit, with an L-24 delivery label nearby. Davi navy jacket is a familiar figure near the counter. Broad window light and clean worn surfaces give the room equal dignity.",
+      "edit": "Cut on \"To understand the bill, cross the street...\"; Establish the welcoming room before cropping to the shared-batch label.",
+      "overlay": "BATCH L-24; FREE AT THE COUNTER."
+    },
+    {
+      "id": "S03",
+      "paragraph": 2,
+      "part": 2,
+      "beat": "Cross the street first",
+      "function": "turn",
+      "narration": "Nobody must buy company elsewhere to sit here. Davi knows the kitchen well. For years, he has collected dinner on the way to dispatch buses. Tonight he has no shift to get to. He retired that afternoon.",
+      "purpose": "Retirement leaves tonight without a shift.",
+      "image": "Medium public-kitchen doorway view of Davi in a navy work jacket holding a farewell timetable beside his empty meal container. Shared tables with relaxed diners fill the background. Soft daylight and a wall clock establish ordinary routine without invented distress.",
+      "edit": "Cut on \"Nobody must buy company elsewhere to sit...\"; Hold the container and timetable together; let retirement change their meaning.",
+      "overlay": "RETIRED THIS AFTERNOON."
+    },
+    {
+      "id": "S04",
+      "paragraph": 3,
+      "part": 1,
+      "beat": "A gap after the last shift",
+      "function": "person",
+      "narration": "His colleagues have given him a timetable with his name on it. They have also offered dinner next week, when their shifts overlap. It is a kind plan. It leaves this evening open. At home, Davi has a table, a working lamp, and a meal container he could fill for nothing.",
+      "purpose": "Caring plans still leave this evening open.",
+      "image": "Close table-level still of the farewell timetable beside a note offering colleagues dinner next week. Davi navy sleeve rests by a plain reusable meal container; an ordinary home lamp and table occupy the background. Warm practical light preserves a modest, functional home.",
+      "edit": "Cut on \"His colleagues have given him a timetable...\"; Crop from next-week note to the open space beside tonight meal container.",
+      "overlay": "DINNER NEXT WEEK."
+    },
+    {
+      "id": "S05",
+      "paragraph": 3,
+      "part": 2,
+      "beat": "A gap after the last shift",
+      "function": "person",
+      "narration": "What he lacks is a reason to put the container on a plate. Then he sees the restaurant's window. Under the price, a small notice offers a table for an occasion, including an occasion nobody else has remembered.",
+      "purpose": "The window offers a chosen occasion.",
+      "image": "Street-side medium view of Davi navy-jacket shoulder at a restaurant window, a simple advance-price notice above a neatly set table. The public kitchen remains visible across the narrow street. Window light reveals linen, glass and paper without suggesting exclusive luxury.",
+      "edit": "Cut on \"What he lacks is a reason to...\"; Cut to the notice on the restaurant-window sentence; retain the public alternative in depth.",
+      "overlay": "RESERVED TABLE / HOSTING 12 / FOOD 0 / ASK US ABOUT AN OCCASION."
+    },
+    {
+      "id": "S06",
+      "paragraph": 4,
+      "part": 1,
+      "beat": "The price before the chair",
+      "function": "discovery",
+      "narration": "Sana, the owner, explains the charge before offering him a chair. Twelve units reserve a table for two hours, cover service and clearing, and include help arranging a modest occasion. The meal comes from the same provision system across the street. There is no required extra purchase. Davi can leave, take the free meal home, or sit with the people at the public kitchen.",
+      "purpose": "He receives the price before taking the chair.",
+      "image": "Medium-wide doorway still of Sana in a cream apron indicating an advance-price card while Davi in navy remains standing beside an unoccupied chair. The exit stays clearly visible. Warm practical lighting makes the terms and unblocked path equally readable.",
+      "edit": "Cut on \"Sana, the owner, explains the charge before...\"; Hold the standing choice; crop toward the price card only after Sana explanation begins.",
+      "overlay": "12 UNITS; 2 HOURS; FOOD 0; NO REQUIRED EXTRA PURCHASE."
+    },
+    {
+      "id": "S07",
+      "paragraph": 4,
+      "part": 2,
+      "beat": "The price before the chair",
+      "function": "discovery",
+      "narration": "Sana gives him time to choose. She is selling a service that needs his agreement. Hunger has already been taken out of the negotiation. Davi reads the notice once more. He is relieved that the choice can be made before anyone has served him. Walking away would mean declining a reservation, not refusing to pay for food he had already needed to eat.",
+      "purpose": "Agreement can be given without hunger as leverage.",
+      "image": "Eye-level two-shot beside the empty table, Sana cream apron stepping visually back from the chair while Davi navy sleeve holds the notice. The doorway and public kitchen window remain beyond him. Soft warm light emphasizes room to choose.",
+      "edit": "Cut on \"Sana gives him time to choose. She...\"; Keep both exit and empty chair in frame through the refusal alternative.",
+      "overlay": "CHOICE BEFORE SERVICE."
+    },
+    {
+      "id": "S08",
+      "paragraph": 5,
+      "part": 1,
+      "beat": "What hosting means",
+      "function": "explanation",
+      "narration": "Davi asks what happens if he has nobody to invite. Sana shows him a table beside the window. She will bring the dishes when he is ready. She will remember what he says the evening is for.",
+      "purpose": "Hosting can mark an occasion for one.",
+      "image": "Medium view of the window table set for Davi alone, Sana cream-apron figure beside it with an ordinary serving tray. A plain reservation slip rests near the place setting. Daylight across the wood and linen creates a welcoming, limited service offer.",
+      "edit": "Cut on \"Davi asks what happens if he has...\"; Crop from single place setting to the occasion field; avoid an empty-chair rejection motif.",
+      "overlay": "OCCASION: [blank]."
+    },
+    {
+      "id": "S09",
+      "paragraph": 5,
+      "part": 2,
+      "beat": "What hosting means",
+      "function": "explanation",
+      "narration": "If he wants conversation, she can make room for it between the work of serving other tables. She cannot supply a lost friendship, promise a new one, or abandon everyone else's dinner. The service is ordinary and limited. That makes it easier to understand than the promise of feeling less alone.",
+      "purpose": "Conversation is optional and bounded by work.",
+      "image": "Wide restaurant still with Davi navy jacket at the window table and Sana cream apron positioned between his table and another occupied table needing service. Warm ceiling lights keep both areas readable. A small conversation card sits discreetly beside the place setting.",
+      "edit": "Cut on \"If he wants conversation, she can make...\"; Hold both service obligations in the same frame; do not isolate Sana as a private companion.",
+      "overlay": "CONVERSATION WELCOME."
+    },
+    {
+      "id": "S10",
+      "paragraph": 6,
+      "part": 1,
+      "beat": "The reservation question",
+      "function": "choice_setup",
+      "narration": "The reservation slip asks what the occasion is. Davi starts to write last day at work. Then he looks at the farewell timetable. For most of his adult life, arriving on time has meant being useful to someone. Tomorrow, he can arrive late or nowhere at all.",
+      "purpose": "The old work identity fills the first description.",
+      "image": "Overhead insert of Davi navy cuffs beside the farewell timetable and reservation slip, pen resting at the first occasion wording. Warm table-lamp light isolates paper fibers, his work-jacket cuff and the timetable route lines.",
+      "edit": "Cut on \"The reservation slip asks what the occasion...\"; Show the first wording before the next scene changes it; keep the timetable beside it.",
+      "overlay": "LAST DAY AT WORK."
+    },
+    {
+      "id": "S11",
+      "paragraph": 6,
+      "part": 2,
+      "beat": "The reservation question",
+      "function": "choice_setup",
+      "narration": "The freedom pleases him. It also leaves him unsure how to introduce himself. He turns the slip over and tries a different description: first evening retired. Sana asks whether he would like the work jacket hung up. He says yes.",
+      "purpose": "He chooses the beginning rather than the ending.",
+      "image": "Close table-level still of the reservation slip with a revised occasion field, Sana cream-apron hands holding a hanger beside Davi plain grey shirt. His navy jacket rests ready to hang. Soft window light focuses on the amended words and garment change.",
+      "edit": "Cut on \"The freedom pleases him. It also leaves...\"; Crop to revised wording; cut to the hanger only when the jacket is mentioned.",
+      "overlay": "FIRST EVENING RETIRED."
+    },
+    {
+      "id": "S12",
+      "paragraph": 7,
+      "part": 1,
+      "beat": "The same dinner, served differently",
+      "function": "consequence",
+      "narration": "Nothing happens to the lentils. They remain the same lentils. Sana brings them in a bowl and asks whether Davi would like the bread now or with the meal. The question is small, but he has spent years eating according to the next departure.",
+      "purpose": "The food is unchanged; the preference is his.",
+      "image": "Overhead close-up of identical lentils, vegetables, bread and water at the restaurant table, Davi grey-shirt cuff near the plate. His navy jacket hangs in the background. Warm daylight shows the same humble ingredients with ordinary service, no premium additions.",
+      "edit": "Cut on \"Nothing happens to the lentils. They remain...\"; Keep the meal fixed; crop toward bread as the choice is asked.",
+      "overlay": "SAME BATCH L-24."
+    },
+    {
+      "id": "S13",
+      "paragraph": 7,
+      "part": 2,
+      "beat": "The same dinner, served differently",
+      "function": "consequence",
+      "narration": "He chooses now. Across the street, a volunteer opens another table for a family. Both rooms are doing useful work. One guarantees the meal. This one has agreed to shape an evening around a particular person's preferences, within a price and a time they both know.",
+      "purpose": "Both rooms meet different needs well.",
+      "image": "Wide restaurant-window view of Davi in grey choosing bread at his place while the public kitchen across the street opens another shared table. Sana cream apron and a distant volunteer each perform ordinary service. Balanced daylight gives both interiors dignity.",
+      "edit": "Cut on \"He chooses now. Across the street, a...\"; Use the window geography to compare functions; hold the restaurant preference without degrading the other room.",
+      "overlay": "MEAL PROVIDED / OCCASION HOSTED."
+    },
+    {
+      "id": "S14",
+      "paragraph": 8,
+      "part": 1,
+      "beat": "What the money supports",
+      "function": "widening",
+      "narration": "The arrangement does not make cooking, farming, or washing dishes cost nothing. The staple system is publicly funded. Sana still pays staff for work beyond that provision, maintains the room, and takes the risk of empty tables.",
+      "purpose": "Free at the counter does not mean costless.",
+      "image": "Still overhead explanatory layout on a dark tabletop: a public-staples card beside a food crate, a separate restaurant-service card beside an apron and room-maintenance notebook. Neutral task light gives physical weight to every prop. Leave clean areas for editable connectors.",
+      "edit": "Cut on \"The arrangement does not make cooking, farming,...\"; Reveal provision and additional service costs in separate steps with narration.",
+      "overlay": "PUBLIC STAPLE PROVISION / STAFF; ROOM; SERVICE."
+    },
+    {
+      "id": "S15",
+      "paragraph": 8,
+      "part": 2,
+      "beat": "What the money supports",
+      "function": "widening",
+      "narration": "Her price names those services instead of hiding them in the food. Another restaurant might sell a different experience. A community group might organize an evening for free. This particular business has found enough customers who want to decide the occasion and leave its practical care to someone else.",
+      "purpose": "This price identifies a limited service model.",
+      "image": "Medium-wide restaurant still of Sana in a cream apron tending an ordinary room, with reservation book, cleared glasses and an empty table in foreground. Davi grey shirt remains by the window, navy jacket on its hook. Warm lamps keep useful work visible.",
+      "edit": "Cut on \"Her price names those services instead of...\"; Crop from reservation book to empty table; avoid invented profits or market-size graphics.",
+      "overlay": "ROOM / SERVICE / OCCASION."
+    },
+    {
+      "id": "S16",
+      "paragraph": 9,
+      "part": 1,
+      "beat": "A small toast",
+      "function": "payoff",
+      "narration": "Near the end, Sana asks what Davi plans to do with his first free morning. He has no answer ready. She leaves the question there while she clears another table. When she returns, he says he may take a bus to the end of a route he has dispatched for years but never ridden.",
+      "purpose": "Davi imagines riding a familiar route.",
+      "image": "Close view of Davi grey cuff tracing the end of a route on his farewell timetable beside an unhurried water glass. Sana cream apron is softly visible clearing another table. Window light highlights the route endpoint and his relaxed hand.",
+      "edit": "Cut on \"Near the end, Sana asks what Davi...\"; Keep the question open visually; finish the crop at the route final stop.",
+      "overlay": "FIRST FREE MORNING."
+    },
+    {
+      "id": "S17",
+      "paragraph": 9,
+      "part": 2,
+      "beat": "A small toast",
+      "function": "payoff",
+      "narration": "Sana brings water and raises her glass briefly. The toast is to the first passenger trip. It is not a performance of intimacy. Someone has heard his plan and marked it as a beginning.",
+      "purpose": "A small toast marks his new plan.",
+      "image": "Medium restaurant still of Sana in a cream apron briefly holding up a water glass across from Davi in a grey shirt, farewell timetable beside his bowl. Other tables remain visible behind her. Warm light keeps the gesture small and grounded.",
+      "edit": "Cut on \"Sana brings water and raises her glass...\"; Hold one restrained shared gesture; end before it becomes a staged celebration.",
+      "overlay": "FIRST PASSENGER TRIP."
+    },
+    {
+      "id": "S18",
+      "paragraph": 10,
+      "part": 1,
+      "beat": "The itemized answer",
+      "function": "return",
+      "narration": "Here is the bill that brought us in. Food, zero. Hosting, twelve. Beside the reservation number, Sana has written first evening retired. Davi checks it, pays the agreed amount, and folds it into the farewell timetable. The bill cannot prove he has bought happiness.",
+      "purpose": "The bill now names what he actually bought.",
+      "image": "Matched overhead opening-bill view, now including a handwritten occasion beside the reservation number. Davi grey cuff folds the bill into the farewell timetable; navy jacket lies over his forearm. Warm window light keeps the unchanged totals in sharp focus.",
+      "edit": "Cut on \"Here is the bill that brought us...\"; Match the opening bill framing and reveal the occasion line before the total.",
+      "overlay": "FOOD 0 / HOSTING 12 / TOTAL 12. FIRST EVENING RETIRED."
+    },
+    {
+      "id": "S19",
+      "paragraph": 10,
+      "part": 2,
+      "beat": "The itemized answer",
+      "function": "return",
+      "narration": "It shows a simpler transaction completed honestly: the meal was provided freely, and he paid people to help him give an ordinary evening a shape. He leaves with the jacket over his arm instead of putting it back on.",
+      "purpose": "He bought practical care for an evening.",
+      "image": "Eye-level doorway still of Davi in grey carrying his navy jacket over one arm and folded timetable in the other hand. Sana cream apron remains inside serving the room. Warm interior light meets cool evening daylight at the threshold.",
+      "edit": "Cut on \"It shows a simpler transaction completed honestly:...\"; Widen from the folded receipt to his departure; no happiness-meter or instant-life-change montage.",
+      "overlay": "None."
+    },
+    {
+      "id": "S20",
+      "paragraph": 11,
+      "part": 1,
+      "beat": "Another room tomorrow",
+      "function": "close",
+      "narration": "The next day, Davi rides the route. On his way back, he eats at the public kitchen and tells someone at the shared table about the view from the final stop. He does not need another receipt to do that. The restaurant has a place in this world.",
+      "purpose": "The next meal and conversation can be free.",
+      "image": "Wide public-kitchen still of Davi in his grey shirt seated at a welcoming shared table with his navy jacket on a chair, showing the timetable to another diner. The same lentil meal and L-24 label establish continuity. Soft daylight supports ordinary conversation.",
+      "edit": "Cut on \"The next day, Davi rides the route....\"; Establish the return to the free table after the bus trip is narrated.",
+      "overlay": "NEXT DAY — PUBLIC KITCHEN."
+    },
+    {
+      "id": "S21",
+      "paragraph": 11,
+      "part": 2,
+      "beat": "Another room tomorrow",
+      "function": "close",
+      "narration": "So does the free table across the street. A dinner can be available to everyone while an occasion remains something people build in different ways. If the food were already provided, what part of a restaurant evening would you choose to pay for?",
+      "purpose": "Food access and an occasion can coexist.",
+      "image": "Fixed street-level wide view showing the restaurant window and public-kitchen entrance across the same narrow street. Both contain warmly lit occupied tables; neither room dominates the frame. A bus-stop pole provides a familiar scale reference. Leave clear space for the closing question.",
+      "edit": "Cut on \"So does the free table across the...\"; End on both rooms together; let the question remain over the resolved geography.",
+      "overlay": "What part of the evening would you pay for?"
+    }
+  ],
+  "best_excerpt": {
+    "start": "S18",
+    "end": "S21",
+    "reason": "The contiguous ending answers the bill, shows Davi next-day free meal and leaves a specific question about paid hosting."
+  },
+  "hook_formula": "The Question / a concrete price contradiction: editorial premise judgment, not proof of viral causation."
+}

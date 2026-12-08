@@ -1,0 +1,303 @@
+{
+  "folder": "Changing Faces Passport",
+  "title": "The Passport Office Where Everyone Changes Faces",
+  "number": 19,
+  "world": "FACE",
+  "source_sha256": "020d96a3726050f8d19585240f168454942c74adeb5b0204d92c7d297b8ce9aa",
+  "source_words": 990,
+  "premise": "A passport clerk uses stable identifiers to help Noor repair a missing name-change link before a family trip, in a society where faces change each sunrise.",
+  "continuity": [
+    "Noor wears the source-specified teal coat and crescent brooch; Sana wears charcoal office clothing. Facial variation is represented by subtle faceless head-contour changes in portrait strips, never human eyes, mouths, wrinkles or wholesale body changes.",
+    "Passport initially says NOOR VALE; booking says NOOR REED. Same stable civic number and fingerprints belong to Noor throughout. The new passport records current REED and links earlier VALE; avoid inventing a second identity.",
+    "The folded receipt reference is BATCH 41 / ENTRY 6, FILED UNDER PREVIOUS SURNAME. The completed issuer record must link Vale to Reed under that same civic number. Choose any fictional ID once in production and repeat it accurately; do not invent alignment times here.",
+    "The carrier correction to the existing valid passport name is confirmed and affordable; keep its fallback reference available even after the name update. Do not create a last-second departure crisis or facial-recognition failure.",
+    "Granddaughter is a child with age-appropriate mannequin proportions only in the arrival vignette; keep the crescent brooch and folded school program as family recognition props, distinct from official evidence. All passport procedures and markings are invented."
+  ],
+  "editorial_notes": [
+    "Open with daily portraits, then shift focus down to the two surnames. Show successful fingerprints early so the actual record-link problem cannot be mistaken for a face match.",
+    "Plant the receipt reference in the early desk coverage, then reveal the crease and exact batch/entry. The confirmed ticket fallback releases time pressure before the archive check.",
+    "Return to the same passport angle after the link is repaired. Use the brooch at arrival as emotional recognition without treating it as an official security method."
+  ],
+  "priorities": [
+    {
+      "scene": "S01",
+      "role": "Opening hook",
+      "reason": "An ever-changing face has a stable identity; the contradiction moves to the names below the portraits."
+    },
+    {
+      "scene": "S10",
+      "role": "Shareable reveal",
+      "reason": "A crease hides an ordinary batch reference, making the solution visually small and specific."
+    },
+    {
+      "scene": "S14",
+      "role": "Explanatory payoff",
+      "reason": "The completed page proves the name change while the original identity remains intact."
+    },
+    {
+      "scene": "S20",
+      "role": "Emotional payoff",
+      "reason": "The crescent and familiar voice let a child find her grandmother after the office has solved a different question."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "paragraph": 1,
+      "part": 1,
+      "beat": "Yesterday's portrait",
+      "function": "hook",
+      "narration": "If your face changed every morning, how would you prove who you were? Noor could do that. Something else stopped her paperwork. Everyone's face changes at sunrise here. Fingerprints, voice and memories stay continuous. Look below the portraits, at two surnames that should be linked.",
+      "purpose": "Make facial change and the actual paperwork mismatch visible.",
+      "image": "Macro of a fictional passport with a strip of subtly different faceless head contours above a name field, beside a booking showing a different surname. Noor's teal cuff and crescent brooch edge anchor the desk. Cool office daylight keeps names and stable civic-ID field sharp.",
+      "edit": "At \"If your face changed every morning, how...\", cut to the full still and hold the two surname fields clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "A fictional case from The Else Archive; NOOR VALE / NOOR REED"
+    },
+    {
+      "id": "S02",
+      "paragraph": 2,
+      "part": 1,
+      "beat": "A familiar request",
+      "function": "turn",
+      "narration": "Noor is going to her granddaughter's school performance across the border. She reaches the passport desk with a travel booking, her current document, and a folded receipt from an earlier appointment. Sana, the clerk, checks her fingerprints against the existing passport record.",
+      "purpose": "Establish a normal identity check that succeeds.",
+      "image": "Eye-level passport-desk medium view of Noor in a teal coat and crescent brooch offering a finger to a scanner. Sana in charcoal sits across with passport, ticket and folded receipt visible. Broad cool window light shapes glossy hands and paper; focus on the scanner contact.",
+      "edit": "At \"Noor is going to her granddaughter's school...\", cut to this still. Begin on the full composition, then make one restrained crop toward the fingerprint scanner contact; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "FINGERPRINT MATCH"
+    },
+    {
+      "id": "S03",
+      "paragraph": 2,
+      "part": 2,
+      "beat": "A familiar request",
+      "function": "turn",
+      "narration": "They match. The civic number matches too. Sana does not ask her to look more like yesterday's photograph. That would be a strange request in an office where nobody has kept yesterday's face, including the clerk.",
+      "purpose": "Confirm identity without demanding yesterday's face.",
+      "image": "Close office still of a successful fingerprint match and matching civic-number fields on Sana's monitor. Her charcoal cuff rests beside an employee portrait strip with changing head contours. Cool screen light retains legibility; no red facial mismatch box or likeness score.",
+      "edit": "At \"They match. The civic number matches too...\", cut to this still. Begin on the full composition, then make one restrained crop toward the matching civic number; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "IDENTITY MATCH: VALID"
+    },
+    {
+      "id": "S04",
+      "paragraph": 3,
+      "part": 1,
+      "beat": "What the match proves",
+      "function": "discovery",
+      "narration": "The match tells Sana that this is the person enrolled under the existing record. It does not tell her whether the surname on today's booking has been formally linked to that record. The passport says Noor Vale. The ticket says Noor Reed.",
+      "purpose": "Separate who is present from which surname is verified.",
+      "image": "Overhead desk still of passport NOOR VALE beside booking NOOR REED and the appointment receipt carrying the same civic number. Noor's teal cuff and Sana's charcoal cuff frame the papers. Even office light keeps the two names readable without glare.",
+      "edit": "At \"The match tells Sana that this is...\", cut to this still. Begin on the full composition, then make one restrained crop toward the different surname fields; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "WHO IS PRESENT / WHICH NAME IS VERIFIED"
+    },
+    {
+      "id": "S05",
+      "paragraph": 3,
+      "part": 2,
+      "beat": "What the match proves",
+      "function": "discovery",
+      "narration": "Noor changed her surname earlier that year. She completed the appointment and was told the update would follow. The folded receipt has the same civic number and an archive reference. Her account is plausible. Sana still needs the issuer's completed entry, rather than an assumption about what happened next.",
+      "purpose": "Plant the receipt as evidence to investigate, not a completed decision.",
+      "image": "Macro of Noor's folded appointment receipt beside the Vale passport. The civic-number field is visible and the archive-reference line crosses the crease. Cool desk light reveals the fold; Noor's teal-cuffed hand steadies it without flattening it fully yet.",
+      "edit": "At \"Noor changed her surname earlier that year...\", cut to this still. Begin on the full composition, then make one restrained crop toward the archive line crossing crease; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "APPOINTMENT RECEIPT / COMPLETED ENTRY STILL TO VERIFY"
+    },
+    {
+      "id": "S06",
+      "paragraph": 4,
+      "part": 1,
+      "beat": "The missing link",
+      "function": "consequence",
+      "narration": "The new registry index finds no link under Reed. Its record migration is incomplete, and the old index uses the name registered before an update. Sana checks the normal civic-number lookup.",
+      "purpose": "Define the missing attachment rather than a missing person.",
+      "image": "Close monitor still from behind Sana's charcoal shoulder: established identity valid, surname attachment not linked, with a paper-batch icon separate from the modern index. Neutral office screen light, clear spacing and no national emblems; the known civic number stays visible.",
+      "edit": "At \"The new registry index finds no link...\", cut to this still. Begin on the full composition, then make one restrained crop toward the unlinked attachment field; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "IDENTITY: VALID / NAME-CHANGE ATTACHMENT: NOT LINKED"
+    },
+    {
+      "id": "S07",
+      "paragraph": 4,
+      "part": 2,
+      "beat": "The missing link",
+      "function": "consequence",
+      "narration": "It retrieves Noor's established identity, but the name-change attachment was stored in a separate paper batch that has not yet been cross-referenced. The machine has not forgotten who Noor is. Two filing systems have failed to point to the same page. It is a smaller problem, and a more solvable one.",
+      "purpose": "Show two filing systems failing to point at one page.",
+      "image": "Documentary diagram on charcoal: one stable identity record connected to a modern index while a paper batch remains beside an uncompleted cross-reference. White lines and restrained red emphasis, no character needed. Keep a single civic-ID token shared across both systems.",
+      "edit": "At \"It retrieves Noor's established identity, but the...\", cut to the full still and hold the missing cross-reference clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "ONE PERSON / TWO FILING SYSTEMS"
+    },
+    {
+      "id": "S08",
+      "paragraph": 5,
+      "part": 1,
+      "beat": "A route around the queue",
+      "function": "alternatives",
+      "narration": "Noor could travel on the existing passport if the carrier corrected her booking to Vale. Sana calls the carrier with Noor's permission and confirms that option is available before departure. There is a small amendment fee.",
+      "purpose": "Provide a practical fallback before the search continues.",
+      "image": "Passport-counter close view of Sana's charcoal-cuffed hand writing a carrier-confirmation card beside Noor's existing Vale passport and Reed booking. Noor's teal cuff rests nearby. Cool daylight makes the valid-name option and booking reference readable without invented departure countdowns.",
+      "edit": "At \"Noor could travel on the existing passport...\", cut to this still. Begin on the full composition, then make one restrained crop toward the confirmed fallback card; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "CARRIER CAN CORRECT TICKET TO VALE / CONFIRMED FOR THIS BOOKING"
+    },
+    {
+      "id": "S09",
+      "paragraph": 5,
+      "part": 2,
+      "beat": "A route around the queue",
+      "function": "alternatives",
+      "narration": "Noor can afford it, and Sana writes down the booking reference. The trip no longer depends on a perfect archive search. Noor asks whether they can still try to finish the update. Otherwise the same mismatch will be waiting for her the next time she goes somewhere.",
+      "purpose": "Let Noor choose the durable repair with pressure relieved.",
+      "image": "Medium two-shot at the desk: Noor in teal with her crescent brooch holds the fallback card beside the folded receipt; Sana in charcoal waits across. Broad window light gives both papers equal clarity, with relaxed hands and the ticket still available.",
+      "edit": "At \"Noor can afford it, and Sana writes...\", cut to the full still and hold the receipt beside fallback card clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "None."
+    },
+    {
+      "id": "S10",
+      "paragraph": 6,
+      "part": 1,
+      "beat": "The reference in the fold",
+      "function": "reveal",
+      "narration": "They flatten the old receipt. The archive reference sits across the crease: batch forty-one, entry six. A note beneath it says filed under previous surname. Sana has seen the same instruction on other migration slips. She requests that specific batch from the records desk. No guess about Noor's personality is required. No witness has to swear that today's cheekbones belong to the person they love.",
+      "purpose": "Reveal the exact instruction hidden across the crease.",
+      "image": "Extreme close-up of the receipt flattened under Noor's teal cuff and Sana's charcoal-cuffed hand. The crease passes through the archive reference; paper fibers and pressure marks remain visible. A neutral desk lamp lights the now-complete line, with no invented official seal.",
+      "edit": "At \"They flatten the old receipt. The archive...\", cut to the full still and hold the batch reference clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "BATCH 41 / ENTRY 6 / FILED UNDER PREVIOUS SURNAME"
+    },
+    {
+      "id": "S11",
+      "paragraph": 6,
+      "part": 2,
+      "beat": "The reference in the fold",
+      "function": "reveal",
+      "narration": "A number on an unremarkable receipt tells the clerk where a formal decision should have been recorded. Sana records the missing cross-reference as a migration fault, so the next person with the same batch problem need not begin with an argument about their appearance. She gives Noor the request number. If the shift changes before the page arrives, another clerk can continue the check. Help should survive the person who first offered it.",
+      "purpose": "Make assistance survive a shift change.",
+      "image": "Top-down still of a recorded archive request beside the flattened batch receipt and a case handoff note. Sana's charcoal sleeve rests near the request number. Cool office light makes the ordinary reference fields legible; keep the existing civic ID repeated rather than creating a new identity.",
+      "edit": "At \"A number on an unremarkable receipt tells...\", cut to this still. Begin on the full composition, then make one restrained crop toward the request number and handoff note; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "MISSING CROSS-REFERENCE RECORDED / REQUEST NUMBER"
+    },
+    {
+      "id": "S12",
+      "paragraph": 7,
+      "part": 1,
+      "beat": "A different kind of recognition",
+      "function": "human_stakes",
+      "narration": "While they wait, Noor reads a message from her granddaughter. It asks whether she is wearing the crescent brooch. Noor is. The child likes to find her in a crowded arrival hall before checking the family meeting board.",
+      "purpose": "Offer a personal way to find Noor in a crowd.",
+      "image": "Close view of Noor's teal coat and crescent brooch beside her phone displaying a message from her granddaughter. One glossy hand touches the brooch lightly. Soft office daylight catches metal and woven fabric; passport stays secondary, with no family portrait required.",
+      "edit": "At \"While they wait, Noor reads a message...\", cut to this still. Begin on the full composition, then make one restrained crop toward the crescent brooch; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "CRESCENT BROOCH?"
+    },
+    {
+      "id": "S13",
+      "paragraph": 7,
+      "part": 2,
+      "beat": "A different kind of recognition",
+      "function": "human_stakes",
+      "narration": "In a world of changing faces, people use voices, familiar objects and ordinary habits to find one another. None is perfect. Someone else could wear a brooch. Noor places the phone beside the passport. A granddaughter's recognition and an official identity check are doing different jobs.",
+      "purpose": "Keep family recognition separate from formal proof.",
+      "image": "Overhead counter still of Noor's phone message and crescent brooch near the passport's stable civic-ID field, separated by open desk space. Her teal cuff remains visible. Neutral daylight keeps both kinds of artifact readable without connecting the brooch to an official verification tick.",
+      "edit": "At \"In a world of changing faces, people...\", cut to the full still and hold the space between phone and passport clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "FAMILY RECOGNITION / OFFICIAL IDENTITY CHECK"
+    },
+    {
+      "id": "S14",
+      "paragraph": 8,
+      "part": 1,
+      "beat": "The page that stayed put",
+      "function": "evidence",
+      "narration": "The records clerk sends the scanned batch page through the office's internal system. Entry six is there under Vale, with Noor's civic number, the authorized change to Reed, and the issuing officer's completed certification. Sana checks the certification against the issuer record.",
+      "purpose": "Supply the completed name-change evidence.",
+      "image": "Close Sana-monitor still showing a scanned paper batch page, entry six, with Noor's existing civic number and a completed Vale-to-Reed change. Charcoal sleeve at frame edge, desk receipt below. Cool screen light, crisp document plane and a clearly fictional issuer certification field.",
+      "edit": "At \"The records clerk sends the scanned batch...\", cut to this still. Begin on the full composition, then make one restrained crop toward the entry six certification; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "ENTRY 6 / VALE → REED / COMPLETED ISSUER CERTIFICATION"
+    },
+    {
+      "id": "S15",
+      "paragraph": 8,
+      "part": 2,
+      "beat": "The page that stayed put",
+      "function": "evidence",
+      "narration": "It is valid. The problem was the absent cross-reference. She can now attach the verified name change to the existing identity, instead of opening a second identity that would separate Noor from her own history.",
+      "purpose": "Attach verified change to the established identity.",
+      "image": "Clean diagram beside the batch-page scan: the verified name-change attachment now connects to the same stable civic record. One identity node only. Dark ground, restrained white links and small red completion accent; keep earlier and current surnames legible.",
+      "edit": "At \"It is valid. The problem was the...\", cut to the full still and hold the repaired record link clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "VERIFIED LINK COMPLETE"
+    },
+    {
+      "id": "S16",
+      "paragraph": 9,
+      "part": 1,
+      "beat": "The choice at the counter",
+      "function": "decision",
+      "narration": "Noor can leave with an interim correction or wait while Sana completes the replacement. They check the time against the confirmed departure and choose to finish it. The ticket fallback remains available if printing fails. Sana shows Noor the new surname before issuing the document. Noor checks every letter. After a morning spent discussing remarkable changes of face, the final safeguard is a person noticing whether her own name has been typed correctly.",
+      "purpose": "Let Noor proofread instead of racing the printer.",
+      "image": "Counter medium-close of Noor in teal studying the newly typed name proof while Sana in charcoal presents it. The confirmed fallback card remains beside an ordinary clock. Cool window light keeps the proof and attentive hand posture sharp; no emergency departure display.",
+      "edit": "At \"Noor can leave with an interim correction...\", cut to this still. Begin on the full composition, then make one restrained crop toward the name proof; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "NOOR REED / CHECK EVERY LETTER"
+    },
+    {
+      "id": "S17",
+      "paragraph": 9,
+      "part": 2,
+      "beat": "The choice at the counter",
+      "function": "decision",
+      "narration": "She asks for a copy of the completed link to keep with her receipts. Noor puts the carrier's fallback reference back in her bag rather than tearing it up. It has done useful work already: she can check the new document without watching every passing minute as a threat to the trip. Sana asks her to compare the civic number as well as the name. Both match the verified source.",
+      "purpose": "Preserve the useful fallback and check the civic number too.",
+      "image": "Overhead still of the completed-link copy and passport proof on the desk while Noor's teal-cuffed hand places the fallback card into her bag. Same civic-number fields align clearly. Neutral light reveals paper and bag fabric; the fallback is kept, not dramatically torn up.",
+      "edit": "At \"She asks for a copy of the...\", cut to this still. Begin on the full composition, then make one restrained crop toward the matching civic-number fields; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "NAME + CIVIC NUMBER CHECKED"
+    },
+    {
+      "id": "S18",
+      "paragraph": 10,
+      "part": 1,
+      "beat": "The identity that continued",
+      "function": "payoff",
+      "narration": "The new passport carries today's portrait and the same civic number. It records Reed as the current name and links Vale as the earlier one. That is what was missing. The face change had not defeated the identity check; the fingerprints had done their job from the beginning.",
+      "purpose": "Pay off the opening document mismatch.",
+      "image": "Match the opening passport macro with today's faceless portrait and unchanged civic number. Current surname Reed links to earlier Vale on the adjacent record copy; Noor's teal cuff remains at the edge. Cool office light makes continuity of the ID more prominent than portrait shape.",
+      "edit": "At \"The new passport carries today's portrait and...\", cut to the full still and hold the same civic number clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "CURRENT: REED / EARLIER: VALE / SAME CIVIC ID"
+    },
+    {
+      "id": "S19",
+      "paragraph": 10,
+      "part": 2,
+      "beat": "The identity that continued",
+      "function": "payoff",
+      "narration": "Sana needed another kind of evidence for another kind of question. She closes the case with a repaired record, not a judgment that Noor looks sufficiently like herself. Tomorrow's face will require no new explanation of that surname.",
+      "purpose": "Close the case without a judgment about Noor's face.",
+      "image": "Medium desk still of Sana in charcoal closing the repaired case file beside Noor's linked passport and a recent portrait strip. Bright readable office daylight, calm held posture and ordinary paperwork. Keep the completed cross-reference visible; no face-score graphic appears.",
+      "edit": "At \"Sana needed another kind of evidence for...\", cut to this still. Begin on the full composition, then make one restrained crop toward the closed repaired case file; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "RECORD REPAIRED"
+    },
+    {
+      "id": "S20",
+      "paragraph": 11,
+      "part": 1,
+      "beat": "The meeting place",
+      "function": "close",
+      "narration": "At the arrival hall, Noor stands at the family's agreed meeting point. Her granddaughter spots the crescent, then hears her call. Later, she asks to see the new passport. She studies the recent portraits, then returns to the page where Noor's name is now correct.",
+      "purpose": "Let the emotional recognition arrive through the brooch.",
+      "image": "Arrival-hall medium still of Noor in her teal coat and crescent brooch at an agreed meeting point, holding a folded school program. Her granddaughter approaches with age-appropriate child proportions. Soft station daylight picks out the brooch; the setting is generic and quiet, not a border interrogation.",
+      "edit": "At \"At the arrival hall, Noor stands at...\", cut to this still. Begin on the full composition, then make one restrained crop toward the crescent and folded program; stop with that detail readable before the next scene. Keep the subject and props fixed.",
+      "overlay": "None."
+    },
+    {
+      "id": "S21",
+      "paragraph": 11,
+      "part": 2,
+      "beat": "The meeting place",
+      "function": "close",
+      "narration": "The office has recorded continuity with numbers and certified links. The child recognizes someone who always arrives carrying a folded program to save a seat. What detail would someone who loves you recognize if your face changed tomorrow?",
+      "purpose": "End on the corrected name and familiar care.",
+      "image": "Close still of the new passport beside Noor's folded school program in her teal-cuffed hands, with the child's smaller hands gently returning the document. Arrival-window daylight reveals the corrected name and worn program fold; crescent brooch visible above, faces outside frame.",
+      "edit": "At \"The office has recorded continuity with numbers...\", cut to the full still and hold the corrected name beside program clearly in view through this narration block. Keep this reveal free of decorative transitions.",
+      "overlay": "What detail would someone who loves you recognize if your face changed tomorrow?"
+    }
+  ],
+  "hook_formula": "The Direct Address + The Question; this describes the opening's wording and is not a causal performance claim.",
+  "best_excerpt": {
+    "start": "S10",
+    "end": "S15",
+    "reason": "A contiguous miniature investigation from a creased receipt to the verified batch page, with the family brooch interlude keeping official proof distinct from personal recognition."
+  }
+}

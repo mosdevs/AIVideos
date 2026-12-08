@@ -1,0 +1,364 @@
+{
+  "scene": "S09",
+  "source_start_seconds": 139.71670833333334,
+  "source_end_seconds": 157.52766666666668,
+  "speech_start_seconds": 139.84670833333334,
+  "speech_end_seconds": 157.27670833333335,
+  "confidence": 0.9889505,
+  "text": "Thirty-one words, bringing the total to fifty-one. She wrote the detailed storage plan afterward. The spoken part was a thank-you she wanted to make while everyone was there. The practical instructions would remain on the drawer when everyone had forgotten which shelf she meant.",
+  "matches_script": true,
+  "words": [
+    {
+      "text": "Thirty-one",
+      "start_seconds": 139.84670833333334,
+      "end_seconds": 140.44670833333333,
+      "local_start_seconds": 0.13,
+      "duration_seconds": 0.6,
+      "confidence": 0.98901665
+    },
+    {
+      "text": "words,",
+      "start_seconds": 140.44670833333333,
+      "end_seconds": 141.03670833333334,
+      "local_start_seconds": 0.73,
+      "duration_seconds": 0.59,
+      "confidence": 0.9915409
+    },
+    {
+      "text": "bringing",
+      "start_seconds": 141.19670833333333,
+      "end_seconds": 141.56670833333334,
+      "local_start_seconds": 1.48,
+      "duration_seconds": 0.37,
+      "confidence": 0.99147093
+    },
+    {
+      "text": "the",
+      "start_seconds": 141.56670833333334,
+      "end_seconds": 141.68670833333334,
+      "local_start_seconds": 1.85,
+      "duration_seconds": 0.12,
+      "confidence": 0.99124444
+    },
+    {
+      "text": "total",
+      "start_seconds": 141.68670833333334,
+      "end_seconds": 142.10670833333333,
+      "local_start_seconds": 1.9700000000000002,
+      "duration_seconds": 0.42,
+      "confidence": 0.9900714
+    },
+    {
+      "text": "to",
+      "start_seconds": 142.10670833333333,
+      "end_seconds": 142.26670833333333,
+      "local_start_seconds": 2.3899999999999997,
+      "duration_seconds": 0.16,
+      "confidence": 0.9906301
+    },
+    {
+      "text": "fifty-one.",
+      "start_seconds": 142.26670833333333,
+      "end_seconds": 142.92670833333332,
+      "local_start_seconds": 2.55,
+      "duration_seconds": 0.66,
+      "confidence": 0.9893504
+    },
+    {
+      "text": "She",
+      "start_seconds": 143.73670833333333,
+      "end_seconds": 143.98670833333333,
+      "local_start_seconds": 4.0200000000000005,
+      "duration_seconds": 0.25,
+      "confidence": 0.9890638
+    },
+    {
+      "text": "wrote",
+      "start_seconds": 143.98670833333333,
+      "end_seconds": 144.28670833333334,
+      "local_start_seconds": 4.27,
+      "duration_seconds": 0.3,
+      "confidence": 0.99037856
+    },
+    {
+      "text": "the",
+      "start_seconds": 144.28670833333334,
+      "end_seconds": 144.40670833333334,
+      "local_start_seconds": 4.57,
+      "duration_seconds": 0.12,
+      "confidence": 0.9891738
+    },
+    {
+      "text": "detailed",
+      "start_seconds": 144.40670833333334,
+      "end_seconds": 144.91670833333333,
+      "local_start_seconds": 4.6899999999999995,
+      "duration_seconds": 0.51,
+      "confidence": 0.9919347
+    },
+    {
+      "text": "storage",
+      "start_seconds": 144.91670833333333,
+      "end_seconds": 145.37670833333334,
+      "local_start_seconds": 5.2,
+      "duration_seconds": 0.46,
+      "confidence": 0.9929956
+    },
+    {
+      "text": "plan",
+      "start_seconds": 145.37670833333334,
+      "end_seconds": 145.70670833333335,
+      "local_start_seconds": 5.66,
+      "duration_seconds": 0.33,
+      "confidence": 0.9888726
+    },
+    {
+      "text": "afterward.",
+      "start_seconds": 145.72670833333333,
+      "end_seconds": 146.41670833333333,
+      "local_start_seconds": 6.01,
+      "duration_seconds": 0.69,
+      "confidence": 0.99081767
+    },
+    {
+      "text": "The",
+      "start_seconds": 147.26670833333333,
+      "end_seconds": 147.41670833333333,
+      "local_start_seconds": 7.55,
+      "duration_seconds": 0.15,
+      "confidence": 0.993129
+    },
+    {
+      "text": "spoken",
+      "start_seconds": 147.41670833333333,
+      "end_seconds": 147.82670833333333,
+      "local_start_seconds": 7.7,
+      "duration_seconds": 0.41,
+      "confidence": 0.99173427
+    },
+    {
+      "text": "part",
+      "start_seconds": 147.82670833333333,
+      "end_seconds": 148.16670833333333,
+      "local_start_seconds": 8.110000000000001,
+      "duration_seconds": 0.34,
+      "confidence": 0.9893942
+    },
+    {
+      "text": "was",
+      "start_seconds": 148.18670833333334,
+      "end_seconds": 148.37670833333334,
+      "local_start_seconds": 8.47,
+      "duration_seconds": 0.19,
+      "confidence": 0.9878297
+    },
+    {
+      "text": "a",
+      "start_seconds": 148.37670833333334,
+      "end_seconds": 148.46670833333334,
+      "local_start_seconds": 8.66,
+      "duration_seconds": 0.09,
+      "confidence": 0.9897255
+    },
+    {
+      "text": "thank-you",
+      "start_seconds": 148.46670833333334,
+      "end_seconds": 148.92670833333335,
+      "local_start_seconds": 8.75,
+      "duration_seconds": 0.46,
+      "confidence": 0.99018276
+    },
+    {
+      "text": "she",
+      "start_seconds": 148.92670833333335,
+      "end_seconds": 149.09670833333334,
+      "local_start_seconds": 9.21,
+      "duration_seconds": 0.17,
+      "confidence": 0.9895985
+    },
+    {
+      "text": "wanted",
+      "start_seconds": 149.09670833333334,
+      "end_seconds": 149.39670833333335,
+      "local_start_seconds": 9.38,
+      "duration_seconds": 0.3,
+      "confidence": 0.9908006
+    },
+    {
+      "text": "to",
+      "start_seconds": 149.39670833333335,
+      "end_seconds": 149.50670833333336,
+      "local_start_seconds": 9.680000000000001,
+      "duration_seconds": 0.11,
+      "confidence": 0.99317855
+    },
+    {
+      "text": "make",
+      "start_seconds": 149.50670833333334,
+      "end_seconds": 149.80670833333335,
+      "local_start_seconds": 9.790000000000001,
+      "duration_seconds": 0.3,
+      "confidence": 0.9908444
+    },
+    {
+      "text": "while",
+      "start_seconds": 149.83670833333335,
+      "end_seconds": 150.05670833333335,
+      "local_start_seconds": 10.120000000000001,
+      "duration_seconds": 0.22,
+      "confidence": 0.884736
+    },
+    {
+      "text": "everyone",
+      "start_seconds": 150.07670833333333,
+      "end_seconds": 150.51670833333333,
+      "local_start_seconds": 10.360000000000001,
+      "duration_seconds": 0.44,
+      "confidence": 0.99247813
+    },
+    {
+      "text": "was",
+      "start_seconds": 150.51670833333333,
+      "end_seconds": 150.6867083333333,
+      "local_start_seconds": 10.8,
+      "duration_seconds": 0.17,
+      "confidence": 0.99276793
+    },
+    {
+      "text": "there.",
+      "start_seconds": 150.68670833333334,
+      "end_seconds": 151.12670833333334,
+      "local_start_seconds": 10.97,
+      "duration_seconds": 0.44,
+      "confidence": 0.9902869
+    },
+    {
+      "text": "The",
+      "start_seconds": 151.97670833333333,
+      "end_seconds": 152.11670833333332,
+      "local_start_seconds": 12.260000000000002,
+      "duration_seconds": 0.14,
+      "confidence": 0.9918194
+    },
+    {
+      "text": "practical",
+      "start_seconds": 152.11670833333335,
+      "end_seconds": 152.65670833333334,
+      "local_start_seconds": 12.4,
+      "duration_seconds": 0.54,
+      "confidence": 0.9888021
+    },
+    {
+      "text": "instructions",
+      "start_seconds": 152.65670833333334,
+      "end_seconds": 153.38670833333333,
+      "local_start_seconds": 12.940000000000001,
+      "duration_seconds": 0.73,
+      "confidence": 0.9918091
+    },
+    {
+      "text": "would",
+      "start_seconds": 153.38670833333333,
+      "end_seconds": 153.56670833333334,
+      "local_start_seconds": 13.67,
+      "duration_seconds": 0.18,
+      "confidence": 0.98601615
+    },
+    {
+      "text": "remain",
+      "start_seconds": 153.56670833333334,
+      "end_seconds": 153.93670833333334,
+      "local_start_seconds": 13.850000000000001,
+      "duration_seconds": 0.37,
+      "confidence": 0.9922992
+    },
+    {
+      "text": "on",
+      "start_seconds": 153.93670833333334,
+      "end_seconds": 154.06670833333334,
+      "local_start_seconds": 14.22,
+      "duration_seconds": 0.13,
+      "confidence": 0.9918565
+    },
+    {
+      "text": "the",
+      "start_seconds": 154.06670833333334,
+      "end_seconds": 154.15670833333334,
+      "local_start_seconds": 14.350000000000001,
+      "duration_seconds": 0.09,
+      "confidence": 0.9927811
+    },
+    {
+      "text": "drawer",
+      "start_seconds": 154.15670833333334,
+      "end_seconds": 154.66670833333333,
+      "local_start_seconds": 14.440000000000001,
+      "duration_seconds": 0.51,
+      "confidence": 0.99092
+    },
+    {
+      "text": "when",
+      "start_seconds": 154.68670833333334,
+      "end_seconds": 154.92670833333335,
+      "local_start_seconds": 14.97,
+      "duration_seconds": 0.24,
+      "confidence": 0.9906425
+    },
+    {
+      "text": "everyone",
+      "start_seconds": 154.92670833333335,
+      "end_seconds": 155.36670833333335,
+      "local_start_seconds": 15.21,
+      "duration_seconds": 0.44,
+      "confidence": 0.992785
+    },
+    {
+      "text": "had",
+      "start_seconds": 155.36670833333335,
+      "end_seconds": 155.52670833333335,
+      "local_start_seconds": 15.65,
+      "duration_seconds": 0.16,
+      "confidence": 0.98991746
+    },
+    {
+      "text": "forgotten",
+      "start_seconds": 155.52670833333335,
+      "end_seconds": 156.08670833333335,
+      "local_start_seconds": 15.81,
+      "duration_seconds": 0.56,
+      "confidence": 0.9883802
+    },
+    {
+      "text": "which",
+      "start_seconds": 156.10670833333333,
+      "end_seconds": 156.38670833333333,
+      "local_start_seconds": 16.39,
+      "duration_seconds": 0.28,
+      "confidence": 0.98973244
+    },
+    {
+      "text": "shelf",
+      "start_seconds": 156.38670833333333,
+      "end_seconds": 156.71670833333334,
+      "local_start_seconds": 16.669999999999998,
+      "duration_seconds": 0.33,
+      "confidence": 0.98942447
+    },
+    {
+      "text": "she",
+      "start_seconds": 156.71670833333334,
+      "end_seconds": 156.88670833333333,
+      "local_start_seconds": 17.0,
+      "duration_seconds": 0.17,
+      "confidence": 0.98948294
+    },
+    {
+      "text": "meant.",
+      "start_seconds": 156.88670833333333,
+      "end_seconds": 157.25670833333334,
+      "local_start_seconds": 17.169999999999998,
+      "duration_seconds": 0.37,
+      "confidence": 0.988817
+    }
+  ]
+}

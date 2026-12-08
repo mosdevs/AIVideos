@@ -1,0 +1,67 @@
+[
+  {
+    "hook": "If you never needed sleep, would you still pay for a hotel? Look at what this guest asked Mara to remove.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 96,
+      "STAKES": 48,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 56,
+    "band": "WORKABLE",
+    "formula": "The Impossible Claim"
+  },
+  {
+    "hook": "Nobody needed sleep, but Mara's hotel was full. One guest's invoice explains why the bed was never touched.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 26,
+      "STAKES": 48,
+      "CURIOSITY": 75,
+      "BREVITY": 100
+    },
+    "verdict": 46,
+    "band": "WEAK",
+    "formula": "The Impossible Claim"
+  },
+  {
+    "hook": "Mara used to sell beds. After nobody needed sleep, she found a reason to keep the doors open.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 58,
+      "BREVITY": 100
+    },
+    "verdict": 38,
+    "band": "WEAK",
+    "formula": "Before and After"
+  },
+  {
+    "hook": "Here is the room that saved Mara's hotel. Its first successful guest asked for fewer things, not more.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 35,
+    "band": "WEAK",
+    "formula": "The Reveal"
+  },
+  {
+    "hook": "This is the hotel invoice for eight hours without interruption. The guest stayed awake for every one of them.",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 34,
+    "band": "WEAK",
+    "formula": "The Receipt"
+  }
+]

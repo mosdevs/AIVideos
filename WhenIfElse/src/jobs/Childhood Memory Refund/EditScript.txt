@@ -1,0 +1,238 @@
+Someone Bought His Childhood. Now They Want a Refund.
+EDIT SCRIPT / IMAGE SCENE PLAN
+Episode 11 | World: MEMORY | Source: script.txt | Prepared: December 7, 2026
+
+SCOPE AND TIMING
+22 visual scenes. The complete 1034-word source narration is retained in its original order.
+This is a text-anchored visual edit plan. No voiceover, footage, SRT, VTT or aligned transcript was supplied in these folders. Scene numbers and paragraph references are editorial anchors, not audio timecodes. Align each exact narration passage to the final voiceover before cutting or exporting.
+yt-edit: timed DEAD / FILLER / REPEAT detection was not run because these are untimed authored scripts. No dead-air duration, speech-cut percentage, retake finding or measured final runtime is claimed. Retain natural breaths and deliberate reveal pauses when aligning real audio; do not cut a visual hold merely because no words are spoken.
+
+STORY
+A buyer returns three genuine childhood recollections because the exchange advertised them as carefree. Seller Arun, buyer Ellis and clerk Iona must distinguish authenticity, description and enjoyment before deciding what should return and who should pay.
+
+SCENES TO PRIORITIZE FOR CURIOSITY AND SHARING
+These selections are editorial hypotheses, not measured retention results or guaranteed viral scenes.
+Hook reading: The Question + The Comparison; an editorial reading of the opening and two competing headings.
+- S01 — Opening hook: Authentic items on a refund request create an immediate contradiction.
+- S11 — Shareable reveal: A shop's adjective changed the promise without changing the described memories.
+- S17 — Emotional payoff: The leaking kitchen contains a dry chair and an act of care, explaining why Ellis keeps the storm.
+- S18 — Closing payoff: Two memories return and one stays; the negotiated outcome respects both holders.
+Contiguous highlight candidate: S14 through S19. A contiguous remedy sequence with the shop funding returns, the storm reconsideration and the completed two-item refund. Keep the three-memory and single-instance setup in surrounding context.
+Excerpt length must be measured after audio alignment. Keep necessary rule, agency and outcome context; a highlighted passage is not automatically a finished standalone Short.
+
+EDITORIAL DECISIONS
+- Lead with the authentic-items checkboxes and crossed-out storm entry. Delay why he keeps it, while explaining single-instance memory transfer early.
+- Show source and advertisement side by side rather than diagnosing the buyer or seller. The first storm composition must already contain the dry chair, bucket and apple so its later meaning is earned.
+- Separate the misleading heading from the transfer remedy. Keep both men's consent and the shop's cost visible, then return to the opening form with only two memories refunded.
+
+IMAGE STYLE AND CONTINUITY
+Use this shared style block plus the relevant character/prop locks below and the individual scene IMAGE brief. The IMAGE field describes a still; EDIT describes later editorial work. OVERLAY text is added separately after generation.
+Create one finished 16:9 cinematic 3D documentary reconstruction still. People are pale off-white glossy faceless mannequins with natural proportions, elongated oval heads, subtle molded contours, no visible eyes, mouth or hair, plausible hands and no exposed toy joints. Use textured matte fabric, grounded real-scale sets and props, contact shadows, controlled plastic reflections, motivated window or practical light, deep readable shadows and intentional photographic depth. Use age-appropriate proportions when the scene explicitly includes a child. For object inserts and diagrams omit irrelevant people. Render one fixed visible moment, not a collage or a camera move. Keep the scene's specific outfit, object and geography. Leave document faces and screen areas clean for exact editable type in post; do not bake captions, logos, watermarks or guessed small print into the image.
+Visual references: ../../reference-assets/ImageGenerationStyle.md and ../../reference-assets/MANNEQUIN.md. These documents and their reference stills define the look; attach selected actual references when generating. No reference image inspection or generated-image approval is implied by this text plan.
+- Arun wears the source-specified olive work jacket; Ellis wears navy; Iona is the Vale clerk in the established charcoal-knit look. Keep one textured shop counter, three-item form, source list, promotional heading and settlement throughout.
+- Three bounded experiences are a birthday afternoon, station farewell and grandmother's storm kitchen. One experiential instance per item; sellers retain factual knowledge and separate memories but cannot privately replay transferred items. No staff preview, copied backup or whole-person transfer.
+- Hero comparison: source heading THREE AFTERNOONS BEFORE I WAS TWELVE versus shop heading A CAREFREE CHILDHOOD. The authentic details already mention late father, worry and leak; the disputed promise is the shop's heading.
+- Plant the dry chair, bucket and apple in the first storm image. Later show grandmother's adult hand and care within the same imperfect event, without removing the leak. Historical tableaux are explicitly subjective recollection reconstructions.
+- Refund is shop-funded and consensual, item by item. Birthday and station return to Arun; storm remains with Ellis at its agreed price. No intervening week is erased, no duplicate remains in custody, and Arun keeps his tools.
+- Keep framing consistent with the 16:9 delivery default. Use character/outfit references for related scenes; repeat the named character lock when sending each separate image request.
+- For any depicted past event, identify an illustrative reconstruction clearly. Do not turn a factual note, room audio trace, personal memory or dream into authenticated real-world footage.
+- One primary image per scene is listed below. Where EDIT calls for an internal close view, derive a clean crop from adequate source resolution or generate a matching insert from the same IMAGE brief and continuity locks.
+- Change crop or editable emphasis at the narrated discovery so a long passage need not remain visually static. Do not invent a camera orbit or a new viewpoint from a single flat image.
+- Keep the opening label A fictional case from The Else Archive readable. This plan adds no new spoken dialogue, music, sound effects or narration.
+
+BEGIN COPY-READY SCENE HANDOFF
+
+S01 — The checked boxes / part 1
+SOURCE: script.txt paragraph 1 | Story function: hook
+PURPOSE: Make authenticity and the refund request collide.
+NARRATION: Why would you return a childhood you knew was genuine? Ellis wanted his money back, but one memory complicated the refund. His form agrees that every item was authentic. The dispute turns on the heading above the item list: A Carefree Childhood.
+IMAGE: Macro of a fictional three-item refund form on Vale Exchange's counter: authenticity boxes checked, storm line crossed out. Ellis's navy cuff rests beside a pen. A desk lamp reveals paper fibers; reserve space for the MEMORY world label and concise fictional-case framing.
+EDIT: At "Why would you return a childhood you...", cut to the full still and hold the crossed-out storm line clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): A fictional case from The Else Archive; ALL ITEMS AUTHENTIC / A CAREFREE CHILDHOOD
+
+S02 — A childhood in three windows / part 1
+SOURCE: script.txt paragraph 2 | Story function: rule / turn
+PURPOSE: Establish one moving experience without duplicated ownership.
+NARRATION: In this world, a memory can move from one person to another. There is one experiential instance. The seller stops being able to relive it; the buyer knows it came from somebody else. Facts, photographs and separate memories stay with the seller.
+IMAGE: Dark documentary diagram of one memory tile moving from an olive-jacket source icon toward a navy-jacket recipient icon. Separate factual-notes and photograph icons stay beside the source. Restrained red line and white shapes, no experiential film preview and no duplicate tile.
+EDIT: At "In this world, a memory can move...", cut to this still. Begin on the full composition, then make one restrained crop toward the single memory tile; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): ONE EXPERIENTIAL INSTANCE / FACTS AND PHOTOGRAPHS REMAIN
+
+S03 — A childhood in three windows / part 2
+SOURCE: script.txt paragraph 2 | Story function: rule / turn
+PURPOSE: Define three items rather than an entire childhood.
+NARRATION: Arun had sold a birthday afternoon, a station farewell, and a storm watched from his grandmother's kitchen. Three windows into his childhood, not his whole childhood. Vale Exchange had listed each window separately. Ellis bought the bundle after reading the heading printed above the list: A Carefree Childhood.
+IMAGE: Overhead counter still of three separately itemized description cards beneath the shop's promotional heading: birthday, station farewell, storm kitchen. Olive and navy cuffs sit at opposing edges. Warm shop light keeps the three boundaries readable; no fourth memory or whole-childhood reel.
+EDIT: At "Arun had sold a birthday afternoon, a...", cut to this still. Begin on the full composition, then make one restrained crop toward the three-item list; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): A CAREFREE CHILDHOOD / BIRTHDAY / STATION / STORM
+
+S04 — Why buy it / part 1
+SOURCE: script.txt paragraph 3 | Story function: person
+PURPOSE: Give Ellis a recognizable reason to seek the purchase.
+NARRATION: Ellis wanted something modest, at least in his own description. An afternoon without responsibility. He was tired of arranging every pleasant occasion in his life: buying the food, finding a date, checking who could come. Here was the remembered experience of having other people do those things.
+IMAGE: Medium counter still of Ellis in a navy jacket with a crowded appointment calendar and event-planning notes beside the memory descriptions. A warm lamp lights overlapping ordinary responsibilities. Focus on his resting hands and calendar, without showing a paid experience before the transaction.
+EDIT: At "Ellis wanted something modest, at least in...", cut to this still. Begin on the full composition, then make one restrained crop toward the crowded calendar; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S05 — Why buy it / part 2
+SOURCE: script.txt paragraph 3 | Story function: person
+PURPOSE: Show the desired viewpoint without pretending he becomes Arun.
+NARRATION: He could have taken a day off or asked a friend to organize dinner. He knew that. What attracted him was the unfamiliar point of view. He would not become Arun, and the contract said so. He would briefly remember being cared for as Arun had.
+IMAGE: Close tabletop still of Ellis's navy-cuffed hand beside the factual descriptions and contract scope, with a day-off note and dinner invitation among ordinary alternatives. Warm counter light keeps the purchase terms dominant; no image of Ellis transformed into a child.
+EDIT: At "He could have taken a day off...", cut to this still. Begin on the full composition, then make one restrained crop toward the bounded source-perspective description; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): SOURCE PERSPECTIVE / NOT SOURCE IDENTITY
+
+S06 — The delivered goods / part 1
+SOURCE: script.txt paragraph 4 | Story function: first discovery
+PURPOSE: Plant both discomfort and care in the delivered memories.
+NARRATION: The birthday arrived with cake, paper decorations, and the feeling of waiting for a father who was late. The station farewell included an uncle's warm coat and a child's fear of getting on the wrong train. The storm contained a leaking ceiling.
+IMAGE: One storm-kitchen recollection reconstruction: a bucket sits beneath a visible ceiling leak, a dry chair stands nearby and an apple with a curling peel rests on the table. No child figure is needed. Warm kitchen lamp against rain-dark window, with chair, bucket and apple all clear.
+EDIT: At "The birthday arrived with cake, paper decorations...", cut to the full still and hold the dry chair beside leak clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): SUBJECTIVE RECOLLECTION RECONSTRUCTION
+
+S07 — The delivered goods / part 2
+SOURCE: script.txt paragraph 4 | Story function: first discovery
+PURPOSE: Let the complaint identify mood rather than missing facts.
+NARRATION: Ellis returned to Iona, the clerk, and said the memories were defective. She asked what was missing. Nothing, he said. The cake, coat and rain all matched the descriptions. She asked what had been added. Nothing. His complaint was that he had paid to feel carefree and had felt like a child.
+IMAGE: Medium three-quarter shop view of Ellis in navy facing Iona in charcoal knit, with cake, coat and rain description cards spread on the counter. Warm practical light makes his open-handed complaint and the matching item list readable; no staff playback machine offers proof.
+EDIT: At "Ellis returned to Iona, the clerk, and...", cut to this still. Begin on the full composition, then make one restrained crop toward the matching description cards; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): NOTHING MISSING / NOTHING ADDED
+
+S08 — The seller's side / part 1
+SOURCE: script.txt paragraph 5 | Story function: complication
+PURPOSE: Show the seller's stake and his remaining factual knowledge.
+NARRATION: Arun came to the counter with his copy of the descriptions. He had sold the experiences to fund tools for a new job. Now he could remember signing the transfer, but not the three events themselves. He knew the birthday had mattered. He knew the uncle's name.
+IMAGE: Counter medium still of Arun in an olive work jacket laying his source-approved descriptions beside a tools invoice. Ellis in navy and Iona in charcoal remain beyond. Warm shop light catches rough fabric and matte paper; focus on Arun's list, not a projected memory.
+EDIT: At "Arun came to the counter with his...", cut to this still. Begin on the full composition, then make one restrained crop toward the source list beside tools invoice; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S09 — The seller's side / part 2
+SOURCE: script.txt paragraph 5 | Story function: complication
+PURPOSE: Keep consent forms from pretending to certify a universal feeling.
+NARRATION: He could not inspect Ellis's version against a private copy in his own head. There wasn't one. Iona could not inspect it without another transfer, either. They had consent forms and agreed descriptions. Those could establish the sale's boundaries. They could not certify a universal feeling.
+IMAGE: Overhead of the three approved descriptions and signed boundaries, with one empty source-side memory position in a simple adjacent diagram. Olive and navy cuffs frame the papers. Neutral desk light keeps the evidence legible; no copied private preview or emotion-certification stamp.
+EDIT: At "He could not inspect Ellis's version against...", cut to this still. Begin on the full composition, then make one restrained crop toward the agreed description boundaries; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): DESCRIPTIONS ESTABLISH SCOPE / NO UNIVERSAL FEELING GUARANTEED
+
+S10 — Two descriptions / part 1
+SOURCE: script.txt paragraph 6 | Story function: evidence turn
+PURPOSE: Reveal the seller's accurate heading and planted caveats.
+NARRATION: Then Arun put his page beside the shop's advertisement. His heading read: Three Afternoons Before I Was Twelve. Under the birthday he had written that his father arrived after the candles. The station description included worry. The storm mentioned the leak. He had approved those lines.
+IMAGE: Close side-by-side counter view of Arun's source list and the shop advertisement. Source title and late-father, worry and leak details are evenly readable. Arun's olive cuff holds the source page; warm task light gives both papers equal weight, not a hidden tiny-print trick.
+EDIT: At "Then Arun put his page beside the...", cut to this still. Begin on the full composition, then make one restrained crop toward the source-approved heading; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): THREE AFTERNOONS BEFORE I WAS TWELVE
+
+S11 — Two descriptions / part 2
+SOURCE: script.txt paragraph 6 | Story function: evidence turn
+PURPOSE: Expose the shop's unsupported promise.
+NARRATION: A shop assistant had replaced the heading with A Carefree Childhood, hoping to make the bundle easier to understand. The details were still there. But the new heading asked the buyer to interpret them as exceptions to a promise the seller had never made.
+IMAGE: Matched overhead of the two identical item lists under different headings, with the promotional adjective isolated by a restrained red bracket. Navy and olive cuffs remain at opposite margins. Warm counter light, flat legible paper and no invented consumer-law seal.
+EDIT: At "A shop assistant had replaced the heading...", cut to the full still and hold the word Carefree in shop heading clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): SOURCE: THREE AFTERNOONS BEFORE I WAS TWELVE / SHOP: A CAREFREE CHILDHOOD
+
+S12 — What a refund cannot do / part 1
+SOURCE: script.txt paragraph 7 | Story function: widening consequence
+PURPOSE: Separate withdrawing an ad from returning an experience.
+NARRATION: Iona withdrew the advertisement. That answered who had written the misleading promise. It did not settle what should happen to the memories. Returning an item meant transferring that experience out of Ellis and back to Arun, if both agreed. Ellis would still remember buying it and making this complaint.
+IMAGE: Countertop still of the advertisement marked withdrawn beside an item-by-item return form with two consent fields. Iona's charcoal-knit cuff holds the forms steady. Warm lamp light makes each document distinct; a small one-instance return diagram has no reset or erase button.
+EDIT: At "Iona withdrew the advertisement. That answered who...", cut to this still. Begin on the full composition, then make one restrained crop toward the two consent fields; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): ADVERTISEMENT WITHDRAWN / RETURN REQUIRES BOTH CONSENTS
+
+S13 — What a refund cannot do / part 2
+SOURCE: script.txt paragraph 7 | Story function: widening consequence
+PURPOSE: Keep the intervening week and tools expense in the remedy.
+NARRATION: Arun would still remember living without it. There was no return button that erased the intervening week. Arun also asked about the money. He had bought the tools. If the remedy required him to repay everything immediately, the corrected heading would leave him unable to work.
+IMAGE: Close still of Arun's tools invoice beside his signed sale record and a new return proposal, with a calendar page marking the lived interval. Olive cuff touches the invoice. Soft shop light exposes paper layers; no reversed clock or erased purchase history.
+EDIT: At "Arun would still remember living without it...", cut to this still. Begin on the full composition, then make one restrained crop toward the tools invoice beside proposal; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): INTERVENING EVENTS REMAIN
+
+S14 — Who pays / part 1
+SOURCE: script.txt paragraph 8 | Story function: decision terms
+PURPOSE: Place the cost on the author of the misleading heading.
+NARRATION: The exchange made a proposal. It would fund the refund for returned items, accepting the cost of the heading it had supplied. Arun could consent to receive those experiences without repaying their sale price. Ellis could return all three, or only the ones he wanted to relinquish.
+IMAGE: Overhead settlement still on the counter, with the shop-funded line, individual return choices and two consent fields clear. Iona's charcoal-knit hand sets the source-approved list above the signatures. Warm desk light keeps ordinary fictional shop terms readable without a court ruling.
+EDIT: At "The exchange made a proposal. It would...", cut to this still. Begin on the full composition, then make one restrained crop toward the shop-funded remedy line; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): SHOP-FUNDED REMEDY / ITEM-BY-ITEM RETURN / BOTH HOLDERS CONSENT
+
+S15 — Who pays / part 2
+SOURCE: script.txt paragraph 8 | Story function: decision terms
+PURPOSE: Leave both men free to accept or decline.
+NARRATION: Nothing required either man to accept. They read the proposal at the counter. Iona put the source description above the signature lines this time. Nobody added a warmer adjective. The agreement was a negotiated repair by this shop, not a rule that every unhappy recollection qualified for compensation.
+IMAGE: Eye-level medium two-shot of Arun in olive and Ellis in navy reading the settlement together, Iona in charcoal behind the counter. The source descriptions sit above the pen. Warm practical light, restrained held poses and clear space around the unsigned lines.
+EDIT: At "Nothing required either man to accept. They...", cut to the full still and hold the unsigned settlement clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): None.
+
+S16 — The storm / part 1
+SOURCE: script.txt paragraph 9 | Story function: character discovery
+PURPOSE: Return to the storm entry before revealing its value.
+NARRATION: Ellis started filling in the item numbers. Then he crossed out the storm. Iona asked whether he had changed his mind about the leak. He had remembered something else inside the same experience. Arun's grandmother had moved a bucket, given the child the dry chair, and continued peeling an apple.
+IMAGE: Macro of Ellis's navy-cuffed hand crossing the storm item out of the return request. The original storm description remains beside the form, and the pen touches only that line. Warm desk light makes the change legible without cancelling the other two returns.
+EDIT: At "Ellis started filling in the item numbers...", cut to the full still and hold the crossed-out storm item clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): STORM: RETAINED
+
+S17 — The storm / part 2
+SOURCE: script.txt paragraph 9 | Story function: character discovery
+PURPOSE: Show care being given inside an imperfect memory.
+NARRATION: The ceiling had not stopped leaking. Somebody had made a place for him while it did. Ellis had wanted an afternoon when care was unnecessary. This one showed him care being given. He wanted to keep it, at its agreed share of the price.
+IMAGE: Storm-kitchen recollection reconstruction from the planted viewpoint: grandmother's adult hand peels an apple beside the dry chair, bucket still beneath the leaking ceiling. Warm lamp light illuminates chair and peel against rain-dark glass. No flawless ceiling or happy-expression shortcut replaces the visible act of care.
+EDIT: At "The ceiling had not stopped leaking. Somebody...", cut to the full still and hold the dry chair and peeling hand clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): SUBJECTIVE RECOLLECTION RECONSTRUCTION
+
+S18 — The return / part 1
+SOURCE: script.txt paragraph 10 | Story function: resolution
+PURPOSE: Return exactly two experiences with mutual consent.
+NARRATION: Arun agreed to receive the birthday and the station farewell. Two experiences moved back. Ellis lost the ability to relive those particular moments, although he could still describe why he had returned them. The storm stayed with him. Arun read its description again. He did not demand its return.
+IMAGE: Clear dark transfer diagram: birthday and station tiles move from Ellis's navy side to Arun's olive side; storm stays at Ellis. Two consent checks accompany the return arrows. White shapes and restrained red highlights, with no duplicated tile left in shop custody.
+EDIT: At "Arun agreed to receive the birthday and...", cut to this still. Begin on the full composition, then make one restrained crop toward the two returned tiles; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): BIRTHDAY + STATION: RETURNED / STORM: RETAINED
+
+S19 — The return / part 2
+SOURCE: script.txt paragraph 10 | Story function: resolution
+PURPOSE: Account for money and tools as well as memories.
+NARRATION: He had chosen to sell it, and Ellis had chosen to keep it on terms they now understood. The exchange refunded the other two items and retained the loss on its own account. Arun kept his tools. Iona filed the withdrawn headline with the settlement.
+IMAGE: Countertop still of the completed two-item refund, Arun's tools invoice and the withdrawn advertisement in Iona's file. Olive, navy and charcoal-knit cuffs anchor the three roles. Warm desk light makes the shop's cost entry and storm's retained-price line readable without invented amounts.
+EDIT: At "He had chosen to sell it, and...", cut to this still. Begin on the full composition, then make one restrained crop toward the shop-funded refund record; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): TWO ITEMS REFUNDED / ARUN KEEPS TOOLS
+
+S20 — The final item list / part 1
+SOURCE: script.txt paragraph 11 | Story function: payoff / artifact return
+PURPOSE: Resolve the authentic-but-misleading contradiction.
+NARRATION: The refund form now answers its own apparent contradiction. Everything happened as described. The shop had nevertheless promised the wrong thing. Ellis had not bought a defective childhood. He had bought three subjective moments under a heading that flattened them into a mood.
+IMAGE: Match the opening refund-form macro, now with two returned item boxes and the crossed-out storm line explained beside the withdrawn headline. Ellis's navy cuff remains at the edge. Warm lamp light exposes the same paper texture; keep authenticity checks visible.
+EDIT: At "The refund form now answers its own...", cut to the full still and hold the authentic checks beside corrected outcome clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): AUTHENTIC MOMENTS / MISLEADING HEADING
+
+S21 — The final item list / part 2
+SOURCE: script.txt paragraph 11 | Story function: payoff / artifact return
+PURPOSE: Show a better listing process without reselling unavailable memories.
+NARRATION: The crossed-out storm records the part he decided to keep after learning what it was. Vale changed its headings to match descriptions that sellers had actually approved. The next childhood listing began with a place and an afternoon. It left the customer room to ask a question before agreeing to lose something in exchange.
+IMAGE: Counter still of a blank future-listing template headed source-approved description beside the closed settlement. Iona's charcoal-knit sleeve places the template in view. Soft shop light keeps the new empty heading field readable; do not advertise Arun's returned memories as newly for sale.
+EDIT: At "The crossed-out storm records the part he...", cut to this still. Begin on the full composition, then make one restrained crop toward the source-approved heading field; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): NEXT LISTING: SOURCE-APPROVED PLACE + AFTERNOON
+
+S22 — One remaining question / part 1
+SOURCE: script.txt paragraph 12 | Story function: close
+PURPOSE: Leave the question with the documented cost.
+NARRATION: One man went home with two parts of his past restored. Another carried a storm he had chosen more carefully the second time. The shop had a corrected advertisement and a bill for getting it wrong. Who do you think should have paid for the promise: the seller, the buyer, or the person who wrote the headline?
+IMAGE: Final overhead of three papers sharing the counter: Arun's source list, Ellis's completed refund and the shop's withdrawn headline with cost record. Warm lamp light gives each equal clarity; no person is required. Leave negative space for one final responsibility question.
+EDIT: At "One man went home with two parts...", cut to the full still and hold the three accountable documents clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): Who should have paid for the promise: seller, buyer, or headline writer?
+
+END COPY-READY SCENE HANDOFF
+
+YT-VIRAL RESEARCH BASIS
+Public listing snapshot: December 7, 2026. Sample: 30 latest listed DUST videos and 30 latest listed What If videos. Approximate sampled medians: DUST 154,000 views; What If 380,000 views. Each multiple below is displayed views divided by that same channel's sample median; rounded public counts and unequal upload ages limit comparisons. These are adjacent formats, not tested matches for this channel.
+1. If All Humans Vanished, How Long Until Earth Erased Every Trace Of Us? — What If — about 7.11x; title formula: The Question. https://www.youtube.com/watch?v=Y7uddd-OtwU
+2. Planet | Sci-Fi Short Film | DUST — DUST — about 6.12x; title formula: Unclassified. https://www.youtube.com/watch?v=5ex-TziGcfA
+3. 096 | Sci-Fi Short Film | DUST — DUST — about 4.51x; title formula: Unclassified. https://www.youtube.com/watch?v=iQ5gf8iVsJ4
+4. Why it’s impossible to go above and below the Solar System — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=lEXocAzb4Ck
+5. What If Earth Became a Type III Civilization? — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=VGLSPU8lprc
+Ranks 4 and 5 tie at the precision of the displayed counts. Formula labels are title-pattern judgments, not explanations of why the videos performed. Unclassified means the tool found no matching formula; it does not mean the title lacks a creative structure.
+One shared observable structure: a single speculative subject or curiosity thread in the packaging. Listings do not establish common scene structure, editing rhythm, CTR or viewer retention. The feasible adaptation here is one ordinary artifact, one impossible rule and one human cost, followed to the existing character choice. Use the scene priorities above as tests of that creative approach.
+Full method, linked sample, saved-evidence paths and limitations: ../EDIT_RESEARCH.md.
+
+COPY-READY IMAGE REQUEST TEMPLATE
+```text
+Create one image for [SCENE ID]. Apply the IMAGE STYLE block, the named character/outfit/prop locks, and this scene's IMAGE brief. Produce one fixed 16:9 still. Leave exact document/screen text for editable overlays in post. Use the NARRATION for context only; do not put narration or EDIT camera instructions into the picture.
+```
+ship it, or change it?

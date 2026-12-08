@@ -1,0 +1,229 @@
+The First Job Interview After Thoughts Became Public
+EDIT SCRIPT / IMAGE SCENE PLAN
+Episode 05 | World: THOUGHT | Source: script.txt | Prepared: December 7, 2026
+
+SCOPE AND TIMING
+21 visual scenes. The complete 974-word source narration is retained in its original order.
+This is a text-anchored visual edit plan. No voiceover, footage, SRT, VTT or aligned transcript was supplied in these folders. Scene numbers and paragraph references are editorial anchors, not audio timecodes. Align each exact narration passage to the final voiceover before cutting or exporting.
+yt-edit: timed DEAD / FILLER / REPEAT detection was not run because these are untimed authored scripts. No dead-air duration, speech-cut percentage, retake finding or measured final runtime is claimed. Retain natural breaths and deliberate reveal pauses when aligning real audio; do not cut a visual hold merely because no words are spoken.
+
+STORY
+A candidate and interviewer learn how to conduct an assessment when inner speech becomes audible, using a marked transcript to distinguish passing thoughts from chosen answers.
+
+SCENES TO PRIORITIZE FOR CURIOSITY AND SHARING
+These selections are editorial hypotheses, not measured retention results or guaranteed viral scenes.
+Hook reading: The Reveal / an evidence contradiction: a thought looks like an answer before any answer is offered; editorial classification only.
+- S01 — Opening hook: An interview transcript can contain a candidate thought before any chosen answer.
+- S07 — Shareable reveal: The integrity pen hovers over a blank answer, making the premature judgment visible.
+- S12 — Practical reversal: Separate rooms and a mute switch restore drafting space without reversing the world rule.
+- S17 — Emotional payoff: Heard during preparation; not the candidate answer gives the opening line a fairer meaning.
+Contiguous highlight candidate: S16 through S19. The contiguous corrected-record and trial-offer passage resolves the hiring problem while retaining realistic privacy limits.
+Excerpt length must be measured after audio alignment. Keep necessary rule, agency and outcome context; a highlighted passage is not automatically a finished standalone Short.
+
+EDITORIAL DECISIONS
+- Lead with the inner line above a blank answer field. Show why a fragment can look like evidence before letting Laila give the full distinction.
+- Give Martin the same visual inner-voice treatment as Laila; mutual exposure prevents the manager from becoming an all-knowing moral judge.
+- Demonstrate the physical room-and-mute workaround, then assess a real scheduling task. Return to the corrected transcript to close the opening promise.
+
+IMAGE STYLE AND CONTINUITY
+Use this shared style block plus the relevant character/prop locks below and the individual scene IMAGE brief. The IMAGE field describes a still; EDIT describes later editorial work. OVERLAY text is added separately after generation.
+Create one finished 16:9 cinematic 3D documentary reconstruction still. People are pale off-white glossy faceless mannequins with natural proportions, elongated oval heads, subtle molded contours, no visible eyes, mouth or hair, plausible hands and no exposed toy joints. Use textured matte fabric, grounded real-scale sets and props, contact shadows, controlled plastic reflections, motivated window or practical light, deep readable shadows and intentional photographic depth. Use age-appropriate proportions when the scene explicitly includes a child. For object inserts and diagrams omit irrelevant people. Render one fixed visible moment, not a collage or a camera move. Keep the scene's specific outfit, object and geography. Leave document faces and screen areas clean for exact editable type in post; do not bake captions, logos, watermarks or guessed small print into the image.
+Visual references: ../../reference-assets/ImageGenerationStyle.md and ../../reference-assets/MANNEQUIN.md. These documents and their reference stills define the look; attach selected actual references when generating. No reference image inspection or generated-image approval is implied by this text plan.
+- Laila wears blue knit; Martin wears a grey waistcoat. Use the same two adult mannequin bodies throughout, including separate call rooms. Keep identical neutral visual treatment for both inner-voice streams.
+- Only present conscious verbal inner speech becomes audible within three meters. No mental images, hidden motives, all-seeing brain graphics or moral-color thought labels.
+- Use clearly distinct INNER and OFFERED ANSWER columns. I could move the figures is an ambiguous preparation fragment; the integrity scoring box stays unmarked until a fair assessment.
+- Separate rooms must place the people beyond the audible range; ordinary microphones need muting while thinking. Original record access is restricted by agreement, not magically deleted. Paid trial has explicit privacy limits.
+- Keep framing consistent with the 16:9 delivery default. Use character/outfit references for related scenes; repeat the named character lock when sending each separate image request.
+- For any depicted past event, identify an illustrative reconstruction clearly. Do not turn a factual note, room audio trace, personal memory or dream into authenticated real-world footage.
+- One primary image per scene is listed below. Where EDIT calls for an internal close view, derive a clean crop from adequate source resolution or generate a matching insert from the same IMAGE brief and continuity locks.
+- Change crop or editable emphasis at the narrated discovery so a long passage need not remain visually static. Do not invent a camera orbit or a new viewpoint from a single flat image.
+- Keep the opening label A fictional case from The Else Archive readable. This plan adds no new spoken dialogue, music, sound effects or narration.
+
+BEGIN COPY-READY SCENE HANDOFF
+
+S01 — Two lines / part 1
+SOURCE: script.txt paragraph 1 | Story function: hook
+PURPOSE: The transcript gets ahead of the answer.
+NARRATION: The interview transcript recorded Laila's thoughts before her answers. One line almost cost her the job she had come to discuss. Conscious inner speech has become audible within three meters. Mental images stay private. This firm must decide whether hearing a sentence makes it an answer.
+IMAGE: Overhead close-up of a two-column interview transcript, one inner-speech row occupied while the offered-answer row is empty. Laila blue-knit cuff and Martin grey-waistcoat edge frame opposite sides. Cool office window light focuses on the mismatch between the columns.
+EDIT: Cut on "The interview transcript recorded Laila's thoughts before..."; Open on occupied INNER and empty answer fields; reveal the range rule alongside narration.
+OVERLAY (editable, not generated into image): A fictional case from The Else Archive. INNER / OFFERED ANSWER. AUDIBLE WITHIN 3 METERS.
+
+S02 — The appointment remains / part 1
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: She arrives prepared for an ordinary job.
+NARRATION: Laila arrives for a scheduling job at a delivery cooperative. She has prepared examples of routes she has organized and a question about the hours. The interview was arranged before the change. Nobody cancels it.
+IMAGE: Medium-wide interview-room still of Laila in blue knit seated opposite Martin in a grey waistcoat, route examples and printed questions neatly laid before her. Window light and pale wood keep the setting familiar. A room corner provides clear scale for their close seating.
+EDIT: Cut on "Laila arrives for a scheduling job at..."; Establish both people and the job materials before inner text appears.
+OVERLAY (editable, not generated into image): SCHEDULING INTERVIEW.
+
+S03 — The appointment remains / part 2
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: The managers thoughts expose him too.
+NARRATION: Martin, the manager, says the new situation may at least make everyone honest. His inner voice adds that he hopes nobody asks him about the salary range. Laila looks down at the printed questions. The range is the first thing she has underlined.
+IMAGE: Close table-level still of Laila blue sleeve beside an underlined salary-range question, Martin grey-waistcoat torso opposite with agenda in hand. Blank editorial text space sits above his papers. Cool daylight keeps the wage question sharp without adding a salary amount.
+EDIT: Cut on "Martin, the manager, says the new situation..."; Shift the crop from Martin statement area to the underlined question; use equal inner-voice styling.
+OVERLAY (editable, not generated into image): MARTIN INNER: HOPES NOBODY ASKS ABOUT SALARY RANGE.
+
+S04 — The candidate attempts silence / part 1
+SOURCE: script.txt paragraph 3 | Story function: consequence
+PURPOSE: Trying to suppress thought creates more inner words.
+NARRATION: Laila tries to think about nothing. The attempt gives her a remarkably clear sentence about how badly she is doing at thinking about nothing. Martin hears that too. He suggests she relax. His thoughts are rehearsing the same instruction to himself.
+IMAGE: Medium two-shot of Laila in blue knit holding still over her question sheet while Martin grey-waistcoat hands rest beside his own notes. Clear office light and an uncluttered table support the awkward shared pause. No brain images or mind-reading screens appear.
+EDIT: Cut on "Laila tries to think about nothing. The..."; Hold the awkward stillness; populate only the INNER text stream during the attempt.
+OVERLAY (editable, not generated into image): INNER: TRYING TO THINK ABOUT NOTHING. SPOKEN: [blank].
+
+S05 — The candidate attempts silence / part 2
+SOURCE: script.txt paragraph 3 | Story function: consequence
+PURPOSE: They hear verbal fragments, not whole minds.
+NARRATION: Neither person has acquired access to the other's whole mind. They cannot see remembered images or inspect motives. They hear the words that happen to be forming now, without the pauses and revisions that normally keep a conversation manageable.
+IMAGE: Fixed overhead explanatory layout beside the interview papers: a three-meter ring around two simple person markers and a strip for present verbal sentences. An opaque closed-image card sits outside the exposed category. Neutral task light keeps the diagram spare and legible.
+EDIT: Cut on "Neither person has acquired access to the..."; Reveal scope and limits in separate steps; stop before any inferred-motive label.
+OVERLAY (editable, not generated into image): PRESENT INNER WORDS ONLY; IMAGES AND MOTIVES NOT REVEALED.
+
+S06 — The disputed line / part 1
+SOURCE: script.txt paragraph 4 | Story function: discovery
+PURPOSE: An ambiguous phrase appears during preparation.
+NARRATION: Martin asks what she would do if a delivery target could not be met. Laila is considering several approaches when a sentence surfaces: I could move the figures. She means changing the promised time on the schedule, but has not yet decided how to explain it.
+IMAGE: Close overhead transcript view with Laila blue cuff beside the INNER field and an untouched offered-answer area below. A scheduling route sheet provides context behind it. Cool window light isolates the exact fragment without a red guilt marker.
+EDIT: Cut on "Martin asks what she would do if..."; Reveal the fragment only in INNER; keep the answer field empty.
+OVERLAY (editable, not generated into image): INNER: I COULD MOVE THE FIGURES.
+
+S07 — The disputed line / part 2
+SOURCE: script.txt paragraph 4 | Story function: discovery
+PURPOSE: A scoring box invites a premature verdict.
+NARRATION: Martin hears falsifying the results. He puts his pen beside a scoring box headed integrity. Laila's answer has not started. The transcript already contains something that looks enough like one to become a problem.
+IMAGE: Macro still of Martin grey cuff and pen resting beside an unmarked integrity scoring box, the inner fragment above and offered-answer field still blank. Paper and pen are sharply lit by a desk lamp. No tick, cross or fraud image appears.
+EDIT: Cut on "Martin hears falsifying the results. He puts..."; Cut to the pen at the integrity sentence; hold the box unmarked through the final line.
+OVERLAY (editable, not generated into image): INTEGRITY [unmarked]; OFFERED ANSWER [blank].
+
+S08 — What she chooses to say / part 1
+SOURCE: script.txt paragraph 5 | Story function: reveal
+PURPOSE: Her chosen answer distinguishes promise from record.
+NARRATION: Laila asks for the target to be defined. Is the problem an unrealistic promise, or an actual delay? Given an unrealistic promise, she would inform the customer and record a revised time. Given a delay, she would record the delay. She would not change the record to make a failed delivery look successful. Those are the distinctions she offers as her answer. Martin now has more information than the fragment supplied.
+IMAGE: Overhead still of Laila blue sleeves beside two scheduling cards, one for an unrealistic promised time and one for an actual delay, with a clean response field between them. Office daylight keeps the alternatives readable and the original fragment physically separate above.
+EDIT: Cut on "Laila asks for the target to be..."; Reveal her chosen distinctions in narration order; never overwrite the original fragment with them.
+OVERLAY (editable, not generated into image): REVISE PROMISE AND INFORM CUSTOMER / RECORD ACTUAL DELAY; DO NOT FALSIFY RESULTS.
+
+S09 — What she chooses to say / part 2
+SOURCE: script.txt paragraph 5 | Story function: reveal
+PURPOSE: A fragment can start a question without ending assessment.
+NARRATION: He also has a choice about whether to use it. Martin asks whether he may put one follow-up to her about record accuracy. Laila agrees. She gives a specific example from earlier work and identifies what another employee could check. A worrying fragment can start a fair question. It does not have to become a verdict before the person is allowed to respond.
+IMAGE: Medium table two-shot of Martin grey waistcoat holding a follow-up card and Laila blue knit indicating an example of earlier work on paper. Both hands remain open above the table. Balanced daylight emphasizes cooperative clarification rather than interrogation.
+EDIT: Cut on "He also has a choice about whether..."; Hold both participants in the same frame; crop to the checkable example at its mention.
+OVERLAY (editable, not generated into image): FOLLOW-UP BY AGREEMENT; CHECKABLE WORK EXAMPLE.
+
+S10 — The other exposed mind / part 1
+SOURCE: script.txt paragraph 6 | Story function: turning_point
+PURPOSE: Martin also has a worried self-interested fragment.
+NARRATION: Martin's inner voice says he has used that phrase himself. Then another thought arrives about whether an unfilled vacancy will damage his own appraisal. Laila hears it. She could treat that as proof he only cares about his score.
+IMAGE: Close view of Martin grey-waistcoat torso and hands beside an appraisal sheet, Laila blue shoulder soft in foreground. Neutral space above his papers allows the same inner-stream typography. Cool window light avoids making his face or clothes sinister.
+EDIT: Cut on "Martin's inner voice says he has used..."; Use the same text treatment as Laila INNER; do not label the fragment a motive verdict.
+OVERLAY (editable, not generated into image): MARTIN INNER: VACANCY / APPRAISAL WORRY.
+
+S11 — The other exposed mind / part 2
+SOURCE: script.txt paragraph 6 | Story function: turning_point
+PURPOSE: The rubric defines the actual job criteria.
+NARRATION: She could also recognize a worried sentence from a person with several obligations. She asks whether they can agree what the interview is assessing. Martin reads the question sheet. It contains no category for every thought that crosses a person's mind.
+IMAGE: Top-down still of the existing interview rubric between Laila blue sleeve and Martin grey cuff, with scheduling, communication and record-accuracy fields. Their inner-transcript sheet lies separately at the edge. Neutral task light makes the agreed assessment categories primary.
+EDIT: Cut on "She could also recognize a worried sentence..."; Crop from intrusive transcript to existing rubric; hold on the actual categories.
+OVERLAY (editable, not generated into image): SCHEDULING / COMMUNICATION / RECORD ACCURACY.
+
+S12 — A practical boundary / part 1
+SOURCE: script.txt paragraph 7 | Story function: alternatives
+PURPOSE: Ordinary distance and muting create drafting space.
+NARRATION: The meeting room is not large enough to put three meters between them and still read the same papers. They could move to either end of the hall, but everyone passing would hear part of the conversation. Laila suggests using separate rooms and the firm's ordinary call system. The microphone can be muted while she thinks. She can type a response, read it, and choose when to send it.
+IMAGE: Single fixed high-angle still of Laila in blue knit alone in a private office on an ordinary muted call, a typed draft unsent on the monitor. A floorplan card shows a separate room beyond three meters for Martin. Cool screen light and window fill keep the mute control sharp.
+EDIT: Cut on "The meeting room is not large enough..."; Establish separate-room geography first; emphasize mute before the drafting sentence. Keep the call device ordinary.
+OVERLAY (editable, not generated into image): SEPARATE ROOMS, BEYOND 3 METERS; MICROPHONE MUTED; DRAFT UNSENT.
+
+S13 — A practical boundary / part 2
+SOURCE: script.txt paragraph 7 | Story function: alternatives
+PURPOSE: The option becomes a shared procedure.
+NARRATION: The new rule has not removed doors, distance, or the difference between drafting a sentence and delivering one. Martin initially offers this arrangement as a favor. Laila asks whether every candidate will be given the same choice. Otherwise someone less comfortable asking could be assessed under different conditions. He adds the option to the remaining appointments. They have changed a small procedure they control, rather than pretending they can reverse what happened that morning.
+IMAGE: Overhead still of an interview-appointment sheet with a separate-room option added beside every remaining slot, Laila blue cuff near the common-choice note. A muted-call icon and simple room map sit nearby. Clear office daylight supports a modest procedural change.
+EDIT: Cut on "The new rule has not removed doors,..."; Move the crop from a single candidate option to the remaining appointment list.
+OVERLAY (editable, not generated into image): SAME CHOICE FOR EVERY CANDIDATE.
+
+S14 — An answer with consequences / part 1
+SOURCE: script.txt paragraph 8 | Story function: test
+PURPOSE: The sample tests actual scheduling judgment.
+NARRATION: They continue with a work sample. Two routes require the same vehicle at the same time. Laila marks the conflict, asks which delivery has an agreed deadline, and proposes a revised plan. Martin asks how she would tell the affected customer. She writes the message.
+IMAGE: Overhead desk still in Laila private room, blue sleeves beside two route cards competing for one vehicle token. A deadline note and draft customer message lie nearby. Window light focuses on the vehicle conflict and her ordinary pencil marks.
+EDIT: Cut on "They continue with a work sample. Two..."; Reveal the resource conflict, then the agreed deadline and revised plan with narration.
+OVERLAY (editable, not generated into image): ONE VEHICLE / TWO ROUTES; AGREED DEADLINE.
+
+S15 — An answer with consequences / part 2
+SOURCE: script.txt paragraph 8 | Story function: test
+PURPOSE: Her submitted message includes the delay.
+NARRATION: It includes the delay. The sample cannot prove she will always make good decisions. It can show what she does with this problem, given time to think and enough information to understand it. That is closer to the job she applied for.
+IMAGE: Close desk-level still of Laila blue cuff beside a completed customer-message draft and revised route sheet, with a muted microphone indicator on the monitor. Cool screen light keeps the delay statement sharp and ordinary work materials visible.
+EDIT: Cut on "It includes the delay. The sample cannot..."; Crop to the delay disclosure; hold the work sample rather than a perfect-employee badge.
+OVERLAY (editable, not generated into image): CUSTOMER MESSAGE INCLUDES THE DELAY.
+
+S16 — The record she can read / part 1
+SOURCE: script.txt paragraph 9 | Story function: decision
+PURPOSE: The original record and assessment copy have different roles.
+NARRATION: They return to the transcript. Laila asks that involuntarily audible material not be scored as if she had submitted it. Martin agrees to a marked assessment copy, with the original recording access restricted while they settle its retention together. He cannot make the morning unhappen.
+IMAGE: Overhead still of an original transcript in a restricted-access folder beside a marked assessment copy, Laila blue sleeve and Martin grey cuff at opposite edges. The work sample remains below both. Neutral desk light preserves both versions as existing documents.
+EDIT: Cut on "They return to the transcript. Laila asks..."; Show restricted original and separate scored copy; no universal delete effect.
+OVERLAY (editable, not generated into image): ORIGINAL ACCESS RESTRICTED BY AGREEMENT / MARKED ASSESSMENT COPY.
+
+S17 — The record she can read / part 2
+SOURCE: script.txt paragraph 9 | Story function: decision
+PURPOSE: The correction distinguishes hearing from an answer.
+NARRATION: He can distinguish what he heard from what she offered. Across the disputed line, he writes: heard during preparation; not the candidate's answer. Her chosen answer and work sample remain below it. She reads the correction before agreeing to continue.
+IMAGE: Macro view of the disputed inner line on the assessment copy with a clear annotation area across it, Laila blue cuff near the lower chosen-answer field. Martin grey cuff rests beside the pen. Window light gives the correction enough clean space to read.
+EDIT: Cut on "He can distinguish what he heard from..."; Hold the complete annotation before cropping to her chosen answer and work sample.
+OVERLAY (editable, not generated into image): HEARD DURING PREPARATION; NOT THE CANDIDATE'S ANSWER.
+
+S18 — A job she may decline / part 1
+SOURCE: script.txt paragraph 10 | Story function: payoff
+PURPOSE: The offer includes pay and feasible working conditions.
+NARRATION: The corrected assessment supports an offer, subject to an ordinary paid trial. Laila asks her original question about pay. Martin answers it aloud. Then they discuss where she would work. A quiet room for concentrated tasks, shared meetings by agreement, and muted calls for preparation are feasible.
+IMAGE: Medium desk still of Laila in blue knit reading a paid-trial offer beside the original salary question and a quiet-room plan. Martin grey-waistcoat figure is visible on an ordinary call screen. Soft daylight makes the terms specific without inventing wage figures.
+EDIT: Cut on "The corrected assessment supports an offer, subject..."; Reveal the pay response after her question; then crop toward the written workspace terms.
+OVERLAY (editable, not generated into image): PAID TRIAL; PAY ANSWERED; QUIET ROOM; AGREED MEETINGS; MUTED PREPARATION.
+
+S19 — A job she may decline / part 2
+SOURCE: script.txt paragraph 10 | Story function: payoff
+PURPOSE: She accepts bounded conditions, not perfect privacy.
+NARRATION: A promise that nobody will ever overhear her is not. Laila accepts the trial with those limits written down. The useful outcome is neither perfect honesty nor perfect privacy. It is an assessment she can recognize as her own work.
+IMAGE: Close overhead still of the paid-trial agreement signed beside an explicit limitations field, Laila blue cuff holding her copy. A muted-call device and shared-meeting plan sit at the edge. Clear office light keeps practical safeguards and limits equally readable.
+EDIT: Cut on "A promise that nobody will ever overhear..."; Hold limits before acceptance; avoid an always-private shield animation.
+OVERLAY (editable, not generated into image): NO GUARANTEE NOBODY WILL OVERHEAR; TRIAL ACCEPTED.
+
+S20 — The important column / part 1
+SOURCE: script.txt paragraph 11 | Story function: close
+PURPOSE: The corrected record leaves room for thinking.
+NARRATION: The first transcript has more words than any interview Martin has conducted. The corrected copy has more spaces. One for thinking. One for asking what a sentence meant. One for an answer that a person has actually chosen.
+IMAGE: Matched opening overhead transcript composition, now with annotated preparation lines and a fuller chosen-answer field beside the same route work sample. Laila blue cuff rests nearby. Cool window light keeps both the abundant original words and deliberately spaced assessment readable.
+EDIT: Cut on "The first transcript has more words than..."; Match the opening crop; widen to include the corrected answer space.
+OVERLAY (editable, not generated into image): THINK / CLARIFY / OFFER AN ANSWER.
+
+S21 — The important column / part 2
+SOURCE: script.txt paragraph 11 | Story function: close
+PURPOSE: Listening still requires a fair distinction.
+NARRATION: The Archive keeps both versions beside the same work sample. Knowing more about someone's mind had not spared either of them the work of listening. What boundary would you ask for before entering that interview room?
+IMAGE: Final overhead still of original and corrected transcripts beside the completed scheduling work sample, blue and grey sleeves at separate outer edges. Soft office daylight focuses on the offered-answer column. Leave clear lower-frame space for the single closing question.
+EDIT: Cut on "The Archive keeps both versions beside the..."; End on chosen answer and work sample; keep intrusive fragment subordinate beneath its correction.
+OVERLAY (editable, not generated into image): What boundary would you ask for before the interview?
+
+END COPY-READY SCENE HANDOFF
+
+YT-VIRAL RESEARCH BASIS
+Public listing snapshot: December 7, 2026. Sample: 30 latest listed DUST videos and 30 latest listed What If videos. Approximate sampled medians: DUST 154,000 views; What If 380,000 views. Each multiple below is displayed views divided by that same channel's sample median; rounded public counts and unequal upload ages limit comparisons. These are adjacent formats, not tested matches for this channel.
+1. If All Humans Vanished, How Long Until Earth Erased Every Trace Of Us? — What If — about 7.11x; title formula: The Question. https://www.youtube.com/watch?v=Y7uddd-OtwU
+2. Planet | Sci-Fi Short Film | DUST — DUST — about 6.12x; title formula: Unclassified. https://www.youtube.com/watch?v=5ex-TziGcfA
+3. 096 | Sci-Fi Short Film | DUST — DUST — about 4.51x; title formula: Unclassified. https://www.youtube.com/watch?v=iQ5gf8iVsJ4
+4. Why it’s impossible to go above and below the Solar System — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=lEXocAzb4Ck
+5. What If Earth Became a Type III Civilization? — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=VGLSPU8lprc
+Ranks 4 and 5 tie at the precision of the displayed counts. Formula labels are title-pattern judgments, not explanations of why the videos performed. Unclassified means the tool found no matching formula; it does not mean the title lacks a creative structure.
+One shared observable structure: a single speculative subject or curiosity thread in the packaging. Listings do not establish common scene structure, editing rhythm, CTR or viewer retention. The feasible adaptation here is one ordinary artifact, one impossible rule and one human cost, followed to the existing character choice. Use the scene priorities above as tests of that creative approach.
+Full method, linked sample, saved-evidence paths and limitations: ../EDIT_RESEARCH.md.
+
+COPY-READY IMAGE REQUEST TEMPLATE
+```text
+Create one image for [SCENE ID]. Apply the IMAGE STYLE block, the named character/outfit/prop locks, and this scene's IMAGE brief. Produce one fixed 16:9 still. Leave exact document/screen text for editable overlays in post. Use the NARRATION for context only; do not put narration or EDIT camera instructions into the picture.
+```
+ship it, or change it?

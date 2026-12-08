@@ -1,0 +1,324 @@
+[
+  {
+    "text": "The ledger begins as an account of a skier Swartz",
+    "position": 0.21,
+    "duration": 4.46,
+    "confidence": 0.082939446,
+    "words": [
+      {
+        "text": "the",
+        "position": 0.01,
+        "duration": 0.21,
+        "confidence": 0.001
+      },
+      {
+        "text": "ledger",
+        "position": 0.22,
+        "duration": 0.38,
+        "confidence": 0.008959982
+      },
+      {
+        "text": "begins",
+        "position": 0.6,
+        "duration": 0.87,
+        "confidence": 0.001
+      },
+      {
+        "text": "as",
+        "position": 1.5,
+        "duration": 0.15,
+        "confidence": 0.8912345
+      },
+      {
+        "text": "an",
+        "position": 1.65,
+        "duration": 0.1,
+        "confidence": 0.37705308
+      },
+      {
+        "text": "account",
+        "position": 1.75,
+        "duration": 0.56,
+        "confidence": 0.0020129902
+      },
+      {
+        "text": "of",
+        "position": 2.33,
+        "duration": 0.13,
+        "confidence": 0.01075485
+      },
+      {
+        "text": "a",
+        "position": 2.46,
+        "duration": 0.07,
+        "confidence": 0.00236172
+      },
+      {
+        "text": "skier",
+        "position": 2.53,
+        "duration": 0.47,
+        "confidence": 0.24914616
+      },
+      {
+        "text": "swartz",
+        "position": 3.0,
+        "duration": 0.65,
+        "confidence": 0.0032121462
+      }
+    ]
+  },
+  {
+    "text": "runs as a record of five ordinary exchanges and one invitation",
+    "position": 0.05,
+    "duration": 5.27,
+    "confidence": 0.30520496,
+    "words": [
+      {
+        "text": "runs",
+        "position": 0.0,
+        "duration": 0.31,
+        "confidence": 0.001
+      },
+      {
+        "text": "as",
+        "position": 0.33,
+        "duration": 0.2,
+        "confidence": 0.5921328
+      },
+      {
+        "text": "a",
+        "position": 0.53,
+        "duration": 0.08,
+        "confidence": 0.002000004
+      },
+      {
+        "text": "record",
+        "position": 0.63,
+        "duration": 0.41,
+        "confidence": 0.045327194
+      },
+      {
+        "text": "of",
+        "position": 1.06,
+        "duration": 0.16,
+        "confidence": 0.8402517
+      },
+      {
+        "text": "five",
+        "position": 1.22,
+        "duration": 0.56,
+        "confidence": 0.0063221855
+      },
+      {
+        "text": "ordinary",
+        "position": 1.88,
+        "duration": 0.61,
+        "confidence": 0.39043227
+      },
+      {
+        "text": "exchanges",
+        "position": 2.49,
+        "duration": 0.83,
+        "confidence": 0.09772034
+      },
+      {
+        "text": "and",
+        "position": 3.68,
+        "duration": 0.22,
+        "confidence": 0.82292074
+      },
+      {
+        "text": "one",
+        "position": 3.9,
+        "duration": 0.41,
+        "confidence": 0.0639065
+      },
+      {
+        "text": "invitation",
+        "position": 4.33,
+        "duration": 0.84,
+        "confidence": 0.7275259
+      }
+    ]
+  },
+  {
+    "text": "to writing on land it is a much longer",
+    "position": 0.07,
+    "duration": 2.59,
+    "confidence": 0.38264441,
+    "words": [
+      {
+        "text": "to",
+        "position": 0.02,
+        "duration": 0.12,
+        "confidence": 0.049976744
+      },
+      {
+        "text": "writing",
+        "position": 0.14,
+        "duration": 0.41,
+        "confidence": 0.6694154
+      },
+      {
+        "text": "on",
+        "position": 0.55,
+        "duration": 0.09,
+        "confidence": 0.0020366495
+      },
+      {
+        "text": "land",
+        "position": 0.64,
+        "duration": 0.35,
+        "confidence": 0.0031724868
+      },
+      {
+        "text": "it",
+        "position": 0.99,
+        "duration": 0.23,
+        "confidence": 0.66298234
+      },
+      {
+        "text": "is",
+        "position": 1.42,
+        "duration": 0.17,
+        "confidence": 0.91987216
+      },
+      {
+        "text": "a",
+        "position": 1.59,
+        "duration": 0.05,
+        "confidence": 0.001
+      },
+      {
+        "text": "much",
+        "position": 1.64,
+        "duration": 0.32,
+        "confidence": 0.73039496
+      },
+      {
+        "text": "longer",
+        "position": 1.96,
+        "duration": 0.56,
+        "confidence": 0.099447064
+      }
+    ]
+  },
+  {
+    "text": "if your last three spoken words were Schwartz rather than a necessity",
+    "position": 0.91,
+    "duration": 5.09,
+    "confidence": 0.43881425,
+    "words": [
+      {
+        "text": "if",
+        "position": 0.06,
+        "duration": 0.18,
+        "confidence": 0.6734704
+      },
+      {
+        "text": "your",
+        "position": 0.24,
+        "duration": 0.26,
+        "confidence": 0.0020037864
+      },
+      {
+        "text": "last",
+        "position": 0.52,
+        "duration": 0.49,
+        "confidence": 0.8580937
+      },
+      {
+        "text": "three",
+        "position": 1.01,
+        "duration": 0.47,
+        "confidence": 0.16207209
+      },
+      {
+        "text": "spoken",
+        "position": 1.48,
+        "duration": 0.59,
+        "confidence": 0.24987221
+      },
+      {
+        "text": "words",
+        "position": 2.07,
+        "duration": 0.47,
+        "confidence": 0.84836066
+      },
+      {
+        "text": "were",
+        "position": 2.6,
+        "duration": 0.26,
+        "confidence": 0.38333887
+      },
+      {
+        "text": "schwartz",
+        "position": 2.9,
+        "duration": 0.69,
+        "confidence": 0.61355865
+      },
+      {
+        "text": "rather",
+        "position": 3.79,
+        "duration": 0.35,
+        "confidence": 0.0020189737
+      },
+      {
+        "text": "than",
+        "position": 4.14,
+        "duration": 0.19,
+        "confidence": 0.5294744
+      },
+      {
+        "text": "a",
+        "position": 4.33,
+        "duration": 0.05,
+        "confidence": 0.09030647
+      },
+      {
+        "text": "necessity",
+        "position": 4.38,
+        "duration": 0.69,
+        "confidence": 0.3835557
+      }
+    ]
+  },
+  {
+    "text": "would you see from four",
+    "position": 0.0,
+    "duration": 1.52,
+    "confidence": 0.24981464,
+    "words": [
+      {
+        "text": "would",
+        "position": 0.0,
+        "duration": 0.39,
+        "confidence": 0.002000021
+      },
+      {
+        "text": "you",
+        "position": 0.39,
+        "duration": 0.1,
+        "confidence": 0.002422036
+      },
+      {
+        "text": "see",
+        "position": 0.49,
+        "duration": 0.29,
+        "confidence": 0.90896577
+      },
+      {
+        "text": "from",
+        "position": 0.78,
+        "duration": 0.27,
+        "confidence": 0.3676703
+      },
+      {
+        "text": "four",
+        "position": 1.05,
+        "duration": 0.44,
+        "confidence": 0.018933082
+      }
+    ]
+  }
+]

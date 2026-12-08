@@ -1,0 +1,396 @@
+{
+  "scene": "S05",
+  "source_start_seconds": 68.48383333333334,
+  "source_end_seconds": 85.69479166666666,
+  "speech_start_seconds": 68.60383333333334,
+  "speech_end_seconds": 85.55383333333334,
+  "confidence": 0.9884191,
+  "text": "Her father nodded and placed a paper label on the table. Twelve used, eighty-eight remaining. The world did not require this particular ledger; Nina liked to keep one on days with many people in them. It made choices visible before the limit made them final for the evening.",
+  "matches_script": true,
+  "words": [
+    {
+      "text": "Her",
+      "start_seconds": 68.60383333333334,
+      "end_seconds": 68.76383333333334,
+      "local_start_seconds": 0.12,
+      "duration_seconds": 0.16,
+      "confidence": 0.8646392
+    },
+    {
+      "text": "father",
+      "start_seconds": 68.76383333333334,
+      "end_seconds": 69.16383333333334,
+      "local_start_seconds": 0.28,
+      "duration_seconds": 0.4,
+      "confidence": 0.98964846
+    },
+    {
+      "text": "nodded",
+      "start_seconds": 69.16383333333334,
+      "end_seconds": 69.66383333333334,
+      "local_start_seconds": 0.68,
+      "duration_seconds": 0.5,
+      "confidence": 0.98909026
+    },
+    {
+      "text": "and",
+      "start_seconds": 69.66383333333334,
+      "end_seconds": 69.93383333333334,
+      "local_start_seconds": 1.1800000000000002,
+      "duration_seconds": 0.27,
+      "confidence": 0.98462385
+    },
+    {
+      "text": "placed",
+      "start_seconds": 69.93383333333334,
+      "end_seconds": 70.22383333333335,
+      "local_start_seconds": 1.4500000000000002,
+      "duration_seconds": 0.29,
+      "confidence": 0.9891341
+    },
+    {
+      "text": "a",
+      "start_seconds": 70.22383333333335,
+      "end_seconds": 70.30383333333334,
+      "local_start_seconds": 1.7400000000000002,
+      "duration_seconds": 0.08,
+      "confidence": 0.9802182
+    },
+    {
+      "text": "paper",
+      "start_seconds": 70.30383333333334,
+      "end_seconds": 70.64383333333335,
+      "local_start_seconds": 1.8199999999999998,
+      "duration_seconds": 0.34,
+      "confidence": 0.9894236
+    },
+    {
+      "text": "label",
+      "start_seconds": 70.64383333333335,
+      "end_seconds": 70.98383333333335,
+      "local_start_seconds": 2.16,
+      "duration_seconds": 0.34,
+      "confidence": 0.9913197
+    },
+    {
+      "text": "on",
+      "start_seconds": 70.98383333333334,
+      "end_seconds": 71.10383333333334,
+      "local_start_seconds": 2.5,
+      "duration_seconds": 0.12,
+      "confidence": 0.99154395
+    },
+    {
+      "text": "the",
+      "start_seconds": 71.10383333333334,
+      "end_seconds": 71.19383333333334,
+      "local_start_seconds": 2.62,
+      "duration_seconds": 0.09,
+      "confidence": 0.9923344
+    },
+    {
+      "text": "table.",
+      "start_seconds": 71.19383333333334,
+      "end_seconds": 71.69383333333334,
+      "local_start_seconds": 2.71,
+      "duration_seconds": 0.5,
+      "confidence": 0.9896657
+    },
+    {
+      "text": "Twelve",
+      "start_seconds": 72.23383333333334,
+      "end_seconds": 72.66383333333334,
+      "local_start_seconds": 3.75,
+      "duration_seconds": 0.43,
+      "confidence": 0.9878258
+    },
+    {
+      "text": "used,",
+      "start_seconds": 72.66383333333334,
+      "end_seconds": 73.23383333333334,
+      "local_start_seconds": 4.18,
+      "duration_seconds": 0.57,
+      "confidence": 0.9912393
+    },
+    {
+      "text": "eighty-eight",
+      "start_seconds": 73.51383333333334,
+      "end_seconds": 74.01383333333334,
+      "local_start_seconds": 5.03,
+      "duration_seconds": 0.5,
+      "confidence": 0.9908701
+    },
+    {
+      "text": "remaining.",
+      "start_seconds": 74.10383333333334,
+      "end_seconds": 74.63383333333334,
+      "local_start_seconds": 5.62,
+      "duration_seconds": 0.53,
+      "confidence": 0.99104816
+    },
+    {
+      "text": "The",
+      "start_seconds": 75.29383333333334,
+      "end_seconds": 75.41383333333334,
+      "local_start_seconds": 6.8100000000000005,
+      "duration_seconds": 0.12,
+      "confidence": 0.9903092
+    },
+    {
+      "text": "world",
+      "start_seconds": 75.41383333333334,
+      "end_seconds": 75.77383333333334,
+      "local_start_seconds": 6.93,
+      "duration_seconds": 0.36,
+      "confidence": 0.9920275
+    },
+    {
+      "text": "did",
+      "start_seconds": 75.77383333333334,
+      "end_seconds": 75.90383333333334,
+      "local_start_seconds": 7.29,
+      "duration_seconds": 0.13,
+      "confidence": 0.99002665
+    },
+    {
+      "text": "not",
+      "start_seconds": 75.90383333333334,
+      "end_seconds": 76.18383333333334,
+      "local_start_seconds": 7.42,
+      "duration_seconds": 0.28,
+      "confidence": 0.9895477
+    },
+    {
+      "text": "require",
+      "start_seconds": 76.18383333333334,
+      "end_seconds": 76.71383333333334,
+      "local_start_seconds": 7.7,
+      "duration_seconds": 0.53,
+      "confidence": 0.99134016
+    },
+    {
+      "text": "this",
+      "start_seconds": 76.71383333333334,
+      "end_seconds": 76.89383333333335,
+      "local_start_seconds": 8.229999999999999,
+      "duration_seconds": 0.18,
+      "confidence": 0.99180925
+    },
+    {
+      "text": "particular",
+      "start_seconds": 76.89383333333333,
+      "end_seconds": 77.41383333333333,
+      "local_start_seconds": 8.409999999999998,
+      "duration_seconds": 0.52,
+      "confidence": 0.9888068
+    },
+    {
+      "text": "ledger;",
+      "start_seconds": 77.41383333333334,
+      "end_seconds": 77.82383333333334,
+      "local_start_seconds": 8.93,
+      "duration_seconds": 0.41,
+      "confidence": 0.99120075
+    },
+    {
+      "text": "Nina",
+      "start_seconds": 78.19383333333334,
+      "end_seconds": 78.59383333333335,
+      "local_start_seconds": 9.709999999999999,
+      "duration_seconds": 0.4,
+      "confidence": 0.9911757
+    },
+    {
+      "text": "liked",
+      "start_seconds": 78.59383333333334,
+      "end_seconds": 78.83383333333333,
+      "local_start_seconds": 10.11,
+      "duration_seconds": 0.24,
+      "confidence": 0.98962766
+    },
+    {
+      "text": "to",
+      "start_seconds": 78.83383333333335,
+      "end_seconds": 78.93383333333334,
+      "local_start_seconds": 10.35,
+      "duration_seconds": 0.1,
+      "confidence": 0.990618
+    },
+    {
+      "text": "keep",
+      "start_seconds": 78.93383333333334,
+      "end_seconds": 79.20383333333334,
+      "local_start_seconds": 10.45,
+      "duration_seconds": 0.27,
+      "confidence": 0.9899879
+    },
+    {
+      "text": "one",
+      "start_seconds": 79.20383333333334,
+      "end_seconds": 79.50383333333333,
+      "local_start_seconds": 10.719999999999999,
+      "duration_seconds": 0.3,
+      "confidence": 0.9905295
+    },
+    {
+      "text": "on",
+      "start_seconds": 79.50383333333335,
+      "end_seconds": 79.64383333333335,
+      "local_start_seconds": 11.02,
+      "duration_seconds": 0.14,
+      "confidence": 0.99058473
+    },
+    {
+      "text": "days",
+      "start_seconds": 79.64383333333333,
+      "end_seconds": 80.01383333333334,
+      "local_start_seconds": 11.159999999999998,
+      "duration_seconds": 0.37,
+      "confidence": 0.9925633
+    },
+    {
+      "text": "with",
+      "start_seconds": 80.01383333333334,
+      "end_seconds": 80.15383333333334,
+      "local_start_seconds": 11.53,
+      "duration_seconds": 0.14,
+      "confidence": 0.9880843
+    },
+    {
+      "text": "many",
+      "start_seconds": 80.15383333333334,
+      "end_seconds": 80.40383333333334,
+      "local_start_seconds": 11.67,
+      "duration_seconds": 0.25,
+      "confidence": 0.99113166
+    },
+    {
+      "text": "people",
+      "start_seconds": 80.40383333333334,
+      "end_seconds": 80.74383333333334,
+      "local_start_seconds": 11.92,
+      "duration_seconds": 0.34,
+      "confidence": 0.99024165
+    },
+    {
+      "text": "in",
+      "start_seconds": 80.74383333333334,
+      "end_seconds": 80.85383333333334,
+      "local_start_seconds": 12.26,
+      "duration_seconds": 0.11,
+      "confidence": 0.999
+    },
+    {
+      "text": "them.",
+      "start_seconds": 80.85383333333334,
+      "end_seconds": 81.11383333333335,
+      "local_start_seconds": 12.37,
+      "duration_seconds": 0.26,
+      "confidence": 0.9911509
+    },
+    {
+      "text": "It",
+      "start_seconds": 81.57383333333334,
+      "end_seconds": 81.73383333333334,
+      "local_start_seconds": 13.09,
+      "duration_seconds": 0.16,
+      "confidence": 0.9883398
+    },
+    {
+      "text": "made",
+      "start_seconds": 81.73383333333334,
+      "end_seconds": 82.01383333333334,
+      "local_start_seconds": 13.25,
+      "duration_seconds": 0.28,
+      "confidence": 0.9832062
+    },
+    {
+      "text": "choices",
+      "start_seconds": 82.01383333333334,
+      "end_seconds": 82.49383333333334,
+      "local_start_seconds": 13.53,
+      "duration_seconds": 0.48,
+      "confidence": 0.9914435
+    },
+    {
+      "text": "visible",
+      "start_seconds": 82.49383333333334,
+      "end_seconds": 83.10383333333334,
+      "local_start_seconds": 14.01,
+      "duration_seconds": 0.61,
+      "confidence": 0.9907736
+    },
+    {
+      "text": "before",
+      "start_seconds": 83.12383333333334,
+      "end_seconds": 83.42383333333333,
+      "local_start_seconds": 14.639999999999999,
+      "duration_seconds": 0.3,
+      "confidence": 0.99018425
+    },
+    {
+      "text": "the",
+      "start_seconds": 83.42383333333333,
+      "end_seconds": 83.54383333333334,
+      "local_start_seconds": 14.94,
+      "duration_seconds": 0.12,
+      "confidence": 0.99124116
+    },
+    {
+      "text": "limit",
+      "start_seconds": 83.54383333333334,
+      "end_seconds": 83.90383333333334,
+      "local_start_seconds": 15.059999999999999,
+      "duration_seconds": 0.36,
+      "confidence": 0.9908296
+    },
+    {
+      "text": "made",
+      "start_seconds": 83.92383333333333,
+      "end_seconds": 84.15383333333334,
+      "local_start_seconds": 15.44,
+      "duration_seconds": 0.23,
+      "confidence": 0.99167526
+    },
+    {
+      "text": "them",
+      "start_seconds": 84.15383333333334,
+      "end_seconds": 84.30383333333334,
+      "local_start_seconds": 15.67,
+      "duration_seconds": 0.15,
+      "confidence": 0.9906611
+    },
+    {
+      "text": "final",
+      "start_seconds": 84.30383333333334,
+      "end_seconds": 84.75383333333335,
+      "local_start_seconds": 15.819999999999999,
+      "duration_seconds": 0.45,
+      "confidence": 0.9920413
+    },
+    {
+      "text": "for",
+      "start_seconds": 84.75383333333335,
+      "end_seconds": 84.92383333333335,
+      "local_start_seconds": 16.27,
+      "duration_seconds": 0.17,
+      "confidence": 0.9611827
+    },
+    {
+      "text": "the",
+      "start_seconds": 84.92383333333333,
+      "end_seconds": 85.03383333333333,
+      "local_start_seconds": 16.44,
+      "duration_seconds": 0.11,
+      "confidence": 0.9888776
+    },
+    {
+      "text": "evening.",
+      "start_seconds": 85.03383333333335,
+      "end_seconds": 85.49383333333334,
+      "local_start_seconds": 16.55,
+      "duration_seconds": 0.46,
+      "confidence": 0.98696667
+    }
+  ]
+}

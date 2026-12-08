@@ -1,0 +1,205 @@
+{
+  "number": 8,
+  "title": "He Bought 30 Years of Experience. He Failed the Interview.",
+  "keyword": "Bought Experience",
+  "world": "SKILL",
+  "premise": "A buyer with genuine transferred instrument-repair skill fails a coordinator interview because the customer's requirements and team handoff matter as much as his impressive bench work.",
+  "audience_promise": "Show exactly what the purchase supplied, why the assessment failed, and a fair next step that preserves the value of the skill.",
+  "world_card": {
+    "baseline": "Ordinary bodies, tools, hiring, learning and relationships.",
+    "altered_rule": "Learned procedural skills can be consensually transferred, leaving the seller without the transferred skills.",
+    "scope": "Bounded practiced motor routines and technical sequences; not an entire person or profession.",
+    "timing": "Established licensed market in this proposed world.",
+    "mechanics": "Real technical ability transfers, including learned execution; no autobiography, qualifications, employer access, relationships or all-purpose judgment. No skill copies. Donor loses precisely listed routines but retains other knowledge.",
+    "alternatives": "Conventional training, narrower role, paid supervised practice, checking requirements and asking teammates.",
+    "adaptations": "Certificate itemizes routines; this invented employer separately assesses bench work, brief interpretation and handover.",
+    "tradeoff": "A shortcut can supply useful ability while leaving other responsibilities to be learned.",
+    "status": "Proposed fiction; institution and test invented, not current employment guidance."
+  },
+  "packaging": [
+    {
+      "title": "He Bought 30 Years of Experience. He Failed the Interview.",
+      "thumbnail": "30 YEARS certificate beside assessment: BENCH PASS / ROLE FAIL."
+    },
+    {
+      "title": "His Hands Passed the Test. He Still Lost the Job.",
+      "thumbnail": "Repaired instrument beside an unread customer request."
+    }
+  ],
+  "hooks": [
+    {
+      "text": "He bought skills built over 30 years. His hands passed the interview, but the rest of his application did not.",
+      "formula": "The Impossible Claim",
+      "reason": "Confirms both the real transfer and the unexplained failure."
+    },
+    {
+      "text": "Here is his 30-year skill certificate. The rejection explains what the certificate never claimed to sell.",
+      "formula": "The Reveal",
+      "reason": "Promises a specific comparison of two artifacts."
+    },
+    {
+      "text": "Why did a repair shop reject a man who could already do its most difficult repair?",
+      "formula": "The Question",
+      "reason": "Uses a concrete paradox the assessment resolves."
+    },
+    {
+      "text": "You could buy the technique in this world. What Tomas needed was written on the other side of the work order.",
+      "formula": "The Impossible Claim",
+      "reason": "Directs attention to the overlooked customer brief."
+    },
+    {
+      "text": "This was a broken instrument. This is Tomas's repair. The interviewer still marked the exercise unsuccessful.",
+      "formula": "Before and After",
+      "reason": "Makes the technical success visible before the role mismatch."
+    }
+  ],
+  "causal_outline": [
+    "Certificate demonstrates real execution -> applicant mistakes scope for full job readiness.",
+    "Work order lists customer constraint -> he optimizes a different outcome.",
+    "Bench test passes -> required handoff reveals mismatch.",
+    "Transparent rubric explains rejection -> paid narrower role builds missing experience."
+  ],
+  "beats": [
+    {
+      "name": "Two verdicts",
+      "function": "hook",
+      "narration": "[HOOK] Here, practiced skills can move between people. The seller spent thirty years learning the listed repair routines. Tomas bought the routines, not a work history.",
+      "on_screen": "Certificate and assessment immediately; A fictional case from The Else Archive. Highlight BENCH: PASS and COORDINATION: FAIL.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Tomas ochre overshirt; certificate lists routines not full career.",
+      "production": "Typeset exact fictional documents; no real certification seals.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "What he could do",
+      "function": "turn",
+      "narration": "The reason for the rejection sits on a work order, so begin there. Tomas had applied to coordinate repairs at a community instrument workshop. At the test bench, he aligned a sticking key mechanism with steady hands. He replaced a worn pad and adjusted the spring until the movement was clean. These were genuine skills. The purchased routines worked. He did not need to pretend to remember the lessons in which their previous owner had learned them. The interviewer watched the mechanism settle and put a mark in the first column.",
+      "on_screen": "Hands execute one clear adjustment; first assessment column ticks.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Skills genuinely succeed; no tremor suggesting fake transfer.",
+      "production": "Plausible generic keyed instrument prop, close detail.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The actual purchase",
+      "function": "body",
+      "narration": "His certificate listed the transferred procedures one by one. The seller would no longer be able to perform those particular routines without learning them again. Tomas had read that part carefully. The large heading called the package thirty years of experience. Beneath it, the smaller description said practiced bench techniques. It did not contain the seller's childhood, professional friendships, customer history, or every decision the seller had ever made. The transaction was real. Its headline was simply much easier to carry in your head than its inventory.",
+      "on_screen": "Certificate heading and itemized procedures shown together.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "No autobiography or expert's whole mind transfers.",
+      "production": "Readable inventory; avoid tiny unreadable disclaimer trick.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "What the job required",
+      "function": "body",
+      "narration": "The coordinator's posting had also been specific. Repair work was one part of the role. Another was agreeing what the customer needed, allocating parts, and leaving the next worker a usable record. Tomas had spent years handling stock at a different business. He expected that experience, combined with the bought routines, would be enough. It was a reasonable possibility to test. It was not something the certificate could settle. The workshop gave him the same written exercise and rating headings used for its other applicants. No surprise criterion was waiting behind the door.",
+      "on_screen": "Posting and rubric: BENCH / BRIEF / HANDOVER.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Local fictional employer; no bait-and-switch.",
+      "production": "Single workshop desk covers all artifacts.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The customer's sentence",
+      "function": "body",
+      "narration": "The exercise involved an instrument due for a community demonstration. A supplied substitute part would make the mechanism smoother. The customer's work order asked the shop to retain the original part for the demonstration, where its worn motion would help explain an old playing technique. If that requirement could not be met, the coordinator was to contact the customer before substituting anything. The instruction was on the front page. The reverse held the handover section. Tomas read the repair description and began measuring. He had noticed the words. He had not yet made them the goal.",
+      "on_screen": "Work order full sentence; original and substitute parts side by side.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "No critical clue withheld from viewer.",
+      "production": "Annotate goal before showing action; all task details invented.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "A good repair to the wrong brief",
+      "function": "body",
+      "narration": "He fitted the substitute part. The instrument responded beautifully. When a workshop assistant asked whether the original needed to be retained, Tomas said he would keep it in the parts envelope. That answered a different question. Keeping the removed piece was not the same as leaving it in the instrument for a demonstration. The assistant did not secretly sabotage the test or conceal an answer. She recorded the exchange and let him complete the task. In a real assignment she would have paused the handoff. Here, the object stayed on the test bench.",
+      "on_screen": "Original part into envelope; work order requirement remains visible beside repair.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Instrument is test object, never reaches customer.",
+      "production": "Assistant teal apron; restrained posture, narrator reports exchange.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The second page",
+      "function": "body",
+      "narration": "The handover page asked what had changed and whether the customer's approval had been obtained. Tomas wrote that performance was improved. The interviewer asked improved for which purpose. Only then did he turn back to the first page. The new mechanism was better at the task he had selected. It was worse at the specific demonstration someone had requested. He could reinstall the original, and offered to do so. That would repair the test object. It would not change what the exercise had revealed about how he was using information from other people.",
+      "on_screen": "Handover: PERFORMANCE IMPROVED; cut back to demonstration request.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Reversible repair; no destroyed heritage or melodramatic loss.",
+      "production": "Readable page turn, parts remain accounted for.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "What failed",
+      "function": "decision",
+      "narration": "The interviewer showed him the completed headings. Bench technique passed. Interpreting the brief and coordinating the handover did not. That was why he had failed this interview for this role. It did not prove that purchased skill was worthless or that Tomas could never become a coordinator. It showed a gap between a package of procedures and the particular responsibility he had applied to carry. He asked to see the rubric again. This time he read it without trying to fit it around the impressive thing he could already do.",
+      "on_screen": "Three rubric results beside certificate; no blanket REJECTED PERSON label.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "Failure belongs to role assessment, not moral worth.",
+      "production": "Two-document comparison; exact headings stable.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "The offer he nearly refused",
+      "function": "decision",
+      "narration": "The workshop did not offer him the coordinator position. It did have a paid bench opening, supervised by the person responsible for customer briefs. Tomas nearly refused. He had spent money expecting to arrive further along, and the smaller title made the purchase feel smaller too. Then he compared the job with the actual inventory on his certificate. This was work for which the new ability was immediately useful. He would still have to learn the workshop's records, parts system and ways of consulting customers. None of that made his steady hands disappear.",
+      "on_screen": "Paid bench offer beside itemized certificate, not coordinator heading.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "No unpaid exploitation or guaranteed later promotion.",
+      "production": "Typeset fictional offer; no salary statistic needed.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "A different question",
+      "function": "payoff",
+      "narration": "He accepted the bench role. On his next assignment, he placed the work order beside the instrument before choosing a tool. The customer wanted a stiff action preserved for a particular player. Tomas asked which part of the stiffness mattered. The coordinator checked, and together they identified a smaller repair that kept it. This time, his technical ability served the requested result. The certificate had supplied a useful way to act. A question supplied the missing reason for choosing that action. He could practice both, but they had not arrived through the same transaction.",
+      "on_screen": "Work order first, tool second; repaired mechanism retains specified part.",
+      "sound": "Narration only; no additional voices or effects required.",
+      "continuity": "No instant mastery; coordinator handles customer clarification.",
+      "production": "Reuse instrument with different clearly labeled test job.",
+      "pause_seconds": 0
+    },
+    {
+      "name": "Thirty years on paper",
+      "function": "return",
+      "narration": "The certificate remained on the shelf above his bench. Tomas did not tear it up or alter the heading. Under it he placed the assessment with its two failed columns, where he could find it before applying again. The seller's thirty years had shaped the routines he now possessed. His own next year would include mistakes, customers, colleagues, and decisions that no one had sold him. The file gives no date for a second interview. A beginning does not need to pretend to be a guaranteed promotion.",
+      "on_screen": "Certificate and assessment together above occupied bench.",
+      "sound": "Narration only; allow 2 seconds of quiet after this beat.",
+      "continuity": "No claimed future success or reclaimed donor skills.",
+      "production": "Quiet wider workshop view.",
+      "pause_seconds": 2
+    },
+    {
+      "name": "The inventory",
+      "function": "close",
+      "narration": "At first, the certificate looked like a shortcut around a working life. At the end, it reads as an inventory: valuable, specific, and incomplete. What part of a job would you want someone to demonstrate even if they had already bought the technical skill?",
+      "on_screen": "Inventory fills frame; final heading: WHAT THIS TRANSFERS.",
+      "sound": "Narration only; allow 2 seconds of quiet after this beat.",
+      "continuity": "One final ask only.",
+      "production": "Legible document hold.",
+      "pause_seconds": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. Office of Personnel Management — Structured Interviews",
+      "url": "https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/",
+      "supports": "Background only: structured interviews assess job-related competencies using consistent questions and rating standards. Inspired transparent fictional rubric; does not establish the invented test's predictive validity. Direct HTTP read 7 December 2026."
+    }
+  ],
+  "fact_fiction_note": "All technology, people, certificate, job and assessment are fictional. Thirty years is an invented donor biography, not a measured learning claim. Source informs background only; no legal or hiring advice. Web search failed HTTP 400; page read directly.",
+  "canon_update": [
+    "SKILL transfers listed practiced procedures, not autobiography or a full role identity.",
+    "Seller loses those routines; no copying.",
+    "Tomas fails coordinator assessment and accepts paid bench work with no guaranteed promotion."
+  ],
+  "production_requirements": [
+    "One workshop and document desk.",
+    "Three adult mannequin designs; generic repairable instrument with clear original/substitute parts.",
+    "Accurate legible rubric and two-page work order.",
+    "No hazardous real repair tutorial or separate character voices."
+  ],
+  "ending_audit": "The two verdicts are explained by the work order planted before the wrong substitution. Certificate changes from implied career guarantee to useful inventory.",
+  "continuity_review": "Transfer stays genuine, rejection criteria are stated before test, original component remains available, and later progress does not erase failed assessment. The donor's thirty-year history is not transferred."
+}

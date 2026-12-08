@@ -1,0 +1,158 @@
+[
+  {
+    "text": "Her first impulse was to record that she was fine",
+    "position": 0.16,
+    "duration": 3.3,
+    "confidence": 0.7631273,
+    "words": [
+      {
+        "text": "Her",
+        "position": 0.0,
+        "duration": 0.22,
+        "confidence": 0.88782054
+      },
+      {
+        "text": "first",
+        "position": 0.22,
+        "duration": 0.36,
+        "confidence": 0.7642879
+      },
+      {
+        "text": "impulse",
+        "position": 0.6,
+        "duration": 0.75,
+        "confidence": 0.9476159
+      },
+      {
+        "text": "was",
+        "position": 1.35,
+        "duration": 0.22,
+        "confidence": 0.93679017
+      },
+      {
+        "text": "to",
+        "position": 1.57,
+        "duration": 0.14,
+        "confidence": 0.9528553
+      },
+      {
+        "text": "record",
+        "position": 1.71,
+        "duration": 0.49,
+        "confidence": 0.94277734
+      },
+      {
+        "text": "that",
+        "position": 2.2,
+        "duration": 0.1,
+        "confidence": 0.043938674
+      },
+      {
+        "text": "she",
+        "position": 2.3,
+        "duration": 0.18,
+        "confidence": 0.87284935
+      },
+      {
+        "text": "was",
+        "position": 2.48,
+        "duration": 0.17,
+        "confidence": 0.59572786
+      },
+      {
+        "text": "fine",
+        "position": 2.65,
+        "duration": 0.57,
+        "confidence": 0.3449053
+      }
+    ]
+  },
+  {
+    "text": "She did not say it",
+    "position": 0.11,
+    "duration": 1.08,
+    "confidence": 0.9440623,
+    "words": [
+      {
+        "text": "She",
+        "position": 0.0,
+        "duration": 0.19,
+        "confidence": 0.948243
+      },
+      {
+        "text": "did",
+        "position": 0.19,
+        "duration": 0.16,
+        "confidence": 0.948429
+      },
+      {
+        "text": "not",
+        "position": 0.35,
+        "duration": 0.23,
+        "confidence": 0.94850874
+      },
+      {
+        "text": "say",
+        "position": 0.58,
+        "duration": 0.3,
+        "confidence": 0.94946796
+      },
+      {
+        "text": "it",
+        "position": 0.88,
+        "duration": 0.18,
+        "confidence": 0.92107624
+      }
+    ]
+  },
+  {
+    "text": "Thinking and rehearsing silently spent no words",
+    "position": 0.24,
+    "duration": 3.52,
+    "confidence": 0.9324468,
+    "words": [
+      {
+        "text": "Thinking",
+        "position": 0.0,
+        "duration": 0.72,
+        "confidence": 0.94788754
+      },
+      {
+        "text": "and",
+        "position": 0.72,
+        "duration": 0.13,
+        "confidence": 0.9028274
+      },
+      {
+        "text": "rehearsing",
+        "position": 0.85,
+        "duration": 0.57,
+        "confidence": 0.9491843
+      },
+      {
+        "text": "silently",
+        "position": 1.42,
+        "duration": 0.8,
+        "confidence": 0.90716213
+      },
+      {
+        "text": "spent",
+        "position": 2.29,
+        "duration": 0.33,
+        "confidence": 0.94753945
+      },
+      {
+        "text": "no",
+        "position": 2.62,
+        "duration": 0.14,
+        "confidence": 0.92406875
+      },
+      {
+        "text": "words",
+        "position": 2.76,
+        "duration": 0.67,
+        "confidence": 0.93186915
+      }
+    ]
+  }
+]

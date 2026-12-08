@@ -1,0 +1,315 @@
+{
+  "folder": "Visible Mood",
+  "title": "Everyone Could See Her Mood. Nobody Knew Why.",
+  "number": 17,
+  "world": "MOOD",
+  "source_sha256": "a8e6a4e359d5c606ed66e5fdf0acc54193f3cea29eed93ba394c8638b1e7deea",
+  "source_words": 1022,
+  "premise": "A workplace incident report converts Mina's visible anger into an invented explanation. She must choose between surrendering private context and asking colleagues to assess what she actually did.",
+  "continuity": [
+    "Mina wears the same slate work jacket; Rowan the same green knit; manager Jae a dark waistcoat. Glossy pale faceless mannequins, no facial emotion or human skin.",
+    "Mina’s narrow crimson outline is present before Rowan’s proposal and can remain during calm cooperative work; never require gray as proof of innocence.",
+    "Crimson anger, blue sadness, amber apprehension, gold joy, neutral gray. Mixed states are separate narrow bands; width suggests intensity. Rowan’s late amber band remains distinct beside gray.",
+    "Outlines reveal emotion only: never visualize thoughts, cause, target, honesty, diagnosis, or future conduct. Mina’s private morning is never pictured or explained; the personal notebook stays closed.",
+    "Hero artifact is the original incident report linked to an attached correction, not erased. Blank quotation field, observed/inferred/reviewed distinction, and CAUSE UNKNOWN carry the payoff."
+  ],
+  "editorial_notes": [
+    "Begin with the report and visible crimson boundary, then return to the same document angle when UNKNOWN becomes the accurate answer; the hook promises correction, never a private-cause reveal.",
+    "Use actual meeting notes, the flat folder, and the restored rota to investigate conduct. Quiet posture supplies atmosphere rather than independent evidence of innocence.",
+    "Keep the privacy choice materially simple: closed notebook, optional monochrome call, no personal-history flashback. The late amber/gray bands prompt a question rather than another confident interpretation."
+  ],
+  "priorities": [
+    {
+      "scene": "S01",
+      "role": "Opening hook",
+      "reason": "One composition makes the public emotion and missing evidence readable before the office explanation."
+    },
+    {
+      "scene": "S10",
+      "role": "Shareable reveal",
+      "reason": "The empty quotation box versus two recorded cooperative actions reverses the allegation using a concrete artifact."
+    },
+    {
+      "scene": "S13",
+      "role": "Emotional payoff",
+      "reason": "Mina returns to the assignment while crimson remains, demonstrating that feeling and deliberate conduct can coexist."
+    },
+    {
+      "scene": "S16",
+      "role": "Emotional payoff",
+      "reason": "The corrected report resolves the promised error while explicitly preserving the unknown cause."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "paragraph": 1,
+      "part": 1,
+      "beat": "The empty field",
+      "function": "hook",
+      "narration": "You could see her mood in this office. You could not see why, but someone wrote an explanation anyway. Here, colored outlines reveal emotions. Crimson means anger. The color gives no cause, no target, and no account of what a person intends to do.",
+      "purpose": "Make the impossible public signal and unsupported report visible in the same opening composition.",
+      "image": "Close oblique view of an open incident form on a pale-wood office desk, slate-jacketed Mina softly visible behind it with a narrow crimson shoulder outline. A rectangular quotation field remains empty. Cool window light reveals paper grain and polished plastic hands; focus on the form and colored boundary.",
+      "edit": "Open directly on the report at \"You could see her mood\"; reframe from the crimson shoulder to the unfilled quotation box at \"no cause\".",
+      "overlay": "A fictional case from The Else Archive | MOOD; OBSERVED: CRIMSON OUTLINE; SPOKEN WORDS: [leave empty]."
+    },
+    {
+      "id": "S02",
+      "paragraph": 2,
+      "part": 1,
+      "beat": "The project meeting",
+      "function": "turn",
+      "narration": "Compare the report with what happened at the table, and its certainty begins to fall apart. Mina was due to lead a small office's move to a new scheduling system. Rowan had proposed a change to her plan. When she entered the meeting, a narrow crimson outline was already visible around her shoulders.",
+      "purpose": "Establish that the outline already existed when Mina entered the meeting.",
+      "image": "Medium-wide office meeting view from the table corner, Mina in a slate woven jacket at the doorway with a narrow crimson outline, Rowan in green knit seated beside an unopened proposal folder. Black chair legs and pale wood establish geography. Broad cool window light; focus equally on Mina and the unopened folder.",
+      "edit": "Cut on \"Compare the report\" to the meeting; keep the unopened proposal visible through \"already visible\".",
+      "overlay": "None."
+    },
+    {
+      "id": "S03",
+      "paragraph": 2,
+      "part": 2,
+      "beat": "The project meeting",
+      "function": "turn",
+      "narration": "Rowan noticed it. He also noticed that she put her folder down without speaking. By the time the meeting ended, he had decided the anger was directed at him. The report called it a threatening response to his proposal.",
+      "purpose": "Show observation becoming an allegation without staging an actual threat.",
+      "image": "Over Rowan’s green-knit shoulder, his glossy plastic hand rests beside an incident form while Mina’s closed folder lies flat across the table. Her slate sleeve and crimson outline remain in the background. Cool daylight and restrained desk-lamp fill illuminate paper texture; focus on the form, relaxed hand, and flat folder.",
+      "edit": "Cut at \"Rowan noticed it\"; change document emphasis at \"he had decided\", without adding a folder slam or threatening gesture.",
+      "overlay": "REPORT: THREATENING RESPONSE [identified as Rowan’s allegation]."
+    },
+    {
+      "id": "S04",
+      "paragraph": 3,
+      "part": 1,
+      "beat": "What the colors say",
+      "function": "body",
+      "narration": "The office's guide was simple enough to fit on a card. Crimson for anger, blue for sadness, amber for apprehension, gold for joy, gray for a neutral state. Mixed feelings appeared as separate bands. Their width suggested intensity. None of those marks supplied a sentence explaining the reason.",
+      "purpose": "Teach the limited color code while keeping mixed feelings visually separate.",
+      "image": "Overhead office-desk insert of a compact guide card with five separate color swatches and a small outline diagram, held by pale plastic fingers emerging from a green knit cuff. Crimson, blue, amber, gold, and gray remain distinct. Cool window light grazes matte card stock; focus on the guide.",
+      "edit": "Cut on \"fit on a card\"; reveal each typeset legend alongside its spoken color, then emphasize the boundary note at \"None of those marks\".",
+      "overlay": "CRIMSON — ANGER; BLUE — SADNESS; AMBER — APPREHENSION; GOLD — JOY; GRAY — NEUTRAL; CAUSE NOT SHOWN."
+    },
+    {
+      "id": "S05",
+      "paragraph": 3,
+      "part": 2,
+      "beat": "What the colors say",
+      "function": "body",
+      "narration": "They could not identify a liar, predict violence, or tell a colleague whether a difficult feeling had anything to do with work. People still needed words, context and evidence. A visible signal was easy to notice, and that made it particularly easy to overinterpret.",
+      "purpose": "Prevent viewers from reading a mood color as a verdict or prediction.",
+      "image": "Fixed side view of the meeting table, Mina in slate wool with a thin crimson outline seated upright opposite Rowan in green knit. Both have open hands near ordinary papers, with no dramatic blocking. Window reflections curve over blank plastic heads; focus on the space between them and the unremarkable work documents.",
+      "edit": "Cut on \"They could not identify a liar\" to ordinary cooperative staging; keep captions descriptive and leave motives unillustrated.",
+      "overlay": "EMOTION ≠ CAUSE / TARGET / INTENT."
+    },
+    {
+      "id": "S06",
+      "paragraph": 4,
+      "part": 1,
+      "beat": "The first consequence",
+      "function": "body",
+      "narration": "The manager paused Mina's assignment while checking the report. That was the first moment a colleague's guess began to change her working day. She had prepared the handover, arranged support and agreed to train the team. Now her name was missing from the draft rota.",
+      "purpose": "Make the unsupported inference cost Mina a concrete piece of work.",
+      "image": "High oblique desk view of a draft staff rota with one visibly unfilled assignment row, Mina’s prepared handover folder beside it and her slate-clad hands resting below. A dark-waistcoated Jae stands beyond the desk. Cool office light reveals folder wear and paper edges; focus on the empty row.",
+      "edit": "Cut at \"paused Mina’s assignment\" to the rota; hold its missing entry through \"her name was missing\".",
+      "overlay": "DRAFT ROTA; PROJECT LEAD: [empty pending review]."
+    },
+    {
+      "id": "S07",
+      "paragraph": 4,
+      "part": 2,
+      "beat": "The first consequence",
+      "function": "body",
+      "narration": "Jae asked whether she was willing to explain what had happened. Mina asked which part. Her visible feeling was real. The proposed explanation and the claim of a threat were not things she recognized. The form had joined them together before anyone asked her a question.",
+      "purpose": "Separate the real feeling from the report’s invented explanation.",
+      "image": "Medium three-quarter office view of Jae in a dark textured waistcoat seated across from Mina in her slate jacket, the report centered between their hands. Mina’s thin crimson outline remains visible. Cool window fill and a modest desk lamp shape glossy heads; focus on the shared document rather than faces.",
+      "edit": "Cut on \"Mina asked which part\" to the shared report; isolate its joined fields at \"joined them together\".",
+      "overlay": "FEELING OBSERVED / EXPLANATION ASSUMED."
+    },
+    {
+      "id": "S08",
+      "paragraph": 5,
+      "part": 1,
+      "beat": "The easy defense",
+      "function": "body",
+      "narration": "She could have described the morning before she arrived. That might have made the room comfortable quickly. She did not want the details in a workplace file, or passed from desk to desk as the explanation that made her acceptable again.",
+      "purpose": "Let privacy have a visible boundary without suggesting the concealed cause.",
+      "image": "Close desk-height view of Mina’s slate-sleeved plastic hand resting on a closed plain personal notebook, with the workplace report open farther away. No notebook contents are visible. Soft cool window light catches the lacquered knuckles and woven cuff; focus on the closed cover and the gap between the two objects.",
+      "edit": "Cut at \"She could have described\" to the closed notebook; keep it shut through \"passed from desk to desk\".",
+      "overlay": "PRIVATE CONTEXT [not disclosed]."
+    },
+    {
+      "id": "S09",
+      "paragraph": 5,
+      "part": 2,
+      "beat": "The easy defense",
+      "function": "body",
+      "narration": "The cause belongs to her in this story, and the file never records it. What mattered for the assignment was whether she had threatened Rowan, refused the task, or behaved in a way that prevented the team from working. Those questions could be investigated without turning her private morning into a credential.",
+      "purpose": "Redirect the investigation to job-relevant conduct while preserving the unknown cause.",
+      "image": "Overhead still of an office report and meeting-notes sheet aligned on pale wood, the closed personal notebook outside their working area. Mina’s slate sleeve rests at one edge and Jae’s waistcoat at another. Cool diffuse daylight preserves paper texture; focus on three reserved question rows and the untouched notebook.",
+      "edit": "Cut on \"The cause belongs to her\"; introduce the three work questions on their spoken clauses, with no home-life cutaway.",
+      "overlay": "THREATENED ROWAN? REFUSED THE TASK? PREVENTED WORK?"
+    },
+    {
+      "id": "S10",
+      "paragraph": 6,
+      "part": 1,
+      "beat": "What was actually said",
+      "function": "body",
+      "narration": "Jae asked Rowan to identify the threatening words. He had none to quote. Mina had listened to the proposal, asked for its written version, and agreed to test it against the current schedule. The meeting notes recorded those actions.",
+      "purpose": "Supply actual recorded actions in place of the missing accusation.",
+      "image": "Close over-shoulder view of Jae’s dark waistcoat and pale plastic hand pointing to a meeting-notes page, with Rowan’s green-knit cuff nearby. A quotation box remains empty beside two completed action rows. Broad cool window light defines paper grain and finger contact; focus on the notes and empty box.",
+      "edit": "Cut at \"identify the threatening words\" to the empty quotation box; emphasize the two recorded actions as they are narrated.",
+      "overlay": "THREATENING WORDS: NONE IDENTIFIED; REQUESTED WRITTEN VERSION; AGREED TO TEST."
+    },
+    {
+      "id": "S11",
+      "paragraph": 6,
+      "part": 2,
+      "beat": "What was actually said",
+      "function": "body",
+      "narration": "Her folder had landed flat on the desk; nobody reported that she threw it or struck anything. Rowan had interpreted the color and the silence together. His concern had been sincere, but sincerity did not supply a missing observation. The same guide he used to identify anger said nothing about its intended recipient.",
+      "purpose": "Confirm the folder’s ordinary placement without treating calm posture alone as proof.",
+      "image": "Low table-level detail of Mina’s closed folder lying flat on pale wood, its corners intact, her relaxed slate-sleeved hand beside it. Rowan’s guide card sits farther back. Cool side-window light makes contact shadows clear; focus on the stationary folder and the edge of the meeting record.",
+      "edit": "Cut on \"landed flat\" to the grounded folder; return attention to documented conduct at \"missing observation\", without reenacting an impact.",
+      "overlay": "OBSERVED ACTION: FOLDER PLACED FLAT."
+    },
+    {
+      "id": "S12",
+      "paragraph": 7,
+      "part": 1,
+      "beat": "The question that helped",
+      "function": "body",
+      "narration": "The useful question was narrower than why she was angry. Jae asked whether Mina could carry out the planned test with Rowan and what support they needed. Mina said yes, and requested that changes be written down before the next meeting. Rowan wanted the same thing.",
+      "purpose": "Replace a demand for emotional explanation with a useful collaboration question.",
+      "image": "Medium table-corner view of Jae in a dark waistcoat presenting a written test plan to slate-jacketed Mina and green-knit Rowan, both seated with room to read. Mina’s thin crimson outline remains. Cool daylight reflects across pale plastic heads; focus on the shared page and open space for written changes.",
+      "edit": "Cut on \"The useful question\" to the common test plan; emphasize the written-change request at \"written down\".",
+      "overlay": "CAN YOU RUN THE TEST? WHAT SUPPORT IS NEEDED?"
+    },
+    {
+      "id": "S13",
+      "paragraph": 7,
+      "part": 2,
+      "beat": "The question that helped",
+      "function": "body",
+      "narration": "Neither answer required her outline to turn gray first. Anger could coexist with deliberate, cooperative action. If conduct became threatening, the office could record and address that conduct. It did not need to promote a color into a threat in advance. Jae put Mina back on the draft rota while the correction was prepared.",
+      "purpose": "Restore Mina’s work while her emotion remains visible.",
+      "image": "Medium-wide office workstation still of Mina in her slate jacket and narrow crimson outline seated beside Rowan in green knit over test paperwork. The restored draft rota lies in the foreground. Cool window light and dark chairs frame a routine working posture; focus on the paired hands and restored assignment row.",
+      "edit": "Cut at \"Neither answer required\" to Mina working with crimson intact; reframe to the restored rota at \"put Mina back\".",
+      "overlay": "DRAFT ROTA — PROJECT LEAD: MINA."
+    },
+    {
+      "id": "S14",
+      "paragraph": 8,
+      "part": 1,
+      "beat": "The correction cost something",
+      "function": "decision",
+      "narration": "Rowan offered to withdraw the form. Mina asked for a correction attached to it instead. A vanished form might leave the remembered allegation intact while removing the record of what was wrong with it. The corrected version would distinguish what he observed from what he inferred.",
+      "purpose": "Show correction preserving the record rather than erasing the allegation.",
+      "image": "Overhead desk insert of the original incident form with a clean correction sheet clipped alongside it, Mina’s slate sleeve near the clip and Rowan’s green sleeve opposite. Neither page is torn or hidden. Cool window light renders brushed metal, paper fibers, and glossy fingers; focus on the two linked pages.",
+      "edit": "Cut on \"a correction attached\" to both pages; keep the original visible through \"what was wrong with it\".",
+      "overlay": "ORIGINAL REPORT + ATTACHED CORRECTION; OBSERVED / INFERRED / REVIEWED."
+    },
+    {
+      "id": "S15",
+      "paragraph": 8,
+      "part": 2,
+      "beat": "The correction cost something",
+      "function": "decision",
+      "narration": "Rowan hesitated. Writing that distinction meant acknowledging an error more precisely than a general apology did. He could still say he had felt concerned. He could not leave the claim of a threatening response looking like something the review had established. He agreed to write the correction himself.",
+      "purpose": "Give Rowan’s acknowledgment a concrete action and an identifiable cost.",
+      "image": "Close three-quarter desk view of Rowan in green knit holding a pen poised over the attached correction, his other plastic hand steadying the paper. The original report remains clipped underneath. Cool window light catches the pen barrel and woven cuff; focus on the unsigned correction line and paused hand.",
+      "edit": "Cut on \"Rowan hesitated\" to the pen pause; reveal the correction’s distinctions at \"more precisely\", keeping the apology unperformed.",
+      "overlay": "OBSERVED / INFERRED / REVIEWED."
+    },
+    {
+      "id": "S16",
+      "paragraph": 9,
+      "part": 1,
+      "beat": "What the form now said",
+      "function": "payoff",
+      "narration": "Here is the corrected entry. Mina's anger was visible. Rowan inferred that it concerned his proposal and signaled a threat. The review found no threatening words or actions in the meeting evidence. Mina agreed to the work. The cause of her anger was not established and was not required for this review.",
+      "purpose": "Deliver the promised corrected report, including the deliberately unknown cause.",
+      "image": "Straight overhead document still of the corrected incident entry clipped to its original report on a pale-wood desk. A slate cuff rests outside the page; no personal notebook is open. Cool balanced window light keeps the entire matte page evenly readable; focus on the correction’s reserved typography area.",
+      "edit": "Cut on \"Here is the corrected entry\"; typeset its five factual statements in narration order, leaving the cause explicitly unestablished.",
+      "overlay": "ANGER VISIBLE. ROWAN INFERRED CAUSE AND THREAT. NO THREATENING WORDS OR ACTIONS FOUND IN MEETING EVIDENCE. MINA AGREED TO WORK. CAUSE NOT ESTABLISHED; NOT REQUIRED FOR THIS REVIEW."
+    },
+    {
+      "id": "S17",
+      "paragraph": 9,
+      "part": 2,
+      "beat": "What the form now said",
+      "function": "payoff",
+      "narration": "That answered the question the opening report had wrongly closed. Everyone had seen her mood. Nobody had acquired the right explanation merely by looking. The form now recorded the boundary between those two things instead of hiding it.",
+      "purpose": "Pay off the opening discrepancy with a precise boundary between signal and explanation.",
+      "image": "Close oblique view of the corrected form in the opening desk position, Mina’s slate jacket and crimson shoulder outline softly behind it. The cause field is deliberately unfilled except for space reserved for an unknown label. Cool window reflections and paper grain match the opening; focus on the field boundary.",
+      "edit": "Match the opening composition at \"Everyone had seen\"; finish the reframe on the cause field at \"the boundary\".",
+      "overlay": "MOOD OBSERVED; CAUSE UNKNOWN."
+    },
+    {
+      "id": "S18",
+      "paragraph": 10,
+      "part": 1,
+      "beat": "A better apology",
+      "function": "return",
+      "narration": "When Rowan spoke to Mina again, he said he had treated her feeling as though it were a statement about him. He did not ask for the private explanation as a reward for apologizing. Mina accepted the correction and suggested beginning with the test cases. She did not promise immediate friendship.",
+      "purpose": "Keep the apology specific and the renewed relationship professionally limited.",
+      "image": "Medium office-table still of Rowan in green knit seated at a respectful distance from Mina in slate, with test-case sheets between them and the corrected report closed nearby. Their hands rest beside their own pages. Cool daylight shapes the pale glossy heads; focus on the work surface and unforced distance.",
+      "edit": "Cut on \"treated her feeling\" to the two colleagues; turn visual emphasis toward test cases at \"beginning with\" without a handshake or reconciliation montage.",
+      "overlay": "None."
+    },
+    {
+      "id": "S19",
+      "paragraph": 10,
+      "part": 2,
+      "beat": "A better apology",
+      "function": "return",
+      "narration": "During the work, a thin amber band appeared beside Rowan's neutral outline. Mina noticed it and asked whether he wanted more time to check a result. He did. She did not write that he feared her, or that his hesitation proved anything about her own earlier anger.",
+      "purpose": "Show care as a question, with separate bands instead of a mind-reading answer.",
+      "image": "Three-quarter workstation still of green-knit Rowan beside slate-jacketed Mina, both studying a test-result sheet. A thin amber band sits separately beside Rowan’s gray outline; Mina’s hand rests near the page without pointing at him. Cool window light and restrained monitor fill; focus on the distinct bands and shared result.",
+      "edit": "Cut on \"a thin amber band\" to Rowan’s separate bands; reframe to the test sheet at \"more time\", without labeling what he fears.",
+      "overlay": "AMBER + GRAY [separate bands]; ASK, THEN CHECK."
+    },
+    {
+      "id": "S20",
+      "paragraph": 11,
+      "part": 1,
+      "beat": "What stayed visible",
+      "function": "body",
+      "narration": "The office revised its form so that an observation could no longer silently become a reason. Staff could also request a color-neutral video meeting when they preferred it. That option did not repair the incident by itself. Mina had come to the room in person, and was entitled to be there.",
+      "purpose": "Show an optional privacy tool without making concealment a condition of attendance.",
+      "image": "Wide office-desk still with a revised report template in the foreground and a small monitor showing a simple monochrome video-call preview. Slate-jacketed Mina remains physically at the neighboring desk. Cool window light defines woven clothes and screen reflections; focus on the form while keeping both participation options spatially clear.",
+      "edit": "Cut at \"revised its form\" to the template; reveal the monochrome option at its spoken clause, then retain Mina in the room at \"entitled to be there\".",
+      "overlay": "OBSERVATION / INTERPRETATION / EVIDENCE; COLOR-NEUTRAL VIDEO: OPTIONAL."
+    },
+    {
+      "id": "S21",
+      "paragraph": 11,
+      "part": 2,
+      "beat": "What stayed visible",
+      "function": "body",
+      "narration": "The more important change was in the next report: someone saw a visible mood and left the cause field unknown. A blank field could be accurate. In this office, learning to keep it blank sometimes took more care than filling it.",
+      "purpose": "Make an accurately unknown field the final procedural change.",
+      "image": "Close overhead office form insert with a distinct cause box left clean, a pen laid beside rather than across it, and a pale plastic hand in a neutral woven cuff resting outside the page. Cool daylight reveals paper fibers and ink-free space; focus on the empty box and grounded pen.",
+      "edit": "Cut on \"left the cause field unknown\" to the new form; hold the uncluttered field through \"more care than filling it\".",
+      "overlay": "CAUSE: UNKNOWN."
+    },
+    {
+      "id": "S22",
+      "paragraph": 12,
+      "part": 1,
+      "beat": "The right blank",
+      "function": "close",
+      "narration": "The first report used a public feeling to invent a private explanation. The correction kept the feeling visible and returned the explanation to its owner. If someone could see your mood, what would you still want them to ask before deciding what it meant?",
+      "purpose": "Close on privacy preserved while the public signal remains visible.",
+      "image": "Medium-close return to Mina in her slate work jacket seated behind the corrected report, a narrow crimson outline still around her shoulders. The closed notebook stays off to one side. Cool window light creates broad plastic reflections; focus on the unknown cause field with Mina clearly present behind it.",
+      "edit": "Match the opening at \"The first report\"; end the bounded reframe on the corrected field during the final viewer question.",
+      "overlay": "WHAT WOULD YOU WANT THEM TO ASK?"
+    }
+  ],
+  "hook_formula": "The Direct Address + artifact reveal (creative hypothesis): visible emotion invites one precise evidentiary question; do not promise to expose why Mina is angry.",
+  "best_excerpt": {
+    "start": "S10",
+    "end": "S13",
+    "reason": "A coherent evidence-to-restoration excerpt: no quoted threat, actual cooperative actions, a work question, and crimson remaining after reinstatement."
+  }
+}

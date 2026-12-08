@@ -1,0 +1,61 @@
+[FORMAT: Gemini TTS handoff. STYLE lines are non-spoken delivery metadata for the passage that follows; map them to speech_metadata.style. Send only narration and inline pause tags as text. Select the channel's warm Archivist voice in the voice settings. Do not submit this whole file as a verbatim transcript.]
+
+[STYLE: Warm curiosity with a trace of wistfulness; gently emphasize nobody could keep forever.]
+Here is the card for a ring nobody could keep forever. Seven couples had borrowed it before Lea and Joel chose their wedding. In this society, physical goods come with periods of use rather than permanent ownership. A ring can stay on a hand for years. 
+
+[STYLE: Soft, deliberate emphasis; make moving feel like a continuing story.]
+This particular ring is meant to keep moving. <short pause>
+
+[STYLE: Inviting and observant; allow the trays, repair mark and return date to emerge clearly.]
+Follow Lea and Joel to the library counter, where the first choice is simpler than it sounds. One tray contains plain rings for long personal use. Their terms can be renewed under the library's ordinary allocation rules. The second holds ceremony pieces, borrowed briefly so other couples can have a turn. Lea asks to see a narrow gold band from that tray. It has a small mark near the edge and a card thick with folded notes. The return date is printed in the largest type. <short pause>
+
+[STYLE: Plain, lightly dry explanation; keep the rules of objects distinct from the relationship.]
+This is how the society handles objects, not how it assigns relationships. 
+
+[STYLE: Dry and matter-of-fact; let the short clarification land without a punchline.]
+Lea does not borrow Joel. Neither owes the other affection because a clerk has entered a date. Homes, coats, tools and jewelry have different use terms because people need different kinds of continuity. The system can provide a long stay in a home without calling the home permanent property. A frequently worn ring can receive a long allocation too. The short loan here is a collection choice, made so these particular objects can take part in many ceremonies.
+
+[STYLE: Conversational warmth; let the notes feel ordinary before the repair acquires meaning.]
+The notes are voluntary and anonymous. The library keeps names out of the public card. One borrower describes choosing the ring after losing a different one on the way to the ceremony. Another says it was the only band that fitted without an adjustment. A third thanks the person who repaired the edge before their wedding. Lea had expected seven small love stories. Some are practical, almost disappointingly ordinary. 
+
+[STYLE: A small lift of discovery; focus on the repaired edge as a human detail.]
+Then she notices that the repair note explains the mark near the edge. Someone's inconvenience has become part of the ring she likes.
+
+[STYLE: Thoughtful and slightly sober; give the difficult note space without making it ominous.]
+Another note was added years after its wedding. The writer says the marriage ended, and that returning the ring was not what ended it. They still remember the friend who fetched it for them and the rain that stopped just before the guests arrived. The library did not remove the note to keep the object romantic. The card can hold a failed marriage alongside a good afternoon. <short pause> Lea turns the ring between her fingers. 
+
+[STYLE: Reflective and a little slower; let interest coexist with uncertainty.]
+Its history is becoming more interesting, and less useful as a promise that theirs will work. The clerk does not ask which note they like best. Choosing a ring is not an examination in optimism. Lea can value the object without borrowing every former wearer's explanation of what it meant.
+
+[STYLE: Patient, sympathetic deliberation; make the alternative ring a real and respectful choice.]
+Lea asks whether this one could become a personal-use ring after the wedding. The clerk checks the card. It is already reserved for another ceremony later that week. There is no hidden extra price that will make that reservation disappear. The clerk offers a similar band from the long-use tray instead. Lea could wear it for an agreed term, request renewal later, and build a history close to her own hand. Nothing about that choice would make her less generous or her wedding less meaningful. 
+
+[STYLE: Quiet and patient; give the decision room rather than pushing toward an answer.]
+She asks for a moment to decide. <short pause>
+
+[STYLE: Tender and balanced; let both desires feel understandable before the decision.]
+Joel asks what Lea wants to have afterward. She says she likes the thought of touching the same object when she needs to remember the day. He understands. He also likes the small repair and the notes, including the difficult one. They cannot keep all of that history close without taking this ring out of the circulation that made it. 
+
+[STYLE: Gentle resolve; release the deliberation into a small, chosen commitment.]
+After a while, they decide to borrow it for the ceremony. They can choose daily rings another time. For Saturday, they want this brief place in a longer record.
+
+[STYLE: Warm and lightly smiling; give the wedding details an easy, lived-in rhythm.]
+At the ceremony, Joel places the ring on Lea's hand. Later, she lets him try it and discovers it fits badly enough to make them laugh. The day supplies details the checkout card could never guarantee: a sleeve caught on a chair, bread passed down a table, a friend who remembers the wrong version of how they met. 
+
+[STYLE: Warm and grounded; let the celebration settle into a simple observation.]
+The ring is part of those moments. It is not responsible for holding them together. By evening, the repair mark has become a place Lea keeps finding with her thumb.
+
+[STYLE: Quiet reluctance, then composed resolve; slow as Lea returns the ring.]
+On Monday, bringing it back is harder than signing for it. Lea pauses outside the library and touches the mark once more. Then she puts the ring in its tray. The clerk checks its condition against the original note and records the return. 
+
+[STYLE: Softly significant; gently stress eighth entry before returning to the practical explanation.]
+Their wedding becomes the eighth entry. <short pause> Nothing happens to their marriage when the ring leaves her hand. What changes is who can use the object next. They have kept the agreement they made at this counter, which is a different agreement from the one they made on Saturday.
+
+[STYLE: Gentle, intimate reflection; let the note sound freely offered and specific.]
+The clerk offers a blank story slip. Lea does not write that borrowing taught them the correct meaning of love. She writes that she kept touching the repaired edge, and that the person who wears it next may notice the same thing. 
+
+[STYLE: A modest dry smile; keep the humor small and affectionate.]
+Joel adds that it did not fit his finger. They leave their names off. The card that first seemed to limit their wedding now holds a small part of it, offered freely to a stranger. The next borrower can read the note or leave it folded.
+
+[STYLE: Bittersweet warmth; give the final question a curious, unhurried lift.]
+Lea and Joel leave the library without the ring. They still have decisions to make about a home, daily objects, and how to share their time. The ceremony has not answered those for them. Behind the counter, the band is prepared for another pair of hands. Its return date was real. So was the wedding. <short pause> One object has moved on while the people who borrowed it continue choosing what to keep between them. Would you choose a ring that stayed with you longer, or this short place in its history?

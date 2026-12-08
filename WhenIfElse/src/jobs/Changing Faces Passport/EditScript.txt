@@ -1,0 +1,230 @@
+The Passport Office Where Everyone Changes Faces
+EDIT SCRIPT / IMAGE SCENE PLAN
+Episode 19 | World: FACE | Source: script.txt | Prepared: December 7, 2026
+
+SCOPE AND TIMING
+21 visual scenes. The complete 990-word source narration is retained in its original order.
+This is a text-anchored visual edit plan. No voiceover, footage, SRT, VTT or aligned transcript was supplied in these folders. Scene numbers and paragraph references are editorial anchors, not audio timecodes. Align each exact narration passage to the final voiceover before cutting or exporting.
+yt-edit: timed DEAD / FILLER / REPEAT detection was not run because these are untimed authored scripts. No dead-air duration, speech-cut percentage, retake finding or measured final runtime is claimed. Retain natural breaths and deliberate reveal pauses when aligning real audio; do not cut a visual hold merely because no words are spoken.
+
+STORY
+A passport clerk uses stable identifiers to help Noor repair a missing name-change link before a family trip, in a society where faces change each sunrise.
+
+SCENES TO PRIORITIZE FOR CURIOSITY AND SHARING
+These selections are editorial hypotheses, not measured retention results or guaranteed viral scenes.
+Hook reading: The Direct Address + The Question; this describes the opening's wording and is not a causal performance claim.
+- S01 — Opening hook: An ever-changing face has a stable identity; the contradiction moves to the names below the portraits.
+- S10 — Shareable reveal: A crease hides an ordinary batch reference, making the solution visually small and specific.
+- S14 — Explanatory payoff: The completed page proves the name change while the original identity remains intact.
+- S20 — Emotional payoff: The crescent and familiar voice let a child find her grandmother after the office has solved a different question.
+Contiguous highlight candidate: S10 through S15. A contiguous miniature investigation from a creased receipt to the verified batch page, with the family brooch interlude keeping official proof distinct from personal recognition.
+Excerpt length must be measured after audio alignment. Keep necessary rule, agency and outcome context; a highlighted passage is not automatically a finished standalone Short.
+
+EDITORIAL DECISIONS
+- Open with daily portraits, then shift focus down to the two surnames. Show successful fingerprints early so the actual record-link problem cannot be mistaken for a face match.
+- Plant the receipt reference in the early desk coverage, then reveal the crease and exact batch/entry. The confirmed ticket fallback releases time pressure before the archive check.
+- Return to the same passport angle after the link is repaired. Use the brooch at arrival as emotional recognition without treating it as an official security method.
+
+IMAGE STYLE AND CONTINUITY
+Use this shared style block plus the relevant character/prop locks below and the individual scene IMAGE brief. The IMAGE field describes a still; EDIT describes later editorial work. OVERLAY text is added separately after generation.
+Create one finished 16:9 cinematic 3D documentary reconstruction still. People are pale off-white glossy faceless mannequins with natural proportions, elongated oval heads, subtle molded contours, no visible eyes, mouth or hair, plausible hands and no exposed toy joints. Use textured matte fabric, grounded real-scale sets and props, contact shadows, controlled plastic reflections, motivated window or practical light, deep readable shadows and intentional photographic depth. Use age-appropriate proportions when the scene explicitly includes a child. For object inserts and diagrams omit irrelevant people. Render one fixed visible moment, not a collage or a camera move. Keep the scene's specific outfit, object and geography. Leave document faces and screen areas clean for exact editable type in post; do not bake captions, logos, watermarks or guessed small print into the image.
+Visual references: ../../reference-assets/ImageGenerationStyle.md and ../../reference-assets/MANNEQUIN.md. These documents and their reference stills define the look; attach selected actual references when generating. No reference image inspection or generated-image approval is implied by this text plan.
+- Noor wears the source-specified teal coat and crescent brooch; Sana wears charcoal office clothing. Facial variation is represented by subtle faceless head-contour changes in portrait strips, never human eyes, mouths, wrinkles or wholesale body changes.
+- Passport initially says NOOR VALE; booking says NOOR REED. Same stable civic number and fingerprints belong to Noor throughout. The new passport records current REED and links earlier VALE; avoid inventing a second identity.
+- The folded receipt reference is BATCH 41 / ENTRY 6, FILED UNDER PREVIOUS SURNAME. The completed issuer record must link Vale to Reed under that same civic number. Choose any fictional ID once in production and repeat it accurately; do not invent alignment times here.
+- The carrier correction to the existing valid passport name is confirmed and affordable; keep its fallback reference available even after the name update. Do not create a last-second departure crisis or facial-recognition failure.
+- Granddaughter is a child with age-appropriate mannequin proportions only in the arrival vignette; keep the crescent brooch and folded school program as family recognition props, distinct from official evidence. All passport procedures and markings are invented.
+- Keep framing consistent with the 16:9 delivery default. Use character/outfit references for related scenes; repeat the named character lock when sending each separate image request.
+- For any depicted past event, identify an illustrative reconstruction clearly. Do not turn a factual note, room audio trace, personal memory or dream into authenticated real-world footage.
+- One primary image per scene is listed below. Where EDIT calls for an internal close view, derive a clean crop from adequate source resolution or generate a matching insert from the same IMAGE brief and continuity locks.
+- Change crop or editable emphasis at the narrated discovery so a long passage need not remain visually static. Do not invent a camera orbit or a new viewpoint from a single flat image.
+- Keep the opening label A fictional case from The Else Archive readable. This plan adds no new spoken dialogue, music, sound effects or narration.
+
+BEGIN COPY-READY SCENE HANDOFF
+
+S01 — Yesterday's portrait / part 1
+SOURCE: script.txt paragraph 1 | Story function: hook
+PURPOSE: Make facial change and the actual paperwork mismatch visible.
+NARRATION: If your face changed every morning, how would you prove who you were? Noor could do that. Something else stopped her paperwork. Everyone's face changes at sunrise here. Fingerprints, voice and memories stay continuous. Look below the portraits, at two surnames that should be linked.
+IMAGE: Macro of a fictional passport with a strip of subtly different faceless head contours above a name field, beside a booking showing a different surname. Noor's teal cuff and crescent brooch edge anchor the desk. Cool office daylight keeps names and stable civic-ID field sharp.
+EDIT: At "If your face changed every morning, how...", cut to the full still and hold the two surname fields clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): A fictional case from The Else Archive; NOOR VALE / NOOR REED
+
+S02 — A familiar request / part 1
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Establish a normal identity check that succeeds.
+NARRATION: Noor is going to her granddaughter's school performance across the border. She reaches the passport desk with a travel booking, her current document, and a folded receipt from an earlier appointment. Sana, the clerk, checks her fingerprints against the existing passport record.
+IMAGE: Eye-level passport-desk medium view of Noor in a teal coat and crescent brooch offering a finger to a scanner. Sana in charcoal sits across with passport, ticket and folded receipt visible. Broad cool window light shapes glossy hands and paper; focus on the scanner contact.
+EDIT: At "Noor is going to her granddaughter's school...", cut to this still. Begin on the full composition, then make one restrained crop toward the fingerprint scanner contact; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): FINGERPRINT MATCH
+
+S03 — A familiar request / part 2
+SOURCE: script.txt paragraph 2 | Story function: turn
+PURPOSE: Confirm identity without demanding yesterday's face.
+NARRATION: They match. The civic number matches too. Sana does not ask her to look more like yesterday's photograph. That would be a strange request in an office where nobody has kept yesterday's face, including the clerk.
+IMAGE: Close office still of a successful fingerprint match and matching civic-number fields on Sana's monitor. Her charcoal cuff rests beside an employee portrait strip with changing head contours. Cool screen light retains legibility; no red facial mismatch box or likeness score.
+EDIT: At "They match. The civic number matches too...", cut to this still. Begin on the full composition, then make one restrained crop toward the matching civic number; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): IDENTITY MATCH: VALID
+
+S04 — What the match proves / part 1
+SOURCE: script.txt paragraph 3 | Story function: discovery
+PURPOSE: Separate who is present from which surname is verified.
+NARRATION: The match tells Sana that this is the person enrolled under the existing record. It does not tell her whether the surname on today's booking has been formally linked to that record. The passport says Noor Vale. The ticket says Noor Reed.
+IMAGE: Overhead desk still of passport NOOR VALE beside booking NOOR REED and the appointment receipt carrying the same civic number. Noor's teal cuff and Sana's charcoal cuff frame the papers. Even office light keeps the two names readable without glare.
+EDIT: At "The match tells Sana that this is...", cut to this still. Begin on the full composition, then make one restrained crop toward the different surname fields; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): WHO IS PRESENT / WHICH NAME IS VERIFIED
+
+S05 — What the match proves / part 2
+SOURCE: script.txt paragraph 3 | Story function: discovery
+PURPOSE: Plant the receipt as evidence to investigate, not a completed decision.
+NARRATION: Noor changed her surname earlier that year. She completed the appointment and was told the update would follow. The folded receipt has the same civic number and an archive reference. Her account is plausible. Sana still needs the issuer's completed entry, rather than an assumption about what happened next.
+IMAGE: Macro of Noor's folded appointment receipt beside the Vale passport. The civic-number field is visible and the archive-reference line crosses the crease. Cool desk light reveals the fold; Noor's teal-cuffed hand steadies it without flattening it fully yet.
+EDIT: At "Noor changed her surname earlier that year...", cut to this still. Begin on the full composition, then make one restrained crop toward the archive line crossing crease; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): APPOINTMENT RECEIPT / COMPLETED ENTRY STILL TO VERIFY
+
+S06 — The missing link / part 1
+SOURCE: script.txt paragraph 4 | Story function: consequence
+PURPOSE: Define the missing attachment rather than a missing person.
+NARRATION: The new registry index finds no link under Reed. Its record migration is incomplete, and the old index uses the name registered before an update. Sana checks the normal civic-number lookup.
+IMAGE: Close monitor still from behind Sana's charcoal shoulder: established identity valid, surname attachment not linked, with a paper-batch icon separate from the modern index. Neutral office screen light, clear spacing and no national emblems; the known civic number stays visible.
+EDIT: At "The new registry index finds no link...", cut to this still. Begin on the full composition, then make one restrained crop toward the unlinked attachment field; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): IDENTITY: VALID / NAME-CHANGE ATTACHMENT: NOT LINKED
+
+S07 — The missing link / part 2
+SOURCE: script.txt paragraph 4 | Story function: consequence
+PURPOSE: Show two filing systems failing to point at one page.
+NARRATION: It retrieves Noor's established identity, but the name-change attachment was stored in a separate paper batch that has not yet been cross-referenced. The machine has not forgotten who Noor is. Two filing systems have failed to point to the same page. It is a smaller problem, and a more solvable one.
+IMAGE: Documentary diagram on charcoal: one stable identity record connected to a modern index while a paper batch remains beside an uncompleted cross-reference. White lines and restrained red emphasis, no character needed. Keep a single civic-ID token shared across both systems.
+EDIT: At "It retrieves Noor's established identity, but the...", cut to the full still and hold the missing cross-reference clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): ONE PERSON / TWO FILING SYSTEMS
+
+S08 — A route around the queue / part 1
+SOURCE: script.txt paragraph 5 | Story function: alternatives
+PURPOSE: Provide a practical fallback before the search continues.
+NARRATION: Noor could travel on the existing passport if the carrier corrected her booking to Vale. Sana calls the carrier with Noor's permission and confirms that option is available before departure. There is a small amendment fee.
+IMAGE: Passport-counter close view of Sana's charcoal-cuffed hand writing a carrier-confirmation card beside Noor's existing Vale passport and Reed booking. Noor's teal cuff rests nearby. Cool daylight makes the valid-name option and booking reference readable without invented departure countdowns.
+EDIT: At "Noor could travel on the existing passport...", cut to this still. Begin on the full composition, then make one restrained crop toward the confirmed fallback card; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): CARRIER CAN CORRECT TICKET TO VALE / CONFIRMED FOR THIS BOOKING
+
+S09 — A route around the queue / part 2
+SOURCE: script.txt paragraph 5 | Story function: alternatives
+PURPOSE: Let Noor choose the durable repair with pressure relieved.
+NARRATION: Noor can afford it, and Sana writes down the booking reference. The trip no longer depends on a perfect archive search. Noor asks whether they can still try to finish the update. Otherwise the same mismatch will be waiting for her the next time she goes somewhere.
+IMAGE: Medium two-shot at the desk: Noor in teal with her crescent brooch holds the fallback card beside the folded receipt; Sana in charcoal waits across. Broad window light gives both papers equal clarity, with relaxed hands and the ticket still available.
+EDIT: At "Noor can afford it, and Sana writes...", cut to the full still and hold the receipt beside fallback card clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): None.
+
+S10 — The reference in the fold / part 1
+SOURCE: script.txt paragraph 6 | Story function: reveal
+PURPOSE: Reveal the exact instruction hidden across the crease.
+NARRATION: They flatten the old receipt. The archive reference sits across the crease: batch forty-one, entry six. A note beneath it says filed under previous surname. Sana has seen the same instruction on other migration slips. She requests that specific batch from the records desk. No guess about Noor's personality is required. No witness has to swear that today's cheekbones belong to the person they love.
+IMAGE: Extreme close-up of the receipt flattened under Noor's teal cuff and Sana's charcoal-cuffed hand. The crease passes through the archive reference; paper fibers and pressure marks remain visible. A neutral desk lamp lights the now-complete line, with no invented official seal.
+EDIT: At "They flatten the old receipt. The archive...", cut to the full still and hold the batch reference clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): BATCH 41 / ENTRY 6 / FILED UNDER PREVIOUS SURNAME
+
+S11 — The reference in the fold / part 2
+SOURCE: script.txt paragraph 6 | Story function: reveal
+PURPOSE: Make assistance survive a shift change.
+NARRATION: A number on an unremarkable receipt tells the clerk where a formal decision should have been recorded. Sana records the missing cross-reference as a migration fault, so the next person with the same batch problem need not begin with an argument about their appearance. She gives Noor the request number. If the shift changes before the page arrives, another clerk can continue the check. Help should survive the person who first offered it.
+IMAGE: Top-down still of a recorded archive request beside the flattened batch receipt and a case handoff note. Sana's charcoal sleeve rests near the request number. Cool office light makes the ordinary reference fields legible; keep the existing civic ID repeated rather than creating a new identity.
+EDIT: At "A number on an unremarkable receipt tells...", cut to this still. Begin on the full composition, then make one restrained crop toward the request number and handoff note; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): MISSING CROSS-REFERENCE RECORDED / REQUEST NUMBER
+
+S12 — A different kind of recognition / part 1
+SOURCE: script.txt paragraph 7 | Story function: human_stakes
+PURPOSE: Offer a personal way to find Noor in a crowd.
+NARRATION: While they wait, Noor reads a message from her granddaughter. It asks whether she is wearing the crescent brooch. Noor is. The child likes to find her in a crowded arrival hall before checking the family meeting board.
+IMAGE: Close view of Noor's teal coat and crescent brooch beside her phone displaying a message from her granddaughter. One glossy hand touches the brooch lightly. Soft office daylight catches metal and woven fabric; passport stays secondary, with no family portrait required.
+EDIT: At "While they wait, Noor reads a message...", cut to this still. Begin on the full composition, then make one restrained crop toward the crescent brooch; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): CRESCENT BROOCH?
+
+S13 — A different kind of recognition / part 2
+SOURCE: script.txt paragraph 7 | Story function: human_stakes
+PURPOSE: Keep family recognition separate from formal proof.
+NARRATION: In a world of changing faces, people use voices, familiar objects and ordinary habits to find one another. None is perfect. Someone else could wear a brooch. Noor places the phone beside the passport. A granddaughter's recognition and an official identity check are doing different jobs.
+IMAGE: Overhead counter still of Noor's phone message and crescent brooch near the passport's stable civic-ID field, separated by open desk space. Her teal cuff remains visible. Neutral daylight keeps both kinds of artifact readable without connecting the brooch to an official verification tick.
+EDIT: At "In a world of changing faces, people...", cut to the full still and hold the space between phone and passport clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): FAMILY RECOGNITION / OFFICIAL IDENTITY CHECK
+
+S14 — The page that stayed put / part 1
+SOURCE: script.txt paragraph 8 | Story function: evidence
+PURPOSE: Supply the completed name-change evidence.
+NARRATION: The records clerk sends the scanned batch page through the office's internal system. Entry six is there under Vale, with Noor's civic number, the authorized change to Reed, and the issuing officer's completed certification. Sana checks the certification against the issuer record.
+IMAGE: Close Sana-monitor still showing a scanned paper batch page, entry six, with Noor's existing civic number and a completed Vale-to-Reed change. Charcoal sleeve at frame edge, desk receipt below. Cool screen light, crisp document plane and a clearly fictional issuer certification field.
+EDIT: At "The records clerk sends the scanned batch...", cut to this still. Begin on the full composition, then make one restrained crop toward the entry six certification; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): ENTRY 6 / VALE → REED / COMPLETED ISSUER CERTIFICATION
+
+S15 — The page that stayed put / part 2
+SOURCE: script.txt paragraph 8 | Story function: evidence
+PURPOSE: Attach verified change to the established identity.
+NARRATION: It is valid. The problem was the absent cross-reference. She can now attach the verified name change to the existing identity, instead of opening a second identity that would separate Noor from her own history.
+IMAGE: Clean diagram beside the batch-page scan: the verified name-change attachment now connects to the same stable civic record. One identity node only. Dark ground, restrained white links and small red completion accent; keep earlier and current surnames legible.
+EDIT: At "It is valid. The problem was the...", cut to the full still and hold the repaired record link clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): VERIFIED LINK COMPLETE
+
+S16 — The choice at the counter / part 1
+SOURCE: script.txt paragraph 9 | Story function: decision
+PURPOSE: Let Noor proofread instead of racing the printer.
+NARRATION: Noor can leave with an interim correction or wait while Sana completes the replacement. They check the time against the confirmed departure and choose to finish it. The ticket fallback remains available if printing fails. Sana shows Noor the new surname before issuing the document. Noor checks every letter. After a morning spent discussing remarkable changes of face, the final safeguard is a person noticing whether her own name has been typed correctly.
+IMAGE: Counter medium-close of Noor in teal studying the newly typed name proof while Sana in charcoal presents it. The confirmed fallback card remains beside an ordinary clock. Cool window light keeps the proof and attentive hand posture sharp; no emergency departure display.
+EDIT: At "Noor can leave with an interim correction...", cut to this still. Begin on the full composition, then make one restrained crop toward the name proof; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): NOOR REED / CHECK EVERY LETTER
+
+S17 — The choice at the counter / part 2
+SOURCE: script.txt paragraph 9 | Story function: decision
+PURPOSE: Preserve the useful fallback and check the civic number too.
+NARRATION: She asks for a copy of the completed link to keep with her receipts. Noor puts the carrier's fallback reference back in her bag rather than tearing it up. It has done useful work already: she can check the new document without watching every passing minute as a threat to the trip. Sana asks her to compare the civic number as well as the name. Both match the verified source.
+IMAGE: Overhead still of the completed-link copy and passport proof on the desk while Noor's teal-cuffed hand places the fallback card into her bag. Same civic-number fields align clearly. Neutral light reveals paper and bag fabric; the fallback is kept, not dramatically torn up.
+EDIT: At "She asks for a copy of the...", cut to this still. Begin on the full composition, then make one restrained crop toward the matching civic-number fields; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): NAME + CIVIC NUMBER CHECKED
+
+S18 — The identity that continued / part 1
+SOURCE: script.txt paragraph 10 | Story function: payoff
+PURPOSE: Pay off the opening document mismatch.
+NARRATION: The new passport carries today's portrait and the same civic number. It records Reed as the current name and links Vale as the earlier one. That is what was missing. The face change had not defeated the identity check; the fingerprints had done their job from the beginning.
+IMAGE: Match the opening passport macro with today's faceless portrait and unchanged civic number. Current surname Reed links to earlier Vale on the adjacent record copy; Noor's teal cuff remains at the edge. Cool office light makes continuity of the ID more prominent than portrait shape.
+EDIT: At "The new passport carries today's portrait and...", cut to the full still and hold the same civic number clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): CURRENT: REED / EARLIER: VALE / SAME CIVIC ID
+
+S19 — The identity that continued / part 2
+SOURCE: script.txt paragraph 10 | Story function: payoff
+PURPOSE: Close the case without a judgment about Noor's face.
+NARRATION: Sana needed another kind of evidence for another kind of question. She closes the case with a repaired record, not a judgment that Noor looks sufficiently like herself. Tomorrow's face will require no new explanation of that surname.
+IMAGE: Medium desk still of Sana in charcoal closing the repaired case file beside Noor's linked passport and a recent portrait strip. Bright readable office daylight, calm held posture and ordinary paperwork. Keep the completed cross-reference visible; no face-score graphic appears.
+EDIT: At "Sana needed another kind of evidence for...", cut to this still. Begin on the full composition, then make one restrained crop toward the closed repaired case file; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): RECORD REPAIRED
+
+S20 — The meeting place / part 1
+SOURCE: script.txt paragraph 11 | Story function: close
+PURPOSE: Let the emotional recognition arrive through the brooch.
+NARRATION: At the arrival hall, Noor stands at the family's agreed meeting point. Her granddaughter spots the crescent, then hears her call. Later, she asks to see the new passport. She studies the recent portraits, then returns to the page where Noor's name is now correct.
+IMAGE: Arrival-hall medium still of Noor in her teal coat and crescent brooch at an agreed meeting point, holding a folded school program. Her granddaughter approaches with age-appropriate child proportions. Soft station daylight picks out the brooch; the setting is generic and quiet, not a border interrogation.
+EDIT: At "At the arrival hall, Noor stands at...", cut to this still. Begin on the full composition, then make one restrained crop toward the crescent and folded program; stop with that detail readable before the next scene. Keep the subject and props fixed.
+OVERLAY (editable, not generated into image): None.
+
+S21 — The meeting place / part 2
+SOURCE: script.txt paragraph 11 | Story function: close
+PURPOSE: End on the corrected name and familiar care.
+NARRATION: The office has recorded continuity with numbers and certified links. The child recognizes someone who always arrives carrying a folded program to save a seat. What detail would someone who loves you recognize if your face changed tomorrow?
+IMAGE: Close still of the new passport beside Noor's folded school program in her teal-cuffed hands, with the child's smaller hands gently returning the document. Arrival-window daylight reveals the corrected name and worn program fold; crescent brooch visible above, faces outside frame.
+EDIT: At "The office has recorded continuity with numbers...", cut to the full still and hold the corrected name beside program clearly in view through this narration block. Keep this reveal free of decorative transitions.
+OVERLAY (editable, not generated into image): What detail would someone who loves you recognize if your face changed tomorrow?
+
+END COPY-READY SCENE HANDOFF
+
+YT-VIRAL RESEARCH BASIS
+Public listing snapshot: December 7, 2026. Sample: 30 latest listed DUST videos and 30 latest listed What If videos. Approximate sampled medians: DUST 154,000 views; What If 380,000 views. Each multiple below is displayed views divided by that same channel's sample median; rounded public counts and unequal upload ages limit comparisons. These are adjacent formats, not tested matches for this channel.
+1. If All Humans Vanished, How Long Until Earth Erased Every Trace Of Us? — What If — about 7.11x; title formula: The Question. https://www.youtube.com/watch?v=Y7uddd-OtwU
+2. Planet | Sci-Fi Short Film | DUST — DUST — about 6.12x; title formula: Unclassified. https://www.youtube.com/watch?v=5ex-TziGcfA
+3. 096 | Sci-Fi Short Film | DUST — DUST — about 4.51x; title formula: Unclassified. https://www.youtube.com/watch?v=iQ5gf8iVsJ4
+4. Why it’s impossible to go above and below the Solar System — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=lEXocAzb4Ck
+5. What If Earth Became a Type III Civilization? — What If — about 4.47x; title formula: The Question. https://www.youtube.com/watch?v=VGLSPU8lprc
+Ranks 4 and 5 tie at the precision of the displayed counts. Formula labels are title-pattern judgments, not explanations of why the videos performed. Unclassified means the tool found no matching formula; it does not mean the title lacks a creative structure.
+One shared observable structure: a single speculative subject or curiosity thread in the packaging. Listings do not establish common scene structure, editing rhythm, CTR or viewer retention. The feasible adaptation here is one ordinary artifact, one impossible rule and one human cost, followed to the existing character choice. Use the scene priorities above as tests of that creative approach.
+Full method, linked sample, saved-evidence paths and limitations: ../EDIT_RESEARCH.md.
+
+COPY-READY IMAGE REQUEST TEMPLATE
+```text
+Create one image for [SCENE ID]. Apply the IMAGE STYLE block, the named character/outfit/prop locks, and this scene's IMAGE brief. Produce one fixed 16:9 still. Leave exact document/screen text for editable overlays in post. Use the NARRATION for context only; do not put narration or EDIT camera instructions into the picture.
+```
+ship it, or change it?

@@ -1,0 +1,315 @@
+{
+  "folder": "Selling Fear",
+  "title": "She Sold Her Fear. Then Wanted It Back.",
+  "number": 7,
+  "world": "EMOTION",
+  "source_sha256": "01abb63202c611bd52f79b2588d5de8283ed370908f21283f08fc2c1895090e4",
+  "source_words": 1042,
+  "premise": "A stage technician sells her capacity for fear and enjoys genuine freedom. Her return request meets a buyer who has a reason to keep it, forcing a negotiated restoration rather than a magical refund.",
+  "continuity": [
+    "Sera: pale glossy faceless adult mannequin in a rust woven work shirt. Oren: distinct adult mannequin in a navy cardigan. Broker: neutral charcoal clothing. Keep outfits and body proportions consistent.",
+    "Certificate F-41 is the hero artifact. Its second transfer reverses the first; paper copies are permitted, duplicate emotional capacities are not.",
+    "Fear is a whole transferable capacity. Knowledge, judgment, other feelings and memories remain. Oren must lack fear after the return; no magical fearlessness cure or automatic refund.",
+    "Elevated theater views always show the secured safety line. Home ladder detail stays near floor level. Depict no fall, stunt, surgical procedure or identifiable nephew.",
+    "Any transfer arrow is an explanatory editorial graphic, not a visible supernatural beam in the room."
+  ],
+  "editorial_notes": [
+    "Open on the return-consent box alongside the sale record. The unresolved question is who must give something up, rather than a promised accident.",
+    "Preserve the genuine benefits of the sale before revealing the loose rung. Avoid a reckless montage that would contradict retained knowledge and competence.",
+    "Keep money and capacity as separate graphic tracks. Resolve the actual return, then let the second signature carry the cost to Oren."
+  ],
+  "priorities": [
+    {
+      "scene": "S01",
+      "role": "Opening hook",
+      "reason": "Selling a familiar feeling creates an immediate, understandable contradiction."
+    },
+    {
+      "scene": "S11",
+      "role": "Shareable dilemma",
+      "reason": "One capacity cannot satisfy two reasonable people; the visual makes the conflict portable."
+    },
+    {
+      "scene": "S18",
+      "role": "Resolution",
+      "reason": "The return is chosen by both people, paying off the empty consent box."
+    },
+    {
+      "scene": "S22",
+      "role": "Emotional payoff",
+      "reason": "Two signatures on the same certificate express two different informed preferences."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "paragraph": 1,
+      "part": 1,
+      "beat": "The return box",
+      "function": "hook",
+      "narration": "You can sell your fear here. Sera did, but someone else now needed the thing she wanted back. In this world, a person can transfer the capacity to feel one emotion. Sera sold fear. Her memories and knowledge stayed. The capacity went to another person.",
+      "purpose": "Introduce the unusual transaction.",
+      "image": "Macro, high three-quarter view of certificate F-41 under a broker's desk lamp; Sera's rust cuff rests beside the sale entry. One empty return-consent box is sharp, the payment entry softer behind it.",
+      "edit": "Start with the whole certificate; crop toward the empty box as the narration reaches the person who now holds the capacity. Stop before clipping its border.",
+      "overlay": "F-41; RECIPIENT CONSENT REQUIRED. Opening corner label: A fictional case from The Else Archive."
+    },
+    {
+      "id": "S02",
+      "paragraph": 2,
+      "part": 1,
+      "beat": "What the sale bought",
+      "function": "turn",
+      "narration": "The return box tells us why this was more complicated than buyer's remorse. Sera worked above a small theater stage, checking lights and replacing cables. She knew the equipment. She also dreaded the climb long before she touched a ladder.",
+      "purpose": "Connect the form to a real job.",
+      "image": "Medium-wide view from the theater floor: Sera in a rust shirt stands on a low secured work platform beside lighting cables; a clipped safety line is visible. Practical stage work lamps reveal fabric and scuffed timber.",
+      "edit": "Cut from the return box on 'Sera worked'; use a static composition that establishes stage and safe equipment before any detail crop.",
+      "overlay": "None."
+    },
+    {
+      "id": "S03",
+      "paragraph": 2,
+      "part": 2,
+      "beat": "What the sale bought",
+      "function": "turn",
+      "narration": "When the exchange offered payment for her capacity to feel fear, she read the terms twice. The certificate did not promise better judgment. It promised that fear would be absent. A buyer who currently lacked that capacity had already agreed to receive it. Sera signed, and the following Monday she climbed without the familiar dread.",
+      "purpose": "Show an informed initial choice.",
+      "image": "Overhead broker-desk insert with Sera's rust sleeve beside a signed sale certificate, a pen and a single recipient field. The lamp illuminates the knowledge-retention clause; no medical apparatus.",
+      "edit": "Reveal the clause on 'did not promise better judgment'; move attention to the signature only when she signs.",
+      "overlay": "KNOWLEDGE REMAINS; FEAR CAPACITY TRANSFERRED."
+    },
+    {
+      "id": "S04",
+      "paragraph": 3,
+      "part": 1,
+      "beat": "A real benefit",
+      "function": "body",
+      "narration": "She still clipped the safety line. She still inspected the ladder. Without fear, the work became easier for her, and that was a real benefit. She asked for the shift she had wanted. She introduced herself to a neighbor instead of rehearsing the conversation in the hallway.",
+      "purpose": "Let the benefit be real.",
+      "image": "Close side view of Sera's glossy hand checking a fastened safety clip at the theater platform. Rust woven cuff, textured metal and cable are crisp; warm work lights soften into the background.",
+      "edit": "Match the pen-hand composition to the clip-hand composition; hold it through the safety checks, then reframe wider for her requested shift.",
+      "overlay": "None."
+    },
+    {
+      "id": "S05",
+      "paragraph": 3,
+      "part": 2,
+      "beat": "A real benefit",
+      "function": "body",
+      "narration": "The money paid an overdue bill. No hidden clause made those gains false. A week later, when she opened the return form, she was not trying to erase a disastrous life. She was deciding which of two imperfect ways of living she preferred.",
+      "purpose": "Separate regret from catastrophe.",
+      "image": "Top-down domestic tabletop: paid bill, approved shift request and an uncompleted return form beside Sera's rust cuff. Warm window light; all three objects remain distinct with the return form nearest camera.",
+      "edit": "Cut to the paid bill on 'money'; shift the crop to the return form on 'two imperfect ways', without implying the earlier gains vanish.",
+      "overlay": "PAID; RETURN REQUEST."
+    },
+    {
+      "id": "S06",
+      "paragraph": 4,
+      "part": 1,
+      "beat": "The loose rung",
+      "function": "body",
+      "narration": "The first complication was a loose rung on a ladder at home. Sera noticed the movement and climbed down. She had not forgotten what a fall could do. What surprised her was how ordinary continuing had felt, even while she understood the risk.",
+      "purpose": "Reveal the missing response safely.",
+      "image": "Floor-level close view of the home ladder's lowest rung and Sera's shoe firmly back on the floor. A loose fitting is visible; her rust cuff steadies the side rail. Neutral household daylight.",
+      "edit": "Cut on 'loose rung'; show the stable ground-level end state, not an invented fall. End with the loose fitting centered.",
+      "overlay": "None."
+    },
+    {
+      "id": "S07",
+      "paragraph": 4,
+      "part": 2,
+      "beat": "The loose rung",
+      "function": "body",
+      "narration": "That evening she wrote a rule: if the equipment moved unexpectedly, stop and inspect it. She could follow that rule. The next day she added another. Her knowledge remained useful, but she was finding places where she wanted a response she no longer had to be available alongside it.",
+      "purpose": "Show a deliberate substitute.",
+      "image": "Over-shoulder close view of Sera at a wooden kitchen table writing an equipment rule in a small notebook. Rust work shirt, glossy hand, pencil and a simple ladder sketch; warm lamp focuses attention on the rule.",
+      "edit": "Begin wide enough to show her writing; crop only to the rule at 'stop and inspect it'. Leave the hand still after the line lands.",
+      "overlay": "IF EQUIPMENT MOVES: STOP AND INSPECT."
+    },
+    {
+      "id": "S08",
+      "paragraph": 5,
+      "part": 1,
+      "beat": "The certificate's honest line",
+      "function": "body",
+      "narration": "At the theater, she told her supervisor what had changed. Together they revised a check sheet and assigned a second person to a particular rigging task. That was sensible work practice in this fictional theater, not evidence that she had become incapable. She could do the job.",
+      "purpose": "Keep competence visible.",
+      "image": "Medium two-person theater worktable view: Sera in rust and a colleague in gray examine a check sheet beside coiled cables. Both stand at ground level; a practical lamp makes the shared checklist readable.",
+      "edit": "Cut on 'told her supervisor'; maintain the shared table frame so support reads as collaboration.",
+      "overlay": "REVISED CHECK SHEET; SECOND PERSON ASSIGNED."
+    },
+    {
+      "id": "S09",
+      "paragraph": 5,
+      "part": 2,
+      "beat": "The certificate's honest line",
+      "function": "body",
+      "narration": "She could also decide that managing the absence was a job she did not want forever. On the certificate, beneath the payment, a plain sentence said that knowledge of consequences would remain. Sera underlined it. She now understood how much of the arrangement that sentence left for her to choose.",
+      "purpose": "Make the honest clause consequential.",
+      "image": "Macro of F-41 beside the revised theater checklist. A pencil underline singles out the knowledge-retention clause, with Sera's rust cuff just outside the text area. Cool daylight and a warm desk lamp balance paper texture.",
+      "edit": "Match the checklist across the cut; finish the crop on the underlined clause when the narration distinguishes capacity from choice.",
+      "overlay": "KNOWLEDGE OF CONSEQUENCES REMAINS."
+    },
+    {
+      "id": "S10",
+      "paragraph": 6,
+      "part": 1,
+      "beat": "Who had it",
+      "function": "body",
+      "narration": "The broker could forward a request. It could not simply take back what another person now held. Oren, the recipient, agreed to meet. Years earlier he had sold his own fear during a difficult period. He had adapted, and had recently chosen to buy the capacity again.",
+      "purpose": "Introduce the other person's claim.",
+      "image": "Eye-level medium-wide exchange desk: Sera in rust sits left, Oren in navy cardigan right, broker beyond them. The certificate lies between the two adults, with an unsigned return request nearest Sera.",
+      "edit": "Cut on 'Oren'; establish both sides of the desk before any close insert. Keep Sera left and Oren right in subsequent meeting views.",
+      "overlay": "OREN — CURRENT HOLDER."
+    },
+    {
+      "id": "S11",
+      "paragraph": 6,
+      "part": 2,
+      "beat": "Who had it",
+      "function": "body",
+      "narration": "He was preparing to share care of his young nephew. He wanted the feeling available, even though he already understood his responsibilities. Buying Sera's fear had given him that option. Returning it would remove it from him. There was one capacity on this certificate, not an extra for every reasonable person at the table.",
+      "purpose": "Expose an indivisible tradeoff.",
+      "image": "Fixed overhead explanatory graphic on charcoal: one solid token sits at Oren's side, opposite an empty position at Sera's side. The certificate identifier anchors the center; restrained white connectors and one red outline.",
+      "edit": "Reveal Oren's need with his name; keep exactly one token throughout. On 'not an extra', hold both empty and occupied positions together.",
+      "overlay": "ONE CAPACITY; OREN / SERA."
+    },
+    {
+      "id": "S12",
+      "paragraph": 7,
+      "part": 1,
+      "beat": "A refund was not a reversal",
+      "function": "decision",
+      "narration": "Sera offered to repay the original price. Oren said that money was not his only concern. The broker explained the difference between a refund and a reverse transfer. A refund was an agreement about money. Restoring her fear required an available capacity and the current holder's consent.",
+      "purpose": "Distinguish repayment from return.",
+      "image": "Overhead exchange-desk insert with two separate paper columns: money on the left, capacity on the right. Sera's repayment proposal lies left; Oren's empty consent box lies right under the lamp.",
+      "edit": "On 'refund', emphasize the money column. On 'reverse transfer', shift to the capacity column and stop on its blank signature.",
+      "overlay": "MONEY: REFUND AGREEMENT; CAPACITY: HOLDER CONSENT."
+    },
+    {
+      "id": "S13",
+      "paragraph": 7,
+      "part": 2,
+      "beat": "A refund was not a reversal",
+      "function": "decision",
+      "narration": "No checkbox could supply that consent for him. Sera could remain without fear. She could ask the broker to find another willing seller. She could wait. None of those alternatives was secretly forbidden. They were simply slower or less certain than the repair she had first imagined.",
+      "purpose": "Keep alternatives available.",
+      "image": "Close oblique view of the unsigned form beside three neat option cards on the broker's desk. Sera's hand rests open at the table edge; Oren's navy sleeve stays beyond the signature line.",
+      "edit": "Cut to the blank box on 'No checkbox'; reveal the alternatives together rather than presenting a false countdown.",
+      "overlay": "REMAIN WITHOUT; SEEK WILLING SELLER; WAIT."
+    },
+    {
+      "id": "S14",
+      "paragraph": 8,
+      "part": 1,
+      "beat": "What each could give",
+      "function": "decision",
+      "narration": "They left the form unsigned at the first meeting. Oren did not owe a stranger the exact resolution of her regret. Sera did not owe him a performance proving that she had suffered enough. At the second meeting, Oren brought a practical proposal.",
+      "purpose": "Give the negotiation room.",
+      "image": "Medium-wide exchange desk after the first meeting: the unsigned form sits foreground, Sera and Oren seated apart with their hands off the paper. Daylight falls across the table, leaving a clear gap between them.",
+      "edit": "Hold a static frame through 'unsigned'; cut back to the same angle at 'second meeting' with a proposal page added.",
+      "overlay": "FIRST MEETING: UNSIGNED; SECOND MEETING."
+    },
+    {
+      "id": "S15",
+      "paragraph": 8,
+      "part": 2,
+      "beat": "What each could give",
+      "function": "decision",
+      "narration": "His sister could postpone their new care arrangement for a week. If Sera could cover the broker's transfer fee and repay the sale price in installments, he would agree to return the capacity then. He would go back to the deliberate routines he had used before, while deciding whether to seek another offer.",
+      "purpose": "Make Oren's cost specific.",
+      "image": "Top-down proposal page, seven-day calendar strip and installment sheet at the exchange desk; Oren's navy cuff points to the postponed appointment. Keep all amounts blank except the existing story terms.",
+      "edit": "Begin on the calendar at 'a week'; reframe to fee and installments on the repayment proposal. No invented price or due-date arithmetic.",
+      "overlay": "ONE-WEEK DELAY; TRANSFER FEE; SALE PRICE IN INSTALLMENTS."
+    },
+    {
+      "id": "S16",
+      "paragraph": 9,
+      "part": 1,
+      "beat": "The waiting week",
+      "function": "body",
+      "narration": "Sera accepted. She arranged ground-level work for that week because it suited her, and kept the safety checks she had helped improve. She did not spend the interval pretending to be afraid. She knew the appointment mattered without feeling afraid that it might fail. That distinction was strange enough on its own.",
+      "purpose": "Use the wait to show agency.",
+      "image": "Medium theater-floor view of Sera in rust checking cables at a ground-level workbench, with the revised checklist pinned nearby. Warm practical work light and an empty elevated platform behind her.",
+      "edit": "Match the checklist from S08; hold Sera at ground level through the stated interval. Avoid reaction shots pretending she feels fear.",
+      "overlay": "GROUND-LEVEL WORK — AGREED WEEK."
+    },
+    {
+      "id": "S17",
+      "paragraph": 9,
+      "part": 2,
+      "beat": "The waiting week",
+      "function": "body",
+      "narration": "Oren spent the week writing down which decisions he wanted to discuss with his sister before the transfer. Neither person treated a feeling as a substitute for a plan. The broker recorded the agreement, but the consent signatures would still be taken at the appointment.",
+      "purpose": "Keep consent live.",
+      "image": "Over-shoulder view of Oren in navy at his own table, writing a list beside the appointment agreement. Cool window light reveals the unfilled appointment signatures; the broker's earlier record is a separate sheet.",
+      "edit": "Cut to Oren on his name; move the crop from the personal list to the unfilled consent lines when the narration mentions the appointment.",
+      "overlay": "APPOINTMENT CONSENT: NOT YET SIGNED."
+    },
+    {
+      "id": "S18",
+      "paragraph": 10,
+      "part": 1,
+      "beat": "The transfer back",
+      "function": "payoff",
+      "narration": "At the appointment, both read the terms again and chose to proceed. The capacity moved from Oren to Sera. He no longer had it. She did. Here is the answer on the return form: she wanted back a response she valued, even after discovering that she could live without it.",
+      "purpose": "Deliver the return.",
+      "image": "Overhead broker-desk close view of the completed return document, Sera's rust cuff at left and Oren's navy cuff at right. Both signed entries are in focus; ordinary stationery, no glowing machinery.",
+      "edit": "Reveal the two signatures only when both choose to proceed. Add a single editorial arrow from Oren to Sera during the transfer sentence.",
+      "overlay": "OREN → SERA; F-41 — RETURN TRANSFER COMPLETE."
+    },
+    {
+      "id": "S19",
+      "paragraph": 10,
+      "part": 2,
+      "beat": "The transfer back",
+      "function": "payoff",
+      "narration": "The signature that made that possible belonged to someone who had also valued it. As Sera approached the theater ladder later, the familiar hesitation returned. She paused, checked the line, and climbed. The fear had come back. It had not become a command she had to obey.",
+      "purpose": "Show fear without surrendering choice.",
+      "image": "Close side view of Sera at the theater ladder's foot, rust shirt and secured safety line visible; one glossy hand rests on the checked clip. Work lights pick out the metal while her posture stays deliberate.",
+      "edit": "Cut on 'approached the theater ladder'; hold the paused hand, then widen to the checked line on 'climbed'.",
+      "overlay": "None."
+    },
+    {
+      "id": "S20",
+      "paragraph": 11,
+      "part": 1,
+      "beat": "What stayed",
+      "function": "return",
+      "narration": "Her confident conversation with the neighbor remained a memory. The overdue bill stayed paid. The improved check sheet stayed on the theater wall. Returning the capacity had not rewound the week or canceled what she had learned. Oren kept his copy of the agreement and his deliberate routines.",
+      "purpose": "Preserve the gains of the week.",
+      "image": "Warm home-table still life: paid bill, improved theater check sheet and a personal note beside Sera's rust cuff. The papers overlap without hiding their headings; window light gives them a lived-in texture.",
+      "edit": "Match the earlier paid-bill insert; reveal unchanged documents on 'stayed'. End without any rewind effect.",
+      "overlay": "BILL: PAID; CHECK SHEET: RETAINED."
+    },
+    {
+      "id": "S21",
+      "paragraph": 11,
+      "part": 2,
+      "beat": "What stayed",
+      "function": "return",
+      "narration": "The file records no replacement purchase for him, and we do not need to invent one to make the choice comfortable. For a little while, they had wanted the same thing. They had resolved that conflict by naming what each could give and what neither could demand.",
+      "purpose": "Leave Oren's future open.",
+      "image": "Medium close view of Oren in navy cardigan at his own table, keeping his copy of the agreement beside a deliberate-routine checklist. A plain empty folder lies closed; cool window light keeps the scene calm.",
+      "edit": "Cut on 'file records no replacement'; hold the closed folder. Do not visualize a replacement purchase that the story never establishes.",
+      "overlay": "REPLACEMENT PURCHASE: NOT RECORDED."
+    },
+    {
+      "id": "S22",
+      "paragraph": 12,
+      "part": 1,
+      "beat": "The second signature",
+      "function": "close",
+      "narration": "The certificate now carries a second completed transfer. Its first signature records relief. Its second records a different preference, reached with more knowledge. Which would matter more to you in this exchange: the freedom from fear, or the freedom to feel it again?",
+      "purpose": "Reinterpret the first artifact.",
+      "image": "Return to the opening macro angle on certificate F-41, now showing the second completed transfer beside the original sale. Sera's rust cuff leaves the paper clear; the same desk lamp makes both entries legible.",
+      "edit": "Match S01's framing, then widen just enough to include both signatures. Hold their coexistence through the final viewer question.",
+      "overlay": "FIRST TRANSFER: RELIEF; SECOND TRANSFER: RETURN."
+    }
+  ],
+  "hook_formula": "The Impossible Claim: a familiar emotion is a transferable item; title/formula judgment, not a measured performance cause.",
+  "best_excerpt": {
+    "start": "S10",
+    "end": "S13",
+    "reason": "A contiguous explanation of the recipient, the cost of giving fear back, and why a refund cannot compel that choice. Retain all four scenes so Oren has a motive."
+  }
+}

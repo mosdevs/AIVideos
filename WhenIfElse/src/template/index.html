@@ -1,0 +1,25 @@
+<!doctype html>
+<html data-composition-variables='[{"id":"fictionLabel","type":"string","label":"Opening fiction label","default":"A fictional case from The Else Archive"}]'>
+<head>
+  <meta charset="utf-8">
+  <title>Three.js Mannequin Master</title>
+  <style>
+    html,body{margin:0;width:1920px;height:1080px;background:#111;color:#fff;overflow:hidden}
+    #root{position:relative;width:1920px;height:1080px}
+    canvas{display:block}
+    .hf-ui-overlay{position:absolute;inset:0;pointer-events:none;z-index:10}
+  </style>
+  <script src="assets/lib/three.min.js"></script>
+  <script src="assets/lib/gsap.min.js"></script>
+</head>
+<body>
+<main id="root" data-composition-id="main" data-start="0" data-duration="30" data-width="1920" data-height="1080" data-fps="30">
+  <section id="mannequin-shot" class="clip" data-composition-id="mannequin-scene" data-composition-src="compositions/mannequin-scene.html" data-start="0" data-duration="30" data-width="1920" data-height="1080" data-track-index="0" data-track-kind="graphics"></section>
+  <div id="fiction-label" class="clip hf-ui-overlay" data-start="0" data-duration="30" data-track-index="10" data-var-text="fictionLabel" style="left:192px;top:110px;font-size:30px;padding:16px 24px;background:rgba(14,17,22,.92);border-left:4px solid #bd4343;z-index:10">A fictional case from The Else Archive</div>
+</main>
+<script>
+window.__timelines = window.__timelines || {};
+window.__timelines.main = gsap.timeline({paused: true});
+</script>
+</body>
+</html>

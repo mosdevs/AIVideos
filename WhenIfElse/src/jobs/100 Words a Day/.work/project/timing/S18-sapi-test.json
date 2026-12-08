@@ -1,0 +1,314 @@
+{
+  "text": "She pressed record. Come for tea. Three words. One hundred used. That is the message the empty recording was waiting for. She sent it with the written invitation already above it. Her father could read everything he needed to know, and now could hear the part she had chosen to say.",
+  "confidence": 0.98060924,
+  "position": 0.23,
+  "duration": 22.15,
+  "words": [
+    {
+      "text": "She",
+      "start": 0.0,
+      "duration": 0.23,
+      "confidence": 0.9894463
+    },
+    {
+      "text": "pressed",
+      "start": 0.23,
+      "duration": 0.52,
+      "confidence": 0.9761744
+    },
+    {
+      "text": "record.",
+      "start": 0.75,
+      "duration": 0.82,
+      "confidence": 0.9437119
+    },
+    {
+      "text": "Come",
+      "start": 2.27,
+      "duration": 0.41,
+      "confidence": 0.98565525
+    },
+    {
+      "text": "for",
+      "start": 2.68,
+      "duration": 0.23,
+      "confidence": 0.98844445
+    },
+    {
+      "text": "tea.",
+      "start": 2.91,
+      "duration": 0.56,
+      "confidence": 0.988065
+    },
+    {
+      "text": "Three",
+      "start": 4.17,
+      "duration": 0.45,
+      "confidence": 0.9839703
+    },
+    {
+      "text": "words.",
+      "start": 4.62,
+      "duration": 0.62,
+      "confidence": 0.9901982
+    },
+    {
+      "text": "One",
+      "start": 5.85,
+      "duration": 0.28,
+      "confidence": 0.9855627
+    },
+    {
+      "text": "hundred",
+      "start": 6.13,
+      "duration": 0.61,
+      "confidence": 0.99066615
+    },
+    {
+      "text": "used.",
+      "start": 6.74,
+      "duration": 0.56,
+      "confidence": 0.987937
+    },
+    {
+      "text": "That",
+      "start": 8.07,
+      "duration": 0.36,
+      "confidence": 0.9899067
+    },
+    {
+      "text": "is",
+      "start": 8.45,
+      "duration": 0.16,
+      "confidence": 0.9905033
+    },
+    {
+      "text": "the",
+      "start": 8.61,
+      "duration": 0.11,
+      "confidence": 0.9898465
+    },
+    {
+      "text": "message",
+      "start": 8.72,
+      "duration": 0.53,
+      "confidence": 0.9896322
+    },
+    {
+      "text": "the",
+      "start": 9.25,
+      "duration": 0.18,
+      "confidence": 0.9889517
+    },
+    {
+      "text": "empty",
+      "start": 9.45,
+      "duration": 0.37,
+      "confidence": 0.98924077
+    },
+    {
+      "text": "recording",
+      "start": 9.82,
+      "duration": 0.63,
+      "confidence": 0.96108204
+    },
+    {
+      "text": "was",
+      "start": 10.45,
+      "duration": 0.16,
+      "confidence": 0.99343014
+    },
+    {
+      "text": "waiting",
+      "start": 10.61,
+      "duration": 0.38,
+      "confidence": 0.9898073
+    },
+    {
+      "text": "for.",
+      "start": 10.99,
+      "duration": 0.42,
+      "confidence": 0.9236032
+    },
+    {
+      "text": "She",
+      "start": 12.13,
+      "duration": 0.19,
+      "confidence": 0.9892656
+    },
+    {
+      "text": "sent",
+      "start": 12.32,
+      "duration": 0.36,
+      "confidence": 0.99096644
+    },
+    {
+      "text": "it",
+      "start": 12.68,
+      "duration": 0.13,
+      "confidence": 0.9873268
+    },
+    {
+      "text": "with",
+      "start": 12.81,
+      "duration": 0.14,
+      "confidence": 0.9560204
+    },
+    {
+      "text": "the",
+      "start": 12.97,
+      "duration": 0.13,
+      "confidence": 0.90867394
+    },
+    {
+      "text": "written",
+      "start": 13.12,
+      "duration": 0.34,
+      "confidence": 0.9900175
+    },
+    {
+      "text": "invitation",
+      "start": 13.48,
+      "duration": 0.75,
+      "confidence": 0.9817134
+    },
+    {
+      "text": "already",
+      "start": 14.26,
+      "duration": 0.57,
+      "confidence": 0.99097306
+    },
+    {
+      "text": "above",
+      "start": 14.83,
+      "duration": 0.26,
+      "confidence": 0.9868655
+    },
+    {
+      "text": "it.",
+      "start": 15.09,
+      "duration": 0.23,
+      "confidence": 0.97645557
+    },
+    {
+      "text": "Her",
+      "start": 15.69,
+      "duration": 0.25,
+      "confidence": 0.9550927
+    },
+    {
+      "text": "father",
+      "start": 16.15,
+      "duration": 0.39,
+      "confidence": 0.981848
+    },
+    {
+      "text": "could",
+      "start": 16.54,
+      "duration": 0.2,
+      "confidence": 0.99017787
+    },
+    {
+      "text": "read",
+      "start": 16.74,
+      "duration": 0.25,
+      "confidence": 0.99003947
+    },
+    {
+      "text": "everything",
+      "start": 17.01,
+      "duration": 0.59,
+      "confidence": 0.987856
+    },
+    {
+      "text": "he",
+      "start": 17.6,
+      "duration": 0.15,
+      "confidence": 0.99236184
+    },
+    {
+      "text": "needed",
+      "start": 17.75,
+      "duration": 0.33,
+      "confidence": 0.99086285
+    },
+    {
+      "text": "to",
+      "start": 18.08,
+      "duration": 0.1,
+      "confidence": 0.9924809
+    },
+    {
+      "text": "know,",
+      "start": 18.18,
+      "duration": 0.43,
+      "confidence": 0.98981196
+    },
+    {
+      "text": "and",
+      "start": 18.91,
+      "duration": 0.21,
+      "confidence": 0.99262583
+    },
+    {
+      "text": "now",
+      "start": 19.12,
+      "duration": 0.46,
+      "confidence": 0.98754954
+    },
+    {
+      "text": "could",
+      "start": 19.7,
+      "duration": 0.16,
+      "confidence": 0.9891226
+    },
+    {
+      "text": "hear",
+      "start": 19.86,
+      "duration": 0.25,
+      "confidence": 0.98630935
+    },
+    {
+      "text": "the",
+      "start": 20.11,
+      "duration": 0.1,
+      "confidence": 0.9885192
+    },
+    {
+      "text": "part",
+      "start": 20.21,
+      "duration": 0.31,
+      "confidence": 0.93408734
+    },
+    {
+      "text": "she",
+      "start": 20.52,
+      "duration": 0.2,
+      "confidence": 0.99010444
+    },
+    {
+      "text": "had",
+      "start": 20.72,
+      "duration": 0.18,
+      "confidence": 0.9597427
+    },
+    {
+      "text": "chosen",
+      "start": 20.9,
+      "duration": 0.59,
+      "confidence": 0.9870871
+    },
+    {
+      "text": "to",
+      "start": 21.51,
+      "duration": 0.14,
+      "confidence": 0.99058795
+    },
+    {
+      "text": "say.",
+      "start": 21.65,
+      "duration": 0.46,
+      "confidence": 0.9880931
+    }
+  ]
+}
